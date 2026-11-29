@@ -8,7 +8,7 @@ Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamınd
 
 ## Veri sorumlusu
 
-Veri sorumlusu, Site'nin sahibi **[AD SOYAD]**'dır. İletişim: [iletisim@cozumevde.com](mailto:iletisim@cozumevde.com)
+Veri sorumlusu, Site'nin sahibi olan **cozumevde.com**'dur. İletişim: [iletisim@cozumevde.com](mailto:iletisim@cozumevde.com)
 
 ## Hangi verileri işliyoruz?
 
