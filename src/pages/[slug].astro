@@ -1,0 +1,93 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { getPosts, postSlug, postUrl, readMin, trDate, type Post } from '../data/posts';
+import { SITE, catBySlug } from '../data/site';
+import authorData from '../data/yazar.json';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  const pages = await getCollection('sayfalar');
+  return [
+    ...posts.map((p) => ({ params: { slug: postSlug(p) }, props: { kind: 'post', entry: p, posts } })),
+    ...pages.map((p) => ({ params: { slug: p.id }, props: { kind: 'page', entry: p, posts } })),
+  ];
+}
+
+const { kind, entry, posts } = Astro.props as any;
+const { Content, headings } = await render(entry);
+const d = entry.data;
+const url = SITE.url + Astro.url.pathname;
+
+let cat, related: Post[] = [], schema: object[] = [], mins = 0;
+if (kind === 'post') {
+  cat = catBySlug(d.category);
+  mins = readMin(entry);
+  related = posts.filter((p: Post) => p !== entry && p.data.category === d.category).slice(0, 4);
+  if (related.length < 3) related = [...related, ...posts.filter((p: Post) => p !== entry && !related.includes(p))].slice(0, 4);
+  const author = { '@type': 'Person', name: authorData.name, url: `${SITE.url}/yazar/${authorData.slug}/` };
+  schema = [
+    { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description,
+      image: d.image ? [new URL(d.image, SITE.url).href] : undefined, datePublished: d.date.toISOString(),
+      dateModified: (d.updated || d.date).toISOString(), author, publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+      mainEntityOfPage: url },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+      { '@type': 'ListItem', position: 2, name: cat?.name, item: `${SITE.url}/kategori/${d.category}/` },
+      { '@type': 'ListItem', position: 3, name: d.title, item: url } ] },
+  ];
+  if (d.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: d.faq.map((f: any) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+}
+const h2s = headings.filter((h) => h.depth === 2);
+---
+{kind === 'page' ? (
+<Base title={d.title} description={d.description}>
+<article class="page prose">
+<h1>{d.title}</h1>
+{d.updated && <p class="meta">Son güncelleme: {trDate(d.updated)}</p>}
+<Content />
+</article>
+</Base>
+) : (
+<Base title={d.title} description={d.description} image={d.image} type="article" schema={schema}>
+<div class="post-wrap">
+<article class="post">
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href={`/kategori/${d.category}/`}>{cat?.name}</a></nav>
+<h1>{d.title}</h1>
+<p class="lead">{d.description}</p>
+<div class="byline">
+<div class="av">{authorData.avatar ? <img src={authorData.avatar} alt="" /> : authorData.name[0]}</div>
+<span><a href={`/yazar/${authorData.slug}/`}><strong style="color:var(--ink)">{authorData.name}</strong></a> · {d.updated ? `Güncellendi: ${trDate(d.updated)}` : trDate(d.date)} · {mins} dk okuma</span>
+</div>
+{d.image && (
+<figure class="cover">
+<div class="ph"><img src={d.image} alt={d.imageAlt || d.title} fetchpriority="high"></div>
+<figcaption>{d.imageType === 'temsili' ? 'Temsili görsel (yapay zekâ ile oluşturulmuştur)' : `Fotoğraf: ${authorData.name}`}</figcaption>
+</figure>
+)}
+{d.shortAnswer && <div class="short"><strong>Kısa cevap</strong><p>{d.shortAnswer}</p></div>}
+{h2s.length >= 3 && (
+<nav class="toc" aria-label="İçindekiler"><strong style="font-family:var(--head)">İçindekiler</strong>
+<ol>{h2s.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav>
+)}
+<div class="prose"><Content /></div>
+{d.faq?.length > 0 && (
+<section class="faq"><h2 id="sss">Sık sorulan sorular</h2>
+{d.faq.map((f: any) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+</section>
+)}
+<div class="author-box">
+<div class="av">{authorData.avatar ? <img src={authorData.avatar} alt="" /> : authorData.name[0]}</div>
+<div><a href={`/yazar/${authorData.slug}/`}><strong style="font-family:var(--head);font-size:17px;color:var(--ink)">{authorData.name}</strong></a><p>{authorData.short}</p></div>
+</div>
+</article>
+<aside class="side" style="flex:1 1 300px">
+{related.length > 0 && (
+<div class="box"><h2>İlgili yazılar</h2>
+<div class="links">{related.map((p) => <a href={postUrl(p)}>{p.data.title}</a>)}</div></div>
+)}
+</aside>
+</div>
+</Base>
+)}

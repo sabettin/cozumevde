@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Arama" description="Çözüm Evde'de ara." noindex>
+<h1 style="font-size:36px;margin:0 0 8px">Arama</h1>
+<p class="lead" id="durum">Aranıyor…</p>
+<div class="grid" id="sonuc"></div>
+<script is:inline>
+(async()=>{const q=(new URLSearchParams(location.search).get('q')||'').trim();const tr=s=>s.toLocaleLowerCase('tr');
+const st=document.getElementById('durum'),out=document.getElementById('sonuc');document.getElementById('ara').value=q;
+if(!q){st.textContent='Aramak istediğin kelimeyi yukarıdaki kutuya yaz.';return}
+const data=await (await fetch('/arama.json')).json();const words=tr(q).split(/\s+/);
+const hits=data.filter(p=>{const t=tr(p.t+' '+p.d+' '+p.c);return words.every(w=>t.includes(w))});
+st.textContent=hits.length?`“${q}” için ${hits.length} sonuç`:`“${q}” için sonuç bulunamadı.`;
+for(const p of hits){const a=document.createElement('a');a.className='card';a.href=p.u;
+const k=document.createElement('span');k.className='kicker';k.textContent=p.c;const h=document.createElement('h3');h.textContent=p.t;
+const m=document.createElement('span');m.className='meta';m.textContent=p.d;a.append(k,h,m);out.append(a)}})();
+</script>
+</Base>

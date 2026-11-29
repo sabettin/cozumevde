@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { getPosts } from '../../data/posts';
+import { CATEGORIES } from '../../data/site';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return CATEGORIES.map((c) => ({ params: { cat: c.slug }, props: { c, list: posts.filter((p) => p.data.category === c.slug) } }));
+}
+const { c, list } = Astro.props;
+---
+<Base title={`${c.name} ipuçları ve çözümleri`} description={`${c.name} kategorisindeki pratik ev çözümleri: ${c.desc.toLowerCase()} ve daha fazlası.`} noindex={list.length === 0}>
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><span>{c.name}</span></nav>
+<h1 style="font-size:40px;margin:14px 0 8px">{c.name}</h1>
+<p class="lead">{c.desc}</p>
+{list.length ? <div class="grid">{list.map((p, i) => <Card post={p} i={i} />)}</div> : <div class="empty">Bu kategoride yazılar çok yakında.</div>}
+</Base>

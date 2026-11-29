@@ -1,0 +1,16 @@
+---
+import { postUrl, readMin, BGS, type Post } from '../data/posts';
+import { catBySlug } from '../data/site';
+import authorData from '../data/yazar.json';
+interface Props { post: Post; i?: number }
+const { post, i = 0 } = Astro.props;
+const d = post.data;
+---
+<a href={postUrl(post)} class="card">
+<div class="ph" style={`background:${BGS[i % BGS.length]}`}>
+{d.image && <img src={d.image} alt={d.imageAlt || d.title} loading="lazy" decoding="async">}
+</div>
+<span class="kicker">{catBySlug(d.category)?.name}</span>
+<h3>{d.title}</h3>
+<span class="meta">{authorData.name} · {readMin(post)} dk okuma</span>
+</a>

@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
+import { getPosts } from '../data/posts';
+const posts = await getPosts();
+---
+<Base title="Tüm yazılar" description="Çözüm Evde'deki tüm yazılar, en yeniden eskiye.">
+<h1 style="font-size:40px;margin:0 0 24px">Tüm yazılar</h1>
+{posts.length ? <div class="grid">{posts.map((p, i) => <Card post={p} i={i} />)}</div> : <div class="empty">İlk yazılar çok yakında.</div>}
+</Base>

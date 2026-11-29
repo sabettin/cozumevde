@@ -1,0 +1,71 @@
+---
+import '../styles/global.css';
+import { SITE, CATEGORIES } from '../data/site';
+
+interface Props { title: string; description?: string; image?: string | null; type?: string; schema?: object[]; noindex?: boolean }
+const { title, description = SITE.description, image, type = 'website', schema = [], noindex = false } = Astro.props;
+const fullTitle = title === SITE.name ? `${SITE.name} — Ev ve yaşam için pratik çözümler` : `${title} | ${SITE.name}`;
+const canonical = new URL(Astro.url.pathname, SITE.url).href;
+const ogImage = image ? new URL(image, SITE.url).href : undefined;
+const year = new Date().getFullYear();
+---
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{fullTitle}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={canonical}>
+{noindex && <meta name="robots" content="noindex">}
+<meta property="og:site_name" content={SITE.name}>
+<meta property="og:locale" content="tr_TR">
+<meta property="og:type" content={type}>
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={canonical}>
+{ogImage && <meta property="og:image" content={ogImage}>}
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="sitemap" href="/sitemap-index.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+{schema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+{SITE.adsenseClient && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}`} crossorigin="anonymous"></script>}
+</head>
+<body>
+<header class="site-head">
+<div class="wrap">
+<a href="/" class="logo" aria-label="Çözüm Evde ana sayfa">
+<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1F4D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9.5 15l2 2 3.5-4"/></svg>
+çözüm<span>evde</span></a>
+<nav class="cats-nav" aria-label="Kategoriler">
+{CATEGORIES.map((c) => <a href={`/kategori/${c.slug}/`}>{c.name}</a>)}
+</nav>
+<form class="search" role="search" action="/ara/" method="get">
+<label for="ara" class="sr">Sitede ara</label>
+<input id="ara" name="q" type="search" placeholder="Ne arıyorsun? (ör. kireç)">
+<button type="submit" aria-label="Ara"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+</form>
+</div>
+</header>
+<main class="wrap"><slot /></main>
+<footer class="site-foot">
+<div class="wrap">
+<div><strong style="font-family:var(--head);font-size:22px;color:#fff">çözümevde</strong><p>Ev ve yaşam için denenmiş, sade ve uygulanabilir çözümler.</p></div>
+<nav aria-label="Kurumsal">
+<a href="/hakkimizda/">Hakkımızda</a><a href="/yazar/sabettin/">Yazar</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası (KVKK)</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a>
+</nav>
+</div>
+<div class="copy">© {year} cozumevde.com</div>
+</footer>
+<div class="cookie" id="cookie" hidden>
+<p>Sitemizde deneyimi iyileştirmek ve reklam göstermek için çerezler kullanılır. Ayrıntılar: <a href="/cerez-politikasi/">Çerez Politikası</a>.</p>
+<button type="button" id="cookie-ok">Anladım</button>
+</div>
+<script is:inline>
+try{if(!localStorage.getItem('cerez')){var c=document.getElementById('cookie');c.hidden=false;document.getElementById('cookie-ok').onclick=function(){localStorage.setItem('cerez','1');c.hidden=true}}}catch(e){}
+</script>
+</body>
+</html>

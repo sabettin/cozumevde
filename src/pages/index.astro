@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
+import { getPosts, postUrl, readMin } from '../data/posts';
+import { SITE, CATEGORIES, catBySlug } from '../data/site';
+import authorData from '../data/yazar.json';
+
+const posts = await getPosts();
+const hero = posts.find((p) => p.data.featured) ?? posts[0];
+const rest = posts.filter((p) => p !== hero);
+let popular = posts.filter((p) => p.data.popular);
+if (popular.length < 5) popular = [...popular, ...rest.filter((p) => !popular.includes(p))].slice(0, 5);
+const latest = rest.slice(0, 9);
+const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url + '/',
+  potentialAction: { '@type': 'SearchAction', target: SITE.url + '/ara/?q={q}', 'query-input': 'required name=q' } }];
+---
+<Base title={SITE.name} schema={schema}>
+{hero ? (
+<section class="hero">
+<a href={postUrl(hero)} class="hero-main">
+<div class="ph">{hero.data.image && <img src={hero.data.image} alt={hero.data.imageAlt || hero.data.title} fetchpriority="high">}</div>
+<span class="kicker">{catBySlug(hero.data.category)?.name} · Öne çıkan</span>
+<h1>{hero.data.title}</h1>
+<p>{hero.data.description}</p>
+<span class="meta">{authorData.name} · {readMin(hero)} dk okuma</span>
+</a>
+<aside class="side">
+<h2>En çok okunanlar</h2>
+{popular.length ? popular.map((p, n) => (
+<a href={postUrl(p)} class="pop"><b>{n + 1}</b><span><strong>{p.data.title}</strong><small class="meta">{catBySlug(p.data.category)?.name}</small></span></a>
+)) : <p class="meta">Yeni yazılar yolda.</p>}
+</aside>
+</section>
+) : (
+<section><h1 style="margin:0 0 12px">Ev ve yaşam için pratik çözümler</h1><div class="empty">İlk yazılar çok yakında burada.</div></section>
+)}
+
+<section class="sec">
+<h2>Kategoriler</h2>
+<div class="cat-grid">
+{CATEGORIES.map((c) => <a href={`/kategori/${c.slug}/`} class="cat-card"><strong>{c.name}</strong><span>{c.desc}</span></a>)}
+</div>
+</section>
+
+{latest.length > 0 && (
+<section class="sec">
+<div class="sec-h"><h2>Son yazılar</h2><a href="/yazilar/" style="font-weight:600">Tümünü gör →</a></div>
+<div class="grid">{latest.map((p, i) => <Card post={p} i={i} />)}</div>
+</section>
+)}
+</Base>

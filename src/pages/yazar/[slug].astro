@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { getPosts } from '../../data/posts';
+import { SITE } from '../../data/site';
+import a from '../../data/yazar.json';
+export function getStaticPaths() { return [{ params: { slug: a.slug } }]; }
+const posts = await getPosts();
+const schema = [{ '@context': 'https://schema.org', '@type': 'Person', name: a.name, url: `${SITE.url}/yazar/${a.slug}/`, description: a.short }];
+---
+<Base title={`${a.name} — Yazar`} description={a.short} schema={schema}>
+<div class="author-box" style="margin-top:0;max-width:760px">
+<div class="av">{a.avatar ? <img src={a.avatar} alt={a.name} /> : a.name[0]}</div>
+<div><h1 style="margin:0;font-size:32px">{a.name}</h1><p style="font-size:17px">{a.bio}</p></div>
+</div>
+<section class="sec"><h2>{a.name} tarafından yazılanlar</h2>
+{posts.length ? <div class="grid">{posts.map((p, i) => <Card post={p} i={i} />)}</div> : <div class="empty">Yazılar çok yakında.</div>}
+</section>
+</Base>
