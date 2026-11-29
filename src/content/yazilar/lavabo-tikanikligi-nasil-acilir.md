@@ -1,0 +1,66 @@
+---
+title: "Lavabo tıkanıklığı nasıl açılır? Usta çağırmadan 5 yöntem"
+slug: lavabo-tikanikligi-nasil-acilir
+description: "Banyo ve mutfak lavabosu tıkanınca evde deneyebileceğiniz 5 yöntem: sıcak su, karbonat ve sirke, vantuz, sifon temizliği ve spiral. Kimyasal kullanırken dikkat edilecekler."
+category: bakim-onarim
+date: 2026-11-29
+imageType: temsili
+shortAnswer: "Önce gidere çok sıcak musluk suyu dökün. Açılmazsa yarım su bardağı karbonat ve bir su bardağı sirke dökün, 15-20 dakika sonra sıcak suyla durulayın. Sonuç alamazsanız vantuz kullanın ya da lavabonun altındaki sifonu söküp temizleyin."
+featured: false
+popular: true
+draft: true
+faq:
+  - q: "Lavabo açıcı kimyasallar zarar verir mi?"
+    a: "Güçlü kimyasallar eski ve metal borulara zarar verebilir, cilde ve göze yakıcıdır. Paketteki talimata uyun, eldiven kullanın ve farklı ürünleri karıştırmayın."
+  - q: "Kaynar su PVC boruya zarar verir mi?"
+    a: "Çok sık ve uzun süre kaynar su dökmek PVC boruları yumuşatabilir. Bunun yerine musluktan gelen en sıcak suyu kullanmak daha güvenlidir."
+  - q: "Mutfak lavabosu neden sık tıkanır?"
+    a: "En yaygın sebep yağ birikimidir. Yağlı suyu ve kızartma yağını lavaboya dökmeyin; kâğıt havluyla silip çöpe atın."
+---
+
+Su lavabodan yavaş akmaya başladıysa ya da hiç akmıyorsa tıkanıklık büyük ihtimalle gidere yakın bir yerdedir. Banyo lavabolarında saç ve sabun artığı, mutfak lavabolarında ise yağ ve yemek artıkları en sık sebeplerdir. Aşağıdaki yöntemleri en basitinden başlayarak sırayla deneyin.
+
+## 1. Sıcak su
+
+Hafif tıkanıklıklarda, özellikle yağ birikiminde işe yarar.
+
+1. Lavabodaki suyu mümkün olduğunca boşaltın.
+2. Musluktan gelen en sıcak suyu ya da ılımış kaynar suyu yavaşça gidere dökün.
+3. Birkaç dakika bekleyip tekrarlayın.
+
+## 2. Karbonat ve sirke
+
+1. Gidere yarım su bardağı karbonat dökün.
+2. Üzerine 1 su bardağı sirke ekleyin. Köpürme normaldir.
+3. Gider tıpasını kapatıp 15-20 dakika bekleyin.
+4. Sıcak suyla durulayın.
+
+## 3. Vantuz (pompa)
+
+1. Lavabodaki taşma deliğini ıslak bir bezle kapatın; böylece basınç kaçmaz.
+2. Vantuzun ağzını su içinde kalacak şekilde gidere oturtun.
+3. 10-15 kez güçlüce bastırıp çekin.
+4. Su akmaya başlayınca sıcak suyla durulayın.
+
+## 4. Sifonu sökerek temizleme
+
+Tıkanıklığın çoğu lavabonun altındaki kıvrımlı borudadır (sifon).
+
+1. Sifonun altına bir kova koyun.
+2. Plastik somunları elle saat yönünün tersine çevirip sökün.
+3. İçindeki saç ve tortuyu temizleyin, boruyu yıkayın.
+4. Contaları yerine oturtup sıkıca takın. Suyu açıp sızıntı olup olmadığını kontrol edin.
+
+## 5. Gider spirali
+
+Sorun daha derindeyse hırdavatçılarda satılan esnek spirali gidere sokup çevirerek ilerletin. Takıldığı yerde ileri geri hareket ettirip tıkanıklığı parçalayın, sonra bol suyla durulayın.
+
+> **Dikkat:** Hazır lavabo açıcı kullandıktan sonra vantuz ya da karbonat-sirke uygulamayın. Kimyasal sıçrayabilir veya tepkimeye girebilir. Farklı lavabo açıcı ürünleri asla karıştırmayın.
+
+## Tıkanıklığı önlemek için
+
+- Banyo lavabosuna saç tutucu süzgeç takın.
+- Yağı lavaboya dökmeyin.
+- Ayda bir sıcak su ve karbonat-sirke uygulaması yapın.
+
+Bu yöntemlerin hiçbiri işe yaramıyorsa ya da evdeki birden fazla gider aynı anda tıkandıysa sorun ana hatta olabilir. Bu durumda bir tesisatçı çağırın.
