@@ -1,4 +1,6 @@
 ---
+image: /images/aloe-vera-bakimi-ve-cogaltma.webp
+imageAlt: "Pencere önünde toprak saksıda aloe vera ve yanında yavrusundan çoğaltılmış küçük aloe"
 title: "Aloe vera bakımı ve çoğaltma: Evde sağlıklı yetiştirme rehberi"
 slug: aloe-vera-bakimi-ve-cogaltma
 description: Aloe vera ne sıklıkla sulanır, ne kadar güneş ister, hangi toprağı
