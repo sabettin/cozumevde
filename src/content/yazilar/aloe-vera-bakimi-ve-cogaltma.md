@@ -1,6 +1,4 @@
 ---
-image: /images/aloe-vera-bakimi-ve-cogaltma.webp
-imageAlt: "Pencere önünde toprak saksıda aloe vera ve yanında yavrusundan çoğaltılmış küçük aloe"
 title: "Aloe vera bakımı ve çoğaltma: Evde sağlıklı yetiştirme rehberi"
 slug: aloe-vera-bakimi-ve-cogaltma
 description: Aloe vera ne sıklıkla sulanır, ne kadar güneş ister, hangi toprağı
@@ -9,7 +7,10 @@ description: Aloe vera ne sıklıkla sulanır, ne kadar güneş ister, hangi top
 category: bitki
 date: 2026-11-29
 updated: 2026-11-29
-draft: true
+draft: false
+image: /images/aloe-vera-bakimi-ve-cogaltma.webp
+imageAlt: Pencere önünde toprak saksıda aloe vera ve yanında yavrusundan
+  çoğaltılmış küçük aloe
 imageType: temsili
 shortAnswer: Aloe verayı bol ışık alan bir pencerenin önünde tutun ve toprağı
   tamamen kuruduğunda bol suyla sulayın; bu genellikle yazın 2-3 haftada, kışın
