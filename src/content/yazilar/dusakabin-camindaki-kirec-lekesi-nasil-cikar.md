@@ -12,6 +12,8 @@ faq:
   a: Kullanılabilir; ancak çamaşır suyuyla asla karıştırılmamalı ve doğal taş yüzeylere temas ettirilmemelidir.
 - q: Cam kalıcı olarak matlaştı, kurtarılabilir mi?
   a: Uzun süre temizlenmeyen kireç camın yüzeyini aşındırmış olabilir. Bu durumda tam şeffaflık geri gelmeyebilir.
+- q: Duşakabin camına kireç önleyici kaplama yapılabilir mi?
+  a: Piyasada cam yüzeyde su itici bir tabaka oluşturan ürünler bulunur. Bu ürünler suyun camdan kayarak akmasını sağlar ve kireç birikmesini yavaşlatır. Uygulamadan önce camın tamamen temiz ve kuru olması gerekir; etkisi zamanla azaldığı için birkaç ayda bir tekrarlanmalıdır.
 ---
 
 Duşakabin camındaki beyaz, buğulu görüntü sert sudaki mineraller ile sabun kalıntısının birleşmesinden oluşur. Her duştan sonra biraz daha birikir ve zamanla camı mat gösterir.
@@ -44,3 +46,30 @@ Sirkeyle yumuşattıktan sonra nemli süngere biraz karbonat alıp camı nazikç
 - **Kapıyı aralık bırakın:** Cam hızlı kurur.
 - **Sıvı sabun:** Katı sabunlar daha fazla kalıntı bırakabilir.
 - **Su yumuşatma:** Çok sert su bölgelerinde duş filtresi düşünülebilir.
+
+## Gerekli malzemeler
+
+- Beyaz sirke ya da limon tuzu
+- Sprey şişe
+- Yumuşak sünger ve iki mikrofiber bez
+- Cam çekçek
+- Karbonat
+- Eldiven
+
+## Profil ve rayların temizliği
+
+Duşakabinin alt rayları ve köşe profilleri, kirecin ve sabun kalıntısının en kalın biriktiği yerlerdir. Bu bölgelerde sıkışan su zamanla siyah küf lekelerine de dönüşür. Rayları önce eski bir diş fırçasıyla kuru olarak fırçalayıp kaba kiri alın. Ardından sirkeli suyu püskürtüp birkaç dakika bekletin ve diş fırçasıyla ovun. Köşelerdeki siyah lekeler küf kaynaklıysa sirke yerine seyreltilmiş çamaşır suyuyla silebilirsiniz; ancak iki ürünü aynı gün kullanmayın, araya bol suyla durulama koyun. Raylardaki tahliye deliklerinin açık olduğundan emin olun; tıkalı delikler suyun birikmesine neden olur.
+
+## Duşakabin contaları
+
+Kapıların kenarlarındaki plastik ve lastik contalar da kireç ve küf tutar. Bu contaları yumuşak bir sünger ve deterjanlı suyla silin. Sertleşmiş, sararmış ya da çatlamış contalar su sızdırmaya başlar; duşakabin markasından ya da yapı marketlerden uygun ölçüde yenisini alıp değiştirmek kolay ve ucuz bir işlemdir.
+
+## Haftalık rutin
+
+Her duştan sonra çekçek kullanmak kireci büyük ölçüde engeller, ancak bunu her zaman yapmak mümkün olmayabilir. Bu durumda haftada bir camlara sirkeli su püskürtüp 10 dakika bekletmek ve süngerle silmek, kirecin kalın bir tabakaya dönüşmesini önler. Aylık olarak da raylar ve contalar için daha ayrıntılı temizlik yapın.
+
+## Sık yapılan hatalar
+
+- **Kuru camı ovmak:** Kireç tanecikleri camı çizebilir. Camı önce ıslatın.
+- **Sert sünger kullanmak:** Camda kalıcı çizikler oluşur.
+- **Asidi doğal taş zemine damlatmak:** Mermer ve travertende mat izler bırakır; zemini önceden suyla ıslatın ya da bir havluyla örtün.

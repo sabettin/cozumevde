@@ -12,6 +12,8 @@ faq:
   a: Genellikle nemli yüzeylerde çoğalan bir bakteri türünün oluşturduğu lekedir. Düzenli temizlik ve kurutma ile önlenir.
 - q: Perde ne sıklıkla yıkanmalı?
   a: Ayda bir yıkamak lekelerin oluşmasını büyük ölçüde engeller.
+- q: Plastik duş perdesinde siyah küf çıkar mı?
+  a: Küf plastiğin yüzeyindeyse seyreltilmiş çamaşır suyuyla silinerek çıkar. Ancak küf perdenin içine işlemiş ve kalıcı lekeler bırakmışsa perdeyi değiştirmek daha hijyenik bir çözümdür.
 ---
 
 Duş perdesinin alt kısmında oluşan pembe ya da siyah lekeler, nemli ortamda çoğalan bakteri ve küflerdir. Perde sürekli ıslak kaldığında bu lekeler hızla yayılır. Neyse ki çoğu duş perdesi kolayca temizlenebilir.
@@ -45,3 +47,38 @@ Metal halkalar paslanabilir. Sirkeli suda bekletip silin, kurulayın.
 ## Ne zaman değiştirilmeli?
 
 Plastik perdeler yıkamaya rağmen leke tutuyor, sertleşmiş ya da yırtılmışsa değiştirmek daha pratik olabilir. Kumaş perdeler genellikle daha uzun ömürlüdür.
+
+## Gerekli malzemeler
+
+- Sıvı çamaşır deterjanı
+- Birkaç eski havlu
+- Karbonat
+- Oksijenli ağartıcı (kumaş perdeler için)
+- Yumuşak sünger
+
+## Elde temizlik adımları
+
+1. Perdeyi halkalarından çıkarın ve küvete serin.
+2. Küveti perdeyi örtecek kadar ılık suyla doldurun.
+3. Suya bir kapak sıvı deterjan ve yarım bardak karbonat ekleyin.
+4. Perdeyi 30 dakika kadar bekletin.
+5. Lekeli bölgeleri yumuşak bir süngerle ovun.
+6. Bol suyla durulayın ve halkalarına geri asarak kurumaya bırakın.
+
+## Pembe lekeler neden oluşur?
+
+Duş perdesinin alt kenarında, köşelerde ve gider çevresinde görülen pembe ya da turuncu lekeler, nemli ortamda sabun kalıntısıyla beslenen bir bakteri türünden kaynaklanır. Bu lekeler genellikle küften daha kolay temizlenir, ancak perde ıslak kaldıkça hızla geri gelir. Banyoyu iyi havalandırmak ve perdeyi her duştan sonra açarak kurumasını sağlamak en etkili önlemdir.
+
+## Kumaş mı, plastik mi?
+
+Kumaş perdeler makinede kolayca yıkanır, daha uzun ömürlüdür ve daha az küf tutar. Plastik perdeler ise ucuzdur ve suyu daha iyi tutar, ancak yüzeyi küfe daha yatkındır ve zamanla sertleşir. Su itici özellikli polyester perdeler iki seçeneğin avantajlarını birleştirir. Perde seçiminde makinede yıkanabilir olmasına dikkat etmek, temizliği çok kolaylaştırır.
+
+## Sık yapılan hatalar
+
+- **Perdeyi duştan sonra toplu bırakmak:** Kıvrımlarda kalan su küf ve bakteri üretir.
+- **Plastik perdeyi sıcak suda yıkamak:** Perde buruşur ve şeklini kaybeder.
+- **Halkaları unutmak:** Paslı halkalar temiz perdeyi yeniden lekeler.
+
+## Perde çubuğu ve askılar
+
+Perdeyi yıkadığınızda çubuğu da silmeyi unutmayın. Banyonun en üst noktasında kalan çubukta toz, sabun buharı ve zaman zaman küf birikir. Çubuğu deterjanlı bir bezle silip kurulayın. Paslanmaya başlamış metal halkaları plastik ya da paslanmaz çelik halkalarla değiştirmek, perdenin yeniden lekelenmesini önler.
