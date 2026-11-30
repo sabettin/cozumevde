@@ -12,6 +12,10 @@ faq:
   a: Tükürükteki enzimler çok küçük lekelerde yardımcı olabilir, ancak soğuk su ve deterjan daha etkilidir.
 - q: Çamaşır suyu kullanılabilir mi?
   a: Beyaz pamuklularda son çare olarak kullanılabilir; ancak önce soğuk su ve enzimli yöntemleri deneyin.
+- q: Kan lekesi için tuzlu su işe yarar mı?
+  a: Soğuk suya bir miktar tuz eklemek, özellikle taze lekelerde kanın kumaştan ayrılmasına yardımcı olabilir. Kıyafeti bu suda bekletip ardından deterjanla ovmak çoğu zaman iyi sonuç verir.
+- q: Adet kanı lekesi farklı mı temizlenir?
+  a: Hayır, aynı kurallar geçerlidir. Soğuk suyla hemen müdahale etmek, sabunla ovmak ve gerekirse enzimli leke çıkarıcı kullanmak yeterlidir. Leke kurumuşsa soğuk suda daha uzun bekletin.
 ---
 
 Kan protein içerir. Sıcak su proteini "pişirir" ve kumaşa sabitler. Bu yüzden kan lekesi temizliğinde altın kural, kesinlikle soğuk su kullanmaktır.
@@ -41,3 +45,37 @@ Kumaşı ıslatmadan soğuk suya batırılmış bezle tamponlayın. Bir kaşık 
 ## Kurutmadan önce kontrol
 
 Leke tamamen çıkmadan kıyafeti kurutucuya ya da kaloriferin üzerine koymayın; ısı lekeyi kalıcı hale getirir.
+
+## Gerekli malzemeler
+
+- Soğuk su
+- Sıvı bulaşık deterjanı ya da sabun
+- Tuz
+- Enzimli leke çıkarıcı
+- Beyaz kumaşlar için %3'lük hidrojen peroksit
+
+## Kumaşa göre dikkat edilecekler
+
+- **Pamuk ve keten:** En dayanıklı kumaşlardır. Soğuk su, deterjan ve enzimli leke çıkarıcı rahatça kullanılabilir.
+- **Kot:** Soğuk suda bekletme ve deterjanla ovma çoğu zaman yeterlidir. Hidrojen peroksit kotun rengini açar.
+- **Yün ve ipek:** Bu kumaşlar protein liflerinden oluşur ve enzimli ürünler lifleri de zayıflatabilir. Sadece soğuk su ve hafif sabunla tamponlayın, büyük lekelerde kuru temizlemeciye başvurun.
+- **Sentetik kumaşlar:** Soğuk su ve deterjan genellikle iyi sonuç verir.
+
+## Çarşaf ve yastık kılıflarında
+
+Burun kanaması ya da küçük kesikler nedeniyle çarşaflarda oluşan lekeler çoğu zaman sabah fark edilir. Çarşafı hemen soğuk suya yatırın ve lekeli bölgeyi sıvı deterjanla ovun. Ardından çarşafı normal yıkamaya almadan önce lekenin açıldığından emin olun. Beyaz çarşaflarda hidrojen peroksit, renkli olanlarda enzimli leke çıkarıcı iyi sonuç verir.
+
+## Sık yapılan hatalar
+
+- **Sıcak suyla müdahale etmek:** Leke kalıcı hâle gelir.
+- **Lekeyi sertçe ovmak:** Kan liflerin derinine işler ve leke yayılır.
+- **Lekeyi kurumaya bırakmak:** Taze leke birkaç dakikada çıkarken kurumuş leke saatler sürebilir.
+- **Kurutma makinesine atmak:** Isı lekeyi tamamen sabitler.
+
+## Taşıdığınız küçük çözüm
+
+Dışarıdayken oluşan bir lekeye müdahale etmek için soğuk su ve sıvı sabun yeterlidir. Lekeyi soğuk suyla nemlendirip sabunla tamponlamak, eve dönene kadar lekenin kurumasını ve sabitlenmesini önler.
+
+## Enzimli leke çıkarıcı nasıl kullanılır?
+
+Enzimli ürünler protein lekelerini parçalamak için zamana ihtiyaç duyar. Ürünü lekeye sürdükten sonra paketteki süre kadar, genellikle en az 15-30 dakika bekletin. Ürünün kurumasına izin vermeyin; kuruyan enzim etkisini kaybeder. Ardından kıyafeti etiketine uygun en düşük sıcaklıkta yıkayın.

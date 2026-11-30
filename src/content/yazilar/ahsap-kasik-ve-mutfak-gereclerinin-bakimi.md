@@ -1,9 +1,7 @@
 ---
 title: Ahşap Kaşık ve Mutfak Gereçlerinin Bakımı
 slug: ahsap-kasik-ve-mutfak-gereclerinin-bakimi
-description: >-
-  Ahşap kaşık, spatula ve servis gereçlerinin çatlamasını ve koku tutmasını
-  önleyen yıkama, kurutma ve yağlama yöntemleri.
+description: Ahşap kaşık, spatula ve servis gereçlerinin çatlamasını ve koku tutmasını önleyen yıkama, kurutma ve yağlama yöntemleri.
 category: mutfak
 date: 2026-12-15T10:10
 updated: 2026-11-30
@@ -13,12 +11,14 @@ imageType: temsili
 featured: false
 popular: false
 faq:
-  - q: Ahşap kaşık bakteri tutar mı?
-    a: >-
-      Düzgün yıkanıp kurutulan ahşap gereçler günlük kullanımda güvenli kabul
-      edilir. Çiğ et için kullanılan gereçlerde ekstra özen gösterin.
-  - q: Zeytin ağacı kaşıklar farklı mı?
-    a: Zeytin ağacı sert ve yoğun bir ahşaptır, daha az su emer; bakımı aynıdır.
+- q: Ahşap kaşık bakteri tutar mı?
+  a: Düzgün yıkanıp kurutulan ahşap gereçler günlük kullanımda güvenli kabul edilir. Çiğ et için kullanılan gereçlerde ekstra özen gösterin.
+- q: Zeytin ağacı kaşıklar farklı mı?
+  a: Zeytin ağacı sert ve yoğun bir ahşaptır, daha az su emer; bakımı aynıdır.
+- q: Ahşap kaşıkta küf oluşursa ne yapmalı?
+  a: Yüzeydeki küçük küf lekeleri ince zımparayla alınıp gereç sirkeli suyla silindikten sonra tamamen kurutulabilir. Küf ahşabın derinine işlemişse ya da çatlakların içine yayılmışsa gereci atmak en güvenli seçenektir.
+- q: Yeni ahşap kaşık ilk kullanımdan önce ne yapılmalı?
+  a: Yeni gereci ılık sabunlu suyla yıkayıp tamamen kurutun, ardından ince bir tabaka gıdaya uygun mineral yağ sürüp bir gece bekletin. Bu ilk yağlama, ahşabın yemek kokusu ve rengi emmesini azaltır.
 ---
 Ahşap mutfak gereçleri teflon tavaları çizmez, ısıyı iletmez ve elde rahat tutulur. Doğru bakımla yıllarca kullanılabilirler. En büyük düşmanları uzun süreli nem ve yüksek ısıdır.
 
@@ -51,3 +51,29 @@ Yıkamadan sonra yüzey pürüzlenmişse ince zımparayla (yüksek numaralı) ha
 ## Ne zaman atılmalı?
 
 Derin çatlaklar, küf lekeleri ya da kırılmaya yakın ince bölgeler varsa gereci değiştirin. Çatlaklar temizlenmesi zor bölgeler oluşturur.
+
+## Doğru ahşap gereç nasıl seçilir?
+
+Zeytin, akçaağaç, kayın ve ceviz gibi sık dokulu sert ağaçlardan yapılmış gereçler suyu daha az emer ve daha uzun ömürlüdür. Tek parça oyulmuş kaşık ve spatulalar, yapıştırma ile birleştirilmiş olanlara göre daha dayanıklıdır. Yüzeyi pürüzsüz, çatlaksız ve vernik ya da boya kaplanmamış ürünleri tercih edin; vernik zamanla soyularak yemeğe karışabilir.
+
+## Bambu gereçler farklı mı?
+
+Bambu hafif ve sert bir malzemedir, ancak çoğu bambu ürünü ince şeritlerin yapıştırılmasıyla üretilir. Bu yüzden suda bekletme ve bulaşık makinesi bambu gereçlerde daha hızlı ayrılmaya ve çatlamaya yol açabilir. Bakımı ahşapla aynıdır: elde yıkama, hızlı kurutma ve ara sıra yağlama.
+
+## Isıdan koruyun
+
+Ahşap kaşıkları kaynayan tencerenin içinde ya da ocağın kenarında bırakmak, uçlarının yanmasına ve kararmasına neden olur. Yanık bölgeler zamanla pürüzlenir ve kırılır. Pişirme sırasında kaşığı tencere kenarına değil, ayrı bir kaşıklığa ya da tabağa koyun.
+
+## Ahşap gereçleri nerede saklamalı?
+
+Kapalı bir çekmecede, özellikle tam kurumadan saklanan ahşap gereçler küflenebilir. Tezgâh üzerinde açık bir kaşıklıkta, saplar aşağıda ve uçlar yukarıda olacak şekilde saklamak hem havalanmalarını sağlar hem de kullanımı kolaylaştırır. Kaşıklığın dibinde su birikmemesine dikkat edin.
+
+## Sık yapılan hatalar
+
+- **Bulaşık suyunda unutmak:** Saatlerce suda kalan ahşap şişer ve kuruyunca çatlar.
+- **Isıtıcının üstünde kurutmak:** Hızlı kuruma çatlaklara neden olur.
+- **Yağlamayı hiç yapmamak:** Kuruyan ahşap daha çabuk leke ve koku tutar.
+
+## Ahşap gereçlerin avantajları
+
+Ahşap, metalden farklı olarak ısıyı iletmez; uzun süre karıştırma yaparken sapı ısınmaz. Yapışmaz ve emaye kaplamalı tencerelerde çizik bırakmaz, asitli yemeklerle tepkimeye girmez ve tencereye vurduğunda ses yapmaz. Doğru bakım yapıldığında bir ahşap kaşık, plastik muadillerinden çok daha uzun yıllar kullanılabilir. Bu da hem bütçe hem de çevre açısından avantaj sağlar.

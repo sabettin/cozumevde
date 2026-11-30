@@ -12,6 +12,10 @@ faq:
   a: Genellikle hazneye biriken yağdan kaynaklanır. Siyah duman ise yanmış yiyecek veya rezistans üzerindeki artık olabilir; cihazı kapatıp kontrol edin.
 - q: Kaplaması soyulan sepet kullanılır mı?
   a: Soyulan kaplama yiyeceğe karışabilir; yedek sepet almak daha uygundur.
+- q: Air fryer ne sıklıkla temizlenmeli?
+  a: Sepet ve hazne her kullanımdan sonra yıkanmalıdır. Rezistans çevresi ve iç duvarlar için haftada bir derin temizlik yeterlidir. Çok yağlı yemekleri sık pişiriyorsanız rezistans kontrolünü daha sık yapın; biriken yağ hem duman hem de yanık kokusu yapar.
+- q: Air fryer sepetine yağ sprey sıkmak kaplamaya zarar verir mi?
+  a: Bazı hazır sprey yağlar içerdikleri katkı maddeleri nedeniyle kaplamada yapışkan bir tabaka bırakabilir. Yiyeceği sepete koymadan önce bir fırça ya da kâğıt havluyla az miktarda sıvı yağ sürmek daha güvenli bir yöntemdir.
 ---
 
 Air fryer'lar az yağla pişirse de sepette ve haznede yağ birikir. Temizlenmeyen yağ hem kötü koku hem de duman oluşturur. Düzenli ve doğru temizlik cihazın ömrünü uzatır.
@@ -44,3 +48,37 @@ Bazı modellerin sepetleri bulaşık makinesine uygundur; kılavuzu kontrol edin
 - Air fryer'a uygun delikli pişirme kâğıdı kullanın; deliksiz kâğıt hava akışını engeller.
 - Kâğıdı boş cihazda kullanmayın; hava akımıyla rezistansa değebilir.
 - Yağlı yemeklerden sonra hazneye biraz su koymak yağın yanmasını azaltabilir (üretici önerisine göre).
+
+## Gerekli malzemeler
+
+- Sıvı bulaşık deterjanı
+- Yumuşak sünger ve yumuşak kıllı bir fırça
+- Karbonat
+- Mikrofiber bezler
+- Kürdan ya da tahta şiş (ızgara deliklerindeki kalıntılar için)
+
+## Haftalık derin temizlik adımları
+
+1. Cihazın fişini çekin ve tamamen soğumasını bekleyin.
+2. Sepeti ve hazneyi çıkarıp sıcak deterjanlı suyla dolu bir leğene koyun.
+3. Bekleme süresince cihazın iç duvarlarını nemli bezle silin.
+4. Cihazı ters çevirip rezistans çevresindeki yağı yumuşak fırçayla alın.
+5. Sepetteki ızgara deliklerine takılan kalıntıları kürdanla temizleyin.
+6. Sepet ve hazneyi durulayıp kurulayın.
+7. Tüm parçalar tamamen kuruduktan sonra cihazı birleştirin.
+
+## Kötü koku ve yanık kokusu
+
+Air fryer'dan gelen yanık kokusu çoğu zaman hazne dibinde ya da rezistansın üzerinde biriken yağdan kaynaklanır. Temizlikten sonra koku devam ediyorsa hazneye yarım limonun kabuğunu ve bir bardak su koyup cihazı 180 derecede birkaç dakika çalıştırın. Ardından hazneyi boşaltıp kurulayın. Yeni bir cihazın ilk kullanımlarda plastik kokusu yapması normaldir; üreticiler genellikle ilk kullanımdan önce cihazı boş olarak birkaç dakika çalıştırmayı önerir.
+
+## Sık yapılan hatalar
+
+- **Sepeti sıcakken soğuk suya sokmak:** Kaplama zarar görebilir.
+- **Aşındırıcı ürün kullanmak:** Yapışmaz kaplama çizilir ve zamanla soyulur.
+- **Cihazı suya batırmak:** Gövde ve elektrikli bölümler asla ıslatılmamalıdır.
+- **Yağın biriktiği hazneyi günlerce temizlememek:** Bekleyen yağ bir sonraki pişirmede duman ve koku yapar.
+- **Haznede alüminyum folyo ile tüm tabanı kapatmak:** Hava akışı engellenir ve yiyecekler eşit pişmez.
+
+## Ne sıklıkla?
+
+Her kullanımdan sonra sepet ve hazneyi yıkamak, haftada bir de rezistans çevresiyle birlikte derin temizlik yapmak cihazın verimli çalışmasını sağlar.
