@@ -1,7 +1,7 @@
 ---
 title: Kaçak Akım Rölesi Nedir? Test Düğmesi Nasıl Kullanılır?
 slug: kacak-akim-rolesi-nedir
-description: Evde hayat kurtaran kaçak akım rölesinin görevi, aylık test düğmesi kontrolü ve rölenin sık atmasının nedenleri.
+description: Kaçak akım rölesi nedir, ne işe yarar? Sigortadan farkı, test düğmesinin kullanımı, rölenin sık atma nedenleri ve elektrik güvenliği için öneriler.
 category: bakim-onarim
 date: '2026-11-30'
 draft: true
@@ -12,6 +12,10 @@ faq:
   a: Rölenin algıladığı kaçak akım eşiğidir. Konutlarda insan hayatını korumak için genellikle 30 mA hassasiyetli röleler kullanılır.
 - q: Kaçak akım rölesi yangını önler mi?
   a: Bazı kaçak akım kaynaklı yangın risklerini azaltabilir; ancak asıl görevi insanları korumaktır.
+- q: Kaçak akım rölesini kim takmalı?
+  a: Kaçak akım rölesinin seçimi ve montajı, elektrik panosuna müdahale gerektirdiği için mutlaka yetkili bir elektrikçi tarafından yapılmalıdır.
+- q: Kaçak akım rölesi elektrik faturasını etkiler mi?
+  a: Hayır, kaçak akım rölesi bir güvenlik cihazıdır ve elektrik tüketimine belirgin bir etkisi yoktur.
 ---
 
 Kaçak akım rölesi (KAR), elektrik panosunda bulunan ve insanları elektrik çarpmasına karşı koruyan bir güvenlik cihazıdır. Akımın bir kısmı normal devresi dışına, örneğin bir insan vücudu üzerinden toprağa kaçtığında devreyi çok kısa sürede keser.
@@ -51,3 +55,24 @@ Cihazları tek tek prizden çıkararak sorunlu olanı bulmaya çalışabilirsini
 ## Kesinlikle yapmayın
 
 Sık attığı için röleyi devre dışı bırakmayın ya da köprülemeyin. Bu, sizi elektrik çarpmasına karşı korumasız bırakır.
+
+## Neden önemlidir?
+
+Elektrik çarpmalarının önemli bir kısmı, arızalı bir cihazın gövdesine ya da ıslak bir yüzeye kaçan akımla temas sonucu yaşanır. Kaçak akım rölesi bu durumda çok kısa bir sürede elektriği keserek ciddi yaralanma riskini büyük ölçüde azaltır. Özellikle banyo, mutfak, balkon ve çamaşır odası gibi su ile elektriğin bir arada bulunduğu alanlarda rölenin varlığı hayati önem taşır.
+
+## Test sonuçlarını not edin
+
+Ayda bir yapacağınız testi takviminize hatırlatma olarak ekleyin. Test sırasında röle düzgün attıysa bunu bir deftere ya da telefonunuzdaki bir nota kısaca kaydetmek, rölenin ne zaman sorun göstermeye başladığını takip etmenizi kolaylaştırır. Röle bir testte geç atıyor ya da hiç atmıyorsa bu durumu ihmal etmeyin.
+
+## Yeni cihaz bağlarken
+
+Çamaşır makinesi, bulaşık makinesi, termosifon gibi su kullanan büyük cihazlar topraklı prizlere bağlanmalıdır. Topraklama ile kaçak akım rölesi birlikte çalıştığında koruma en etkili hâle gelir. Taşınma ya da tadilat sonrası bu cihazların prizlerinin topraklı olduğundan emin olmak için bir elektrikçiye kontrol ettirmek iyi bir önlemdir.
+
+## Röle attığında ilk yapılacaklar
+
+Röle aniden attıysa önce ıslak elle panoya dokunmadığınızdan emin olun. Ardından su kullanan ve dış mekânda bulunan cihazların fişlerini çekip röleyi kaldırın. Röle yerinde kalırsa cihazları tek tek takarak sorunu bulun. Röle hemen tekrar atıyorsa elektrikçi çağırın.
+
+## Sık yapılan hatalar
+
+- **Test düğmesini hiç kullanmamak:** Röle arızası fark edilmez.
+- **Sık atan röleyi iptal ettirmek:** Koruma tamamen ortadan kalkar.

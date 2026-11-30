@@ -12,6 +12,10 @@ faq:
   a: Geçici bir çözüm olarak bazen kullanılır; ancak kurudukça çatlar ve boyanmaya uygun değildir. Duvar macunu çok daha kalıcıdır.
 - q: Macun kurumadan boya yapılabilir mi?
   a: Hayır; macun tamamen kuruyup zımparalanmadan boya yapılmamalıdır.
+- q: Duvar macunu ne kadar sürede kurur?
+  a: Kuruma süresi macunun türüne, uygulanan kalınlığa ve ortamın sıcaklığı ile nemine göre değişir. Küçük çivi delikleri genellikle kısa sürede kururken derin dübel delikleri daha uzun sürer; ambalajdaki süreye uyun.
+- q: Alçıpan duvardaki delik nasıl kapatılır?
+  a: Küçük delikler normal duvar macunuyla kapatılabilir. Daha büyük deliklerde file yama ya da alçıpan tamir parçası kullanılarak üzeri macunlanır ve zımparalandıktan sonra boyanır.
 ---
 
 Tablo, ayna ya da raf söktükten sonra duvarda kalan delikler göze batar. Kiralık evden çıkarken de bu deliklerin kapatılması beklenebilir. Küçük delikleri kapatmak, doğru malzemeyle oldukça kolaydır.
@@ -48,3 +52,25 @@ Macunlanan noktalar boyanmadığında farklı görünür.
 - Aynı boyanın kalanını kullanın; boya kutusu yoksa bir boya bayisinde renk eşleştirme yaptırabilirsiniz.
 - Küçük bir fırça ya da süngerle, macunlu alanın biraz dışına taşarak ve kenarları inceltilerek boyayın.
 - Zamanla solmuş duvarlarda rötuş fark edilebilir; bu durumda tüm duvarı kenardan kenara boyamak en iyi sonucu verir.
+
+## Macun seçimi
+
+Hazır duvar macunları genellikle küçük tüplerde ya da kutularda satılır ve hemen kullanıma hazırdır. Bazı macunlar kuruduğunda çok az çeker ve tek katta bile iyi sonuç verir. Rengi kuruyunca değişen macunlar, ne zaman zımparalayıp boyayabileceğinizi anlamanızı kolaylaştırır. Toz hâlinde satılan alçı esaslı macunlar daha ekonomiktir, ancak suyla karıştırılıp hızlıca kullanılması gerekir. Küçük işler için hazır macun çoğu evde daha pratiktir.
+
+## Seramik ve fayanstaki delikler
+
+Banyo ve mutfaktaki fayanslarda açılan dübel deliklerini kapatmak için duvar macunu uygun değildir. Bu delikler için beyaz ya da fayans rengine yakın silikon veya derz dolgu malzemesi kullanılabilir. Daha estetik bir sonuç için fayans rötuş kalemleri ve özel tamir kitleri de bulunur. Islak alanlardaki deliklerin kapatılması, suyun duvarın içine sızmasını da önler.
+
+## Ahşap yüzeylerdeki delikler
+
+Kapı, dolap ve ahşap mobilyalardaki vida ve çivi delikleri için ahşap macunu kullanılır. Ahşap macunları farklı ahşap tonlarında satılır; yüzeyin rengine en yakın olanı seçin. Kuruduktan sonra hafifçe zımparalayıp gerekiyorsa vernik ya da cila ile kapatın.
+
+## Kiralık evden çıkarken
+
+Kiralık evden çıkmadan önce delikleri kapatmak, depozito konusunda sorun yaşama ihtimalini azaltabilir. Hangi tamirlerin beklendiği kira sözleşmesine ve ev sahibiyle yapılan anlaşmaya göre değişir; emin değilseniz ev sahibinizle önceden konuşun.
+
+## Sık yapılan hatalar
+
+- **Macunu fazla kalın sürmek:** Zımparalama işi uzar.
+- **Kurumadan boyamak:** Boya çatlayabilir ve leke yapar.
+- **Toz almadan boyamak:** Yüzey pürüzlü görünür.

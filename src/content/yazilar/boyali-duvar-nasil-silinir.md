@@ -12,6 +12,8 @@ faq:
   a: Çoğu duvar için yılda bir iki kez yeterlidir; anahtar çevreleri ve kapı kenarları daha sık silinebilir.
 - q: Duvar kâğıdı nasıl temizlenir?
   a: Yıkanabilir duvar kâğıtları nemli bezle silinebilir; yıkanamaz olanlar için sadece kuru toz alma uygundur.
+- q: Duvardaki is ve sigara lekesi silinir mi?
+  a: Hafif is ve sigara lekeleri deterjanlı suyla açılabilir. Ancak uzun süre biriken sararmalar genellikle boyanın içine işler; bu durumda leke önleyici astar sürüp yeniden boyamak gerekir.
 ---
 
 Duvarlar özellikle kapı çevresi, ışık anahtarları ve çocuk odalarında hızla kirlenir. Doğru yöntemle silindiğinde boyayı bozmadan çoğu lekeyi çıkarabilirsiniz. Önemli olan, duvarınızdaki boyanın silinebilir olup olmadığını bilmektir.
@@ -52,3 +54,33 @@ Emin değilseniz önce görünmeyen bir köşede (dolap arkası gibi) deneyin.
 ## Çıkmayan lekeler
 
 Bazı lekeler (su lekeleri, sigara sararması, keçeli kalem) silmekle çıkmaz ve boyanın içinden tekrar görünebilir. Bu durumda leke önleyici astar sürüp ardından boyamak gerekir.
+
+## Gerekli malzemeler
+
+- Yumuşak sünger ya da mikrofiber bezler
+- İki kova (biri deterjanlı, biri temiz su)
+- Sıvı bulaşık deterjanı
+- Beyaz silgi
+- Karbonat
+- Pamuk ve alkol (inatçı lekeler için)
+
+## Işık anahtarları ve kapı kenarları
+
+Duvarlarda en çok kirlenen yerler, gün içinde sürekli dokunulan noktalardır. Işık anahtarlarının çevresi, kapı kolları ve kapı kenarları kısa sürede el izleriyle kararır. Bu bölgeleri haftalık temizlik sırasında deterjanlı ve iyice sıkılmış bir bezle silmek, kirin birikmesini önler. Işık anahtarını silerken bezi doğrudan anahtarın üzerine bastırmayın ve suyun anahtarın içine girmemesine dikkat edin.
+
+## Mutfak ve banyo duvarları
+
+Mutfak duvarları yağ ve buhar, banyo duvarları ise nem ve sabun kalıntısı nedeniyle daha sık temizlik ister. Bu alanlarda silinebilir ve neme dayanıklı boya kullanmak temizliği büyük ölçüde kolaylaştırır. Ocak yakınındaki duvarlarda yağ birikmesini önlemek için aspiratörü düzenli kullanmak ve sıçramaları hemen silmek önemlidir.
+
+## Çocuk odaları
+
+Çocuk odalarında kalem, boya ve el izleri kaçınılmazdır. Duvarları yeni boyatıyorsanız silinebilir boya tercih etmek ileride işinizi çok kolaylaştırır. Çocukların resim yapabileceği bir duvar alanını yazı tahtası boyası ya da silinebilir duvar kâğıdıyla ayırmak, diğer duvarların korunmasına yardımcı olur.
+
+## Duvarları ne sıklıkla silmeli?
+
+Genel bir duvar temizliği yılda bir iki kez yeterlidir. Kirlenmeye yatkın noktalar ise haftalık ya da ihtiyaç oldukça silinmelidir.
+
+## Sık yapılan hatalar
+
+- **Mat boyayı sert ovmak:** Boya parlar ya da kalkar.
+- **Çok ıslak bez kullanmak:** Su izleri kalır.

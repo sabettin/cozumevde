@@ -1,7 +1,7 @@
 ---
 title: Pilav Tane Tane Nasıl Olur? Pirinç Yıkama ve Islatma
 slug: pilav-tane-tane-nasil-olur
-description: Pirinci yıkamanın ve ıslatmanın pilava etkisi, su oranı, demlenme süresi ve tane tane pilav için püf noktaları.
+description: Pilav tane tane nasıl olur? Pirinç yıkama ve ıslatma, doğru pirinç seçimi, su oranı, kavurma ve demleme adımlarıyla yapışmayan pilav için öneriler.
 category: mutfak
 date: '2026-11-30'
 draft: true
@@ -12,6 +12,8 @@ faq:
   a: Fazla su, yıkanmamış pirinç ya da pişerken karıştırma en yaygın nedenlerdir.
 - q: Pilav neden çiğ kaldı?
   a: Su yetersiz kalmış, ateş fazla yüksek olmuş ya da demleme süresi kısa tutulmuş olabilir.
+- q: Pilava ne zaman tuz atılır?
+  a: Tuz genellikle sıcak su ile birlikte eklenir. Böylece taneler pişerken tuzu eşit şekilde alır. Islatma suyuna da bir miktar tuz eklemek yaygın bir uygulamadır.
 ---
 
 Tane tane, yapışmayan bir pilav için pirincin hazırlığı en az pişirme kadar önemlidir. Pirinç türü, yıkama, ıslatma, su oranı ve demleme süresi sonucu doğrudan etkiler.
@@ -53,3 +55,24 @@ Yaygın bir ölçü, ıslatılıp süzülmüş pirinç için bir ölçü pirince
 ## Gıda güvenliği
 
 Pişmiş pilavı uzun süre oda sıcaklığında bekletmeyin; hızla soğutup buzdolabına alın ve tekrar ısıtırken iyice ısıtın.
+
+## Tencere seçimi
+
+Pilavın eşit pişmesi için kalın tabanlı bir tencere kullanmak önemlidir. İnce tabanlı tencerelerde alt kısım çabuk ısınır, pilav dibi tutar ve üst kısım çiğ kalabilir. Döküm, kalın çelik ya da kalın tabanlı alüminyum tencereler ısıyı daha eşit dağıtır. Tencere boyutunun pirinç miktarına uygun olması da önemlidir; çok büyük tencerede az pirinç pişirmek suyun hızla buharlaşmasına neden olur.
+
+## Şehriyeli pilav
+
+Şehriyeli pilav yaparken şehriyeyi tereyağında altın rengini alana kadar ayrı olarak kavurun, ardından pirinci ekleyip birlikte kavurmaya devam edin. Şehriye pirince göre daha hızlı yanabileceği için kavurma sırasında sürekli karıştırın ve ateşi orta seviyede tutun. Şehriye eklediğinizde su miktarını biraz artırmanız gerekebilir.
+
+## Pilavı tekrar ısıtmak
+
+Buzdolabında bekleyen pilav kuruyup sertleşebilir. Tekrar ısıtırken pilavın üzerine birkaç kaşık su serpip kapağı kapalı bir tencerede kısık ateşte ya da üzeri kapatılmış bir kapta mikrodalgada ısıtmak, pilavın yumuşamasını sağlar. Isıtırken pilavın tamamen ve iyice ısındığından emin olun.
+
+## Bulgur pilavı farkı
+
+Bulgur pilavı pirinç pilavından farklı olarak yıkama ve ıslatma gerektirmez. Bulgurun iri ya da ince oluşuna göre su oranı değişir; pilavlık iri bulgur için genellikle bir ölçü bulgura iki ölçüye yakın su kullanılır. Bulgur pilavı da pişirildikten sonra kapağı kapalı şekilde demlendirilmelidir.
+
+## Sık yapılan hatalar
+
+- **Pirinci yıkamamak:** Nişasta taneleri yapıştırır.
+- **Ölçüsüz su eklemek:** Lapa ya da çiğ pilav ortaya çıkar.
