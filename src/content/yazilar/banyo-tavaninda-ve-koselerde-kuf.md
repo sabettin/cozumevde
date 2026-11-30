@@ -5,7 +5,7 @@ description: >-
   Banyo tavanında ve köşelerde küf neden olur, nasıl temizlenir? Küçük alanlarda
   güvenli temizlik, küfün geri gelmesini önleme ve küf önleyici boya.
 category: temizlik
-date: '2026-12-02T15:00'
+date: 2026-12-02T15:00
 updated: 2026-11-30
 draft: false
 image: /images/pexels-polina-kovaleva-5644327.jpg
@@ -25,11 +25,11 @@ faq:
       yayılabilir. Küfe yatkın banyolarda ayda bir tavan köşelerini ve silikon
       kenarlarını kontrol etmek, sorunu büyümeden yakalamanızı sağlar.
 ---
-Banyo tavanı, duvar köşeleri ve silikon kenarlarda beliren siyah noktalar küf mantarıdır. Küf; nem, karanlık ve durgun hava bulduğu her yerde çoğalır. Yalnızca görüntü sorunu değildir; özellikle alerjisi ve astımı olan kişilerde solunum yollarını etkileyebilir.
+Banyo tavanları, sürekli nemi barındırmasından dolayı en sık küflenen noktaların başında gelmektedir. Küf; nem, karanlık ve durgun hava bulduğu her yerde çoğalır. Yalnızca görüntü sorunu değildir; özellikle alerjisi ve astımı olan kişilerde solunum yollarını etkileyebilir.
 
 ## Küfün ana nedeni
 
-Sıcak duş sonrası oluşan buhar soğuk yüzeylerde yoğunlaşır. Bu nem havalandırılmazsa küf için ideal ortam oluşur. Penceresiz banyolar ve çalışmayan aspiratörler en riskli alanlardır.
+Sıcak duş sonrası oluşan buhar soğuk yüzeylerde yoğunlaşır. Bu nem havalandırılmazsa küf için ideal ortam oluşur. Penceresi olmayan veya farklı bir yöntemle yeterince havalandırılmayan banyolarda küf durumu gözlemlenebilmektedir. 
 
 ## Küçük alanlarda temizlik
 
@@ -38,7 +38,7 @@ Sıcak duş sonrası oluşan buhar soğuk yüzeylerde yoğunlaşır. Bu nem hava
 - Birkaç dakika bekletip temiz suyla silin ve kurulayın.
 - Gözenekli yüzeylerde küf derine işlemiş olabilir; tekrar ederse yüzey işlemi gerekir.
 
-Çamaşır suyunu sirke, kireç sökücü veya tuz ruhuyla asla karıştırmayın.
+Çamaşır suyunu sirke, kireç sökücü veya tuz ruhuyla asla karıştırmayın. Bu karışımlar ciddi şekilde zehirlenmelere yol açabilmektedir. Kesinlikle karıştırmayın. 
 
 ## Tekrar oluşmasını önlemek
 
