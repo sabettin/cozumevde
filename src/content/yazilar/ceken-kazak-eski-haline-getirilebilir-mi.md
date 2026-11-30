@@ -1,21 +1,33 @@
 ---
 title: Çeken Kazak Eski Haline Getirilebilir mi?
 slug: ceken-kazak-eski-haline-getirilebilir-mi
-description: Yıkamada çeken yün kazağı saç kremi ya da bebek şampuanı yöntemiyle kısmen esnetmek mümkün. Adım adım uygulama ve gerçekçi beklentiler.
+description: >-
+  Yıkamada çeken yün kazağı saç kremi ya da bebek şampuanı yöntemiyle kısmen
+  esnetmek mümkün. Adım adım uygulama ve gerçekçi beklentiler.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T22:33
+updated: 2026-11-30
 draft: true
+image: /images/pexels-arina-krasnikova-5710046.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Sirke işe yarar mı?
-  a: Bazı kaynaklar sirkeli suyu önerse de saç kremi yöntemi daha yaygın ve etkili kabul edilir.
-- q: Pamuklu tişört çekti, esnetilebilir mi?
-  a: Islakken nazikçe esneterek biraz düzeltilebilir; pamuk yün kadar iyi tepki vermez.
-- q: Kazak esnetme işlemi kaç kez tekrarlanabilir?
-  a: İlk denemede yeterli sonuç alamazsanız işlemi iki üç kez tekrarlayabilirsiniz. Her denemede lifler biraz daha gevşer. Ancak birkaç denemeden sonra ölçüler değişmiyorsa keçeleşme kalıcı hâle gelmiş demektir.
+  - q: Sirke işe yarar mı?
+    a: >-
+      Bazı kaynaklar sirkeli suyu önerse de saç kremi yöntemi daha yaygın ve
+      etkili kabul edilir.
+  - q: Pamuklu tişört çekti, esnetilebilir mi?
+    a: >-
+      Islakken nazikçe esneterek biraz düzeltilebilir; pamuk yün kadar iyi tepki
+      vermez.
+  - q: Kazak esnetme işlemi kaç kez tekrarlanabilir?
+    a: >-
+      İlk denemede yeterli sonuç alamazsanız işlemi iki üç kez
+      tekrarlayabilirsiniz. Her denemede lifler biraz daha gevşer. Ancak birkaç
+      denemeden sonra ölçüler değişmiyorsa keçeleşme kalıcı hâle gelmiş
+      demektir.
 ---
-
 Yanlış sıcaklıkta yıkanan bir kazak birkaç beden küçülebilir. İyi haber şu ki, liflerin tamamen keçeleşmediği durumlarda kazağı kısmen geri esnetmek mümkündür. Bu yöntem özellikle yün ve kaşmir gibi hayvansal liflerde işe yarar.
 
 ## Gerekenler
