@@ -1,19 +1,26 @@
 ---
-title: 'Döküm Tava Bakımı: Yağlama, Temizlik ve Pas Giderme'
+title: "Döküm Tava Bakımı: Yağlama, Temizlik ve Pas Giderme"
 slug: dokum-tava-bakimi
-description: Döküm tava doğru bakımla nesiller boyu kullanılır. Yağlama (seasoning), günlük temizlik ve paslanmış döküm tavayı kurtarma adımları.
+description: >-
+  Döküm tava doğru bakımla nesiller boyu kullanılır. Yağlama (seasoning), günlük
+  temizlik ve paslanmış döküm tavayı kurtarma adımları.
 category: mutfak
-date: '2026-11-30'
+date: 2026-12-15T03:50
+updated: 2026-11-30
 draft: true
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Tavada siyah parçacıklar çıkıyor, normal mi?
-  a: Genellikle karbonlaşmış yağ birikintisidir. Tuzla ovup yeniden yağlamak sorunu giderir.
-- q: Döküm tava indüksiyon ocakta kullanılır mı?
-  a: Evet, demir manyetik olduğu için indüksiyonla uyumludur. Cam yüzeyi çizmemek için kaydırmadan kaldırın.
+  - q: Tavada siyah parçacıklar çıkıyor, normal mi?
+    a: >-
+      Genellikle karbonlaşmış yağ birikintisidir. Tuzla ovup yeniden yağlamak
+      sorunu giderir.
+  - q: Döküm tava indüksiyon ocakta kullanılır mı?
+    a: >-
+      Evet, demir manyetik olduğu için indüksiyonla uyumludur. Cam yüzeyi
+      çizmemek için kaydırmadan kaldırın.
 ---
-
 Döküm tava ağır, yavaş ısınan ama ısıyı mükemmel tutan bir gereçtir. Doğru bakımla yüzeyinde doğal bir yapışmaz tabaka oluşur. Bu tabakaya yağlama ya da İngilizce adıyla "seasoning" denir.
 
 ## Yeni tavayı ilk kullanım
