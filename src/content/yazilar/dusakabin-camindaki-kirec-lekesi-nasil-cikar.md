@@ -1,21 +1,32 @@
 ---
 title: Duşakabin Camındaki Kireç Lekesi Nasıl Çıkar?
 slug: dusakabin-camindaki-kirec-lekesi-nasil-cikar
-description: Duşakabin camında oluşan beyaz kireç ve sabun kalıntısını sirke, limon tuzu ve doğru silme alışkanlığıyla temizleyin. Lekenin geri gelmesini önleyin.
+description: >-
+  Duşakabin camında oluşan beyaz kireç ve sabun kalıntısını sirke, limon tuzu ve
+  doğru silme alışkanlığıyla temizleyin. Lekenin geri gelmesini önleyin.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T22:54
+updated: 2026-11-30
 draft: true
+imageType: temsili
 featured: false
 popular: false
 faq:
-- q: Hazır kireç sökücüler kullanılabilir mi?
-  a: Kullanılabilir; ancak çamaşır suyuyla asla karıştırılmamalı ve doğal taş yüzeylere temas ettirilmemelidir.
-- q: Cam kalıcı olarak matlaştı, kurtarılabilir mi?
-  a: Uzun süre temizlenmeyen kireç camın yüzeyini aşındırmış olabilir. Bu durumda tam şeffaflık geri gelmeyebilir.
-- q: Duşakabin camına kireç önleyici kaplama yapılabilir mi?
-  a: Piyasada cam yüzeyde su itici bir tabaka oluşturan ürünler bulunur. Bu ürünler suyun camdan kayarak akmasını sağlar ve kireç birikmesini yavaşlatır. Uygulamadan önce camın tamamen temiz ve kuru olması gerekir; etkisi zamanla azaldığı için birkaç ayda bir tekrarlanmalıdır.
+  - q: Hazır kireç sökücüler kullanılabilir mi?
+    a: >-
+      Kullanılabilir; ancak çamaşır suyuyla asla karıştırılmamalı ve doğal taş
+      yüzeylere temas ettirilmemelidir.
+  - q: Cam kalıcı olarak matlaştı, kurtarılabilir mi?
+    a: >-
+      Uzun süre temizlenmeyen kireç camın yüzeyini aşındırmış olabilir. Bu
+      durumda tam şeffaflık geri gelmeyebilir.
+  - q: Duşakabin camına kireç önleyici kaplama yapılabilir mi?
+    a: >-
+      Piyasada cam yüzeyde su itici bir tabaka oluşturan ürünler bulunur. Bu
+      ürünler suyun camdan kayarak akmasını sağlar ve kireç birikmesini
+      yavaşlatır. Uygulamadan önce camın tamamen temiz ve kuru olması gerekir;
+      etkisi zamanla azaldığı için birkaç ayda bir tekrarlanmalıdır.
 ---
-
 Duşakabin camındaki beyaz, buğulu görüntü sert sudaki mineraller ile sabun kalıntısının birleşmesinden oluşur. Her duştan sonra biraz daha birikir ve zamanla camı mat gösterir.
 
 ## Sirke yöntemi
