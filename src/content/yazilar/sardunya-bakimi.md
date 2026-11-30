@@ -12,6 +12,8 @@ faq:
   a: 8–10 cm'lik bir dal ucunu kesip alt yapraklarını temizleyin, kesik yerinin biraz kurumasını bekleyip nemli toprağa dikin.
 - q: Sardunya iç mekânda yaşar mı?
   a: Çok aydınlık bir pencere önünde yaşayabilir, ancak balkondaki kadar bol çiçek açmayabilir.
+- q: Sardunya ne sıklıkla sulanmalı?
+  a: Toprağın üst kısmı kuruduğunda sulayın. Sıcak yaz günlerinde güneşli balkonlarda bu sık olabilir, serin günlerde ise aralık uzar. Saksı tabağında su bırakmamak çürümeyi önler.
 ---
 
 Sardunya, renkli çiçekleri ve dayanıklılığıyla balkonların en sevilen bitkilerindendir. Doğru bakımla ilkbahardan sonbahara kadar kesintisiz çiçek açabilir.
@@ -54,3 +56,25 @@ Sardunya dona dayanıksızdır. Kışın soğuk geçtiği bölgelerde:
 - **Yapraklarda kırmızılık:** Soğuk ya da besin eksikliği
 - **Gövde dibinde kararma:** Kök ve gövde çürümesi; aşırı nem
 - **Yapraklarda delikler:** Tırtıl gibi zararlıları kontrol edin
+
+## Sardunya çeşitleri
+
+Balkonlarda en sık görülen sardunyalar dik büyüyen bölge sardunyaları ve sarkan formdaki sarmaşık sardunyalardır. Sarkan türler balkon korkuluklarına asılan saksılar için idealdir. Kokulu yapraklı sardunyalar ise çiçeklerinden çok yapraklarının hoş kokusu için yetiştirilir. Tüm türlerin temel bakımı benzerdir: bol güneş, iyi drenaj ve ölçülü sulama.
+
+## Çelikle çoğaltma
+
+Sardunyayı çoğaltmanın en kolay yolu çeliktir. Sağlıklı bir daldan 8-10 cm uzunluğunda, birkaç yapraklı bir uç kesin ve alt yapraklarını koparın. Kesik ucunu birkaç saat kurumaya bırakın, ardından nemli ve iyi drene olan bir toprağa dikin. Toprağı hafif nemli tutun, ancak aşırı sulamayın. Birkaç hafta içinde kök oluşur ve yeni yapraklar çıkmaya başlar. Çelik almak için en uygun dönem ilkbahar ve yaz sonudur.
+
+## Balkon saksısında sardunya
+
+Sardunyayı balkon saksılarında yetiştirirken bitkiler arasında hava dolaşımı için yeterli boşluk bırakın. Çok sık dikilmiş sardunyalarda nem artar ve mantar hastalıkları görülebilir. Rüzgârlı balkonlarda saksıların toprağı daha çabuk kurur; bu balkonlarda sulamayı daha sık kontrol edin.
+
+## Çiçek açmıyorsa
+
+Sardunya bol yaprak verip çiçek açmıyorsa sebep genellikle yetersiz güneş, fazla azotlu gübre ya da çok büyük bir saksıdır. Bitkiyi daha güneşli bir yere taşımak ve çiçek gübresine geçmek çoğu zaman sorunu çözer.
+
+## Sık yapılan hatalar
+
+- **Her gün sulamak:** Kök ve gövde çürümesine yol açar.
+- **Solan çiçekleri bırakmak:** Yeni çiçeklenme yavaşlar.
+- **Dona maruz bırakmak:** Bitki kısa sürede kaybedilir.

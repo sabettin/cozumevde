@@ -12,6 +12,8 @@ faq:
   a: Zambak dışındaki çoğu bitkide koklamak sorun yaratmaz; zambak poleni ise tüye bulaşıp yalanarak yutulabilir.
 - q: Kesme çiçekler de tehlikeli mi?
   a: Evet; özellikle zambak buketleri kedili evler için risklidir.
+- q: Kedim neden bitki yiyor?
+  a: Kediler sindirime yardımcı olması, lif ihtiyacı, can sıkıntısı ya da merak nedeniyle bitki yiyebilir. Güvenli bir kedi çimi sunmak ve oyun zamanını artırmak, diğer bitkilere olan ilgisini azaltabilir.
 ---
 
 Evcil hayvanlar, özellikle kediler ve yavru köpekler, bitkileri kemirmeye meraklıdır. Bazı popüler ev bitkileri hafif mide rahatsızlığından ciddi zehirlenmelere kadar uzanan etkilere neden olabilir.
@@ -56,3 +58,24 @@ Bu liste kapsamlı değildir. Evinizdeki bir bitkiden emin değilseniz veteriner
 ## Zehirlenmeden şüphelenirseniz
 
 Hayvanınız bir bitkiyi yediyse ve kusma, salya akıtma, halsizlik, iştahsızlık gibi belirtiler gösteriyorsa vakit kaybetmeden veterinerinize başvurun. Bitkinin adını ya da fotoğrafını yanınızda götürün. Veteriner önermedikçe evde kusturmaya çalışmayın.
+
+## Evcil hayvanınızın bitki merakını azaltmak
+
+Kediler ve köpekler genellikle can sıkıntısı, oyun isteği ya da yeni bir nesneye duydukları merak nedeniyle bitkileri kemirir. Hayvanınıza yeterli oyun ve ilgi sağlamak, bitkilere olan ilgisini azaltabilir. Kediler için evde güvenli bir kedi çimi saksısı bulundurmak, çiğneme ihtiyaçlarını zararsız bir şekilde karşılar. Asma saksılar ve yüksek raflar da bitkileri meraklı patilerden uzak tutmanın pratik yollarıdır.
+
+## Yeni bitki alırken
+
+Yeni bir bitki almadan önce adını öğrenin ve evcil hayvanlar için güvenli olup olmadığını araştırın. Bitki satıcıları her zaman bu bilgiye sahip olmayabilir; bu yüzden bitkinin Latince adını not edip güvenilir veteriner kaynaklarından kontrol etmek daha doğrudur. Hediye olarak gelen çiçek buketlerinde zambak olup olmadığına özellikle dikkat edin.
+
+## Bahçe ve balkon bitkileri
+
+Balkon ve bahçede yetiştirilen bazı bitkiler de evcil hayvanlar için risk taşır. Zakkum, orman gülü ve bazı soğanlı çiçekler (lale, nergis soğanları) bunlar arasındadır. Köpeklerin toprağı kazma eğilimi, soğanlara ulaşmalarına neden olabilir. Balkonda yetiştirdiğiniz bitkilerin de güvenli olup olmadığını kontrol edin.
+
+## Gübre ve ilaçlar
+
+Bitkinin kendisi kadar kullandığınız gübre ve böcek ilaçları da evcil hayvanlar için tehlikeli olabilir. Bu ürünleri hayvanların ulaşamayacağı yerlerde saklayın ve uygulama yaptığınız saksıların toprağını hayvanların kazmasına izin vermeyin.
+
+## Sık yapılan hatalar
+
+- **Yüksek rafı yeterli sanmak:** Kediler tırmanabilir; zambak gibi çok tehlikeli bitkileri hiç bulundurmayın.
+- **Belirtileri beklemek:** Şüphe varsa hemen veterinere danışın.

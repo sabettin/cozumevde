@@ -12,6 +12,8 @@ faq:
   a: Büyüme döneminde seyreltilmiş, az azotlu gübreyle seyrek beslenebilir.
 - q: Muz kabuğu suyu iyi bir gübre mi?
   a: Sınırlı miktarda potasyum içerir; dengeli bir gübrenin yerini tutmaz ve kötü koku ile sinek çekebilir.
+- q: Gübre ne kadar süre saklanabilir?
+  a: Sıvı ve granül gübreler, ağzı kapalı ve serin, kuru bir yerde saklandığında genellikle uzun süre kullanılabilir. Ambalajdaki son kullanma tarihine ve saklama koşullarına dikkat edin; donmaya maruz kalan sıvı gübreler bozulabilir.
 ---
 
 Saksıdaki bitkiler, bahçedeki bitkilerin aksine sınırlı bir toprak hacmine sahiptir. Topraktaki besinler zamanla tükenir ve bitkilerin düzenli beslenmesi gerekir. Ancak fazla gübre de en az eksik gübre kadar zararlıdır.
@@ -52,3 +54,27 @@ Yeşil yapraklı bitkiler için dengeli ya da azotu biraz yüksek gübreler, çi
 - Ani yaprak dökülmesi ve solgunluk
 
 **Çözüm:** Toprağı bol suyla birkaç kez yıkayarak fazla tuzları uzaklaştırın, gübrelemeyi bir süre durdurun.
+
+## Bitki türüne göre gübreleme
+
+- **Yeşil yapraklı bitkiler (monstera, pothos, kauçuk):** Büyüme döneminde dengeli bir sıvı gübreyle iki dört haftada bir.
+- **Çiçekli bitkiler (orkide, menekşe, sardunya):** Fosfor ve potasyumu yüksek çiçek gübresi; orkideler için orkideye özel gübreler.
+- **Kaktüs ve sukulentler:** Düşük azotlu kaktüs gübresi, büyüme döneminde ayda bir ve seyreltik.
+- **Aromatik otlar:** Az ve seyrek; fazla gübre aromayı azaltabilir.
+
+## Yaprak gübresi
+
+Bazı gübreler yapraklara püskürtülerek uygulanır. Yaprak gübreleri besin eksikliklerini hızla gidermek için kullanılabilir, ancak düzenli beslemenin yerini tutmaz. Tüylü yapraklı bitkilerde ve doğrudan güneş altında yaprak gübresi kullanmaktan kaçının.
+
+## Doğal besin kaynakları
+
+Solucan gübresi ve olgunlaşmış kompost, toprağa hem besin hem de organik madde katarak toprak yapısını iyileştirir. Bu malzemeleri saksı değiştirirken toprağa karıştırabilir ya da büyüme döneminde toprak yüzeyine ince bir tabaka hâlinde serpebilirsiniz. Muz kabuğu, yumurta kabuğu ve çay posası gibi mutfak artıklarının doğrudan saksıya konması ise küf ve sinek sorununa yol açabilir; bu malzemeler kompostta değerlendirilmelidir.
+
+## Gübreleme takvimi
+
+Gübreleme günlerini unutmamak için ayın belirli bir gününü gübre günü olarak belirleyin ya da sulama suyuna her iki üç sulamada bir gübre ekleyin. Gübre ambalajlarını ve dozlarını not ettiğiniz küçük bir defter tutmak, hangi bitkiye ne zaman gübre verdiğinizi takip etmenizi kolaylaştırır.
+
+## Sık yapılan hatalar
+
+- **"Daha fazla gübre, daha hızlı büyüme" düşüncesi:** Kökler yanar.
+- **Kışın gübrelemeye devam etmek:** Toprakta tuz birikir.
