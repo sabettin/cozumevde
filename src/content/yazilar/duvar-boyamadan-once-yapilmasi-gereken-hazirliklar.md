@@ -1,19 +1,27 @@
 ---
 title: Duvar Boyamadan Önce Yapılması Gereken Hazırlıklar
 slug: duvar-boyamadan-once-yapilmasi-gereken-hazirliklar
-description: Evi boyarken temiz ve kalıcı sonuç için yüzey hazırlığı, macun, zımpara, astar, maskeleme ve doğru malzeme seçimi. Adım adım boya hazırlığı.
+description: >-
+  Evi boyarken temiz ve kalıcı sonuç için yüzey hazırlığı, macun, zımpara,
+  astar, maskeleme ve doğru malzeme seçimi. Adım adım boya hazırlığı.
 category: bakim-onarim
-date: '2026-11-30'
+date: 2026-12-15T01:04
+updated: 2026-11-30
 draft: true
+image: /images/pexels-polina-tankilevitch-5583126.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Boya ne kadar gerekir?
-  a: Ambalajdaki metrekare başına sarfiyat bilgisini, duvar alanınız ve kat sayısıyla çarparak hesaplayın.
-- q: Boyadan sonra odada ne kadar beklemek gerekir?
-  a: Su bazlı boyalarda koku genellikle kısa sürede azalır; iyi havalandırma önemlidir.
+  - q: Boya ne kadar gerekir?
+    a: >-
+      Ambalajdaki metrekare başına sarfiyat bilgisini, duvar alanınız ve kat
+      sayısıyla çarparak hesaplayın.
+  - q: Boyadan sonra odada ne kadar beklemek gerekir?
+    a: >-
+      Su bazlı boyalarda koku genellikle kısa sürede azalır; iyi havalandırma
+      önemlidir.
 ---
-
 Duvar boyamada sonucun kalitesini belirleyen şey, boyanın kendisinden çok hazırlık aşamasıdır. İyi hazırlanmamış bir duvara sürülen pahalı boya bile kısa sürede kabarabilir, lekeli görünebilir ya da dökülebilir.
 
 ## 1. Odayı boşaltın ve koruyun
