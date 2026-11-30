@@ -5,11 +5,11 @@ description: >-
   Yağsız fritöz sepetinde biriken yağ ve kabuk tutmuş artıkları kaplamaya zarar
   vermeden temizlemenin adımları. Rezistans ve gövde temizliği.
 category: mutfak
-date: '2026-12-02T18:00'
+date: 2026-12-02T18:00
 updated: 2026-11-30
 draft: false
 image: /images/pexels-fox-58267-35285814.jpg
-imageType: temsili
+imageType: stok
 featured: false
 popular: false
 faq:
@@ -33,7 +33,7 @@ faq:
       ya da kâğıt havluyla az miktarda sıvı yağ sürmek daha güvenli bir
       yöntemdir.
 ---
-Air fryer'lar az yağla pişirse de sepette ve haznede yağ birikir. Temizlenmeyen yağ hem kötü koku hem de duman oluşturur. Düzenli ve doğru temizlik cihazın ömrünü uzatır.
+Air fryer'lar az yağla pişirse de sepette ve haznede yağ birikir. Temizlenmeyen yağ hem kötü koku hem de duman oluşturur. Düzenli ve doğru temizlik cihazın ömrünü uzatır. Biz temizliği zor olduğu için bu ürünü tercih etmemiştik. Ancak evinizde bulunuyorsa aşağıdaki yöntemlerle temizliğini yapabilirsiniz. 
 
 ## Her kullanımdan sonra
 
