@@ -12,6 +12,10 @@ faq:
   a: Bakterileri güvenilir şekilde öldürmez; yeterli pişirme şarttır.
 - q: Kırmızı et ve balık da yıkanmamalı mı?
   a: Benzer şekilde çiğ et yıkamak genellikle önerilmez. Balık ve deniz ürünlerinde temizlik gerekiyorsa sıçratmadan ve ardından alanı temizleyerek yapın.
+- q: Tavuğu tuzlu suda bekletmek bakterileri öldürür mü?
+  a: Tuzlu su (salamura) tavuğu daha sulu ve lezzetli yapmak için kullanılır, ancak bakterileri öldürmez. Salamuralı tavuğu da buzdolabında bekletmek ve iyice pişirmek gerekir.
+- q: Tavuk derisi yenir mi?
+  a: Yeterince pişmiş tavuk derisi güvenle yenebilir. Ancak deri yağ oranı yüksek olduğu için tüketim miktarını beslenme tercihlerinize göre ayarlayabilirsiniz.
 ---
 
 Birçok mutfakta çiğ tavuğu pişirmeden önce musluk altında yıkamak alışkanlıktır. Ancak gıda güvenliği kuruluşları bu uygulamayı önermemektedir. Bunun nedeni, yıkamanın faydadan çok risk getirmesidir.
@@ -39,3 +43,25 @@ Tavuk etinin en kalın yerinin iç sıcaklığı yaklaşık 74 dereceye ulaşmal
 ## Marine etme
 
 Marine edilen tavuğu buzdolabında bekletin. Çiğ tavukta kullanılan marinat sosunu pişmiş tavuğa sos olarak dökmeyin; kullanılacaksa önce kaynatın.
+
+## Tavuğu satın alırken
+
+Gıda güvenliği markette başlar. Tavuğu alışverişin sonuna bırakın, ambalajının sağlam ve soğuk olduğundan emin olun. Sızan sıvının diğer ürünlere bulaşmaması için tavuğu ayrı bir poşete koyun. Eve döner dönmez buzdolabının en alt rafına ya da hemen kullanmayacaksanız dondurucuya yerleştirin.
+
+## Buzdolabında saklama
+
+Çiğ tavuğu kendi ambalajında ya da kapaklı bir kapta, buzdolabının en alt rafında saklayın. Böylece sızabilecek sıvı diğer yiyeceklere damlamaz. Çiğ tavuğu genellikle bir iki gün içinde pişirmek ya da dondurmak önerilir; ambalajdaki son tüketim tarihine mutlaka uyun.
+
+## Mutfakta çapraz bulaşmayı önlemek
+
+Çiğ tavukla temas eden bıçak, kesme tahtası ve tabakları pişmiş yiyecekler ya da çiğ tüketilecek salatalar için kullanmadan önce sıcak su ve deterjanla iyice yıkayın. Tavuğu hazırlarken buzdolabı kapağı, musluk ve baharat kavanozları gibi yüzeylere dokunmamaya dikkat edin; dokunduysanız bu yüzeyleri de silin. Mutfak bezlerini ve süngerleri sık sık değiştirmek de bakterilerin yayılmasını engeller.
+
+## Pişmiş tavuğu saklamak
+
+Pişmiş tavuğu oda sıcaklığında uzun süre bırakmayın. Soğuduktan sonra kapaklı bir kapta buzdolabına koyun ve birkaç gün içinde tüketin. Tekrar ısıtırken içinin de iyice ısındığından emin olun.
+
+## Sık yapılan hatalar
+
+- **Tavuğu lavaboda yıkamak:** Bakteriler mutfağa yayılır.
+- **Aynı tahtada salata doğramak:** Çapraz bulaşma olur.
+- **Pembe kalan tavuğu yemek:** Yeterince pişmemiş tavuk risklidir.

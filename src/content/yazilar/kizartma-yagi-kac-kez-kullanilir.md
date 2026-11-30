@@ -12,6 +12,8 @@ faq:
   a: Yüksek sıcaklığa dayanıklı, duman noktası yüksek yağlar (ayçiçek, mısırözü, fındık yağı gibi) yaygın olarak tercih edilir.
 - q: Air fryer kullanmak yağ israfını önler mi?
   a: Çok az yağla kızartma etkisi sağladığı için kızartma yağı ihtiyacını büyük ölçüde azaltır.
+- q: Atık yağ şişesi nerede saklanmalı?
+  a: Atık yağ şişesini kapağı sıkıca kapalı olarak serin bir yerde, ocaktan ve ısı kaynaklarından uzakta saklayın. Şişe dolunca bekletmeden toplama noktasına teslim edin.
 ---
 
 Kızartma için kullanılan yağı bir kez kullanıp atmak israf gibi görünebilir. Ancak yüksek sıcaklıkta ısıtılan yağ her kullanımda bozulur ve sağlık açısından istenmeyen maddeler oluşabilir. Dikkatli tekrar kullanım mümkündür ama sınırları vardır.
@@ -46,3 +48,27 @@ Atık yağ lavaboya döküldüğünde borularda katılaşarak tıkanıklığa ne
 - Soğuyan yağı bir pet şişede biriktirin.
 - Şişe dolunca belediyelerin ya da lisanslı firmaların atık yağ toplama noktalarına teslim edin. Bazı marketlerde ve okullarda atık yağ toplama kutuları bulunur.
 - Belediyenizin internet sitesinden toplama noktalarını öğrenebilirsiniz.
+
+## Kızartma sıcaklığı
+
+Kızartma yağının doğru sıcaklıkta olması hem yiyeceğin daha az yağ çekmesini hem de yağın daha yavaş bozulmasını sağlar. Çok düşük sıcaklıkta yiyecek yağı emer ve yumuşak kalır; çok yüksek sıcaklıkta ise yağ duman çıkarır ve hızla bozulur. Kızartma için genellikle orta-yüksek bir ısı yeterlidir. Mutfak termometresi kullanmıyorsanız, yağa küçük bir ekmek parçası atarak kontrol edebilirsiniz: Ekmek hemen yüzeye çıkıp etrafında kabarcıklar oluşuyorsa yağ hazırdır.
+
+## Tencereyi aşırı doldurmayın
+
+Kızartma tenceresine bir kerede çok fazla malzeme eklemek yağın sıcaklığını aniden düşürür. Bu durumda yiyecekler daha fazla yağ çeker ve kızartma süresi uzar. Malzemeleri küçük partiler hâlinde kızartmak hem daha çıtır sonuç verir hem de yağın kalitesini korur.
+
+## Kızartma güvenliği
+
+- Yağ tenceresini ocağın arka gözüne yerleştirin ve sapını dışarı taşmayacak şekilde çevirin.
+- Islak malzemeleri yağa atmadan önce kurulayın; su sıçramalara yol açar.
+- Yağ alev alırsa asla su dökmeyin; ocağı kapatın ve tencerenin kapağını kapatarak alevi boğun.
+- Kızartma sırasında ocağın başından ayrılmayın.
+
+## Daha az yağ kullanmanın yolları
+
+Kızartma yerine fırında pişirmek ya da air fryer kullanmak yağ tüketimini belirgin şekilde azaltır. Sığ tavada az yağla kızartma da birçok yiyecek için iyi bir alternatiftir. Kızartılan yiyeceği kâğıt havlu üzerine almak, fazla yağın süzülmesini sağlar.
+
+## Sık yapılan hatalar
+
+- **Yağı dumanlanana kadar ısıtmak:** Yağ hızla bozulur.
+- **Atık yağı çöpe ya da lavaboya dökmek:** Çevreye ve tesisata zarar verir.
