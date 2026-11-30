@@ -1,19 +1,27 @@
 ---
 title: Cam Seramik Ocak Nasıl Temizlenir?
 slug: cam-seramik-ocak-nasil-temizlenir
-description: Cam seramik ocak nasıl temizlenir? Yanık ve kabuklaşmış lekeler, kireç izleri ve şeker taşmaları için doğru yöntemler; ocağı çizmeden temizleme.
+description: >-
+  Cam seramik ocak nasıl temizlenir? Yanık ve kabuklaşmış lekeler, kireç izleri
+  ve şeker taşmaları için doğru yöntemler; ocağı çizmeden temizleme.
 category: mutfak
-date: '2026-11-30'
+date: 2026-12-15T04:31
+updated: 2026-11-30
 draft: true
+image: /images/pexels-artbovich-7045349.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: İndüksiyon ocak da aynı şekilde mi temizlenir?
-  a: Evet. İndüksiyon yüzeyi daha az ısındığı için yanık lekesi daha seyrek oluşur.
-- q: Çizikler giderilebilir mi?
-  a: Derin çizikler kalıcıdır. Çatlak varsa ocağı kullanmayı bırakın ve servis çağırın.
+  - q: İndüksiyon ocak da aynı şekilde mi temizlenir?
+    a: >-
+      Evet. İndüksiyon yüzeyi daha az ısındığı için yanık lekesi daha seyrek
+      oluşur.
+  - q: Çizikler giderilebilir mi?
+    a: >-
+      Derin çizikler kalıcıdır. Çatlak varsa ocağı kullanmayı bırakın ve servis
+      çağırın.
 ---
-
 Cam seramik ocaklar şık görünür ama her taşma ve yanık lekesi hemen göze çarpar. Yanlış malzemeyle temizlik ise yüzeyi çizer. Doğru araçlarla temizlemek oldukça kolaydır.
 
 ## Güvenlik
