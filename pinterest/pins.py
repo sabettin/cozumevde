@@ -69,7 +69,7 @@ for fp in sorted(glob.glob(f'{R}/src/content/yazilar/*.md')):
     for i in range(5):
         due=d0+datetime.timedelta(days=OFF[i],minutes=30)
         plan.append({'slug':slug,'n':i+1,'due':due.strftime('%Y-%m-%dT%H:%M'),'category':m['category'],
-          'image':f'https://cozumevde.com/pins/{slug}-{i+1}.jpg','link':f'https://cozumevde.com/{slug}/?utm_source=pinterest&utm_medium=pin{i+1}',
+          'image':f'https://cozumevde.com/pins/{slug}-{i+1}.jpg?v=1','board':{'temizlik':'Temizlik İpuçları','mutfak':'Mutfak Pratikleri','duzen-depolama':'Ev Düzeni ve Depolama','tasarruf':'Tasarruf İpuçları','bakim-onarim':'Ev Bakımı ve Onarım','bitki':'Ev Bitkileri Bakımı'}[m['category']],'link':f'https://cozumevde.com/{slug}/?utm_source=pinterest&utm_medium=pin{i+1}',
           'title':TIT[i].format(t=t)[:100],'description':DESC[i].format(t=t,d=de)[:480],'alt':f"{m['title']} - {m.get('imageAlt') or ''}".strip(' -')[:480]})
 plan.sort(key=lambda p:(p['due'],p['n']))
 os.makedirs(f'{R}/pinterest',exist_ok=True); json.dump(plan,open(f'{R}/pinterest/plan.json','w'),ensure_ascii=False,indent=1)

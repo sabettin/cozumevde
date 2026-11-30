@@ -1,0 +1,1 @@
+Pinterest otomasyonu: `pins.py` her yayındaki/zamanlı yazı için `public/pins/<slug>-1..5.jpg` üretir ve `plan.json` takvimini yazar (pin 1 yayından 30 dk sonra, diğerleri +2/+5/+9/+14 gün). Yeni yazı zamanlanınca: `python3 pinterest/pins.py .` çalıştır, commit et. Paylaşılan pinlerin kaydı Claude memory'de /areas/pinterest-pin-log.md.
