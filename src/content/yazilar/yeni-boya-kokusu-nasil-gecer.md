@@ -12,6 +12,8 @@ faq:
   a: Bu yaygın bir halk inancıdır; etkisi kanıtlanmış değildir ve kendi kokusunu ekler.
 - q: Boyanmış odada uyumak ne zaman güvenli olur?
   a: Koku belirgin şekilde azalıp oda iyi havalandırıldıktan sonra; hassas gruplar için birkaç gün beklemek daha uygundur.
+- q: Boya kokusu sağlığa zararlı mı?
+  a: Kısa süreli maruziyet bazı kişilerde baş ağrısı, baş dönmesi ve göz tahrişi yapabilir. İyi havalandırma yapmak ve hassas grupları boyanan odadan uzak tutmak bu riski azaltır.
 ---
 
 Ev boyandıktan sonra kalan koku, boyadaki uçucu bileşiklerin havaya karışmasından kaynaklanır. Su bazlı boyaların kokusu genellikle daha hafif ve kısa sürelidir; solvent bazlı boyalarda koku daha yoğun ve uzun süreli olabilir.
@@ -52,3 +54,25 @@ Düşük uçucu organik bileşik (düşük VOC) içeren ve kokusu az olduğu bel
 ## Ne kadar sürer?
 
 Su bazlı boyalarda kokunun büyük kısmı genellikle birkaç gün içinde azalır; ancak ortam koşullarına ve boyaya göre değişir. Ürün ambalajındaki öneriler önemlidir.
+
+## Boyamadan önce planlama
+
+Boya kokusundan en az etkilenmek için boyama işini planlarken mevsimi ve ev düzenini göz önünde bulundurun. Pencerelerin rahatça açılabildiği ılık bahar ve sonbahar ayları boyama için idealdir. Yatak odası boyanıyorsa o odada birkaç gün uyumamayı planlayın. Çocuk odası boyanacaksa çocuğun bir süre başka bir odada kalabileceği şekilde hazırlık yapın.
+
+## Boyama sonrası temizlik
+
+Boya bittikten sonra boya kovalarını, fırça ve ruloları ve boyalı örtüleri evden çıkarmak ya da balkona almak kokunun önemli bir kısmını azaltır. Su bazlı boyalarda kullanılan fırça ve ruloları bol suyla yıkayın. Boya artıklarını lavaboya dökmeyin; kalan boyayı ağzı kapalı kutusunda saklayın ya da belediyelerin tehlikeli atık toplama uygulamalarına teslim edin.
+
+## Mobilyaları ne zaman yerleştirmeli?
+
+Boyanan duvarlar dokunulduğunda kuru hissedilse de tamamen kuruması daha uzun sürebilir. Mobilyaları duvara dayamadan önce ürün ambalajında belirtilen süreyi bekleyin. Bu süre dolmadan duvara yaslanan mobilyalar boyaya yapışabilir ya da iz bırakabilir. Perdeleri ve tekstilleri de koku büyük ölçüde azaldıktan sonra yerleştirmek, tekstillerin kokuyu emmesini önler.
+
+## Kokunun uzun sürmesi
+
+Koku birkaç haftadan uzun sürüyorsa ortamın yeterince havalandırılmadığı ya da kullanılan boyanın içerik özelliklerinin buna neden olduğu düşünülebilir. Bu durumda havalandırmayı artırın ve gerekiyorsa boya üreticisinin müşteri hizmetlerinden bilgi alın.
+
+## Sık yapılan hatalar
+
+- **Pencereleri kapalı tutmak:** Koku içeride hapsolur.
+- **Boyanan odada hemen uyumak:** Baş ağrısı ve rahatsızlık yaşanabilir.
+- **Yanıcı boyaların yakınında ısıtıcı kullanmak:** Yangın riski oluşturur.
