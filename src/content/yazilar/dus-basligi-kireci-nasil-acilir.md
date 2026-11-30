@@ -1,25 +1,44 @@
 ---
 title: Duş Başlığı Kireci Nasıl Açılır?
 slug: dus-basligi-kireci-nasil-acilir
-description: Tıkanmış duş başlığı deliklerini sirke ve limon tuzu ile sökmeden ya da sökerek temizlemenin pratik yolları. Su basıncını geri kazanın.
+description: >-
+  Tıkanmış duş başlığı deliklerini sirke ve limon tuzu ile sökmeden ya da
+  sökerek temizlemenin pratik yolları. Su basıncını geri kazanın.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T22:51
+updated: 2026-11-30
 draft: true
+image: /images/pexels-karola-g-4194866.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Hâlâ zayıf akıyorsa?
-  a: Sorun ana tesisattaki basınçta, hortumda ya da bataryanın içindeki filtrede olabilir.
-- q: Kireç önleyici başlıklar işe yarar mı?
-  a: Kauçuk uçlu ya da filtreli modeller temizliği kolaylaştırır; kireci tamamen önlemez.
-- q: Duş başlığını kaynatmak kireci çözer mi?
-  a: Metal başlıklarda sirkeli suyla kısa süre ısıtmak kireci hızla çözebilir, ancak plastik ve kaplamalı başlıklar ısıdan zarar görebilir. Çoğu başlık için oda sıcaklığında sirke ya da limon tuzlu suda bekletmek yeterli ve daha güvenlidir.
-- q: Duş başlığı ne zaman değiştirilmeli?
-  a: Temizliğe rağmen akış düzelmiyorsa, kauçuk uçlar yırtıldıysa, kaplama soyulduysa ya da başlık gövdesinden su sızıyorsa yenisini almak daha pratiktir. Yeni başlık alırken kolay temizlenen kauçuk uçlu modelleri tercih edin.
-- q: Kireç duş başlığında neden bu kadar çabuk birikir?
-  a: Duş başlığının küçük deliklerinden geçen su, her duştan sonra delik ağızlarında kuruyarak mineral bırakır. Sert su bölgelerinde bu birikim birkaç hafta içinde akışı etkileyecek seviyeye ulaşabilir.
+  - q: Hâlâ zayıf akıyorsa?
+    a: >-
+      Sorun ana tesisattaki basınçta, hortumda ya da bataryanın içindeki
+      filtrede olabilir.
+  - q: Kireç önleyici başlıklar işe yarar mı?
+    a: >-
+      Kauçuk uçlu ya da filtreli modeller temizliği kolaylaştırır; kireci
+      tamamen önlemez.
+  - q: Duş başlığını kaynatmak kireci çözer mi?
+    a: >-
+      Metal başlıklarda sirkeli suyla kısa süre ısıtmak kireci hızla çözebilir,
+      ancak plastik ve kaplamalı başlıklar ısıdan zarar görebilir. Çoğu başlık
+      için oda sıcaklığında sirke ya da limon tuzlu suda bekletmek yeterli ve
+      daha güvenlidir.
+  - q: Duş başlığı ne zaman değiştirilmeli?
+    a: >-
+      Temizliğe rağmen akış düzelmiyorsa, kauçuk uçlar yırtıldıysa, kaplama
+      soyulduysa ya da başlık gövdesinden su sızıyorsa yenisini almak daha
+      pratiktir. Yeni başlık alırken kolay temizlenen kauçuk uçlu modelleri
+      tercih edin.
+  - q: Kireç duş başlığında neden bu kadar çabuk birikir?
+    a: >-
+      Duş başlığının küçük deliklerinden geçen su, her duştan sonra delik
+      ağızlarında kuruyarak mineral bırakır. Sert su bölgelerinde bu birikim
+      birkaç hafta içinde akışı etkileyecek seviyeye ulaşabilir.
 ---
-
 Duş başlığından gelen su incelmiş, yana fışkırıyor ya da bazı deliklerden hiç gelmiyorsa delikler kireçle tıkanmıştır. Bu sorun birkaç saatlik bekletmeyle kolayca çözülür.
 
 ## Sökmeden temizlik
