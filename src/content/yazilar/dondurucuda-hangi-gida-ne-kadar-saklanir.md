@@ -1,21 +1,31 @@
 ---
 title: Dondurucuda Hangi Gıda Ne Kadar Saklanır?
 slug: dondurucuda-hangi-gida-ne-kadar-saklanir
-description: Et, tavuk, balık, ekmek, sebze ve pişmiş yemeklerin dondurucuda kalite kaybı olmadan ne kadar saklanabileceği, doğru paketleme ve etiketleme ipuçları.
+description: >-
+  Et, tavuk, balık, ekmek, sebze ve pişmiş yemeklerin dondurucuda kalite kaybı
+  olmadan ne kadar saklanabileceği, doğru paketleme ve etiketleme ipuçları.
 category: mutfak
-date: '2026-11-30'
+date: 2026-12-15T03:52
+updated: 2026-11-30
 draft: true
+imageType: temsili
 featured: false
 popular: false
 faq:
-- q: Dondurucu yanığı olan et yenir mi?
-  a: Güvenlik açısından genellikle sorun yoktur; yanık kısımları keserek pişirebilirsiniz, ancak lezzet azalmış olabilir.
-- q: Sebzeler neden haşlanıp dondurulur?
-  a: Kısa süreli haşlama (blanşe) sebzelerdeki enzimleri durdurarak renk, lezzet ve doku kaybını yavaşlatır.
-- q: Dondurucuda unutulan et yenir mi?
-  a: -18 derecede sürekli donmuş kalan et güvenlik açısından genellikle sorun oluşturmaz, ancak uzun sürede tadı ve dokusu bozulabilir. Paket yırtılmışsa ya da belirgin dondurucu yanığı varsa kalite düşük olacaktır.
+  - q: Dondurucu yanığı olan et yenir mi?
+    a: >-
+      Güvenlik açısından genellikle sorun yoktur; yanık kısımları keserek
+      pişirebilirsiniz, ancak lezzet azalmış olabilir.
+  - q: Sebzeler neden haşlanıp dondurulur?
+    a: >-
+      Kısa süreli haşlama (blanşe) sebzelerdeki enzimleri durdurarak renk,
+      lezzet ve doku kaybını yavaşlatır.
+  - q: Dondurucuda unutulan et yenir mi?
+    a: >-
+      -18 derecede sürekli donmuş kalan et güvenlik açısından genellikle sorun
+      oluşturmaz, ancak uzun sürede tadı ve dokusu bozulabilir. Paket
+      yırtılmışsa ya da belirgin dondurucu yanığı varsa kalite düşük olacaktır.
 ---
-
 Dondurucu, gıda israfını azaltmanın en etkili araçlarından biridir. -18 derecede gıdalardaki mikroorganizmaların gelişimi durur. Ancak zaman geçtikçe lezzet, renk ve doku bozulabilir. Bu yüzden saklama süreleri genellikle güvenlik değil kalite açısından önerilir.
 
 ## Yaklaşık saklama süreleri (kalite açısından)
