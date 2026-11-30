@@ -1,23 +1,36 @@
 ---
-title: 'Banyo Dolabı Düzenleme: Küçük Alanda Büyük Düzen'
+title: "Banyo Dolabı Düzenleme: Küçük Alanda Büyük Düzen"
 slug: banyo-dolabi-duzenleme
-description: 'Lavabo altı ve banyo dolaplarını düzenlemek için pratik fikirler: kutular, raf ekleme, kategoriye ayırma ve son kullanma tarihi kontrolü.'
+description: >-
+  Lavabo altı ve banyo dolaplarını düzenlemek için pratik fikirler: kutular, raf
+  ekleme, kategoriye ayırma ve son kullanma tarihi kontrolü.
 category: duzen-depolama
-date: '2026-11-30'
+date: 2026-12-15T03:16
+updated: 2026-11-30
 draft: true
+image: /images/pexels-juventa-bathroom-furniture-2156010318-34000142.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Lavabo altında su sızıntısı nasıl fark edilir?
-  a: Dolabın tabanına bir kâğıt havlu sermek, olası damlamaları erken fark etmenizi sağlar.
-- q: Banyo dolabı ne sıklıkla düzenlenmeli?
-  a: Üç ayda bir kısa bir ayıklama yeterlidir.
-- q: Küçük banyoda dolap yoksa ne yapılabilir?
-  a: Lavabo üstüne ince bir ayna dolap, klozet üstüne bir raf ünitesi ya da kapı arkasına asılan bir organizer takmak, dolabı olmayan küçük banyolarda yeterli depolama alanı sağlar.
-- q: Parfüm banyoda saklanır mı?
-  a: Parfümler ısı, ışık ve nem değişiminden etkilenir. Banyonun sürekli değişen sıcaklığı ve nemi parfümün kokusunu zamanla bozabilir. Parfümleri serin, karanlık bir dolapta, örneğin yatak odasında saklamak daha uygundur.
+  - q: Lavabo altında su sızıntısı nasıl fark edilir?
+    a: >-
+      Dolabın tabanına bir kâğıt havlu sermek, olası damlamaları erken fark
+      etmenizi sağlar.
+  - q: Banyo dolabı ne sıklıkla düzenlenmeli?
+    a: Üç ayda bir kısa bir ayıklama yeterlidir.
+  - q: Küçük banyoda dolap yoksa ne yapılabilir?
+    a: >-
+      Lavabo üstüne ince bir ayna dolap, klozet üstüne bir raf ünitesi ya da
+      kapı arkasına asılan bir organizer takmak, dolabı olmayan küçük banyolarda
+      yeterli depolama alanı sağlar.
+  - q: Parfüm banyoda saklanır mı?
+    a: >-
+      Parfümler ısı, ışık ve nem değişiminden etkilenir. Banyonun sürekli
+      değişen sıcaklığı ve nemi parfümün kokusunu zamanla bozabilir. Parfümleri
+      serin, karanlık bir dolapta, örneğin yatak odasında saklamak daha
+      uygundur.
 ---
-
 Banyo dolabı, kullanılmayan şampuan şişeleri, unutulmuş krem tüpleri ve yarım kalmış temizlik ürünleriyle kolayca karmaşaya döner. Küçük bir düzenleme hem yer açar hem de sabah hazırlığını hızlandırır.
 
 ## 1. Her şeyi çıkarın ve ayıklayın
