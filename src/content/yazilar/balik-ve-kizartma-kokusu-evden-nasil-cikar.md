@@ -1,19 +1,27 @@
 ---
 title: Balık ve Kızartma Kokusu Evden Nasıl Çıkar?
 slug: balik-ve-kizartma-kokusu-evden-nasil-cikar
-description: Balık pişirme ve kızartma sonrası evde kalan kokuyu önlemek ve gidermek için havalandırma, kaynatma, sirke ve karbonat yöntemleri.
+description: >-
+  Balık pişirme ve kızartma sonrası evde kalan kokuyu önlemek ve gidermek için
+  havalandırma, kaynatma, sirke ve karbonat yöntemleri.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T02:42
+updated: 2026-11-30
 draft: true
+image: /images/pexels-rdne-10432706.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Aspiratör filtresi kokuyu etkiler mi?
-  a: Evet; yağlı ve tıkalı filtreler hem çekişi azaltır hem de kokuyu tutar. Düzenli temizleyin.
-- q: Balık tavasını nasıl kokusuz yıkarım?
-  a: Önce soğuk suyla durulayıp ardından sıcak deterjanlı suyla yıkayın; sirkeli su ile son bir durulama yardımcı olur.
+  - q: Aspiratör filtresi kokuyu etkiler mi?
+    a: >-
+      Evet; yağlı ve tıkalı filtreler hem çekişi azaltır hem de kokuyu tutar.
+      Düzenli temizleyin.
+  - q: Balık tavasını nasıl kokusuz yıkarım?
+    a: >-
+      Önce soğuk suyla durulayıp ardından sıcak deterjanlı suyla yıkayın;
+      sirkeli su ile son bir durulama yardımcı olur.
 ---
-
 Balık ve kızartma yemeklerinin kokusu, yemek bittikten saatler hatta günler sonra bile evde hissedilebilir. Koku yağ buharıyla birlikte perdelere, tekstillere ve yüzeylere yapışır. Pişirme sırasında ve sonrasında alınacak birkaç önlem bu sorunu büyük ölçüde azaltır.
 
 ## Pişirmeden önce
