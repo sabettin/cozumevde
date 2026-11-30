@@ -1,21 +1,33 @@
 ---
-title: 'Banyoda Kötü Koku: 7 Olası Neden ve Çözümü'
+title: "Banyoda Kötü Koku: 7 Olası Neden ve Çözümü"
 slug: banyoda-kotu-koku
-description: 'Temizlenmiş banyonun hâlâ kötü kokmasının nedenleri: gider, sifon, rezervuar, silikon, havalandırma ve havlular. Kaynağı bulup kalıcı çözüm.'
+description: >-
+  Temizlenmiş banyonun hâlâ kötü kokmasının nedenleri: gider, sifon, rezervuar,
+  silikon, havalandırma ve havlular. Kaynağı bulup kalıcı çözüm.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T02:02
+updated: 2026-11-30
 draft: true
+image: /images/pexels-collab-media-173741945-23985794.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Koku yalnızca bazı günler geliyor, neden?
-  a: Rüzgâr ve hava basıncı değişimleri kanalizasyon havalandırma borusundaki akışı etkileyebilir. Sifonlar doluysa kokunun içeri girmemesi gerekir.
-- q: Yumurta kokusu geliyorsa?
-  a: Kanalizasyon gazı olabilir. Doğalgaz kokusundan şüpheleniyorsanız hemen ortamı havalandırın ve 187 Doğalgaz Acil hattını arayın.
-- q: Banyodaki koku için oda spreyi kullanmak doğru mu?
-  a: Oda spreyi kokuyu yalnızca kısa süreliğine örter ve kaynağı ortadan kaldırmaz. Kaynağı bulup temizledikten sonra hafif bir koku isterseniz karbonat ya da kurutulmuş lavanta gibi doğal yöntemleri tercih edebilirsiniz.
+  - q: Koku yalnızca bazı günler geliyor, neden?
+    a: >-
+      Rüzgâr ve hava basıncı değişimleri kanalizasyon havalandırma borusundaki
+      akışı etkileyebilir. Sifonlar doluysa kokunun içeri girmemesi gerekir.
+  - q: Yumurta kokusu geliyorsa?
+    a: >-
+      Kanalizasyon gazı olabilir. Doğalgaz kokusundan şüpheleniyorsanız hemen
+      ortamı havalandırın ve 187 Doğalgaz Acil hattını arayın.
+  - q: Banyodaki koku için oda spreyi kullanmak doğru mu?
+    a: >-
+      Oda spreyi kokuyu yalnızca kısa süreliğine örter ve kaynağı ortadan
+      kaldırmaz. Kaynağı bulup temizledikten sonra hafif bir koku isterseniz
+      karbonat ya da kurutulmuş lavanta gibi doğal yöntemleri tercih
+      edebilirsiniz.
 ---
-
 Banyo yeni temizlendiği halde kötü kokuyorsa sorun genellikle görünmeyen bir yerdedir. Kokunun türüne ve geldiği yere göre nedeni tespit edebilirsiniz.
 
 ## 1. Kurumuş sifon
