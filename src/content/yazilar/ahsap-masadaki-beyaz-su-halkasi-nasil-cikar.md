@@ -1,19 +1,27 @@
 ---
 title: Ahşap Masadaki Beyaz Su Halkası Nasıl Çıkar?
 slug: ahsap-masadaki-beyaz-su-halkasi-nasil-cikar
-description: Ahşap mobilyalarda bardak ve sıcak tencere izinden kalan beyaz halkaları ütü, saç kurutma makinesi ve hafif parlatma yöntemleriyle giderme.
+description: >-
+  Ahşap mobilyalarda bardak ve sıcak tencere izinden kalan beyaz halkaları ütü,
+  saç kurutma makinesi ve hafif parlatma yöntemleriyle giderme.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T11:13
+updated: 2026-11-30
 draft: true
+image: /images/pexels-artbovich-6908561.jpg
+imageType: temsili
 featured: false
 popular: false
 faq:
-- q: Mayonez yöntemi işe yarar mı?
-  a: Yağın neme etki ettiği düşünülür ve bazı kişiler fayda gördüğünü söyler; ancak sonuç her zaman tutarlı değildir.
-- q: Lake ve boyalı ahşapta aynı yöntemler kullanılır mı?
-  a: Lake yüzeylerde ısı uygulaması riskli olabilir; dikkatli olun ve önce test edin.
+  - q: Mayonez yöntemi işe yarar mı?
+    a: >-
+      Yağın neme etki ettiği düşünülür ve bazı kişiler fayda gördüğünü söyler;
+      ancak sonuç her zaman tutarlı değildir.
+  - q: Lake ve boyalı ahşapta aynı yöntemler kullanılır mı?
+    a: >-
+      Lake yüzeylerde ısı uygulaması riskli olabilir; dikkatli olun ve önce test
+      edin.
 ---
-
 Ahşap bir sehpanın üzerine konan soğuk bardak ya da sıcak tencere, yüzeyde beyazımsı bir halka bırakabilir. Bu beyaz iz genellikle nemin cila (vernik) katmanına hapsolmasından kaynaklanır. Beyaz halkalar çoğu zaman giderilebilir; koyu halkalar ise daha zordur.
 
 ## Beyaz halka mı, koyu halka mı?
