@@ -40,9 +40,13 @@ content:
             - { value: bakim-onarim, label: Bakım & Onarım }
             - { value: bitki, label: Bitki }
       - name: date
-        label: Yayın tarihi
+        label: Yayın tarihi ve saati (ileri bir tarih seçersen yazı o saatte kendiliğinden yayına girer)
         type: date
         required: true
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm"
+          step: 60
       - name: updated
         label: Güncelleme tarihi (sadece eski yazıyı güncellerken)
         type: date

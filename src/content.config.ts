@@ -1,6 +1,19 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
+// Tarihler Türkiye saatine (UTC+3) göre girilir: "2026-12-01" ya da "2026-12-01T15:00".
+const TR_OFFSET = 3 * 60 * 60 * 1000;
+const trDateField = z.preprocess((v) => {
+  if (v instanceof Date) return new Date(v.getTime() - TR_OFFSET); // YAML tarihi UTC okur
+  if (typeof v === 'string') {
+    const s = v.trim().replace(' ', 'T');
+    if (/(Z|[+-]\d\d:?\d\d)$/.test(s)) return new Date(s);
+    const full = s.length === 10 ? s + 'T00:00:00' : s.length === 16 ? s + ':00' : s;
+    return new Date(Date.parse(full + 'Z') - TR_OFFSET);
+  }
+  return v;
+}, z.date());
+
 const yazilar = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/yazilar' }),
   schema: z.object({
@@ -8,8 +21,8 @@ const yazilar = defineCollection({
     slug: z.string().optional(),
     description: z.string(),
     category: z.enum(['temizlik', 'mutfak', 'duzen-depolama', 'tasarruf', 'bakim-onarim', 'bitki']),
-    date: z.coerce.date(),
-    updated: z.coerce.date().optional().nullable(),
+    date: trDateField,
+    updated: trDateField.optional().nullable(),
     image: z.string().optional().nullable(),
     imageAlt: z.string().optional().nullable(),
     imageType: z.enum(['temsili', 'kendi', 'stok']).default('temsili'),

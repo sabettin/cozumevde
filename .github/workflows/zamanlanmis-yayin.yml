@@ -1,0 +1,21 @@
+name: Zamanlanmış yazıları yayınla
+on:
+  schedule:
+    - cron: '7,37 * * * *'   # her 30 dakikada bir kontrol
+  workflow_dispatch:
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - id: c
+        run: node .github/scripts/zamanlanmis.mjs
+      - name: Siteyi yeniden derle (Cloudflare)
+        if: steps.c.outputs.due == '1' || github.event_name == 'workflow_dispatch'
+        env:
+          HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "CLOUDFLARE_DEPLOY_HOOK eksik"; exit 1; fi
+          curl -fsS -X POST "$HOOK"

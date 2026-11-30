@@ -6,7 +6,7 @@ description: >-
   buğulanmasını önlemenin 7 pratik yolu ve çift camın içi buğulanırsa
   yapılacaklar.
 category: bakim-onarim
-date: 2026-12-01
+date: '2026-12-01T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-iebarts-38893932.jpg

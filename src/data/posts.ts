@@ -4,7 +4,9 @@ import { CATEGORIES } from './site';
 export type Post = CollectionEntry<'yazilar'>;
 
 export async function getPosts(): Promise<Post[]> {
-  const all = await getCollection('yazilar', ({ data }) => !data.draft);
+  // Taslaklar ve yayın saati henüz gelmemiş (zamanlanmış) yazılar sitede görünmez.
+  const now = Date.now();
+  const all = await getCollection('yazilar', ({ data }) => !data.draft && data.date.getTime() <= now);
   return all.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }
 
