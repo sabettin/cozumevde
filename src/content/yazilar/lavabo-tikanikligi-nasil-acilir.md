@@ -8,7 +8,7 @@ description: >-
 category: bakim-onarim
 date: 2026-11-29
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-karola-g-4239112.jpg
 imageType: stok
 shortAnswer: >-
