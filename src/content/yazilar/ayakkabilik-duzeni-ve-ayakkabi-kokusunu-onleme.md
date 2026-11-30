@@ -1,19 +1,25 @@
 ---
 title: Ayakkabılık Düzeni ve Ayakkabı Kokusunu Önleme
 slug: ayakkabilik-duzeni-ve-ayakkabi-kokusunu-onleme
-description: Taşan ayakkabılıkları düzenlemek, mevsimlik ayakkabıları saklamak ve ayakkabılıktaki kötü kokuyu önlemek için pratik öneriler.
+description: >-
+  Taşan ayakkabılıkları düzenlemek, mevsimlik ayakkabıları saklamak ve
+  ayakkabılıktaki kötü kokuyu önlemek için pratik öneriler.
 category: duzen-depolama
-date: '2026-11-30'
+date: 2026-12-15T03:27
+updated: 2026-11-30
 draft: true
+image: /images/pexels-anastasia-shuraeva-5705482.jpg
+imageType: temsili
 featured: false
 popular: false
 faq:
-- q: Ayakkabı kokusu için sprey işe yarar mı?
-  a: Ayakkabıya özel antibakteriyel spreyler yardımcı olabilir; ancak ayakkabıları kurutmak ve dönüşümlü giymek daha etkilidir.
-- q: Aynı ayakkabıyı her gün giymek koku yapar mı?
-  a: Evet; ayakkabının tamamen kuruması için 24 saat dinlenmesi önerilir.
+  - q: Ayakkabı kokusu için sprey işe yarar mı?
+    a: >-
+      Ayakkabıya özel antibakteriyel spreyler yardımcı olabilir; ancak
+      ayakkabıları kurutmak ve dönüşümlü giymek daha etkilidir.
+  - q: Aynı ayakkabıyı her gün giymek koku yapar mı?
+    a: Evet; ayakkabının tamamen kuruması için 24 saat dinlenmesi önerilir.
 ---
-
 Kapı girişindeki ayakkabılık genellikle evdeki en hızlı dağılan alanlardan biridir. Her mevsimin ayakkabıları bir arada durduğunda hem yer kalmaz hem de koku sorunu başlar.
 
 ## 1. Mevsimlik ayırım yapın
