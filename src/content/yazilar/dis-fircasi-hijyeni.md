@@ -1,21 +1,31 @@
 ---
-title: 'Diş Fırçası Hijyeni: Nerede Saklanmalı, Ne Zaman Değişmeli?'
+title: "Diş Fırçası Hijyeni: Nerede Saklanmalı, Ne Zaman Değişmeli?"
 slug: dis-fircasi-hijyeni
-description: Diş fırçasını banyoda doğru saklamak, temizlemek ve değiştirmek için öneriler. Klozet yakınlığı, kapaklar ve paylaşım hakkında bilinmesi gerekenler.
+description: >-
+  Diş fırçasını banyoda doğru saklamak, temizlemek ve değiştirmek için öneriler.
+  Klozet yakınlığı, kapaklar ve paylaşım hakkında bilinmesi gerekenler.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T04:48
+updated: 2026-11-30
 draft: true
+image: /images/pexels-nic-scrollstoppingphotos-28248498.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Diş fırçasını dezenfekte etmek gerekir mi?
-  a: Sağlıklı bireylerde düzenli durulama ve kurutma genellikle yeterlidir. Ağız gargarasında kısa süre bekletmek tercih edilebilir; kaynatmak fırçaya zarar verir.
-- q: Fırçayı bulaşık makinesinde yıkayabilir miyim?
-  a: Yüksek sıcaklık kılları deforme edebilir; önerilmez.
-- q: Diş fırçası kılları neden çabuk yıpranır?
-  a: Fırçalarken fazla bastırmak kılların kısa sürede yana yatmasına neden olur. Yumuşak kıllı bir fırçayla ve hafif baskıyla fırçalamak hem diş etlerini korur hem de fırçanın daha uzun süre kullanılmasını sağlar.
+  - q: Diş fırçasını dezenfekte etmek gerekir mi?
+    a: >-
+      Sağlıklı bireylerde düzenli durulama ve kurutma genellikle yeterlidir.
+      Ağız gargarasında kısa süre bekletmek tercih edilebilir; kaynatmak fırçaya
+      zarar verir.
+  - q: Fırçayı bulaşık makinesinde yıkayabilir miyim?
+    a: Yüksek sıcaklık kılları deforme edebilir; önerilmez.
+  - q: Diş fırçası kılları neden çabuk yıpranır?
+    a: >-
+      Fırçalarken fazla bastırmak kılların kısa sürede yana yatmasına neden
+      olur. Yumuşak kıllı bir fırçayla ve hafif baskıyla fırçalamak hem diş
+      etlerini korur hem de fırçanın daha uzun süre kullanılmasını sağlar.
 ---
-
 Diş fırçası her gün ağzımıza giren ama banyoda nemli ortamda bekleyen bir eşyadır. Birkaç basit kurala dikkat etmek fırçanın temiz kalmasına yardımcı olur.
 
 ## Kullandıktan sonra
