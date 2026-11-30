@@ -12,6 +12,8 @@ faq:
   a: Hiçbir şey; ertesi gün iki işi birleştirebilir ya da o haftayı atlayabilirsiniz. Mükemmel değil, sürdürülebilir olmak önemlidir.
 - q: Temizlik motivasyonu nasıl artar?
   a: Zamanlayıcı kurup "sadece 15 dakika" demek ya da sevdiğiniz bir podcast eşliğinde temizlik yapmak başlamayı kolaylaştırır.
+- q: Haftalık temizlik planı küçük evler için de gerekli mi?
+  a: Küçük evlerde temizlik daha kısa sürer, ancak plan yine de faydalıdır. Görevleri daha az güne toplayabilir ve her gün için ayrılan süreyi 10-15 dakikaya indirebilirsiniz.
 ---
 
 Evin tamamını tek bir günde temizlemek yorucu ve sürdürmesi zor bir yöntemdir. İşleri haftanın günlerine bölmek, her gün kısa sürede evi düzenli tutmanızı sağlar.
@@ -57,3 +59,33 @@ Bu plan bir şablondur. Evcil hayvanınız varsa süpürmeyi daha sık, kalabal�
 ## Ev halkıyla paylaşın
 
 Görevleri bir çizelgeye yazıp buzdolabına asmak, evdeki herkesin katkı vermesini kolaylaştırır. Çocuklara yaşlarına uygun görevler verin.
+
+## Gerekli temel malzemeler
+
+Planın sorunsuz işlemesi için malzemelerin her zaman elinizin altında olması gerekir:
+
+- Çok amaçlı temizleyici ve cam temizleyici
+- Banyo temizleyicisi ve kireç sökücü
+- Birkaç renkli mikrofiber bez
+- Süpürge, paspas ve kova
+- Eldiven ve çöp torbaları
+
+Temizlik malzemelerini kulplu bir sepette toplamak, odadan odaya geçerken zaman kazandırır. Biten ürünleri alışveriş listesine hemen eklemek planın aksamasını önler.
+
+## 20 dakikayı verimli kullanmak
+
+Kısa süreli temizlik seanslarının işe yaraması için o günkü göreve odaklanmak önemlidir. Telefonunuzda 20 dakikalık bir zamanlayıcı kurun ve yalnızca o günün alanına çalışın. Süre bittiğinde işi bitmemiş olsa bile durun; ertesi hafta kalan kısmı tamamlayabilirsiniz. Müzik ya da sesli kitap dinlemek bu süreyi daha keyifli hâle getirir.
+
+## Çalışanlar için uyarlama
+
+Hafta içi yoğun çalışan biriyseniz günlük alışkanlıkları sabah ya da akşam 10 dakikaya sığdırın ve haftalık görevleri iki güne toplayın. Örneğin çarşamba akşamı banyo ve mutfak, cumartesi sabahı toz, zemin ve çamaşır. Böylece hafta sonunun tamamını temizliğe ayırmak zorunda kalmazsınız.
+
+## Mevsim geçişleri
+
+Bahar ve sonbahar başında mevsimlik işleri birkaç hafta sonuna yaymak, büyük bir temizlik maratonunun önüne geçer. Örneğin ilk hafta sonu perdeler, ikinci hafta sonu dolap içleri, üçüncü hafta sonu cam ve balkon gibi.
+
+## Sık yapılan hatalar
+
+- **Mükemmeliyetçi olmak:** Her görevi kusursuz yapma isteği planı sürdürülemez kılar.
+- **Planı herkese yüklemek yerine tek başına yürütmek:** Kısa sürede yorulur ve bırakırsınız.
+- **Malzemeleri farklı yerlerde saklamak:** Her temizlikte zaman kaybedilir.

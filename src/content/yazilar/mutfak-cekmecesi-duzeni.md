@@ -16,6 +16,8 @@ faq:
   a: Üç ayda bir çekmeceleri boşaltıp temizlemek ve ayıklamak, düzenin korunması için yeterlidir. Günlük olarak eşyaları her zaman aynı bölmeye geri koymak ise büyük düzenleme ihtiyacını azaltır.
 - q: Mutfak aletleri çekmecede mi, tezgâhta mı saklanmalı?
   a: Her gün kullanılan birkaç kepçe ve spatula ocağın yanında bir kapta tezgâhta durabilir. Geri kalan aletleri çekmecede saklamak tezgâhı boş tutar ve hem temizliği kolaylaştırır hem de mutfağı daha düzenli gösterir.
+- q: Çatal bıçak çekmecesi neden çabuk dağılır?
+  a: Bölmeleri olmayan ya da bölmeleri eşya sayısına göre küçük kalan çekmecelerde çatal ve kaşıklar her açılışta karışır. Her tür için yeterli büyüklükte bölme ayırmak ve fazla takımları ayrı bir kutuya kaldırmak çekmecenin düzenli kalmasını sağlar.
 ---
 
 Mutfakta zamanın büyük kısmı bir şey ararken geçer: Sarımsak ezici nerede, bu kabın kapağı hangisi? Çekmece düzeni, mutfakta hareket etmeyi ciddi şekilde hızlandırır.

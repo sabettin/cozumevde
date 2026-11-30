@@ -12,6 +12,10 @@ faq:
   a: El tipi bagaj tartısı ucuz ve pratik bir çözümdür.
 - q: Dönüş için yer nasıl bırakılır?
   a: Bavulun dörtte birini boş bırakmak ya da katlanabilir ek bir çanta almak alışveriş için alan sağlar.
+- q: Kabin bagajına neler konmalı?
+  a: Kimlik ve seyahat belgeleri, ilaçlar, değerli eşyalar, elektronik cihazlar ve şarj aletleri ile bir günlük yedek kıyafet kabin bagajında taşınmalıdır. Sıvılar ve pil gibi eşyalar için havayolu şirketinin güncel kurallarını kontrol edin.
+- q: Bavul hazırlamaya ne zaman başlamalı?
+  a: Liste hazırlamaya seyahatten birkaç gün önce başlamak, eksik eşyaları zamanında tamamlamanızı sağlar. Bavulu ise bir iki gün önce hazırlayıp son gün yalnızca diş fırçası ve şarj aleti gibi günlük eşyaları eklemek en rahat yöntemdir.
 ---
 
 Bavul hazırlamak, son akşama kalınca hem stresli hem de eksik bir sürece dönüşür. Basit bir sistemle daha az eşyayla, ihtiyacınız olan her şeyi götürebilirsiniz.
@@ -48,3 +52,25 @@ Kabin bagajındaki sıvılar için havayolu ve havalimanı kuralları geçerlidi
 ## 7. Yanınızda olması gerekenler
 
 Kimlik, pasaport, biletler, düzenli kullandığınız ilaçlar ve şarj aleti el çantanızda olmalıdır. Kayıp bagaj ihtimaline karşı bir günlük kıyafet de kabin çantasına konabilir.
+
+## Kişisel bakım çantası
+
+Seyahat boyu şişelere doldurduğunuz şampuan, krem ve diş macunu gibi ürünleri ayrı ve sızdırmaz bir makyaj çantasında toplayın. Sık seyahat ediyorsanız bu çantayı her zaman hazır tutmak, seyahat öncesi hazırlığı dakikalara indirir. Şişelerin kapaklarının altına küçük bir parça streç film koyup kapatmak sızıntı riskini azaltır.
+
+## Kıyafet sayısını belirlemek
+
+Pratik bir kural olarak seyahat süresine göre iç çamaşırı ve çorapları gün sayısı kadar, tişört ve üst giyimi gün sayısının yarısından biraz fazla, alt giyimi ise iki üç parça olarak planlayabilirsiniz. Bir hafta ve daha uzun seyahatlerde, konakladığınız yerde çamaşır yıkama imkânı varsa kıyafet sayısını bir haftalık ihtiyaçla sınırlamak bavulu çok hafifletir.
+
+## Elektronik eşyalar
+
+Şarj aletleri, kablolar, kulaklık ve adaptörleri küçük bir kese ya da kalem kutusunda toplamak, bavulda kaybolmalarını önler. Yurt dışına gidiyorsanız gideceğiniz ülkenin priz tipine uygun bir adaptör almayı unutmayın. Elektronik eşyaları kıyafetlerin arasına, ortaya yakın yerleştirmek darbelere karşı korur.
+
+## Dönüş yolculuğu
+
+Kirli kıyafetler için bavulda katlanmış bir çamaşır torbası bulundurun. Dönüşte aldığınız hediyelikler için bavulda boş alan bırakmak ya da katlanabilir bir yedek çanta götürmek, son dakika sıkıntısını önler.
+
+## Sık yapılan hatalar
+
+- **"Belki lazım olur" diye fazla kıyafet almak:** Bavul ağırlaşır, çoğu giyilmez.
+- **İlaçları bavula koymak:** Bagaj kaybolursa ilaçsız kalırsınız.
+- **Son dakikaya bırakmak:** Önemli bir eşyayı unutma ihtimali artar.

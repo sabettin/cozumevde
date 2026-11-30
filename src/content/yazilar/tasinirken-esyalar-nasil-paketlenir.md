@@ -54,3 +54,33 @@ Yeni evde ilk gece ihtiyacınız olacak her şeyi ayrı bir koliye koyun ve yan�
 ## Mobilyalar
 
 Sökülen mobilyaların vida ve parçalarını etiketli poşetlere koyup mobilyanın kendisine bantlayın.
+
+## Taşınma takvimi
+
+- **Dört-altı hafta önce:** Ayıklama yapın, nakliye firmalarından teklif alın ve taşınma tarihini kesinleştirin.
+- **Üç hafta önce:** Koli ve malzemeleri temin edin, az kullanılan eşyalardan paketlemeye başlayın.
+- **İki hafta önce:** Elektrik, su, doğalgaz ve internet aboneliklerinin nakil ya da kapatma işlemleri için ilgili kurumlarla iletişime geçin.
+- **Bir hafta önce:** Mutfağın büyük bölümünü paketleyin, yalnızca birkaç günlük ihtiyaçları bırakın.
+- **Son gün:** Buzdolabını boşaltıp temizleyin, ilk gün kolisini hazırlayın.
+
+## Kırılacak eşyalar
+
+Cam, porselen ve seramik eşyaları paketlerken kolinin tabanına bir kat buruşturulmuş kâğıt ya da havlu serin. Her eşyayı ayrı ayrı sarın ve eşyaların birbirine değmemesine dikkat edin. Kolinin üst kısmına da bir kat yumuşak dolgu koyup kapatın. Kırılacak eşya kolilerini çok ağır yapmayın ve taşıma sırasında üst üste en üste konmasını sağlayın.
+
+## Beyaz eşyalar
+
+Buzdolabını taşınmadan en az bir gün önce kapatıp buzunu çözün ve içini kurulayın. Çamaşır makinesinin tamburunu sabitleyen nakliye cıvataları varsa takılması, taşıma sırasında makinenin zarar görmesini önler. Bu cıvataların yerini kullanım kılavuzundan kontrol edin ve yeni evde makineyi çalıştırmadan önce mutlaka çıkarın.
+
+## Değerli eşyalar
+
+Takı, nakit, önemli belgeler, dizüstü bilgisayar ve sabit diskler gibi değerli eşyaları nakliye kolilerine koymayın; bunları kendi yanınızda taşıyın.
+
+## Sık yapılan hatalar
+
+- **Etiketsiz koli:** Yeni evde günlerce eşya aranır.
+- **Son geceye kalmak:** Telaş eşyaların zarar görmesine yol açar.
+- **Sıvıları sıkı kapatmamak:** Şampuan ve deterjan kolilerdeki diğer eşyaları lekeler.
+
+## Yeni evde ilk adımlar
+
+Yeni eve geçtiğinizde kolileri açmadan önce temizliği tamamlayın, özellikle dolapların içini ve banyoyu. Ardından kolileri önce mutfak ve yatak odasından açmaya başlayın; bu iki alan ilk günlerde en çok ihtiyaç duyulan yerlerdir. Boşalan kolileri katlayıp bir köşede toplamak, evdeki karmaşayı hızla azaltır.
