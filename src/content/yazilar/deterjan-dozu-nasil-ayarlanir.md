@@ -5,9 +5,9 @@ description: >-
   Fazla deterjan çamaşırı daha temiz yapmaz; aksine kalıntı ve koku bırakır. Su
   sertliği ve kir miktarına göre doğru deterjan dozu.
 category: temizlik
-date: 2026-12-15T03:47
+date: '2026-12-14T12:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-rdne-5591578.jpg
 imageType: stok
 featured: false

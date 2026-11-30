@@ -3,9 +3,9 @@ title: Bal Neden Kristalleşir? Şekerlenmiş Bal Nasıl Eritilir?
 slug: bal-neden-kristallesir
 description: Balın kristalleşmesi bozulduğu anlamına mı gelir? Kristalleşmenin nedenleri, kristalleşmiş balı zarar vermeden eritme ve doğru saklama yöntemleri.
 category: mutfak
-date: 2026-12-15T02:39
+date: '2026-12-05T12:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-pixabay-315420.jpg
 imageType: stok
 featured: false

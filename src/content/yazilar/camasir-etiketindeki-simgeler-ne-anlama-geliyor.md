@@ -5,9 +5,9 @@ description: >-
   Kıyafet etiketlerindeki yıkama, ağartma, kurutma, ütüleme ve kuru temizleme
   simgelerinin anlamları. Kıyafetlerinizi doğru yıkayın.
 category: temizlik
-date: 2026-12-15T22:26
+date: '2026-12-11T12:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-cristian-rojas-8030176.jpg
 imageType: stok
 featured: false

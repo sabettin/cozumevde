@@ -5,9 +5,9 @@ description: >-
   Plastik ve kumaş duş perdelerindeki pembe-siyah lekeleri ve sabun kalıntısını
   çamaşır makinesinde ya da elde temizlemenin yolları.
 category: temizlik
-date: 2026-12-15T22:52
+date: '2026-12-17T12:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-andreaedavis-9139239.jpg
 imageType: temsili
 featured: false

@@ -3,9 +3,9 @@ title: Az Işıklı Evler İçin 8 Dayanıklı Ev Bitkisi
 slug: az-isikli-evler-icin-8-dayanikli-ev-bitkisi
 description: 'Az ışıklı evler için 8 dayanıklı ev bitkisi: paşa kılıcı, ZZ, salon sarmaşığı, barış zambağı ve diğerleri; az ışıkta bakım ve sulama önerileri.'
 category: bitki
-date: 2026-12-15T02:34
+date: '2026-12-03T12:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-107014568-9550951.jpg
 imageType: temsili
 featured: false

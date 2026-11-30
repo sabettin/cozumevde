@@ -5,9 +5,9 @@ description: >-
   Deprem sırasında devrilen dolap, raf ve televizyonlar ciddi yaralanmalara
   neden olabilir. Ev eşyalarını sabitlemenin yolları ve deprem çantası.
 category: bakim-onarim
-date: 2026-12-15T22:41
+date: '2026-12-11T15:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-artbovich-7546725.jpg
 imageType: stok
 featured: false

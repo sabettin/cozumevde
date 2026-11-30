@@ -3,9 +3,9 @@ title: Ayakkabılık Düzeni ve Ayakkabı Kokusunu Önleme
 slug: ayakkabilik-duzeni-ve-ayakkabi-kokusunu-onleme
 description: Taşan ayakkabılıkları düzenlemek, mevsimlik ayakkabıları saklamak ve ayakkabılıktaki kötü kokuyu önlemek için pratik öneriler.
 category: duzen-depolama
-date: 2026-12-15T03:27
+date: '2026-12-02T12:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-anastasia-shuraeva-5705482.jpg
 imageType: temsili
 featured: false

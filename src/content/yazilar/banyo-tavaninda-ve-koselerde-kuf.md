@@ -5,9 +5,9 @@ description: >-
   Banyo tavanında ve köşelerde küf neden olur, nasıl temizlenir? Küçük alanlarda
   güvenli temizlik, küfün geri gelmesini önleme ve küf önleyici boya.
 category: temizlik
-date: 2026-12-15T03:50
+date: '2026-12-02T15:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-polina-kovaleva-5644327.jpg
 imageType: stok
 featured: false

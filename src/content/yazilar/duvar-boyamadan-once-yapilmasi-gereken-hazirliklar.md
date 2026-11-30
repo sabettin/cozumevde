@@ -5,9 +5,9 @@ description: >-
   Evi boyarken temiz ve kalıcı sonuç için yüzey hazırlığı, macun, zımpara,
   astar, maskeleme ve doğru malzeme seçimi. Adım adım boya hazırlığı.
 category: bakim-onarim
-date: 2026-12-15T01:04
+date: '2026-12-13T18:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-polina-tankilevitch-5583126.jpg
 imageType: stok
 featured: false

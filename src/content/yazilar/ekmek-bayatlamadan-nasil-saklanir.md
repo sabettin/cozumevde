@@ -5,9 +5,9 @@ description: >-
   Ekmeği daha uzun süre taze tutmak için oda sıcaklığında saklama, dondurma ve
   bayat ekmeği değerlendirme yöntemleri. Buzdolabı neden yanlış tercih?
 category: mutfak
-date: 2026-12-15T01:05
+date: '2026-12-19T15:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-cottonbro-10202985.jpg
 imageType: stok
 featured: false

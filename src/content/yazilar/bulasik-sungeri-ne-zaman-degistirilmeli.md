@@ -5,9 +5,9 @@ description: >-
   Mutfaktaki bulaşık süngeri en çok bakteri barındıran eşyalardan biridir.
   Süngeri temiz tutmanın yolları ve değiştirme sıklığı.
 category: mutfak
-date: 2026-12-15T03:24
+date: '2026-12-07T18:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-rdne-5591896.jpg
 imageType: stok
 featured: false

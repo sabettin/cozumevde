@@ -3,9 +3,9 @@ title: Ahşap Mobilyadaki Çizikler Nasıl Giderilir?
 slug: ahsap-mobilyadaki-cizikler-nasil-giderilir
 description: Masa, dolap ve parkelerdeki yüzeysel ve derin çizikleri ceviz, rötuş kalemi, mobilya mumu ve dolgu macunuyla kapatma yöntemleri.
 category: bakim-onarim
-date: 2026-12-15T21:27
+date: '2026-12-04T15:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-ohlyesa-1621493101-28855618.jpg
 imageType: temsili
 featured: false

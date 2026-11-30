@@ -5,9 +5,9 @@ description: >-
   Su kaynatırken elektrikli su ısıtıcısı mı, ocak mı daha verimli? Demlik ve
   çaydanlık kullanımında enerji tasarrufu sağlayan pratik öneriler.
 category: tasarruf
-date: 2026-12-15T04:35
+date: '2026-12-10T18:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-anna-pou-8329912.jpg
 imageType: stok
 featured: false

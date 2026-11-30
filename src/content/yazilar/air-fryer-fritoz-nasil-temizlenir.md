@@ -5,9 +5,9 @@ description: >-
   Yağsız fritöz sepetinde biriken yağ ve kabuk tutmuş artıkları kaplamaya zarar
   vermeden temizlemenin adımları. Rezistans ve gövde temizliği.
 category: mutfak
-date: 2026-12-15T21:14
+date: '2026-12-02T18:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-fox-58267-35285814.jpg
 imageType: temsili
 featured: false

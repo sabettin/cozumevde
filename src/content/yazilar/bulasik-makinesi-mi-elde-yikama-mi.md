@@ -6,9 +6,9 @@ description: >-
   karşılaştırması, makineyi verimli kullanma ve elde yıkamada tasarruf
   yöntemleri.
 category: tasarruf
-date: 2026-12-15T02:21
+date: '2026-12-17T18:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-karola-g-5237888.jpg
 imageType: stok
 featured: false

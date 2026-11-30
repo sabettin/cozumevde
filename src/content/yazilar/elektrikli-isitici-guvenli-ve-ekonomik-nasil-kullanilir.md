@@ -5,9 +5,9 @@ description: >-
   Elektrikli soba, yağlı radyatör ve fanlı ısıtıcı kullanırken yangın riskini
   azaltmak ve elektrik faturasını kontrol altında tutmak için öneriler.
 category: tasarruf
-date: 2026-12-15T03:11
+date: '2026-12-14T18:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-drmkhawarnazir-30025336.jpg
 imageType: stok
 featured: false

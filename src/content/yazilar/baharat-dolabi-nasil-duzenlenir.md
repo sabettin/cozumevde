@@ -5,9 +5,9 @@ description: >-
   Baharatları aroma kaybetmeden saklamak, dolapta kolay bulmak ve ne zaman
   yenilemek gerektiğini bilmek için pratik öneriler.
 category: duzen-depolama
-date: 2026-12-15T02:39
+date: '2026-12-15T15:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-polina-tankilevitch-3735147.jpg
 imageType: temsili
 featured: false

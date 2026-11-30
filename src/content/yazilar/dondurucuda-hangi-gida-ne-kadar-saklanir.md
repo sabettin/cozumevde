@@ -5,9 +5,9 @@ description: >-
   Et, tavuk, balık, ekmek, sebze ve pişmiş yemeklerin dondurucuda kalite kaybı
   olmadan ne kadar saklanabileceği, doğru paketleme ve etiketleme ipuçları.
 category: mutfak
-date: 2026-12-15T03:52
+date: '2026-12-16T18:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-kevin-malik-9031968.jpg
 imageType: stok
 featured: false

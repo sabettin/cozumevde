@@ -3,9 +3,9 @@ title: Balkonda ve Mutfakta Aromatik Ot Yetiştirme
 slug: balkonda-ve-mutfakta-aromatik-ot-yetistirme
 description: Fesleğen, nane, maydanoz, biberiye ve kekiği saksıda yetiştirmek için ışık, sulama ve hasat önerileri. Hangi otlar birlikte ekilmemeli?
 category: bitki
-date: 2026-12-15T03:46
+date: '2026-12-06T12:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-asya-vlasova-228168-2575375.jpg
 imageType: stok
 featured: false

@@ -5,9 +5,9 @@ description: >-
   Ev bitkilerinin yapraklarındaki toz ışık alımını azaltır. Yaprakları güvenle
   temizleme yöntemleri ve parlatıcı ürünler hakkında bilinmesi gerekenler.
 category: bitki
-date: 2026-12-15T04:20
+date: '2026-12-09T18:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-karoriproduction-41201038.jpg
 imageType: stok
 featured: false

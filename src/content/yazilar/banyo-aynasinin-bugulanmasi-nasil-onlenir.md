@@ -5,9 +5,9 @@ description: >-
   Duştan sonra buğulanan aynayı açık tutmanın pratik yolları: tıraş köpüğü,
   sabun, havalandırma ve ısıtmalı ayna seçenekleri.
 category: temizlik
-date: 2026-12-15T21:49
+date: '2026-12-01T12:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-shaza-jocarlos-841367558-39135421.jpg
 imageType: stok
 featured: false

@@ -5,9 +5,9 @@ description: >-
   Oyuncakların her yere yayılmasını önlemek için kutu sistemi, rotasyon yöntemi
   ve çocuğun kendi toplayabileceği düzen önerileri.
 category: duzen-depolama
-date: 2026-12-15T03:42
+date: '2026-12-12T15:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-artbovich-7031881.jpg
 imageType: stok
 featured: false

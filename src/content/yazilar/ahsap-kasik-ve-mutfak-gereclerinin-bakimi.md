@@ -3,9 +3,9 @@ title: Ahşap Kaşık ve Mutfak Gereçlerinin Bakımı
 slug: ahsap-kasik-ve-mutfak-gereclerinin-bakimi
 description: Ahşap kaşık, spatula ve servis gereçlerinin çatlamasını ve koku tutmasını önleyen yıkama, kurutma ve yağlama yöntemleri.
 category: mutfak
-date: 2026-12-15T10:10
+date: '2026-12-01T18:00'
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-cup-of-couple-7303795.jpg
 imageType: temsili
 featured: false
