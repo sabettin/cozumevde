@@ -1,19 +1,27 @@
 ---
 title: Ahşap Mobilyadaki Çizikler Nasıl Giderilir?
 slug: ahsap-mobilyadaki-cizikler-nasil-giderilir
-description: Masa, dolap ve parkelerdeki yüzeysel ve derin çizikleri ceviz, rötuş kalemi, mobilya mumu ve dolgu macunuyla kapatma yöntemleri.
+description: >-
+  Masa, dolap ve parkelerdeki yüzeysel ve derin çizikleri ceviz, rötuş kalemi,
+  mobilya mumu ve dolgu macunuyla kapatma yöntemleri.
 category: bakim-onarim
-date: '2026-11-30'
+date: 2026-12-15T21:27
+updated: 2026-11-30
 draft: true
+image: /images/pexels-ohlyesa-1621493101-28855618.jpg
+imageType: temsili
 featured: false
 popular: false
 faq:
-- q: Parke çizikleri de aynı yöntemle mi giderilir?
-  a: Yüzeysel parke çiziklerinde rötuş kalemleri ve mum kullanılabilir. Geniş alanlarda parke silimi ve cilası gerekebilir.
-- q: Zeytinyağı ile ahşap parlatılır mı?
-  a: Kısa süreli parlaklık verebilir; ancak zamanla yapışkanlaşıp toz toplayabilir. Mobilya bakım ürünleri daha uygundur.
+  - q: Parke çizikleri de aynı yöntemle mi giderilir?
+    a: >-
+      Yüzeysel parke çiziklerinde rötuş kalemleri ve mum kullanılabilir. Geniş
+      alanlarda parke silimi ve cilası gerekebilir.
+  - q: Zeytinyağı ile ahşap parlatılır mı?
+    a: >-
+      Kısa süreli parlaklık verebilir; ancak zamanla yapışkanlaşıp toz
+      toplayabilir. Mobilya bakım ürünleri daha uygundur.
 ---
-
 Ahşap mobilyalar günlük kullanımda kolayca çizilir. Yüzeysel çizikler çoğu zaman evde basit yöntemlerle gizlenebilir; derin çizikler ise biraz daha emek ister.
 
 ## Çizik derinliğini belirleyin
