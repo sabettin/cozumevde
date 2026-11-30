@@ -63,7 +63,7 @@ const h2s = headings.filter((h) => h.depth === 2);
 {d.image && (
 <figure class="cover">
 <div class="ph"><img src={d.image} alt={d.imageAlt || d.title} fetchpriority="high"></div>
-<figcaption>{d.imageType === 'temsili' ? 'Temsili görsel (yapay zekâ ile oluşturulmuştur)' : `Fotoğraf: ${authorData.name}`}</figcaption>
+<figcaption>{d.imageType === 'temsili' ? 'Temsili görsel (yapay zekâ ile oluşturulmuştur)' : d.imageType === 'stok' ? `Görsel: ${d.imageCredit || 'Pexels'}` : `Fotoğraf: ${authorData.name}`}</figcaption>
 </figure>
 )}
 {d.shortAnswer && <div class="short"><strong>Kısa cevap</strong><p>{d.shortAnswer}</p></div>}
