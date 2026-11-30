@@ -6,7 +6,7 @@ import { CATEGORIES } from '../../data/site';
 
 export async function getStaticPaths() {
   const posts = await getPosts();
-  return CATEGORIES.map((c) => ({ params: { cat: c.slug }, props: { c, list: posts.filter((p) => p.data.category === c.slug) } }));
+  return CATEGORIES.filter((c) => posts.some((p) => p.data.category === c.slug)).map((c) => ({ params: { cat: c.slug }, props: { c, list: posts.filter((p) => p.data.category === c.slug) } }));
 }
 const { c, list } = Astro.props;
 ---
