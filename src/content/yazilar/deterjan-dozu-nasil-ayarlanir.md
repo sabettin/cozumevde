@@ -12,6 +12,10 @@ faq:
   a: Toz deterjanlar genellikle beyazlar ve yoğun kirde daha etkilidir; sıvı deterjanlar düşük sıcaklıkta daha iyi çözünür ve renkliler için uygundur.
 - q: Kapsüller doğrudan tamburun içine mi konur?
   a: Evet, çamaşırlardan önce tamburun dibine konur. Çocukların ulaşamayacağı yerde saklayın.
+- q: Çok kirli çamaşır için deterjanı ikiye katlamak doğru mu?
+  a: Hayır. Dozu ikiye katlamak yerine paketteki çok kirli yük dozunu kullanın, lekelere önceden deterjanla ön işlem yapın ve gerekirse ön yıkama seçeneğini açın. Fazla deterjan temizliği artırmaz, durulamayı zorlaştırır.
+- q: Deterjanı çekmeceye mi, tambura mı koymalı?
+  a: Toz ve sıvı deterjanlar genellikle çekmecenin ana yıkama bölmesine konur. Kapsüller ise her zaman tamburun dibine, çamaşırlardan önce yerleştirilir. Kullandığınız ürünün ambalajındaki talimata uyun.
 ---
 
 "Biraz fazla koyayım da iyice temizlensin" düşüncesi çamaşırda en yaygın hatalardan biridir. Fazla deterjan durulanamaz, kumaşta kalır ve hem kir tutar hem de cilt hassasiyetine yol açabilir. Az deterjan ise kiri tam çıkaramaz.
@@ -50,3 +54,25 @@ Bölgenizin su sertliğini belediye ya da su idaresinin internet sitesinden öğ
 ## Yumuşatıcı dozu
 
 Yumuşatıcı da fazla kullanıldığında kumaşta tabaka oluşturur ve havluların emiciliğini azaltır. Sporcu kıyafetleri ve mikrofiberlerde yumuşatıcı kullanmayın.
+
+## Su sertliği neden önemli?
+
+Sert sudaki kalsiyum ve magnezyum, deterjanın bir kısmını etkisiz hâle getirir. Bu yüzden sert su bölgelerinde aynı temizliği elde etmek için biraz daha fazla deterjan gerekir. Yumuşak su bölgelerinde ise az deterjan yeterlidir ve fazlası kolayca köpürüp durulanamaz. Su sertliğini bilmiyorsanız, musluk ve duş başlıklarında hızla oluşan beyaz kireç birikintisi suyunuzun sert olduğunun basit bir işaretidir.
+
+## Çamaşır tartısı olmadan yük nasıl anlaşılır?
+
+Makinenin kapasitesini kilogram olarak bilmek, hangi dozu kullanacağınızı belirlemek için önemlidir; ancak çoğu kişi çamaşırını tartmaz. Pratik bir ölçü olarak, tambur doluyken üstte elinizi rahatça sokabileceğiniz bir boşluk kalıyorsa tam yük yapmışsınız demektir. Tamburun yarısı doluysa yarım yük, üçte biri doluysa az yük kabul edilebilir. Hassas kumaşlarda ise makine kapasitesinin genellikle yarısı kadar yükleme yapılması önerilir.
+
+## Deterjan türüne göre kullanım
+
+- **Toz deterjan:** Beyazlar ve çok kirli çamaşırlar için etkilidir. Granüllerin çözünmesi için soğuk yıkamalarda çekmeceye değil, tamburun içine koymak gerekebilir.
+- **Sıvı deterjan:** Düşük sıcaklıkta kolay çözünür, renkliler ve koyu renkler için uygundur. Yağ lekelerinde ön işlem için doğrudan lekeye sürülebilir.
+- **Kapsül:** Pratiktir ama doz ayarlanamaz. Çok küçük yüklerde fazla, çok kirli büyük yüklerde ise yetersiz kalabilir.
+
+## Deterjan tasarrufu
+
+Doğru dozda deterjan kullanmak yalnızca daha temiz çamaşır değil, aynı zamanda daha az masraf demektir. Ölçü kabının yanınızda olmasını sağlayın ve "göz kararı" doldurma alışkanlığından vazgeçin. Birkaç hafta içinde deterjan paketlerinin daha uzun dayandığını fark edeceksiniz.
+
+## Elde yıkamada doz
+
+Elde yıkama yaparken leğen dolusu suya genellikle bir iki çay kaşığı sıvı deterjan yeterlidir. Toz deterjan elde yıkamada iyi çözünmeyebilir ve ellerinizi tahriş edebilir; sıvı deterjan ya da elde yıkama için üretilmiş ürünler tercih edin. Durulama suyunda hâlâ köpük görüyorsanız bir sonraki seferde dozu azaltın.
