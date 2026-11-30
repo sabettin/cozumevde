@@ -8,7 +8,7 @@ description: >-
 category: mutfak
 date: 2026-11-29
 updated: 2026-11-30
-draft: true
+draft: false
 image: /images/pexels-polina-tankilevitch-4443442.jpg
 imageType: stok
 shortAnswer: >-
