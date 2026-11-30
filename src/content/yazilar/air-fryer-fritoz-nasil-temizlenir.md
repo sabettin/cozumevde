@@ -1,23 +1,38 @@
 ---
 title: Air Fryer (Fritöz) Nasıl Temizlenir?
 slug: air-fryer-fritoz-nasil-temizlenir
-description: Yağsız fritöz sepetinde biriken yağ ve kabuk tutmuş artıkları kaplamaya zarar vermeden temizlemenin adımları. Rezistans ve gövde temizliği.
+description: >-
+  Yağsız fritöz sepetinde biriken yağ ve kabuk tutmuş artıkları kaplamaya zarar
+  vermeden temizlemenin adımları. Rezistans ve gövde temizliği.
 category: mutfak
-date: '2026-11-30'
+date: 2026-12-15T21:14
+updated: 2026-11-30
 draft: true
+image: /images/pexels-fox-58267-35285814.jpg
+imageType: temsili
 featured: false
 popular: false
 faq:
-- q: Air fryer'dan beyaz duman çıkıyor, neden?
-  a: Genellikle hazneye biriken yağdan kaynaklanır. Siyah duman ise yanmış yiyecek veya rezistans üzerindeki artık olabilir; cihazı kapatıp kontrol edin.
-- q: Kaplaması soyulan sepet kullanılır mı?
-  a: Soyulan kaplama yiyeceğe karışabilir; yedek sepet almak daha uygundur.
-- q: Air fryer ne sıklıkla temizlenmeli?
-  a: Sepet ve hazne her kullanımdan sonra yıkanmalıdır. Rezistans çevresi ve iç duvarlar için haftada bir derin temizlik yeterlidir. Çok yağlı yemekleri sık pişiriyorsanız rezistans kontrolünü daha sık yapın; biriken yağ hem duman hem de yanık kokusu yapar.
-- q: Air fryer sepetine yağ sprey sıkmak kaplamaya zarar verir mi?
-  a: Bazı hazır sprey yağlar içerdikleri katkı maddeleri nedeniyle kaplamada yapışkan bir tabaka bırakabilir. Yiyeceği sepete koymadan önce bir fırça ya da kâğıt havluyla az miktarda sıvı yağ sürmek daha güvenli bir yöntemdir.
+  - q: Air fryer'dan beyaz duman çıkıyor, neden?
+    a: >-
+      Genellikle hazneye biriken yağdan kaynaklanır. Siyah duman ise yanmış
+      yiyecek veya rezistans üzerindeki artık olabilir; cihazı kapatıp kontrol
+      edin.
+  - q: Kaplaması soyulan sepet kullanılır mı?
+    a: Soyulan kaplama yiyeceğe karışabilir; yedek sepet almak daha uygundur.
+  - q: Air fryer ne sıklıkla temizlenmeli?
+    a: >-
+      Sepet ve hazne her kullanımdan sonra yıkanmalıdır. Rezistans çevresi ve iç
+      duvarlar için haftada bir derin temizlik yeterlidir. Çok yağlı yemekleri
+      sık pişiriyorsanız rezistans kontrolünü daha sık yapın; biriken yağ hem
+      duman hem de yanık kokusu yapar.
+  - q: Air fryer sepetine yağ sprey sıkmak kaplamaya zarar verir mi?
+    a: >-
+      Bazı hazır sprey yağlar içerdikleri katkı maddeleri nedeniyle kaplamada
+      yapışkan bir tabaka bırakabilir. Yiyeceği sepete koymadan önce bir fırça
+      ya da kâğıt havluyla az miktarda sıvı yağ sürmek daha güvenli bir
+      yöntemdir.
 ---
-
 Air fryer'lar az yağla pişirse de sepette ve haznede yağ birikir. Temizlenmeyen yağ hem kötü koku hem de duman oluşturur. Düzenli ve doğru temizlik cihazın ömrünü uzatır.
 
 ## Her kullanımdan sonra
