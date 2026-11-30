@@ -1,21 +1,30 @@
 ---
-title: 'Banyo Tavanında ve Köşelerde Küf: Neden Olur, Nasıl Önlenir?'
+title: "Banyo Tavanında ve Köşelerde Küf: Neden Olur, Nasıl Önlenir?"
 slug: banyo-tavaninda-ve-koselerde-kuf
-description: Banyo tavanında ve köşelerde küf neden olur, nasıl temizlenir? Küçük alanlarda güvenli temizlik, küfün geri gelmesini önleme ve küf önleyici boya.
+description: >-
+  Banyo tavanında ve köşelerde küf neden olur, nasıl temizlenir? Küçük alanlarda
+  güvenli temizlik, küfün geri gelmesini önleme ve küf önleyici boya.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T03:50
+updated: 2026-11-30
 draft: true
+image: /images/pexels-polina-kovaleva-5644327.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Sirke küfü öldürür mü?
-  a: Bazı küf türlerinde etkili olabilir ve gözenekli yüzeylerde tercih edilebilir. Ancak çamaşır suyuyla aynı anda kullanılmamalıdır.
-- q: Küf koku yapar mı?
-  a: Evet, toprak ya da rutubet kokusu küfün tipik bir işaretidir.
-- q: Banyo küfü ne sıklıkla temizlenmeli?
-  a: Küf görüldüğü anda temizlenmelidir; küçük lekeler birkaç günde yayılabilir. Küfe yatkın banyolarda ayda bir tavan köşelerini ve silikon kenarlarını kontrol etmek, sorunu büyümeden yakalamanızı sağlar.
+  - q: Sirke küfü öldürür mü?
+    a: >-
+      Bazı küf türlerinde etkili olabilir ve gözenekli yüzeylerde tercih
+      edilebilir. Ancak çamaşır suyuyla aynı anda kullanılmamalıdır.
+  - q: Küf koku yapar mı?
+    a: Evet, toprak ya da rutubet kokusu küfün tipik bir işaretidir.
+  - q: Banyo küfü ne sıklıkla temizlenmeli?
+    a: >-
+      Küf görüldüğü anda temizlenmelidir; küçük lekeler birkaç günde
+      yayılabilir. Küfe yatkın banyolarda ayda bir tavan köşelerini ve silikon
+      kenarlarını kontrol etmek, sorunu büyümeden yakalamanızı sağlar.
 ---
-
 Banyo tavanı, duvar köşeleri ve silikon kenarlarda beliren siyah noktalar küf mantarıdır. Küf; nem, karanlık ve durgun hava bulduğu her yerde çoğalır. Yalnızca görüntü sorunu değildir; özellikle alerjisi ve astımı olan kişilerde solunum yollarını etkileyebilir.
 
 ## Küfün ana nedeni
