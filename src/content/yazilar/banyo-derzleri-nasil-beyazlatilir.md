@@ -1,10 +1,13 @@
 ---
+image: /images/banyo-derzleri-nasil-beyazlatilir.webp
+imageAlt: "Sarı eldivenli eller sünger ve sprey şişesiyle beyaz banyo fayanslarını temizliyor"
+imageCredit: "Karola G / Pexels"
 title: "Banyo Derzleri Nasıl Beyazlatılır? 3 Kolay Yöntem"
 slug: banyo-derzleri-nasil-beyazlatilir
 description: "Kararmış banyo derzlerini karbonat macunu, oksijenli ağartıcı ve küf için seyreltilmiş çamaşır suyuyla beyazlatma adımları. Derzlerin tekrar kararmaması için öneriler."
 category: temizlik
 date: 2026-11-30
-imageType: temsili
+imageType: stok
 shortAnswer: "Kararmış banyo derzlerini beyazlatmanın en kolay yolu karbonat macunudur. Karbonatı az suyla macun kıvamına getirip derzlere sürün, 15-20 dakika bekletin, eski bir diş fırçasıyla ovup durulayın. Leke çıkmazsa toz oksijenli ağartıcıya geçin. Hiçbiri işe yaramıyorsa derzi yenilemek gerekebilir."
 featured: false
 popular: false
