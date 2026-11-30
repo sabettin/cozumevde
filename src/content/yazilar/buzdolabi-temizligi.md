@@ -1,19 +1,27 @@
 ---
-title: 'Buzdolabı Temizliği: Adım Adım Rehber ve Koku Önleme'
+title: "Buzdolabı Temizliği: Adım Adım Rehber ve Koku Önleme"
 slug: buzdolabi-temizligi
-description: Buzdolabı temizliği nasıl yapılır? Raflar, çekmeceler, kapı contası ve tahliye deliği için adım adım rehber; kötü kokuyu önleme ve doğru saklama önerileri.
+description: >-
+  Buzdolabı temizliği nasıl yapılır? Raflar, çekmeceler, kapı contası ve tahliye
+  deliği için adım adım rehber; kötü kokuyu önleme ve doğru saklama önerileri.
 category: mutfak
-date: '2026-11-30'
+date: 2026-12-15T04:28
+updated: 2026-11-30
 draft: true
+image: /images/pexels-introspectivedsgn-9395976.jpg
+imageType: temsili
 featured: false
 popular: false
 faq:
-- q: Buzdolabının içinde çamaşır suyu kullanılır mı?
-  a: Gıdayla temas eden yüzeyde koku bırakabileceği için önerilmez. Karbonatlı su ya da hafif deterjanlı su yeterlidir.
-- q: Buzdolabı kaç derecede olmalı?
-  a: Genellikle soğutucu bölmenin 4 derece ya da altında, dondurucunun -18 derece civarında tutulması önerilir.
+  - q: Buzdolabının içinde çamaşır suyu kullanılır mı?
+    a: >-
+      Gıdayla temas eden yüzeyde koku bırakabileceği için önerilmez. Karbonatlı
+      su ya da hafif deterjanlı su yeterlidir.
+  - q: Buzdolabı kaç derecede olmalı?
+    a: >-
+      Genellikle soğutucu bölmenin 4 derece ya da altında, dondurucunun -18
+      derece civarında tutulması önerilir.
 ---
-
 Buzdolabı her gün açıp kapattığımız ama nadiren içini düşündüğümüz bir cihazdır. Dökülen sıvılar, unutulan yiyecekler ve nem; kötü koku ve bakteri üremesi için uygun ortam hazırlar. Üç ayda bir yapılan kapsamlı bir temizlik hem hijyen hem de cihazın verimi için yeterlidir.
 
 ## 1. Boşaltın ve ayıklayın
