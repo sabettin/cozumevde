@@ -1,19 +1,25 @@
 ---
 title: Bıçak Nasıl Bilenir? Bileme Taşı ve Masat Farkı
 slug: bicak-nasil-bilenir
-description: Kör bıçak keskin bıçaktan daha tehlikelidir. Evde bileme taşı, masat ve basit bileyicilerle mutfak bıçağını doğru bilemenin yolları.
+description: >-
+  Kör bıçak keskin bıçaktan daha tehlikelidir. Evde bileme taşı, masat ve basit
+  bileyicilerle mutfak bıçağını doğru bilemenin yolları.
 category: mutfak
-date: '2026-11-30'
+date: 2026-12-15T22:13
+updated: 2026-11-30
 draft: true
+image: /images/pexels-sash2s-17216356.jpg
+imageType: temsili
 featured: false
 popular: false
 faq:
-- q: Tırtıklı bıçaklar bilenir mi?
-  a: Özel konik bileyiciler gerekir; genellikle seyrek bileme ihtiyacı duyarlar.
-- q: Bıçağımın keskin olduğunu nasıl anlarım?
-  a: Bir domatesin kabuğunu bastırmadan kolayca kesiyorsa bıçak keskindir.
+  - q: Tırtıklı bıçaklar bilenir mi?
+    a: >-
+      Özel konik bileyiciler gerekir; genellikle seyrek bileme ihtiyacı
+      duyarlar.
+  - q: Bıçağımın keskin olduğunu nasıl anlarım?
+    a: Bir domatesin kabuğunu bastırmadan kolayca kesiyorsa bıçak keskindir.
 ---
-
 Kör bir bıçak, kesmek için daha fazla güç uygulamanızı gerektirir ve bu da kaymaya, dolayısıyla kazalara yol açar. Keskin bir bıçak daha güvenlidir ve sebzeleri ezmeden keser.
 
 ## Bileme ile honlama (masat) farkı
