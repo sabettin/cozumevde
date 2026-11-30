@@ -45,3 +45,28 @@ Dış ünitenin etrafını yaprak ve eşyalardan temiz tutun. Dış ünitenin i�
 ## Profesyonel bakım
 
 Genellikle yılda bir kez, yaz sezonu öncesinde servis bakımı yaptırmak önerilir. Gaz kontrolü, drenaj temizliği ve iç ünite dezenfeksiyonu bu bakımda yapılır.
+
+## Filtrenin kirlendiği nasıl anlaşılır?
+
+Klimayı çalıştırdığınızda üfleme gücü eskisine göre zayıfladıysa, oda istediğiniz sıcaklığa daha geç ulaşıyorsa ya da cihazdan toz ve rutubet kokusu geliyorsa filtrelere bakmanın zamanı gelmiştir. Filtreyi ışığa tuttuğunuzda gözenekler görünmüyorsa ve yüzeyi gri bir tabakayla kaplıysa temizlik gecikmiş demektir.
+
+## Ön kapak ve ızgaraları unutmayın
+
+Filtreyi çıkardığınızda iç ünitenin ön kapağını ve hava çıkış kanatçıklarını da nemli bir bezle silin. Kanatçıklarda biriken toz ve siyah lekeler, temiz filtreye rağmen odaya kötü koku yayabilir. Kanatçıkları elle zorlamadan, kumandadan açık konuma getirdikten sonra silmek daha güvenlidir. Silme sırasında iç ünitenin elektronik bölümlerine su kaçmamasına dikkat edin.
+
+## Sık yapılan hatalar
+
+- **Filtreyi ıslak takmak:** Nemli filtre küf ve koku kaynağı olur; ayrıca cihazın içine nem taşır.
+- **Sıcak suyla ya da fırçayla sert ovmak:** Filtrenin ince gözenekleri deforme olur.
+- **Filtreyi aylarca unutmak:** Kirli filtre cihazı zorlar, elektrik tüketimini artırır ve kompresörün ömrünü kısaltabilir.
+- **Spreyle dezenfektan sıkmak:** İç ünitenin içine rastgele sprey sıkmak elektronik aksama zarar verebilir.
+
+## Kışın ısıtma için kullanıyorsanız
+
+Klimayı kışın ısıtma için kullanan evlerde filtre temizliği yalnızca yaz aylarına bırakılmamalıdır. Isıtma modunda da hava aynı filtrelerden geçer. Kış sezonunun başında ve ortasında birer kez kontrol etmek, cihazın yıl boyunca verimli çalışmasını sağlar.
+
+## Yedek filtre ve aksesuarlar
+
+Bazı klimalarda toz filtresinin arkasında karbon ya da iyonizer gibi ek filtreler bulunur. Bu filtrelerin çoğu yıkanmaz; kullanım kılavuzunda belirtilen sürede yenisiyle değiştirilir. Toz filtresi yırtılmış ya da plastik çerçevesi kırılmışsa yetkili servisten ya da cihazın markasından modelinize uygun yedek filtre alın.
+
+Filtre temizliğini telefonunuzun takvimine tekrarlayan bir hatırlatma olarak eklemek, bu kısa ama önemli işin unutulmamasının en kolay yoludur.

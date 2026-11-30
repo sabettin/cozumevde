@@ -47,3 +47,29 @@ Leke temizlediğiniz bölgeler tamamen kurumadan çarşaf sermeyin. Gerekirse fa
 - Sıvı geçirmez ve yıkanabilir bir alez kullanın; yatağı lekelerden en iyi bu korur.
 - Üretici öneriyorsa yatağı birkaç ayda bir ters çevirin ya da baş-ayak yönünü değiştirin.
 - Sabah kalkınca yatağı hemen toplamayın; birkaç dakika açık bırakmak nemin çıkmasını sağlar.
+
+## Yatak tipine göre dikkat
+
+- **Yaylı yataklar:** Dikiş yerleri ve kenarlar toz biriktirir. Süpürme işlemine en çok bu bölgelerde zaman ayırın.
+- **Visko (hafızalı sünger) yataklar:** Nemi kolay emer ve geç kurur. Leke temizliğinde bezi çok iyi sıkın, sıvıyı az kullanın. Bu yataklar genellikle tek yönlüdür, ters çevrilmez.
+- **Lateks yataklar:** Doğrudan güneşe uzun süre maruz kalmaları malzemeyi yıpratabilir. Havalandırırken gölge ve havadar bir ortam tercih edin.
+
+## Toz akarlarına karşı ek önlemler
+
+Toz akarları nemli ve sıcak ortamları sever. Yatak odasında nem oranını yüzde 50'nin altında tutmak akarların çoğalmasını zorlaştırır. Odayı her sabah kısa süre havalandırmak, alerji sorunu olanlar için akar geçirmez yatak ve yastık kılıfları kullanmak da etkili önlemlerdir. Pelüş oyuncakları ve yatağın üzerine yığılan dekoratif yastıkları azaltmak toz miktarını düşürür.
+
+## Yastık ve yorganları unutmayın
+
+Yatağı temizleyip eski yastıklara geri dönmek, işin yarısını yapmak demektir. Elyaf yastıkların çoğu makinede yıkanabilir; etiketi kontrol edin ve yıkamadan sonra içinin tamamen kuruduğundan emin olun. Kaz tüyü yastık ve yorganlar düşük ısıda, uzun süre kurutulmalıdır; içinde kalan nem koku ve küf yapar. Yastık kılıflarını çarşaflarla birlikte haftalık yıkamak yastığın ömrünü uzatır.
+
+## Baza ve yatak altı
+
+Yatak altı evin en çok toz biriken yerlerinden biridir. Yatağı temizlediğiniz gün bazanın kumaşını da süpürün ve yatak altını mutlaka temizleyin. Bazanın içinde eşya saklıyorsanız bunları da kontrol edin; kapalı bölmeler nem ve koku tutabilir.
+
+## Yatak ne zaman yenilenmeli?
+
+Yüzeyde belirgin çökmeler oluştuysa, sabahları bel ve sırt ağrısıyla uyanıyorsanız ya da temizliğe rağmen koku geçmiyorsa yatağın ömrü dolmuş olabilir. Genel olarak bir yatağın 8-10 yıl içinde yenilenmesi önerilir.
+
+## Temizlik takvimi
+
+Çarşaf ve yastık kılıflarını haftada bir, alezi iki haftada bir yıkamak çoğu ev için yeterlidir. Yatağın yüzeyini ayda bir süpürmek, karbonatla koku gidermeyi ve döndürmeyi ise üç ayda bir yapmak düzenli bir rutin oluşturur.

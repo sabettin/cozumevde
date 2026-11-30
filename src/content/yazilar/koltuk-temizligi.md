@@ -44,3 +44,30 @@ Deri, su ve sert kimyasallarla kurur ve çatlar. Hafif nemli bezle tozunu alın,
 ## Çıkarılabilir kılıflar
 
 Kılıflar fermuarlı olsa bile her zaman makinede yıkanabileceği anlamına gelmez. Bazı kılıflar çeker ve bir daha takılmaz. Etiket yoksa üreticiye danışın ya da kuru temizlemeye verin.
+
+## Leke türüne göre ilk müdahale
+
+Hangi kumaş olursa olsun ilk kural, lekeyi ovmadan temiz bir bezle tamponlayarak emdirmektir. Sonrasında etiket koduna göre devam edin:
+
+- **Çay ve kahve:** W kodlu kumaşlarda ılık su ve birkaç damla bulaşık deterjanının köpüğüyle tamponlayın.
+- **Yağ lekesi:** Üzerine mısır nişastası ya da karbonat serpip yağı emmesi için 15-20 dakika bekletin, sonra süpürün.
+- **Mürekkep:** Az miktarda alkollü bezle tamponlamak işe yarayabilir; ancak S ve X kodlu kumaşlarda ya da renk akıtma ihtimaline karşı önce görünmeyen bir yerde deneyin.
+
+## Neden halka şeklinde iz kalır?
+
+Kumaşa fazla su uygulandığında su, kuruma sırasında kenarlara doğru ilerler ve kumaşın içindeki kiri ve deterjan kalıntısını buraya taşır. Kuruyunca lekeden daha büyük, belirgin bir halka oluşur. Bunu önlemek için az nemli bezle çalışın, lekenin kenarından merkezine doğru ilerleyin ve gerekirse tüm minder yüzeyini eşit şekilde hafifçe nemlendirin. Kurumayı fanla hızlandırmak da izi azaltır.
+
+## Koltuk ömrünü uzatmak için
+
+- Minderleri ara sıra ters çevirin ve yer değiştirin; böylece hep aynı yer çökmez ve solmaz.
+- Koltuğu doğrudan güneş alan bir pencerenin önüne koymayın; kumaş zamanla renk kaybeder.
+- Evcil hayvanlar koltuğa çıkıyorsa yıkanabilir bir örtü kullanın.
+- Haftada bir süpürmek, kumaş liflerine yerleşen tozun ve kumun liflere zarar vermesini önler.
+
+## Ne zaman profesyonel destek almalı?
+
+S ve X kodlu kumaşlarda, kadife ve ipek gibi hassas dokularda, büyük ve eski lekelerde ya da antika mobilyalarda evde deneme yapmak kalıcı hasar riski taşır. Bu durumlarda yerinde koltuk yıkama hizmeti veren bir firmaya danışmak daha güvenlidir.
+
+## Temizlik sonrası kurutma
+
+Koltuğun tamamen kuruması birkaç saat sürebilir. Bu süre boyunca üzerine oturmayın ve örtü sermeyin. Odayı havalandırmak ve bir vantilatörü koltuğa doğru çalıştırmak kurumayı hızlandırır.

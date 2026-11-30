@@ -1,7 +1,7 @@
 ---
 title: 'Bulaşık Makinesi Temizliği: Filtre, Kollar ve Conta'
 slug: bulasik-makinesi-temizligi
-description: Bulaşık makinesi kötü kokuyor ya da iyi yıkamıyorsa filtresi tıkalı olabilir. Makineyi evde adım adım temizlemenin yolu.
+description: Bulaşık makinesi nasıl temizlenir? Filtre, püskürtme kolları, kapı contası ve bakım yıkaması adım adım; kötü koku ve iyi yıkamama sorunlarına çözüm.
 category: temizlik
 date: '2026-11-30'
 draft: true
@@ -43,3 +43,28 @@ Makinenizde tuz haznesi varsa, sert su bölgelerinde düzenli olarak bulaşık m
 - Deterjan haznesi kapağı açılabiliyor mu?
 - Tabaklar fazla sıkışık mı dizilmiş?
 - Tuz ve parlatıcı bitmiş mi?
+
+## Kötü kokunun kaynağı
+
+Bulaşık makinesinden gelen koku genellikle üç yerden kaynaklanır: tıkanmış filtre, kapı contasında biriken yemek artıkları ve makinede günlerce bekleyen kirli bulaşıklar. Makineyi dolana kadar beklerken kirli bulaşıklar içerde kalacaksa, çoğu makinede bulunan kısa "ön durulama" programını çalıştırmak koku oluşumunu azaltır. Ayrıca makinenin bağlı olduğu tahliye hortumu bükülmüşse ya da lavabo gideri tıkalıysa kirli su makineye geri dönebilir ve koku yapabilir.
+
+## Dış yüzey ve kontrol paneli
+
+Makinenin dış kapağı parmak izi ve yemek lekesi toplar. Paslanmaz çelik kapaklarda nemli mikrofiber bezle, yüzeydeki çizgilerin yönünde silin. Kontrol panelini silerken bezi iyice sıkın ve doğrudan sprey sıkmayın; düğmelerin arasına giren sıvı elektronik arızaya yol açabilir.
+
+## Bakım takvimi
+
+- **Her hafta:** Filtreyi kontrol edin, görünür artıkları alın.
+- **Her ay:** Filtreyi iyice yıkayın, kapı contasını silin ve boş makinede bakım yıkaması yapın.
+- **Birkaç ayda bir:** Püskürtme kollarının deliklerini kontrol edin.
+- **Sürekli:** Tuz ve parlatıcı uyarı ışıklarını takip edin.
+
+## Makinenin ömrünü uzatan alışkanlıklar
+
+Bulaşıkları makineye koymadan önce büyük yemek artıklarını çöpe sıyırın. Yalnızca bulaşık makinesine uygun deterjan kullanın; elde yıkama deterjanı aşırı köpük yaparak makineden su taşmasına neden olabilir. Makineyi tam dolu ama sıkışık olmayacak şekilde çalıştırmak hem temizlik kalitesini hem de enerji verimini artırır.
+
+## Bulaşıklarda beyaz leke kalıyorsa
+
+Bardak ve tabaklarda kalan beyaz lekeler genellikle sert su ve yetersiz tuzdan kaynaklanır. Önce tuz haznesinin dolu olduğundan emin olun. Ardından makinenin su sertliği ayarını kılavuzdan kontrol edin; bölgenizin suyuna göre ayar yapılmamışsa yumuşatma sistemi yeterince çalışmaz. Parlatıcı kullanmak da kurumadan kaynaklanan su izlerini azaltır.
+
+Lekeler sirkeli bir bezle silindiğinde çıkıyorsa kireçtir; çıkmıyorsa camda kalıcı bir matlaşma (korozyon) oluşmuş olabilir. Bu durumda daha düşük sıcaklıkta yıkama yapmak ve deterjanı azaltmak sorunun ilerlemesini yavaşlatır.

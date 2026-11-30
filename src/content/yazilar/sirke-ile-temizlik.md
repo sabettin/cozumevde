@@ -43,3 +43,29 @@ Sirke bazı mikroorganizmaları azaltır ancak resmi anlamda dezenfektan kabul e
 ## Sirke kokusundan nasıl kurtulunur?
 
 Koku kuruyunca kendiliğinden kaybolur. Sprey şişesine birkaç damla limon kabuğu ekleyerek ya da sirkeyi suyla iyice seyrelterek kokuyu azaltabilirsiniz.
+
+## Sirke nasıl seyreltilir?
+
+Kullanım amacına göre oran değişir. Genel yüzey temizliği için sirke ve suyu eşit oranda karıştırmak çoğu iş için yeterlidir. Cam ve aynada daha seyreltik bir karışım iz bırakmayı azaltır. Kalın kireç için ise sirkeyi seyreltmeden kullanmak gerekir.
+
+## Ev yapımı sirke spreyi
+
+1. Temiz bir sprey şişesine yarı yarıya beyaz sirke ve su koyun.
+2. Yağlı yüzeylerde kullanacaksanız birkaç damla bulaşık deterjanı ekleyin.
+3. Şişenin üzerine ne olduğunu yazan bir etiket yapıştırın.
+4. Doğal taş ve ahşap yüzeylerde kullanmayacağınızı unutmayın.
+
+## Sirkeyle yapılan yaygın hatalar
+
+- **Kireci beklemeden silmek:** Sirkenin kirece etki etmesi zaman alır. Kireçli muslukları sirkeye batırılmış bir bezle sarıp 15-30 dakika bekletin, sonra silin.
+- **Derzlerde sık kullanmak:** Çimento esaslı derzler asitle zamanla aşınır. Derzlerde sirkeyi ara sıra ve seyreltik kullanın, ardından suyla durulayın.
+- **Her yüzeye seyreltmeden uygulamak:** Saf sirke gereğinden güçlüdür ve contaları, kaplamaları yıpratabilir. Çoğu iş seyreltik karışımla yapılabilir.
+- **Kokuyu bastırmak için parfüm eklemek:** Esans ve yağlar yüzeyde yapışkan tabaka bırakabilir. Koku kuruyunca zaten kaybolur.
+
+## Sirke yerine ne kullanılabilir?
+
+Kireç işlerinde limon tuzu (sitrik asit) sirkeden daha güçlü etki eder ve kokusu yoktur; ancak o da asittir ve doğal taşta kullanılmaz. Mermer ve granit için pH nötr taş temizleyicileri, ahşap için ise ahşaba özel temizleyiciler tercih edilmelidir. Dezenfeksiyon gereken yerlerde etiketli bir dezenfektan, sirkenin yapamadığı işi güvenle görür.
+
+## Sirkeyi nerede saklamalı?
+
+Temizlik için ayırdığınız sirkeyi mutfaktaki yemeklik sirkeden ayrı, etiketli bir şişede ve çocukların ulaşamayacağı bir dolapta saklayın. Sprey şişesine aktardığınız karışımı birkaç hafta içinde kullanın. Şişeyi daha önce başka bir temizlik ürünü için kullandıysanız iyice yıkamadan sirke koymayın; içinde kalan çamaşır suyu artığı bile tehlikeli gaz oluşmasına yol açabilir.

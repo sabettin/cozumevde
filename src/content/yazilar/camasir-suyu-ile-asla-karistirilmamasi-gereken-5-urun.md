@@ -1,7 +1,7 @@
 ---
 title: Çamaşır Suyu ile Asla Karıştırılmaması Gereken 5 Ürün
 slug: camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun
-description: Çamaşır suyunu sirke, tuz ruhu, amonyak ve bazı temizleyicilerle karıştırmak zehirli gaz açığa çıkarır. Hangi ürünlerin tehlikeli olduğunu ve güvenli kullanımı öğrenin.
+description: Çamaşır suyunu sirke, tuz ruhu, amonyak ve alkolle karıştırmak zehirli gaz açığa çıkarır. Tehlikeli 5 ürünü ve güvenli kullanım kurallarını öğrenin.
 category: temizlik
 date: '2026-11-30'
 draft: true
@@ -47,3 +47,24 @@ Bazı cam temizleyicilerde amonyak bulunur. Çamaşır suyu ile amonyak birleşi
 ## Yanlışlıkla karıştırdıysanız ne yapmalı?
 
 Ortamı hemen terk edin, pencereleri açın ve temiz havaya çıkın. Nefes darlığı, şiddetli öksürük ya da göğüs ağrısı varsa vakit kaybetmeden 112'yi arayın. Ulusal Zehir Danışma Merkezi (UZEM) 114 numaralı hattan da danışmanlık verir.
+
+## Çamaşır suyu doğru nasıl seyreltilir?
+
+Seyreltme oranı ürünün yoğunluğuna göre markadan markaya değişir. Bu yüzden internette gördüğünüz genel bir oran yerine ambalajdaki talimatı esas alın. Daha fazla ürün daha iyi temizlik anlamına gelmez; yalnızca daha fazla koku, daha fazla tahriş ve yüzeylerde daha fazla yıpranma demektir. Karışımı soğuk ya da ılık suyla hazırlayın; sıcak su klorun daha hızlı buharlaşmasına yol açar. Seyreltilmiş karışım zamanla etkisini kaybettiği için her temizlikte yenisini hazırlayın, artanı saklamayın.
+
+## Banyoda güvenli temizlik sırası
+
+Banyoda hem kireç hem mikrop sorunu olduğu için iki ürüne birden ihtiyaç duyulabilir. Bu durumda işi iki aşamaya bölün:
+
+1. Önce kireç sökücü ya da limon tuzu gibi asidik ürünle kireci temizleyin.
+2. Yüzeyi bol suyla durulayın, klozette sifonu birkaç kez çekin.
+3. Banyoyu en az 15-20 dakika havalandırın.
+4. Ancak bundan sonra çamaşır suyuyla dezenfekte edin. Mümkünse bu adımı ertesi güne bırakmak daha da güvenlidir.
+
+## Çamaşır suyunun zarar verdiği yüzeyler
+
+Doğru ürünle karıştırılmasa bile çamaşır suyu her yüzeye uygun değildir. Renkli kumaş, halı ve döşemede kalıcı renk açılması yapar. Ahşabı kurutur ve lekeler. Paslanmaz çelik evye ve bataryalarda uzun süre bekletildiğinde leke ve korozyon izi bırakabilir. Bu yüzden uyguladıktan sonra yüzeyi mutlaka suyla durulayın.
+
+## Etiketteki uyarıları okuyun
+
+Temizlik ürünlerinin arka yüzünde "Diğer ürünlerle birlikte kullanmayın, tehlikeli gaz açığa çıkabilir" gibi bir uyarı varsa o ürün tek başına kullanılmalıdır. Aşındırıcı ve tahriş edici olduğunu gösteren uyarı simgeleri de eldiven ve havalandırma gerektiğinin işaretidir. Alışverişte iki ürün arasında kararsız kaldığınızda, evde zaten bulunan ürünlerle karıştırılma riski en düşük olanı seçin.

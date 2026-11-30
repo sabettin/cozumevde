@@ -44,3 +44,29 @@ Temizlik malzemelerini kulplu bir sepete koyup odadan odaya taşıyın; her sefe
 ## Haftalık ve günlük işleri ayırın
 
 Her gün tüm evi temizlemek gerekmez. Bulaşık, tezgâh silme ve kısa bir toplama günlük; banyo, süpürme ve çarşaf değişimi haftalık; cam, dolap içi ve perde gibi işler aylık ya da mevsimlik yapılabilir. Bu ayrım, hafta sonunu tamamen temizliğe ayırma zorunluluğunu ortadan kaldırır.
+
+## Başlamadan önce malzemeleri hazırlayın
+
+Temizliğin ortasında eksik malzeme için market yolu tutmak en büyük zaman kaybıdır. Temel bir set şunlardan oluşur:
+
+- Birkaç mikrofiber bez (farklı renklerde)
+- Çok amaçlı temizleyici ve cam temizleyici
+- Kireç sökücü ya da limon tuzu
+- Süpürge, paspas ve iki kova
+- Eldiven ve büyük çöp torbası
+
+## Mutfakta doğru sıra
+
+Mutfak yağ ve yemek kalıntısı yüzünden evin en uzun süren bölümüdür. Önce bulaşıkları bitirin ya da makineye yerleştirin. Ardından dolap üstlerini ve aspiratörün dışını silin. Ocağa yağ çözücüyü sıkıp bekletirken dolap kapaklarını ve beyaz eşyaların dış yüzeylerini temizleyin. Sonra ocağı, tezgâhı ve en son evyeyi silin. Zemin her zaman en sona kalır.
+
+## Banyoda doğru sıra
+
+Banyoya girer girmez klozete ve duş alanına temizleyiciyi uygulayın. Ürün etki ederken aynayı, lavaboyu ve dolap yüzeylerini temizleyin. Ardından duşu ya da küveti durulayın. Klozeti en son ve dıştan içe doğru temizleyin: önce dış gövde ve kapak, en son klozetin içi. Böylece kirli bezle temiz yüzeylere geri dönmemiş olursunuz.
+
+## İki kova yöntemiyle paspas
+
+Tek kovayla paspas yaptığınızda kirli su yeniden zemine sürülür. Bir kovaya deterjanlı temiz su, diğerine sıkma için boş su koyun. Paspası önce boş kovada sıkın, sonra temiz suya batırın. Bu küçük değişiklik zeminde iz ve leke kalmasını belirgin şekilde azaltır.
+
+## Motivasyonu korumak için
+
+Büyük temizliği tek seferde bitirmek gözünüzü korkutuyorsa evi bölgelere ayırın ve her bölge için 20-30 dakikalık süre koyun. Süre bitince kısa bir mola verin. Bitirdiğiniz alanları görmek, kalan işi de daha hızlı halletmenizi sağlar.

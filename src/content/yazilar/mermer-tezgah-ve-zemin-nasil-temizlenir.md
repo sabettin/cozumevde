@@ -43,3 +43,26 @@ Ilık su ve pH nötr bir deterjan (birkaç damla sıvı bulaşık deterjanı yet
 ## Mat görünen mermer
 
 Yüzey genel olarak matlaşmışsa ya da derin asit izleri varsa evde zımparalamaya çalışmayın. Mermer cilalama ve silim işlemi uzman işidir.
+
+## Mermer zemin nasıl silinir?
+
+Mermer zeminlerde kum ve toprak taneleri zımpara etkisi yapar. Bu yüzden silmeden önce mutlaka süpürün ya da kuru mop ile tozu alın. Ardından ılık suya az miktarda pH nötr temizleyici ekleyerek iyice sıkılmış bir paspasla silin. Zemin üzerinde su bırakmayın; mermer suyu emebilir ve kenarlarda koyu lekeler oluşabilir. Büyük alanlarda temiz suyla ikinci bir silme yapıp kuru bir bezle bitirmek parlaklığı korur.
+
+## Mermer olup olmadığını nasıl anlarsınız?
+
+Tezgâhınızın gerçek mermer mi yoksa granit, kuvars ya da mermer görünümlü bir yüzey mi olduğunu bilmek temizlik yöntemini belirler. Emin değilseniz yüzeyin görünmeyen bir köşesine bir damla limon suyu damlatıp birkaç dakika bekleyin ve silin. Gerçek mermer ve traverten gibi kalkerli taşlarda bu noktada mat bir iz oluşur. İz oluşmuyorsa yüzey muhtemelen granit ya da kuvarstır. Bu testi yalnızca hiç görünmeyen bir yerde yapın, çünkü oluşan iz kalıcıdır.
+
+## Sık yapılan hatalar
+
+- **"Doğal" diye sirke kullanmak:** Mermere en çok zarar veren ürün, evde en çok kullanılanlardan biridir.
+- **Banyo temizleyicisini tezgâha sıkmak:** Banyo ürünlerinin çoğu kireç sökmek için asit içerir.
+- **Sıcak tencereyi doğrudan koymak:** Ani sıcaklık değişimi taşta çatlak ve renk değişimine yol açabilir; nihale kullanın.
+- **Döküntüyü sonraya bırakmak:** Mermer gözenekli olduğu için sıvıyı emer. Şarap, kahve ve yağ birkaç dakika içinde taşın içine işleyebilir.
+
+## Emprenye gerekip gerekmediğini test edin
+
+Yüzeye birkaç damla su damlatın ve 10-15 dakika bekleyin. Su taşın üzerinde damla olarak kalıyorsa koruma katmanı hâlâ etkilidir. Su emilip altında koyu bir iz bırakıyorsa yeni bir emprenye uygulamasının zamanı gelmiş demektir.
+
+## Banyodaki mermer
+
+Banyo tezgâhı ve duş alanındaki mermerde sabun, şampuan ve kireç birikir. Kireç sökücü kullanılamadığı için en iyi önlem, her duştan sonra yüzeyi bir çekçek ya da kuru bir bezle kurulamaktır. Sabun ve şampuan şişelerini doğrudan mermerin üzerine değil, plastik bir tepsiye koymak da halka şeklinde iz oluşmasını önler.

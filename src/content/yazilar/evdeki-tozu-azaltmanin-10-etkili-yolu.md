@@ -55,3 +55,27 @@ Dolap üstlerine kâğıt ya da ince bir örtü sermek, birikmiş tozu toplamak 
 ## 10. Evde nemi dengede tutun
 
 Çok kuru havada toz daha kolay havalanır; çok nemli havada ise küf ve akar artar. Genellikle yüzde 40–60 arası bir iç ortam nemi önerilir.
+
+## Toz almada doğru sıra
+
+Tozu azaltmak kadar doğru şekilde almak da önemlidir. Her zaman yukarıdan aşağıya çalışın: önce tavan köşeleri, avizeler ve dolap üstleri, sonra raflar ve mobilyalar, en son zemin. Toz aldıktan hemen sonra değil, havadaki toz zemine çöktükten 15-20 dakika sonra süpürmek daha temiz bir sonuç verir.
+
+## Gözden kaçan toz noktaları
+
+- **Kapı üstleri ve pervazlar:** Göz hizasının üzerinde kaldığı için aylarca unutulur.
+- **Elektronik cihazların arkası:** Televizyon, modem ve bilgisayarın arkası statik elektrik nedeniyle tozu çeker. Fişleri çekmeden önce cihazları kapatın.
+- **Petekler:** Petek dilimlerinin arası tozla dolar ve ısınınca toz havaya karışır. Uzun ve ince bir petek fırçasıyla temizleyin.
+- **Yatak ve koltuk altları:** Evin en büyük toz depolarıdır ve süpürge girmediği için genellikle atlanır.
+- **Lamba abajurları:** Kumaş abajurlar tozu tutar; tüy toz alıcı ya da süpürgenin fırça başlığıyla temizlenebilir.
+
+## Alerjisi olanlar için ek öneriler
+
+Evde toz alerjisi ya da astımı olan biri varsa, temizliği mümkünse o kişi evde değilken yapın ve sonrasında odayı havalandırın. Toz alırken maske takmak temizliği yapan kişiyi korur. Yatak odasında halı yerine silinebilir zemin, kalın perde yerine yıkanabilir tül tercih etmek tozun birikeceği yüzeyleri azaltır. Pelüş oyuncakları ara sıra yıkamak ya da birkaç saat dondurucuda bekletmek de akar sayısını düşürür.
+
+## Gerçekçi bir toz rutini
+
+Her gün kısa bir yüzey silme, haftada bir kapsamlı toz alma ve süpürme, ayda bir de gözden kaçan noktaları kontrol etmek çoğu ev için yeterli bir düzendir. Böylece toz hiçbir zaman bir hafta sonunu tamamen alacak kadar birikmez.
+
+## Süpürme mi, silme mi?
+
+Halısız zeminlerde süpürgeden sonra nemli paspas yapmak, süpürgenin kaldıramadığı ince tozu da alır. Halılı odalarda ise haftada en az bir kez yavaş ve üst üste geçerek süpürmek önemlidir; hızlı süpürme halının derinindeki tozu bırakır.

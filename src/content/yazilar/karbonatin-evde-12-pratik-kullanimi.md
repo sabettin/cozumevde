@@ -47,3 +47,32 @@ Karbonat hafif aşındırıcıdır; parlak lake yüzeyler, cam seramik ocaklar v
 ## Karbonat ile soda aynı şey mi?
 
 Hayır. Çamaşır sodası (sodyum karbonat) karbonattan çok daha bazik ve güçlüdür; cilde tahriş yapabilir. Tarifte "karbonat" yazıyorsa sodyum bikarbonat kullanın.
+
+## Karbonat nasıl uygulanır?
+
+Karbonatı kullanmanın üç temel yolu vardır ve hangi işte hangisini seçeceğiniz sonucu değiştirir:
+
+- **Macun:** Üç ölçü karbonata bir ölçü su ekleyerek sürülebilir bir macun elde edersiniz. Fırın, tencere, derz ve lavabo gibi ovma gereken yerlerde kullanılır.
+- **Serpme:** Halı, ayakkabı ve yatak gibi koku giderilecek kuru yüzeylere ince bir tabaka hâlinde serpilir, bekletilip süpürülür.
+- **Çözelti:** Ilık suya birkaç yemek kaşığı karbonat eklenerek silme suyu hazırlanır. Buzdolabı içi gibi koku tutan yüzeyler için uygundur.
+
+## Karbonat ve sirke birlikte kullanılmalı mı?
+
+İkisini karıştırınca oluşan köpük, gider ve dar köşelerde kiri yerinden oynatmaya yardımcı olabilir. Ancak tepkime sonrasında karışım büyük ölçüde nötrleşir; yani ikisinin ayrı ayrı sahip olduğu temizlik gücü azalır. Kireç için sirkeyi, yağ ve koku için karbonatı ayrı ayrı kullanmak genellikle daha iyi sonuç verir.
+
+## Karbonatın yetersiz kaldığı işler
+
+- **Kalın kireç:** Karbonat bazik olduğu için kireci çözmez; kireç için asidik bir ürün gerekir.
+- **Küf:** Yüzeydeki görüntüyü azaltabilir ama nem sorunu çözülmedikçe küf geri gelir.
+- **Dezenfeksiyon:** Mikropları güvenilir şekilde öldürmez; hijyen gereken yerlerde etiketli dezenfektan kullanın.
+- **Ağır yağ birikimi:** Aspiratör filtresi gibi yerlerde sıcak su ve güçlü bir yağ çözücü daha hızlı sonuç verir.
+
+## Doğru saklama
+
+Karbonatı ağzı sıkı kapanan bir kapta, nemden uzak saklayın; nem aldığında topaklanır. Koku gidermek için buzdolabında ya da ayakkabıda bekleyen karbonatı daha sonra yemekte kullanmayın. Temizlik için ayrı bir paket ayırıp üzerine etiket yazmak karışıklığı önler.
+
+## Karbonat alırken nelere dikkat etmeli?
+
+Temizlik için marketlerde satılan büyük paket sodyum bikarbonat, küçük yemeklik paketlere göre çok daha ekonomiktir. Paketin üzerinde "sodyum bikarbonat" yazdığından emin olun. "Kabartma tozu" ise karbonatla aynı şey değildir; içinde asit ve nişasta bulunduğu için temizlikte karbonat kadar işe yaramaz ve yüzeyde kalıntı bırakabilir.
+
+Karbonatlı uygulamalardan sonra yüzeyi temiz suyla silmeyi unutmayın. Kuruyan karbonat beyaz bir toz izi bırakır; özellikle koyu renkli tezgâh ve fayanslarda bu iz kolayca fark edilir.

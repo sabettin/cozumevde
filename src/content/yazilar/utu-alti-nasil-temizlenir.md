@@ -39,3 +39,32 @@ Bazı üreticiler hazneye sirke konulmasını önermez; bu durumda ütünün kir
 ## Kireçlenmeyi önlemek
 
 Suyu sert bölgelerde yaşıyorsanız musluk suyunu filtre edilmiş su ile karıştırın. Üreticinin önerdiği suyu kullanın; bazı ütüler saf suyla iyi çalışmaz. Her kullanımdan sonra haznede su bırakmayın.
+
+## Taban tipine göre dikkat edilecekler
+
+- **Paslanmaz çelik taban:** En dayanıklı tabandır. Karbonat macunu ve yumuşak bezle rahatça temizlenebilir.
+- **Seramik taban:** Kaygandır ama çizilmeye hassastır. Sadece yumuşak bez ve hafif macun kullanın.
+- **Yapışmaz kaplamalı taban:** Aşındırıcı her türlü malzemeden uzak durun; nemli bez ve hafif deterjan çoğu zaman yeterlidir.
+
+## Buhar jeneratörlü ütülerde kireç
+
+Buhar kazanlı ütülerde kireç, ütünün tabanından çok kazanda birikir. Birçok modelde kireç toplayan bir hazne ya da çıkarılabilir bir kireç kartuşu bulunur. Kullanım kılavuzunda belirtilen aralıklarla bu hazneyi boşaltıp durulamak, buhar gücünün düşmesini ve tabandan kahverengi su damlamasını önler. Kazanı sirke ile doldurmayın; bu modellerin çoğu buna uygun değildir.
+
+## Ütü tabanı neden yanar?
+
+Yanık lekelerinin çoğu yanlış sıcaklık ayarından kaynaklanır. Sentetik ve hassas kumaşlar yüksek ısıda erir ve tabana yapışır. Kola spreyi ve nişastalı ürünler de zamanla kahverengi bir tabaka bırakır. Kumaş etiketindeki ütü simgesine uygun sıcaklığı seçmek, hassas kumaşları ters yüzden ütülemek ya da üzerine ince bir pamuklu bez sermek bu sorunun önüne geçer.
+
+## Sık yapılan hatalar
+
+- **Sıcak ütüyü tuzla ovmak:** İnternette sık önerilen bu yöntem kaplamalı ve seramik tabanları çizebilir.
+- **Bıçak ya da tel ile kazımak:** Tabanda kalıcı çizikler oluşur ve ütü artık kumaşın üzerinde akmaz.
+- **Haznede su bırakmak:** Bekleyen su kireç ve koku oluşumunu hızlandırır.
+- **Temizlikten hemen sonra beyaz kumaşa geçmek:** Buhar deliklerinde kalan kalıntı kumaşı lekeleyebilir.
+
+## Temizlikten sonra kontrol
+
+Temizlik bittikten sonra ütüyü ısıtın ve eski bir pamuklu bezin üzerinde birkaç kez gezdirip buhar verin. Bezde kahverengi iz ya da beyaz kireç parçacığı kalmıyorsa ütünüz kullanıma hazırdır.
+
+## Ütüyü uzun ömürlü kullanmak için
+
+Ütüyü işiniz bittiğinde dik konumda soğumaya bırakın; yatay bırakılan sıcak ütü tabanı bez ve masa örtülerine yapışabilir. Kabloyu ütünün etrafına sıkıca sarmayın, zamanla kopmalara yol açar. Ütü masasının kılıfı yıprandıysa yenileyin; yanık ve kirli bir kılıf temizlediğiniz tabanı kısa sürede yeniden kirletir.

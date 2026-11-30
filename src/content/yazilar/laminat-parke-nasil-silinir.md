@@ -1,7 +1,7 @@
 ---
 title: Laminat Parke Nasıl Silinir? Şişme ve Matlaşmayı Önleyin
 slug: laminat-parke-nasil-silinir
-description: Laminat parke fazla suyla şişer, yanlış ürünle matlaşır. Laminat zeminleri doğru silmenin yöntemi, uygun paspas ve kaçınılması gereken hatalar.
+description: Laminat parke nasıl silinir? Az suyla doğru temizlik adımları, şişme ve matlaşmayı önlemenin yolları, buharlı paspas ve cila gibi kaçınılması gerekenler.
 category: temizlik
 date: '2026-11-30'
 draft: true
@@ -44,3 +44,28 @@ Matlığın nedeni çoğu zaman eski ürün kalıntısıdır. Ilık suya az mikt
 - Kapı girişlerine paspas koyun.
 - Tekerlekli sandalye altına koruyucu altlık kullanın.
 - Evcil hayvanların tırnaklarını kısa tutun.
+
+## Lekelere göre müdahale
+
+- **Yağ ve yemek lekesi:** Az miktarda sıvı bulaşık deterjanı eklenmiş nemli bezle silin, ardından temiz nemli bezle durulayın ve kurulayın.
+- **Mürekkep ve keçeli kalem:** Bezin ucuna biraz alkol alıp lekeyi hafifçe silin. Laminat yüzeyi alkole genellikle dayanıklıdır, ancak önce görünmeyen bir köşede deneyin.
+- **Sakız ve mum:** Buzla sertleştirip plastik bir spatulayla nazikçe kaldırın. Bıçak kullanmayın.
+- **Ayakkabı izi:** Siyah lastik izleri çoğu zaman kuru bir mikrofiber ya da temiz bir silgiyle hafifçe ovulduğunda çıkar.
+
+## Su döküldüğünde ne yapmalı?
+
+Laminatta en tehlikeli şey uzun süre bekleyen sudur. Bir bardak su, bitki saksısından taşan su ya da evcil hayvan kabından sıçrayan su fark edildiği anda kuru bir bezle alınmalıdır. Saksıların altına mutlaka tabak koyun ve tabakta biriken suyu kontrol edin. Çamaşır makinesi, bulaşık makinesi ve buzdolabı gibi su kullanan cihazların yakınındaki laminatlarda sızıntı olup olmadığını ara sıra kontrol etmek, kenarlarda başlayan şişmeyi erken fark etmenizi sağlar.
+
+## Laminat silme sıklığı
+
+Günlük olarak ya da iki günde bir kuru mop veya süpürgeyle toz almak, haftada bir de nemli silme yapmak çoğu ev için yeterlidir. Evcil hayvanınız ve küçük çocuğunuz varsa nemli silmeyi daha sık yapabilirsiniz; ancak her seferinde paspası iyice sıkmaya dikkat edin.
+
+## Parkeyi korumak için dikkat edilecek ayrıntılar
+
+Ağır mobilyaları sürüklemek yerine kaldırarak taşıyın. Tekerlekli ofis sandalyelerinin altına koruyucu bir altlık koyun. Topuklu ayakkabılar da yüzeyde iz bırakabilir; evde terlik kullanmak parkenin ömrünü uzatır.
+
+## Hazır ürün seçerken
+
+Market raflarındaki parke temizleyicilerin hepsi laminata uygun değildir. Ambalajında "laminat için uygundur" ibaresi olan, cila ya da yağ içermeyen ürünleri seçin. Ürünü her zaman paketteki dozda kullanın; fazla ürün zemini parlatmak yerine matlaştırır ve yapışkan hissettirir.
+
+Yeni döşenmiş laminat zeminlerde üreticinin bakım kılavuzunu saklayın. Garanti koşulları çoğu zaman hangi ürünlerin kullanılabileceğini de belirler.

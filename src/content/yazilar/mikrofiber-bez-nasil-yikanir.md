@@ -47,3 +47,31 @@ Bez yıkandıktan sonra hâlâ iz bırakıyorsa, sertleşmişse ya da tozu topla
 ## Renk kodlu sistem
 
 Farklı renkte bezleri farklı alanlar için kullanmak, tuvaletteki bezin mutfak tezgâhına gitmesini engeller. Basit bir sistem: mavi cam ve ayna, yeşil mutfak, sarı genel toz, kırmızı tuvalet.
+
+## Makinede adım adım yıkama
+
+1. Bezleri yıkamadan önce silkeleyin; kaba toz ve kırıntıları atın.
+2. Çok yağlı mutfak bezlerini ılık su ve birkaç damla bulaşık deterjanında 15-20 dakika bekletin.
+3. Bezleri çamaşır filesine koyun. File, bezlerin başka kumaşlardan tüy toplamasını da azaltır.
+4. Sentetik ya da pamuklu programı, kirliliğe göre 40-60 derecede seçin.
+5. Deterjanı az kullanın ve mümkünse ekstra durulama ekleyin.
+6. Makineden çıkar çıkmaz askıya asın.
+
+## Kirli bezi bekletmeyin
+
+Islak ve kirli bir bezi kirli sepetinde günlerce bekletmek, yıkamadan önce bile kötü koku ve bakteri üremesine yol açar. Kullandığınız bezi hemen yıkayamıyorsanız önce durulayıp sıkın, kuruması için bir yere asın. Kirli sepetine kuru olarak atın.
+
+## Bezden en iyi verimi almak için
+
+- **Toz almada kuru bez kullanın.** Mikrofiber kuru hâliyle tozu statik elektrikle tutar.
+- **Islak temizlikte iyice sıkın.** Sırılsıklam bez kiri toplamak yerine yüzeyde dağıtır.
+- **Bezi dörde katlayın.** Bir yüzü kirlendikçe çevirerek tek bezle sekiz temiz yüzey elde edersiniz.
+- **Cam için düz dokulu bez seçin.** Havlu dokulu mikrofiber yüzeyde tüy bırakabilir; cam ve ayna için daha ince, düz dokulu bezler daha iyi sonuç verir.
+
+## Mikrofiber neden pamuktan farklı?
+
+Pamuklu bez kiri yüzeyde iterken mikrofiberin çok ince lifleri kiri ve yağı lifler arasına hapseder. Bu sayede çoğu günlük işte sadece suyla temizlik yapılabilir. Ancak bu özellik lifler açık kaldığı sürece geçerlidir. Yumuşatıcı, yüksek ısı ve fazla deterjan bu lifleri kapattığında mikrofiberin pamuklu bezden hiçbir farkı kalmaz. Doğru yıkama, bezin asıl özelliğini korumanın tek yoludur.
+
+## Kaç bez gerekir?
+
+Günlük kullanım için evde 10-12 bezin dönüşümlü kullanılması yeterlidir. Böylece bir kısmı yıkanırken diğerleri kullanıma hazır kalır ve kirli bezleri tek bir makinede toplu yıkayabilirsiniz. Mutfak bezlerini her gün, banyo ve toz bezlerini ise kullanım sıklığına göre birkaç günde bir değiştirmek hijyen açısından doğru bir alışkanlıktır.

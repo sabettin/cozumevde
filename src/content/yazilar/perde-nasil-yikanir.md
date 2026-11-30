@@ -1,7 +1,7 @@
 ---
 title: Perde Nasıl Yıkanır? Tül, Fon ve Stor Perde Rehberi
 slug: perde-nasil-yikanir
-description: Tül perdeyi sarartmadan, fon perdeyi çektirmeden yıkamanın yolları. Stor ve jaluzi perdeler için temizlik önerileri.
+description: Tül, fon, stor perde ve jaluzi nasıl yıkanır? Perde türüne göre program, sıcaklık ve kurutma önerileri; sararan tülleri beyazlatma ve perde yıkama sıklığı.
 category: temizlik
 date: '2026-11-30'
 draft: true
@@ -40,3 +40,28 @@ Plastik ve alüminyum jaluziler kapalı konumdayken nemli mikrofiberle silinebil
 ## Ne sıklıkla?
 
 Mutfak perdeleri yağ ve buhar nedeniyle daha sık, yılda üç dört kez; diğer odalardaki perdeler yılda bir iki kez yıkanabilir. Aradaki dönemde süpürgenin fırça başlığıyla toz almak yeterlidir.
+
+## Sararmış tüller için ön işlem
+
+Mutfak buharı, sigara dumanı ve güneş tüllerin zamanla sararmasına neden olur. Yıkamadan önce tülü bir leğende ılık suya biraz toz deterjan ekleyerek bir saat kadar bekletmek kirin çözülmesini kolaylaştırır. Ardından durulayıp makineye koyun. Etiket izin veriyorsa oksijenli ağartıcıyı paketteki dozda yıkama suyuna ekleyebilirsiniz. Çamaşır suyu sentetik tüllerde ters etki yaparak sarılığı artırabilir ve kumaşı zayıflatabilir.
+
+## Perdeyi makineye nasıl koymalı?
+
+Uzun ve geniş perdeleri makineye top hâlinde tıkıştırmak hem iyi yıkanmamasına hem de kırışmasına yol açar. Perdeyi akordeon gibi katlayarak yerleştirin ve makinenin yarısından fazlasını doldurmayın. Çok büyük perdeleri iki ayrı yıkamaya bölmek daha iyi sonuç verir. Kurşun ağırlıklı ya da metal halkalı perdelerde bu parçaları sökemiyorsanız perdeyi bir yastık kılıfına veya büyük bir çamaşır filesine koyun.
+
+## Kurutma ve ütü
+
+Perdeleri kurutma makinesinde kurutmak çekme riskini artırır. Tül ve ince perdeleri nemliyken yerine asmak en kolay yöntemdir; kendi ağırlığıyla düzleşir. Fon perdeleri ise geniş bir askıda ya da balkonda gölgede kurutun. Ütü gerekirse kumaşın etiketine uygun sıcaklıkta, perde hâlâ hafif nemliyken ütülemek kırışıklıkları daha kolay açar.
+
+## Perde yıkamadan önce kontrol listesi
+
+- Etiket var mı, yıkama simgeleri neler?
+- Askılar, halkalar ve kancalar çıkarıldı mı?
+- Renk akıtma testi yapıldı mı? (Nemli beyaz bir bezi kumaşın bir köşesine bastırın.)
+- Perde rayı ve korniş de temizlendi mi? Temiz perdeyi tozlu bir raya asmak emeği boşa çıkarır.
+
+## Yıkama arasında perdeyi taze tutmak
+
+Perdeleri sık yıkamak kumaşı yıpratır. İki yıkama arasında ayda bir süpürgenin fırça başlığıyla yukarıdan aşağıya toz almak, perdeyi uzun süre temiz tutar. Kumaşı açık pencerede birkaç saat havalandırmak da sinen yemek ve sigara kokusunu azaltır.
+
+Mutfak penceresi için kısa ve kolay yıkanan bir tül ya da silinebilir bir stor tercih etmek, yağ ve buharın en çok biriktiği yerdeki temizlik yükünü belirgin şekilde hafifletir.

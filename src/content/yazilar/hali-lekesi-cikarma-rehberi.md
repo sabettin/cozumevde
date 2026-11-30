@@ -46,3 +46,33 @@ Islakken ovmayın. Tamamen kurumasını bekleyin, sonra kırıp süpürün. Kala
 ## Yün ve el dokuma halılarda dikkat
 
 Yün halılarda yüksek sıcaklık, çamaşır suyu ve güçlü bazik ürünler liflere zarar verir. Değerli ya da el dokuma halılarda ciddi lekeler için profesyonel halı yıkamacısına başvurmak en güvenli yoldur.
+
+## Kan lekesi
+
+Kan proteindir ve sıcakla halı lifine kalıcı olarak yapışır. Lekeyi soğuk suyla nemlendirip emdirin. Ardından soğuk suya birkaç damla sıvı bulaşık deterjanı ekleyip tamponlayarak devam edin. Leke açıldıkça temiz bir bezle soğuk su uygulayıp deterjan kalıntısını alın.
+
+## Kusmuk ve evcil hayvan lekeleri
+
+Önce katı kısmı bir kartonla ya da kaşıkla toplayın; bastırmayın. Sıvıyı kâğıt havluyla emdirin. Bu tür lekelerde koku kalıcı olabileceği için evcil hayvan lekelerine özel enzimli temizleyiciler en iyi sonucu verir. Temizlik sonrası bölge kuruyunca üzerine karbonat serpip birkaç saat bekletin ve süpürün.
+
+## Mürekkep ve tükenmez kalem
+
+Temiz bir beze az miktarda alkol (kolonya ya da etil alkol) alıp lekeyi tamponlayın. Mürekkep beze geçtikçe bezin temiz bir yüzüne geçin. Alkol bazı boyalı halılarda renk akıtabileceği için önce görünmeyen bir köşede deneyin.
+
+## Oje
+
+Aseton bazı sentetik halı liflerini eritebilir. Önce asetonsuz oje çıkarıcıyı görünmeyen bir yerde test edin. Uygunsa beze alıp çok az miktarda tamponlayın, sonra bölgeyi deterjanlı suyla temizleyin.
+
+## Leke çıkmadıysa ne yapmalı?
+
+Birkaç denemeden sonra leke hâlâ duruyorsa daha güçlü ürünleri art arda denemeyin; farklı kimyasallar birbiriyle tepkimeye girebilir ve halıda renk açılmasına yol açabilir. Bölgeyi temiz suyla durulayıp kurutun ve halı yıkamacısına danışın. Leke türünü söylemeniz doğru yöntemin seçilmesini kolaylaştırır.
+
+## Lekeleri önlemek için
+
+- Kapı girişine paspas koyun ve evde ayakkabıyla dolaşmayın.
+- Yemek masasının ve kanepenin altındaki halıları daha sık kontrol edin.
+- Elinizin altında her zaman beyaz bir bez ve sıvı bulaşık deterjanı bulundurun; ilk dakikalardaki müdahale çoğu lekenin kalıcı olmasını engeller.
+
+## Leke temizliğinde kullanılacak bez
+
+Renkli bez ve havlular, deterjanlı suyla temas ettiğinde halıya boya geçirebilir. Bu yüzden leke temizliğinde her zaman beyaz pamuklu bez ya da beyaz kâğıt havlu kullanın. Bez kirlendikçe temiz bir yüzüne geçin; aynı kirli yüzle devam etmek lekeyi halının başka bir bölgesine taşır.
