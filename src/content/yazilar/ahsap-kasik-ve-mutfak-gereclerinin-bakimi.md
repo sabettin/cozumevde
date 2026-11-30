@@ -1,26 +1,36 @@
 ---
 title: Ahşap Kaşık ve Mutfak Gereçlerinin Bakımı
 slug: ahsap-kasik-ve-mutfak-gereclerinin-bakimi
-description: Ahşap kaşık, spatula ve servis gereçlerinin çatlamasını ve koku tutmasını önleyen yıkama, kurutma ve yağlama yöntemleri.
+description: >-
+  Ahşap kaşık, spatula ve servis gereçlerinin çatlamasını ve koku tutmasını
+  önleyen yıkama, kurutma ve yağlama yöntemleri.
 category: mutfak
-date: '2026-12-01T18:00'
+date: 2026-12-01T18:00
 updated: 2026-11-30
 draft: false
 image: /images/pexels-cup-of-couple-7303795.jpg
-imageType: temsili
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Ahşap kaşık bakteri tutar mı?
-  a: Düzgün yıkanıp kurutulan ahşap gereçler günlük kullanımda güvenli kabul edilir. Çiğ et için kullanılan gereçlerde ekstra özen gösterin.
-- q: Zeytin ağacı kaşıklar farklı mı?
-  a: Zeytin ağacı sert ve yoğun bir ahşaptır, daha az su emer; bakımı aynıdır.
-- q: Ahşap kaşıkta küf oluşursa ne yapmalı?
-  a: Yüzeydeki küçük küf lekeleri ince zımparayla alınıp gereç sirkeli suyla silindikten sonra tamamen kurutulabilir. Küf ahşabın derinine işlemişse ya da çatlakların içine yayılmışsa gereci atmak en güvenli seçenektir.
-- q: Yeni ahşap kaşık ilk kullanımdan önce ne yapılmalı?
-  a: Yeni gereci ılık sabunlu suyla yıkayıp tamamen kurutun, ardından ince bir tabaka gıdaya uygun mineral yağ sürüp bir gece bekletin. Bu ilk yağlama, ahşabın yemek kokusu ve rengi emmesini azaltır.
+  - q: Ahşap kaşık bakteri tutar mı?
+    a: >-
+      Düzgün yıkanıp kurutulan ahşap gereçler günlük kullanımda güvenli kabul
+      edilir. Çiğ et için kullanılan gereçlerde ekstra özen gösterin.
+  - q: Zeytin ağacı kaşıklar farklı mı?
+    a: Zeytin ağacı sert ve yoğun bir ahşaptır, daha az su emer; bakımı aynıdır.
+  - q: Ahşap kaşıkta küf oluşursa ne yapmalı?
+    a: >-
+      Yüzeydeki küçük küf lekeleri ince zımparayla alınıp gereç sirkeli suyla
+      silindikten sonra tamamen kurutulabilir. Küf ahşabın derinine işlemişse ya
+      da çatlakların içine yayılmışsa gereci atmak en güvenli seçenektir.
+  - q: Yeni ahşap kaşık ilk kullanımdan önce ne yapılmalı?
+    a: >-
+      Yeni gereci ılık sabunlu suyla yıkayıp tamamen kurutun, ardından ince bir
+      tabaka gıdaya uygun mineral yağ sürüp bir gece bekletin. Bu ilk yağlama,
+      ahşabın yemek kokusu ve rengi emmesini azaltır.
 ---
-Ahşap mutfak gereçleri teflon tavaları çizmez, ısıyı iletmez ve elde rahat tutulur. Doğru bakımla yıllarca kullanılabilirler. En büyük düşmanları uzun süreli nem ve yüksek ısıdır.
+Özellikle teflon tavaların çizilmemesi için tercih edilen ahşap tahta ve kaşıklar bu özelliğinin yanı sıra ısıyı iletmez ve elde kolayca tutulur. Doğru bakımla yıllarca kullanılabilirler. En büyük düşmanları uzun süreli nem ve yüksek ısıdır.
 
 ## Yıkama
 
@@ -62,7 +72,7 @@ Bambu hafif ve sert bir malzemedir, ancak çoğu bambu ürünü ince şeritlerin
 
 ## Isıdan koruyun
 
-Ahşap kaşıkları kaynayan tencerenin içinde ya da ocağın kenarında bırakmak, uçlarının yanmasına ve kararmasına neden olur. Yanık bölgeler zamanla pürüzlenir ve kırılır. Pişirme sırasında kaşığı tencere kenarına değil, ayrı bir kaşıklığa ya da tabağa koyun.
+Kaynayan tencerenin veya yanan ocağın yanında bırakmamaya dikkat edin. Bu durumlar ahşap kaşığın uçlarının yanmasına veya zarar görmesine neden olabilir. Yanık bölgeler zamanla pürüzlenir ve kırılır. Pişirme sırasında kaşığı tencere kenarına değil, ayrı bir kaşıklığa ya da tabağa koyun.
 
 ## Ahşap gereçleri nerede saklamalı?
 
