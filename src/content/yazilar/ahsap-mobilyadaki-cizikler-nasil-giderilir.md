@@ -1,9 +1,7 @@
 ---
 title: Ahşap Mobilyadaki Çizikler Nasıl Giderilir?
 slug: ahsap-mobilyadaki-cizikler-nasil-giderilir
-description: >-
-  Masa, dolap ve parkelerdeki yüzeysel ve derin çizikleri ceviz, rötuş kalemi,
-  mobilya mumu ve dolgu macunuyla kapatma yöntemleri.
+description: Masa, dolap ve parkelerdeki yüzeysel ve derin çizikleri ceviz, rötuş kalemi, mobilya mumu ve dolgu macunuyla kapatma yöntemleri.
 category: bakim-onarim
 date: 2026-12-15T21:27
 updated: 2026-11-30
@@ -13,14 +11,12 @@ imageType: temsili
 featured: false
 popular: false
 faq:
-  - q: Parke çizikleri de aynı yöntemle mi giderilir?
-    a: >-
-      Yüzeysel parke çiziklerinde rötuş kalemleri ve mum kullanılabilir. Geniş
-      alanlarda parke silimi ve cilası gerekebilir.
-  - q: Zeytinyağı ile ahşap parlatılır mı?
-    a: >-
-      Kısa süreli parlaklık verebilir; ancak zamanla yapışkanlaşıp toz
-      toplayabilir. Mobilya bakım ürünleri daha uygundur.
+- q: Parke çizikleri de aynı yöntemle mi giderilir?
+  a: Yüzeysel parke çiziklerinde rötuş kalemleri ve mum kullanılabilir. Geniş alanlarda parke silimi ve cilası gerekebilir.
+- q: Zeytinyağı ile ahşap parlatılır mı?
+  a: Kısa süreli parlaklık verebilir; ancak zamanla yapışkanlaşıp toz toplayabilir. Mobilya bakım ürünleri daha uygundur.
+- q: Çizik giderme işlemi ne kadar kalıcıdır?
+  a: Ceviz ve rötuş kalemi yöntemleri genellikle geçici bir çözümdür ve zamanla tekrar gerekebilir. Mobilya mumu ve dolgu macunu ise daha kalıcı sonuç verir.
 ---
 Ahşap mobilyalar günlük kullanımda kolayca çizilir. Yüzeysel çizikler çoğu zaman evde basit yöntemlerle gizlenebilir; derin çizikler ise biraz daha emek ister.
 
@@ -59,3 +55,33 @@ Ahşap görünümlü lamine yüzeylerde ceviz ve yağ yöntemi işe yaramayabili
 - Seramik ve metal eşyaların altına altlık koyun.
 - Masanın üzerinde yazı yazarken altlık kullanın.
 - Tozu kuru değil, hafif nemli bezle alın; kum taneleri yüzeyi çizebilir.
+
+## Gerekli malzemeler
+
+- Ceviz içi
+- Mobilya rengine uygun rötuş kalemi
+- Renkli mobilya mumu
+- Plastik spatula ya da eski bir kart
+- Yumuşak pamuklu bez
+- İnce zımpara kâğıdı ve ahşap dolgu macunu (derin hasarlar için)
+
+## Önce temizleyin
+
+Çizik gidermeye başlamadan önce yüzeyi hafif nemli bir bezle silip toz ve kirden arındırın, ardından tamamen kurumasını bekleyin. Kirli bir yüzeye uygulanan rötuş kalemi ve mum, kiri çiziğin içine hapseder ve sonuç daha belirgin görünür. Mobilya üzerinde eski cila ya da yağ birikintisi varsa bunu da önce temizlemek, rötuş malzemesinin daha iyi tutunmasını sağlar.
+
+## Renk eşleştirme
+
+Rötuş kalemi ya da mum seçerken mobilyanın rengini doğal gün ışığında değerlendirin. Yapay ışıkta renkler farklı görünebilir. Tek bir tondan emin olamıyorsanız iki yakın tonu birlikte kullanarak karıştırabilirsiniz. Ahşabın damarlarını taklit etmek için ince uçlu bir rötuş kalemiyle çiziğin üzerine hafif çizgiler çizmek, onarımın çok daha doğal görünmesini sağlar.
+
+## Lake ve boyalı yüzeyler
+
+Beyaz, siyah ya da renkli lake ve boyalı mobilyalarda ahşap rötuş kalemleri uygun değildir. Bu yüzeylerde mobilyanın rengine uygun boya rötuş kalemleri ya da çok ince bir fırçayla aynı renk boya kullanılır. Parlak lake yüzeylerdeki ince çizikler ise özel parlatma pastalarıyla yumuşatılabilir.
+
+## Profesyonel destek
+
+Antika, değerli ya da kaplaması çok ince olan mobilyalarda derin çizik ve oyuklar için bir mobilya restoratörüne başvurmak daha güvenlidir. Yanlış müdahale kaplamanın kalkmasına ve mobilyanın değer kaybetmesine neden olabilir.
+
+## Sık yapılan hatalar
+
+- **Koyu kalemle açık ahşabı boyamak:** Çizik daha belirgin hâle gelir.
+- **Mum fazlasını sıyırmamak:** Yüzey yapışkan ve tozlu görünür.

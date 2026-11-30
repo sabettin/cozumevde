@@ -12,6 +12,8 @@ faq:
   a: Delik dübelden geniş açılmış olabilir. Daha büyük dübel kullanın ya da deliği doldurup yeniden delin.
 - q: Yapışkanlı askılar raf taşır mı?
   a: Hafif eşyalar için uygundur; kitap gibi ağır yükler için güvenilir değildir.
+- q: Matkap yoksa raf takılabilir mi?
+  a: Beton ve tuğla duvarlarda matkapsız raf takmak pek mümkün değildir. Matkabı hırdavatçılardan ya da bazı yapı marketlerinden kiralayabilir veya hafif eşyalar için yapışkanlı raf ve askıları tercih edebilirsiniz.
 ---
 
 Duvara raf takmak basit bir iş gibi görünse de yanlış dübel ya da yanlış yer seçimi, rafın düşmesine ya da duvar içindeki bir kablo veya boruya zarar verilmesine neden olabilir.
@@ -52,3 +54,32 @@ Dübel paketlerinde taşıma kapasitesi ve uygun duvar tipleri yazar; rafın ve 
 ## Güvenlik
 
 Koruyucu gözlük takın ve toz maskesi kullanın. Merdiven kullanıyorsanız sağlam bir zemine kurun.
+
+## Gerekli malzemeler
+
+- Matkap ve duvar tipine uygun matkap uçları
+- Duvar tipine ve yüke uygun dübel ve vidalar
+- Su terazisi ve metre
+- Kurşun kalem
+- Tornavida ya da vidalama makinesi
+- Koruyucu gözlük ve toz maskesi
+- Duvar tarayıcı (varsa)
+
+## Raf yüksekliği ve yerleşim
+
+Rafın yüksekliğini kullanım amacına göre belirleyin. Mutfakta tezgâh üstü raflar genellikle tezgâhın biraz üstünde, başınızı çarpmayacağınız ve rahatça uzanabileceğiniz bir yükseklikte olmalıdır. Salonda kitap ve dekor rafları ise göz hizası civarında daha dengeli görünür. Birden fazla raf takıyorsanız aralarındaki mesafeyi koyacağınız eşyaların yüksekliğine göre planlayın ve önce kâğıt şablonlarla duvarda deneyin.
+
+## Raf ağırlığını doğru hesaplayın
+
+Rafın taşıyabileceği yük, yalnızca dübellere değil, raf malzemesine ve braketlere de bağlıdır. İnce sunta raflar uzun açıklıklarda zamanla ortadan sarkabilir. Kitap gibi ağır eşyalar için kalın raf tahtası, sağlam metal braketler ve braketler arasında kısa mesafe kullanmak gerekir. Braketleri mümkün olduğunca rafın uçlarına yakın değil, raf uzunluğunun yaklaşık beşte biri kadar içeride konumlandırmak sarkmayı azaltır.
+
+## Kiracılar için
+
+Kiralık evlerde duvara delik açmadan önce ev sahibinden izin almak sorun yaşamamanız için önemlidir. Delik açılamıyorsa yapışkanlı raflar, ayaklı raf üniteleri ve gergi çubuklu raf sistemleri gibi alternatifleri değerlendirebilirsiniz. Ancak yapışkanlı ürünlerin taşıma kapasitesi sınırlıdır; ağır eşyalar için kullanmayın.
+
+## Sık yapılan hatalar
+
+- **Duvar tipini bilmeden dübel seçmek:** Raf zamanla sallanır ya da düşer.
+- **Prizin hemen üstünü delmek:** Kablo hasarı ve elektrik çarpması riski oluşur.
+- **Su terazisi kullanmamak:** Raf eğri durur, eşyalar kayar.
+- **Deliği çok geniş açmak:** Dübel boşta döner.

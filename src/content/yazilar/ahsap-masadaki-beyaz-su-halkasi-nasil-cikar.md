@@ -60,3 +60,24 @@ Halka gittikten sonra yüzeyi mobilya bakım ürünüyle ya da ahşap yağıyla 
 ## Antika ve değerli mobilyalar
 
 Değerli ya da antika mobilyalarda kendi başınıza müdahale etmek yerine bir mobilya restoratörüne danışmak daha güvenlidir.
+
+## Neden beyaz halka oluşur?
+
+Ahşap mobilyaların çoğu, ahşabı korumak için vernik, cila ya da lake gibi şeffaf bir katmanla kaplanır. Soğuk bardağın dibinde yoğuşan su ya da sıcak bir tencerenin bıraktığı buhar bu katmanın içine işleyerek ışığı farklı şekilde kırar ve beyaz, bulanık bir görüntü oluşturur. Bu nem ahşaba ulaşmadan yüzeyde kaldığı için, ısıyla buharlaştırılması çoğu zaman halkanın kaybolmasını sağlar.
+
+## Sıcak tencere izleri
+
+Sıcak bir tencere ya da tabağın doğrudan ahşap yüzeye konmasıyla oluşan izler, su halkalarına benzer şekilde beyazımsı görünebilir. Bu izlerde de ütü ve saç kurutma makinesi yöntemleri işe yarayabilir. Ancak yüzey yanmış, kabarmış ya da kahverengileşmişse cila katmanı zarar görmüştür ve onarım için zımparalama ve yeniden cilalama gerekebilir.
+
+## Mobilya bakımı
+
+Ahşap mobilyaları düzenli bakım yapmak, su ve ısı izlerine karşı dayanıklılığını artırır. Yüzeyi haftada bir hafif nemli ve iyice sıkılmış bir bezle silin, ardından kuru bir bezle kurulayın. Birkaç ayda bir mobilya cinsine uygun bir bakım ürünü ya da cila uygulamak koruyucu katmanı tazeler. Silikon içeren bazı parlatıcılar zamanla yüzeyde birikerek ileride yapılacak onarımları zorlaştırabilir; bu yüzden ürün seçiminde dikkatli olun.
+
+## Masa kullanımında pratik önlemler
+
+Mutfak ve yemek masalarında günlük kullanım için yıkanabilir masa örtüsü ya da servis amerikan servisleri kullanmak, yüzeyi hem ısıdan hem de sudan korur. Çiçek vazolarının ve saksıların altına da mutlaka su geçirmez bir altlık koyun; altında biriken su zamanla kalıcı lekelere yol açabilir.
+
+## Sık yapılan hatalar
+
+- **Halkayı sert bir bezle ovmak:** Cila aşınır ve iz genişler.
+- **Ütüyü buharlı ve yüksek ısıda kullanmak:** Yüzeye daha fazla nem verir ve cilayı bozabilir.
