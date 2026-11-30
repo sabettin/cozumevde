@@ -12,6 +12,8 @@ faq:
   a: Hafif organik tıkanıklıklarda yardımcı olabilir ama mekanik bir tıkanıklığı açmaz.
 - q: Islak mendil neden tıkanmaya neden olur?
   a: Tuvalet kâğıdı gibi suda dağılmaz; borularda birikir.
+- q: Klozet tıkanınca ne kadar beklemek gerekir?
+  a: Hafif tıkanıklıklarda su ve tuvalet kâğıdı bir süre sonra çözülerek kendiliğinden açılabilir. Bir iki saat içinde su seviyesi düşmüyorsa vantuz ya da spiral kullanmak gerekir.
 ---
 
 Klozetin tıkanması herkesin başına gelebilecek, hızlı müdahale gerektiren bir durumdur. Çoğu tıkanıklık basit araçlarla kısa sürede açılabilir.
@@ -58,3 +60,31 @@ Klozette kullanılmaları genellikle önerilmez. Tıkanıklık açılmazsa kimya
 - Banyo giderinden su geri geliyorsa
 
 Ana hatta bir tıkanıklık olabilir.
+
+## Gerekli malzemeler
+
+- Huni tipi klozet vantuzu
+- Eldiven
+- Eski havlular ya da gazete
+- Kova
+- Sıvı bulaşık deterjanı
+- Klozet spirali (gerekirse)
+
+## Vantuz neden işe yaramıyor?
+
+Vantuzla sonuç alamıyorsanız genellikle birkaç nedenden biri söz konusudur. Lavabo için tasarlanmış düz tabanlı vantuzlar klozetin gider deliğine tam oturmaz ve basınç kaçar. Klozette yeterli su yoksa vantuz hava basar ve etkisiz kalır. Vantuzu çok kısa süre ve zayıf hareketlerle kullanmak da tıkanıklığı yerinden oynatmaya yetmez. Huni tipi vantuzla, ağız su altındayken ve 15-20 kez güçlü hareketle denemek çoğu tıkanıklığı açar.
+
+## Temizlik ve dezenfeksiyon
+
+Tıkanıklık açıldıktan sonra vantuzu klozetin içinde temiz suyla birkaç kez çalkalayarak durulayın. Vantuzu ve zemini seyreltilmiş çamaşır suyuyla dezenfekte edin; çamaşır suyunu başka bir temizlik ürünüyle karıştırmamaya dikkat edin. Kullandığınız havluları sıcak suda yıkayın ve ellerinizi sabunla iyice yıkayın.
+
+## Çocuklu evlerde
+
+Küçük çocukların klozete oyuncak, diş fırçası ya da başka nesneler atması tıkanıklığın sık görülen nedenlerindendir. Klozetin içinde sert bir cisim olduğundan şüpheleniyorsanız vantuz kullanmak cismi daha derine itebilir. Bu durumda eldivenle cismi çıkarmayı deneyin ya da tesisatçıya başvurun. Klozet kapağına takılan çocuk kilitleri bu sorunu önlemeye yardımcı olur.
+
+## Sık yapılan hatalar
+
+- **Sifonu tekrar tekrar çekmek:** Taşmaya neden olur.
+- **Kaynar su dökmek:** Seramik çatlayabilir.
+- **Kimyasal ve vantuzu birlikte kullanmak:** Kimyasal sıçrayabilir.
+- **Islak mendili klozete atmak:** En yaygın tıkanma nedenlerinden biridir.

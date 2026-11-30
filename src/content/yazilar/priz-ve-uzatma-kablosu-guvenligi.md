@@ -1,7 +1,7 @@
 ---
 title: 'Priz ve Uzatma Kablosu Güvenliği: Yangın Riskini Azaltın'
 slug: priz-ve-uzatma-kablosu-guvenligi
-description: Evde elektrik kaynaklı yangınları önlemek için priz, çoklu priz ve uzatma kablosu kullanımında dikkat edilmesi gerekenler.
+description: 'Priz ve uzatma kablosu güvenliği: çoklu priz kuralları, yüksek güçlü cihazlar, hasarlı kablo ve prizlerin tehlike işaretleri ile yangın riskini azaltma yolları.'
 category: bakim-onarim
 date: '2026-11-30'
 draft: true
@@ -49,3 +49,24 @@ Bu belirtilerden herhangi biri varsa prizi kullanmayı bırakın ve elektrikçiy
 ## Nemli ortamlar
 
 Banyo ve mutfak gibi ıslak ortamlarda uzatma kablosu kullanmaktan kaçının. Bu alanlardaki prizlerin kaçak akım rölesi korumalı bir hatta olması önemlidir.
+
+## Cihaz gücünü öğrenmek
+
+Bir cihazın ne kadar güç çektiğini öğrenmek için cihazın arkasındaki ya da altındaki etikete bakın; burada genellikle watt cinsinden güç değeri yazar. Çoklu prize bağlayacağınız cihazların güç değerlerini toplayarak çoklu prizin kapasitesini aşıp aşmadığınızı kontrol edebilirsiniz. Su ısıtıcısı, ütü ve ısıtıcı gibi cihazlar tek başına bile çoklu prizin kapasitesine yaklaşabilir; bu yüzden bu cihazları her zaman doğrudan duvar prizine takın.
+
+## Kaliteli çoklu priz nasıl seçilir?
+
+Çoklu priz alırken üzerinde taşıma kapasitesinin açıkça yazdığı, topraklı ve aşırı akım korumalı modelleri tercih edin. Kablonun kalın ve esnek, fişinin sağlam olmasına dikkat edin. Anahtarlı modeller bekleme tüketimini azaltmanın yanı sıra, cihazları tek düğmeyle kapatarak güvenliği de artırır. Çok ucuz ve markasız ürünler iç kablolama açısından yetersiz olabilir ve ısınma riski taşır.
+
+## Kalıcı çözüm: Yeni priz
+
+Evinizde çoklu priz ve uzatma kablosuna sürekli ihtiyaç duyuyorsanız bu, ev tesisatındaki priz sayısının yetersiz olduğunu gösterir. Bu durumda bir elektrikçiye ek priz hattı çektirmek, uzatma kablolarına bağımlılığı azaltarak hem düzeni hem de güvenliği iyileştirir.
+
+## Yaz ve kış dikkatleri
+
+Kış aylarında ısıtıcılar, yaz aylarında ise klima ve vantilatörler nedeniyle prizlere binen yük artar. Bu dönemlerde prizleri ve kabloları elinizle kontrol ederek ısınma olup olmadığına bakın. Isınan bir priz ya da kablo, yükün fazla olduğuna ya da bir arızaya işaret eder.
+
+## Sık yapılan hatalar
+
+- **Kabloyu bantla tamir etmek:** Hasar devam eder ve risk sürer.
+- **Fişi kablodan çekmek:** Bağlantılar zamanla kopar.

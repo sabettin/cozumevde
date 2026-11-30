@@ -63,3 +63,24 @@ Boya yaparken ortamı havalandırın ama doğrudan güneş ve çok soğuk ortamd
 ## Boyama sırası
 
 Önce tavan, sonra duvarlar, en son kapı ve süpürgelikler boyanır. Genellikle iki kat boya uygulanır; ikinci kat için ilk katın kuruma süresini bekleyin.
+
+## Renk seçimi
+
+Boya rengini seçerken küçük bir numune alıp duvarın birkaç farklı noktasına deneme yapın. Renkler, gün ışığında ve akşam yapay ışıkta farklı görünür; numuneye günün farklı saatlerinde bakmak doğru kararı vermenizi sağlar. Küçük odalarda açık renkler alanı daha ferah gösterirken koyu renkler tek bir vurgu duvarında daha dengeli bir etki yaratır.
+
+## Boya miktarını hesaplamak
+
+Boya ihtiyacını hesaplamak için duvarların toplam alanını metrekare cinsinden bulun; pencere ve kapı alanlarını çıkarın. Boya kutusunun üzerinde yazan metrekare başına sarfiyat değerini kat sayısıyla birlikte hesaba katın. Hesapladığınız miktara biraz fazlasını eklemek, rötuş ve beklenmeyen ihtiyaçlar için yedek boya bırakır. Kalan boyayı kapağı sıkıca kapalı şekilde saklayın ve kutunun üzerine rengi ve hangi odada kullanıldığını yazın.
+
+## Sağlık ve güvenlik
+
+Boya yaparken pencereleri açık tutarak odayı iyi havalandırın. Su bazlı ve düşük kokulu boyalar iç mekân için daha uygundur. Hamileler, küçük çocuklar ve astımlı kişilerin boyanan odada bulunmamasına özen gösterin. Merdiven kullanırken sağlam bir zemine kurun ve aşırı uzanmak yerine merdiveni taşıyın.
+
+## Fırça ve rulo bakımı
+
+Su bazlı boyalarda kullandığınız fırça ve ruloları iş bitince bol suyla, boya tamamen akana kadar yıkayın. Ertesi gün devam edecekseniz fırçayı ve ruloyu streç filme sararak kurumasını önleyebilirsiniz. Yıkanan malzemeleri tamamen kurutup saklayın; iyi bakılan fırça ve rulolar birçok kez kullanılabilir.
+
+## Sık yapılan hatalar
+
+- **Zımpara tozunu almadan boyamak:** Yüzey pürüzlü kalır.
+- **Astarı atlamak:** Boya eşit tutmaz, lekeler görünür.

@@ -1,7 +1,7 @@
 ---
 title: Kıyafet Güvesi Nasıl Önlenir?
 slug: kiyafet-guvesi-nasil-onlenir
-description: Yün kazak, kaşmir ve halılarda delik açan kıyafet güvesinin belirtileri, temizlik, saklama ve önleme yöntemleri. Naftalin yerine güvenli alternatifler.
+description: Kıyafet güvesi nasıl önlenir? Belirtiler, temiz saklama, düzenli kontrol, bulaşmada yapılacaklar ve naftalin yerine kullanılabilecek önlemler.
 category: temizlik
 date: '2026-11-30'
 draft: true
@@ -12,6 +12,10 @@ faq:
   a: Genellikle hayvansal lifleri tercih ederler; ancak yünlü karışımlar ve kirli pamuklular etkilenebilir.
 - q: Mutfaktaki güve ile aynı mı?
   a: Hayır; mutfakta un ve kuru gıdalarda görülen güveler farklı türlerdir.
+- q: Güve kıyafetteki deliği nasıl yapar?
+  a: Delikleri yetişkin güveler değil, larvalar açar. Larvalar yün, kaşmir ve ipek gibi hayvansal liflerdeki keratinle beslenir ve özellikle lekeli bölgeleri tercih eder.
+- q: Güve deliği tamir edilebilir mi?
+  a: Küçük delikler, özellikle örgü kazaklarda, örme tamiri ya da yama ile onarılabilir. Değerli parçalarda profesyonel bir terziye başvurmak daha iyi sonuç verir.
 ---
 
 Dolaptan çıkardığınız yün kazakta küçük delikler görüyorsanız kıyafet güvesi olabilir. Zararı yetişkin güveler değil, larvaları verir. Larvalar yün, kaşmir, ipek, kürk ve tüy gibi hayvansal lifleri (keratin içeren) yer.
@@ -46,3 +50,21 @@ Larvalar ter, yemek lekesi ve vücut yağı kalıntılarını tercih eder. Bu y�
 ## Naftalin hakkında
 
 Naftalin güçlü bir koku bırakır ve kapalı alanlarda solunması sağlık açısından önerilmez. Özellikle çocuk ve evcil hayvan olan evlerde kaçınılmalıdır.
+
+## Halı ve mobilyalardaki güveler
+
+Kıyafet güveleri yalnızca dolapta değil, yün halılarda, keçe ve kumaş kaplı mobilyalarda da yaşayabilir. Özellikle mobilyaların altında kalan ve süpürgenin ulaşmadığı halı bölgeleri risklidir. Yün halıları düzenli olarak her iki yüzünden süpürmek, yılda bir yer değiştirmek ve kenarlarını kontrol etmek bulaşmayı erken fark etmenizi sağlar. Halıda yoğun bir bulaşma varsa profesyonel halı yıkama ve güve önleyici işlem yaptırmak en etkili çözümdür.
+
+## İkinci el ve vintage kıyafetler
+
+İkinci el yün ve kürk ürünler eve güve taşıyabilir. Bu tür kıyafetleri gardıroba koymadan önce kontrol edin ve etiket izin veriyorsa yıkayın ya da kuru temizlemeye verin. Yıkanamayan ürünleri birkaç gün dondurucuda bekletmek, varsa larva ve yumurtalara karşı uygulanan pratik bir önlemdir.
+
+## Güve tuzakları nasıl kullanılır?
+
+Feromon tuzakları yalnızca yetişkin erkek güveleri çeker ve yakalar. Bu tuzaklar bulaşmayı tek başına sona erdirmez, ancak dolapta güve olup olmadığını ve sorunun ne kadar yaygın olduğunu anlamanızı sağlar. Tuzakları gardıropta ve yün halıların yakınına yerleştirip birkaç haftada bir kontrol edin. Tuzağa sürekli güve yakalanıyorsa daha kapsamlı bir temizlik ve kontrol gerekir.
+
+## Sık yapılan hatalar
+
+- **Kirli yün kıyafetleri kaldırmak:** Larvaların en sevdiği besin kaynağı oluşur.
+- **Dolabı aylarca açmamak:** Güveler rahatsız edilmeyen ortamda çoğalır.
+- **Sadece lavanta keselerine güvenmek:** Tek başına yeterli koruma sağlamaz.
