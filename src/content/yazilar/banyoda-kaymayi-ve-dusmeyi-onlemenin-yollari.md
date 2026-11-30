@@ -1,23 +1,38 @@
 ---
 title: Banyoda Kaymayı ve Düşmeyi Önlemenin Yolları
 slug: banyoda-kaymayi-ve-dusmeyi-onlemenin-yollari
-description: Banyo kazaları özellikle yaşlılar ve çocuklar için risklidir. Kaymaz paspas, tutunma barı, aydınlatma ve düzenle banyoyu güvenli hale getirin.
+description: >-
+  Banyo kazaları özellikle yaşlılar ve çocuklar için risklidir. Kaymaz paspas,
+  tutunma barı, aydınlatma ve düzenle banyoyu güvenli hale getirin.
 category: bakim-onarim
-date: '2026-11-30'
+date: 2026-12-15T04:46
+updated: 2026-11-30
 draft: true
+image: /images/pexels-hugoteconecta-641939723-37567709.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Kaymaz paspas neden kayıyor?
-  a: Vantuzlar kirli ya da zemin sabunlu olabilir. Paspası ve zemini temizleyip vantuzların tam oturmasını sağlayın.
-- q: Tutunma barını kendim takabilir miyim?
-  a: Takılabilir; ancak duvar malzemesine uygun dübel kullanılmalı ve bar ağırlık testi yapılmalıdır. Emin değilseniz bir ustaya yaptırın.
-- q: Banyoda en çok nerede düşme olur?
-  a: Düşmeler çoğunlukla küvete girip çıkarken, duş sonrası ıslak zemine basarken ve klozetten kalkarken yaşanır. Tutunma barları ve kaymaz paspaslar bu noktalara yerleştirildiğinde en çok faydayı sağlar.
-- q: Kaymaz bant mı, kaymaz paspas mı?
-  a: Kaymaz bantlar sürekli yerinde kalır ve altında su birikmediği için küf yapmaz. Paspaslar ise daha geniş bir alanı kaplar ama düzenli olarak kaldırılıp kurutulması gerekir. Temizlik kolaylığı isteyenler için bant daha pratiktir.
+  - q: Kaymaz paspas neden kayıyor?
+    a: >-
+      Vantuzlar kirli ya da zemin sabunlu olabilir. Paspası ve zemini temizleyip
+      vantuzların tam oturmasını sağlayın.
+  - q: Tutunma barını kendim takabilir miyim?
+    a: >-
+      Takılabilir; ancak duvar malzemesine uygun dübel kullanılmalı ve bar
+      ağırlık testi yapılmalıdır. Emin değilseniz bir ustaya yaptırın.
+  - q: Banyoda en çok nerede düşme olur?
+    a: >-
+      Düşmeler çoğunlukla küvete girip çıkarken, duş sonrası ıslak zemine
+      basarken ve klozetten kalkarken yaşanır. Tutunma barları ve kaymaz
+      paspaslar bu noktalara yerleştirildiğinde en çok faydayı sağlar.
+  - q: Kaymaz bant mı, kaymaz paspas mı?
+    a: >-
+      Kaymaz bantlar sürekli yerinde kalır ve altında su birikmediği için küf
+      yapmaz. Paspaslar ise daha geniş bir alanı kaplar ama düzenli olarak
+      kaldırılıp kurutulması gerekir. Temizlik kolaylığı isteyenler için bant
+      daha pratiktir.
 ---
-
 Banyo, ev kazalarının en sık yaşandığı yerlerden biridir. Islak ve kaygan zemin, sert yüzeyler ve dar alan düşme riskini artırır. Özellikle evde yaşlı ya da küçük çocuk varsa birkaç önlem büyük fark yaratır.
 
 ## Zemin
