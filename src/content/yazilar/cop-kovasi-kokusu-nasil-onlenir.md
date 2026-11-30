@@ -1,19 +1,27 @@
 ---
 title: Çöp Kovası Kokusu Nasıl Önlenir?
 slug: cop-kovasi-kokusu-nasil-onlenir
-description: 'Mutfak çöp kovasındaki kötü kokuyu önlemenin pratik yolları: torba seçimi, kova temizliği, ıslak atıkların yönetimi ve karbonat.'
+description: >-
+  Mutfak çöp kovasındaki kötü kokuyu önlemenin pratik yolları: torba seçimi,
+  kova temizliği, ıslak atıkların yönetimi ve karbonat.
 category: mutfak
-date: '2026-11-30'
+date: 2026-12-15T03:44
+updated: 2026-11-30
 draft: true
+image: /images/pexels-cup-of-couple-6632867.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Sirkeli sprey kokuyu geçirir mi?
-  a: Kovayı yıkadıktan sonra sirkeli suyla silmek kokuyu azaltabilir; ancak asıl çözüm düzenli yıkama ve ıslak atık yönetimidir.
-- q: Çöp kovasında küçük sinekler oluşuyor, ne yapmalı?
-  a: Torbaları sık değiştirin, kovayı yıkayın ve meyve kabuklarını uzun süre bekletmeyin.
+  - q: Sirkeli sprey kokuyu geçirir mi?
+    a: >-
+      Kovayı yıkadıktan sonra sirkeli suyla silmek kokuyu azaltabilir; ancak
+      asıl çözüm düzenli yıkama ve ıslak atık yönetimidir.
+  - q: Çöp kovasında küçük sinekler oluşuyor, ne yapmalı?
+    a: >-
+      Torbaları sık değiştirin, kovayı yıkayın ve meyve kabuklarını uzun süre
+      bekletmeyin.
 ---
-
 Mutfakta kötü koku varsa ilk bakılacak yer çöp kovasıdır. Koku genellikle torbadan sızan sıvıların kovanın dibinde birikmesinden ve uzun süre bekleyen ıslak atıklardan kaynaklanır.
 
 ## Kovayı düzenli yıkayın
