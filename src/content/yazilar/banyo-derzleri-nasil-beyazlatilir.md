@@ -1,24 +1,39 @@
 ---
-image: /images/banyo-derzleri-nasil-beyazlatilir.webp
-imageAlt: "Sarı eldivenli eller sünger ve sprey şişesiyle beyaz banyo fayanslarını temizliyor"
-imageCredit: "Karola G / Pexels"
-title: "Banyo Derzleri Nasıl Beyazlatılır? 3 Kolay Yöntem"
+title: Banyo Derzleri Nasıl Beyazlatılır? 3 Kolay Yöntem
 slug: banyo-derzleri-nasil-beyazlatilir
-description: "Kararmış banyo derzlerini karbonat macunu, oksijenli ağartıcı ve küf için seyreltilmiş çamaşır suyuyla beyazlatma adımları. Derzlerin tekrar kararmaması için öneriler."
+description: >-
+  Kararmış banyo derzlerini karbonat macunu, oksijenli ağartıcı ve küf için
+  seyreltilmiş çamaşır suyuyla beyazlatma adımları. Derzlerin tekrar kararmaması
+  için öneriler.
 category: temizlik
 date: 2026-11-30
+updated: 2026-11-30
+draft: false
+image: /images/pexels-karola-g-4239007.jpg
+imageAlt: >-
+  Sarı eldivenli eller sünger ve sprey şişesiyle beyaz banyo fayanslarını
+  temizliyor
 imageType: stok
-shortAnswer: "Kararmış banyo derzlerini beyazlatmanın en kolay yolu karbonat macunudur. Karbonatı az suyla macun kıvamına getirip derzlere sürün, 15-20 dakika bekletin, eski bir diş fırçasıyla ovup durulayın. Leke çıkmazsa toz oksijenli ağartıcıya geçin. Hiçbiri işe yaramıyorsa derzi yenilemek gerekebilir."
+imageCredit: Karola G / Pexels
+shortAnswer: >-
+  Kararmış banyo derzlerini beyazlatmanın en kolay yolu karbonat macunudur.
+  Karbonatı az suyla macun kıvamına getirip derzlere sürün, 15-20 dakika
+  bekletin, eski bir diş fırçasıyla ovup durulayın. Leke çıkmazsa toz oksijenli
+  ağartıcıya geçin. Hiçbiri işe yaramıyorsa derzi yenilemek gerekebilir.
 featured: false
 popular: false
-draft: false
 faq:
-  - q: "Derzleri sirkeyle temizlemek doğru mu?"
-    a: "Sirke asidik olduğu için çimento esaslı derzleri sık kullanımda aşındırabilir. Ara sıra kullanılabilir ama karbonat ve oksijenli ağartıcı daha güvenli seçeneklerdir."
-  - q: "Derz kalemi işe yarar mı?"
-    a: "Temizlikten sonra bile rengi açılmayan derzlerde beyaz derz kalemi görüntüyü hızlıca toparlar. Kalıcı çözüm değildir, zamanla yenilenmesi gerekir."
+  - q: Derzleri sirkeyle temizlemek doğru mu?
+    a: >-
+      Sirke asidik olduğu için çimento esaslı derzleri sık kullanımda
+      aşındırabilir. Ara sıra kullanılabilir ama karbonat ve oksijenli ağartıcı
+      daha güvenli seçeneklerdir.
+  - q: Derz kalemi işe yarar mı?
+    a: >-
+      Temizlikten sonra bile rengi açılmayan derzlerde beyaz derz kalemi
+      görüntüyü hızlıca toparlar. Kalıcı çözüm değildir, zamanla yenilenmesi
+      gerekir.
 ---
-
 Banyoda bulunan derzler gözenekli yapıda olduğundan dolayı kireç, nem ve sabun artığını kolayca emebilmektedir. Derzler, bu birikintiler nedeniyle zaman içinde grileşmeye hatta küflenmeye başlayabilir. Doğru yöntemler sayesinde derzleri ilk günkü haline döndürmek mümkün olabilir.
 
 ## Gerekli malzemeler
