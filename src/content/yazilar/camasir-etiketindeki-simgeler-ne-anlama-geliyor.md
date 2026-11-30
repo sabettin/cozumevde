@@ -1,21 +1,32 @@
 ---
 title: Çamaşır Etiketindeki Simgeler Ne Anlama Geliyor?
 slug: camasir-etiketindeki-simgeler-ne-anlama-geliyor
-description: Kıyafet etiketlerindeki yıkama, ağartma, kurutma, ütüleme ve kuru temizleme simgelerinin anlamları. Kıyafetlerinizi doğru yıkayın.
+description: >-
+  Kıyafet etiketlerindeki yıkama, ağartma, kurutma, ütüleme ve kuru temizleme
+  simgelerinin anlamları. Kıyafetlerinizi doğru yıkayın.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T22:26
+updated: 2026-11-30
 draft: true
+image: /images/pexels-cristian-rojas-8030176.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Etikette 30 yazıyorsa 40'ta yıkarsam ne olur?
-  a: Bazı kumaşlar sorun çıkarmaz, ancak renk akması, çekme ya da şekil bozulması riski artar. Belirtilen sıcaklığı aşmamak en güvenlisidir.
-- q: '"Sadece elde yıkayın" yazan kıyafet makinede yıkanır mı?'
-  a: Makinenizin el yıkama veya yün programı varsa, fileyle ve soğuk suda dikkatli şekilde denenebilir; ancak risk size aittir.
-- q: Etiketi olmayan kıyafet nasıl yıkanmalı?
-  a: Etiketi olmayan bir kıyafeti en güvenli seçenekle, yani 30 derecede, hassas programda ve düşük sıkma devriyle yıkayın. Kurutma makinesi yerine asarak kurutun. Bu ayarlar çoğu kumaş için risksizdir.
+  - q: Etikette 30 yazıyorsa 40'ta yıkarsam ne olur?
+    a: >-
+      Bazı kumaşlar sorun çıkarmaz, ancak renk akması, çekme ya da şekil
+      bozulması riski artar. Belirtilen sıcaklığı aşmamak en güvenlisidir.
+  - q: "\"Sadece elde yıkayın\" yazan kıyafet makinede yıkanır mı?"
+    a: >-
+      Makinenizin el yıkama veya yün programı varsa, fileyle ve soğuk suda
+      dikkatli şekilde denenebilir; ancak risk size aittir.
+  - q: Etiketi olmayan kıyafet nasıl yıkanmalı?
+    a: >-
+      Etiketi olmayan bir kıyafeti en güvenli seçenekle, yani 30 derecede,
+      hassas programda ve düşük sıkma devriyle yıkayın. Kurutma makinesi yerine
+      asarak kurutun. Bu ayarlar çoğu kumaş için risksizdir.
 ---
-
 Bir kazağın tek yıkamada çekmesi ya da beyaz gömleğin lekelenmesi çoğu zaman etiketteki küçük simgelerin göz ardı edilmesinden kaynaklanır. Uluslararası bakım simgeleri beş temel şekle dayanır. Bu şekilleri öğrendiğinizde tüm etiketleri okuyabilirsiniz.
 
 ## 1. Leğen: Yıkama
