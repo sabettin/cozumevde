@@ -12,6 +12,10 @@ faq:
   a: Uzun tatillerde boşaltıp kapatabilir, kapağını aralık bırakarak koku ve küfü önleyebilirsiniz. Kısa tatillerde açık bırakmak daha pratiktir.
 - q: Buzdolabının üstüne eşya koymak zararlı mı?
   a: Mikrodalga gibi ısı üreten cihazlar ya da havalandırmayı engelleyen eşyalar verimi düşürebilir.
+- q: Buzdolabı kapağı açık kalırsa ne olur?
+  a: Kapak uzun süre açık kalırsa içerideki sıcaklık yükselir, kompresör uzun süre çalışarak fazla enerji harcar ve gıdaların güvenliği risk altına girebilir. Kapak açık uyarısı olan modeller bu konuda yardımcı olur.
+- q: Yeni buzdolabı ne kadar tasarruf sağlar?
+  a: Tasarruf, eski cihazın yaşına ve verimine bağlıdır. Enerji etiketindeki yıllık tüketim değerini eski cihazınızın tahmini tüketimiyle karşılaştırarak yaklaşık farkı hesaplayabilirsiniz.
 ---
 
 Buzdolabı evde hiç kapanmayan tek büyük cihazdır. Bu yüzden küçük verimlilik kayıpları yıl boyunca birikerek faturaya yansır. Neyse ki buzdolabını daha verimli çalıştırmak için yapılabilecek çok şey var.
@@ -47,3 +51,25 @@ Eski model buzdolaplarında arkadaki kondenser ızgarasında biriken toz ısı a
 ## Eski buzdolabı
 
 Çok eski buzdolapları yeni ve verimli modellere göre belirgin şekilde fazla enerji tüketebilir. Değiştirmeyi düşünüyorsanız enerji etiketindeki yıllık tüketimi karşılaştırın.
+
+## Buzdolabının dolu olması neden önemli?
+
+Dolu bir buzdolabı ve dondurucu, içindeki yiyeceklerin soğukluğu sayesinde kapak açıldığında sıcaklığını daha iyi korur. Boş bir buzdolabında ise kapak her açıldığında içerideki soğuk hava hızla dışarı çıkar ve cihaz yeniden soğutmak için daha fazla çalışır. Dondurucunuz boşsa birkaç şişe suyu dondurarak boşlukları doldurabilirsiniz. Ancak raflar arasında havanın dolaşabileceği kadar boşluk bırakmayı unutmayın.
+
+## Mevsime göre ayar
+
+Yazın mutfak sıcaklığı arttığında buzdolabı daha fazla çalışır. Bu dönemde buzdolabını güneş alan bir pencerenin önünden uzaklaştırmak ve mutfağı serin tutmak tüketimi azaltır. Bazı buzdolaplarında tatil modu bulunur; uzun süre evde olmayacağınızda bu mod soğutucu bölmeyi düşük güçte çalıştırırken dondurucuyu korur.
+
+## Yiyecekleri doğru saklamak
+
+Sıvıları ve yemekleri buzdolabına kapaklı kaplarda koymak, buzdolabının içindeki nemi azaltır. Nem azaldığında buzlanma ve kompresörün çalışma süresi de azalır. Açık kaplar ayrıca kokuların karışmasına neden olur.
+
+## Ne zaman servis gerekir?
+
+Buzdolabı sürekli çalışıyor ve hiç durmuyorsa, içerisi yeterince soğumuyorsa, arka kısmı aşırı ısınıyorsa ya da kompresörden anormal sesler geliyorsa yetkili servise başvurun. Gaz kaçağı ya da termostat arızası gibi sorunlar hem tüketimi artırır hem de gıdaların bozulmasına yol açar.
+
+## Sık yapılan hatalar
+
+- **Buzdolabını kalorifer yanına koymak:** Cihaz sürekli zorlanır.
+- **Contayı hiç kontrol etmemek:** Küçük bir kaçak bile tüketimi artırır.
+- **Sıcak tencereyi doğrudan koymak:** İç sıcaklık yükselir, diğer gıdalar da etkilenir.

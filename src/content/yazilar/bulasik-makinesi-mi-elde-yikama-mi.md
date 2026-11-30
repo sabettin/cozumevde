@@ -1,7 +1,7 @@
 ---
 title: Bulaşık Makinesi mi, Elde Yıkama mı? Hangisi Daha Tasarruflu?
 slug: bulasik-makinesi-mi-elde-yikama-mi
-description: Bulaşık makinesi ile elde yıkamanın su ve enerji tüketimi karşılaştırması. Makineyi en verimli kullanmanın yolları.
+description: Bulaşık makinesi mi, elde yıkama mı daha tasarruflu? Su ve enerji karşılaştırması, makineyi verimli kullanma ve elde yıkamada tasarruf yöntemleri.
 category: tasarruf
 date: '2026-11-30'
 draft: true
@@ -12,6 +12,10 @@ faq:
   a: Çok zamanlı tarifeniz varsa gece daha ucuz olabilir. Ancak su kaçağı riskine karşı makineyi uyurken ya da evden çıkarken çalıştırma konusunda temkinli olun.
 - q: Hızlı program tasarruflu mu?
   a: Kısa sürer ama genellikle yüksek sıcaklıkta çalıştığı için eko programa göre daha fazla enerji harcayabilir.
+- q: Bulaşık makinesi günde kaç kez çalıştırılmalı?
+  a: Makineyi belirli bir sayıya göre değil, doluluğuna göre çalıştırmak en doğrusudur. Kalabalık evlerde günde bir kez, küçük evlerde ise birkaç günde bir tam yükle çalıştırmak genellikle yeterlidir.
+- q: Bulaşık makinesinde ön durulama programı gerekli mi?
+  a: Makineyi hemen çalıştırmayacaksanız ve bulaşıklar birkaç gün bekleyecekse, kısa ön durulama programı artıkların kurumasını ve kokuyu önler. Aynı gün çalıştıracaksanız gerek yoktur.
 ---
 
 Birçok kişi bulaşık makinesinin daha fazla su ve elektrik harcadığını düşünür. Oysa modern bulaşık makineleri, özellikle tam doluyken çalıştırıldığında, elde yıkamaya göre genellikle çok daha az su kullanır.
@@ -37,3 +41,21 @@ Bulaşık makinesi aynı suyu döngüsel olarak tekrar tekrar püskürtür. Elde
 ## Doğru yerleştirme
 
 Bulaşıkları üst üste bindirmeden, püskürtme kollarının dönmesini engellemeyecek şekilde yerleştirin. Kötü yerleşim yüzünden ikinci kez yıkanan bulaşık hem zaman hem enerji kaybıdır.
+
+## Su ve enerji karşılaştırması
+
+Elde bulaşık yıkarken suyun büyük kısmı musluğun açık kaldığı sürede boşa akar. Bir bulaşık makinesi ise tam yükte, aynı miktarda bulaşığı genellikle çok daha az suyla yıkar. Enerji tarafında ise makinenin suyu ısıtmak için harcadığı elektrik, elde yıkamada kombi ya da termosifonun suyu ısıtmak için harcadığı enerjiyle karşılaştırılmalıdır. Çoğu durumda tam dolu bir makine ve eko program, akan sıcak suyla elde yıkamaya göre daha avantajlıdır.
+
+## Makine almak mantıklı mı?
+
+Kalabalık ailelerde ve günde birçok öğün yemek pişirilen evlerde bulaşık makinesi hem tasarruf hem de zaman açısından avantaj sağlar. Tek ya da iki kişilik evlerde ise makinenin dolması günler sürebilir; bu durumda kompakt ya da yarım yük programı olan modeller ya da doğru yöntemle elde yıkama daha uygun olabilir. Makine alırken enerji etiketindeki su ve enerji tüketimini karşılaştırmak, uzun vadede doğru seçimi yapmanızı sağlar.
+
+## Elde yıkamayı tasarruflu yapmak
+
+Elde yıkamayı tercih ediyorsanız bulaşıkları biriktirip bir kerede yıkayın. Bir leğen sıcak deterjanlı suda yıkayıp ikinci bir leğende ya da kısa süre açılan musluk altında toplu olarak durulayın. Böylece akan suyla yıkamaya göre suyun büyük kısmından tasarruf edersiniz.
+
+## Sık yapılan hatalar
+
+- **Makineyi yarım yükle sık sık çalıştırmak:** Tasarruf avantajı ortadan kalkar.
+- **Her yıkamada yoğun program seçmek:** Hafif kirli bulaşık için gereksiz enerji harcanır.
+- **Deterjanı fazla kullanmak:** Bulaşıklarda kalıntı kalır ve tekrar yıkamak gerekebilir.

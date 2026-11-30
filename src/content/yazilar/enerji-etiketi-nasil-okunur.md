@@ -12,6 +12,10 @@ faq:
   a: Daha düşük sıcaklıkta daha uzun süre yıkayarak aynı temizliği daha az enerjiyle sağlar.
 - q: Gürültü seviyesi ne kadar önemli?
   a: Açık mutfaklarda ve küçük evlerde düşük dB değeri konforu belirgin şekilde artırır.
+- q: Enerji etiketindeki QR kod ne işe yarar?
+  a: QR kod, ürünün Avrupa ürün veri tabanındaki kaydına yönlendirir. Burada etikette yer almayan daha ayrıntılı teknik bilgilere ve ürün bilgi sayfasına ulaşabilirsiniz.
+- q: Enerji sınıfı yüksek cihaz her zaman daha mı pahalıdır?
+  a: Genellikle daha verimli cihazların satın alma fiyatı daha yüksektir, ancak kullanım ömrü boyunca daha az enerji harcadıkları için toplam maliyette avantaj sağlayabilirler. Karşılaştırmayı yıllık tüketim üzerinden yapmak en doğrusudur.
 ---
 
 Beyaz eşya alırken fiyat kadar önemli bir diğer kriter, cihazın yıllar boyunca ne kadar enerji tüketeceğidir. Ürünlerin üzerindeki enerji etiketi bu bilgiyi standart bir formatta sunar.
@@ -39,3 +43,25 @@ Avrupa'da 2021'den itibaren birçok ürün grubunda enerji etiketi yeniden düze
 ## İhtiyacınız kadar büyüklük
 
 Gereğinden büyük cihaz almak hem enerji hem de alan israfıdır. Aile büyüklüğünüze uygun kapasite seçin.
+
+## Cihaz türüne göre önemli değerler
+
+- **Buzdolabı:** Yıllık enerji tüketimi, soğutucu ve dondurucu hacmi, gürültü seviyesi.
+- **Çamaşır makinesi:** 100 yıkama başına enerji tüketimi, yıkama başına su tüketimi, kapasite, sıkma verimliliği sınıfı ve eko program süresi.
+- **Bulaşık makinesi:** 100 yıkama başına enerji tüketimi, yıkama başına su tüketimi, kişilik takım kapasitesi ve gürültü.
+- **Kurutma makinesi:** Enerji tüketimi, kurutma verimliliği ve yoğuşma sınıfı.
+- **Televizyon:** Standart ve yüksek dinamik aralık modlarındaki güç tüketimi.
+
+## Yıllık maliyet hesabı örneği
+
+Etiketteki yıllık tüketim değerini kWh cinsinden alın ve elektrik faturanızda yazan birim fiyatla çarpın. Örneğin yılda belirli bir kWh tüketen bir buzdolabı için bu çarpım, cihazın yaklaşık yıllık elektrik maliyetini verir. İki model arasındaki yıllık tüketim farkını bu şekilde paraya çevirdiğinizde, daha verimli modelin ek fiyatını kaç yılda geri kazandıracağını kolayca görebilirsiniz. Beyaz eşyaların uzun yıllar kullanıldığını düşündüğünüzde, verimli model çoğu zaman daha ekonomik bir seçim olur.
+
+## Etiket dışında dikkat edilecekler
+
+Enerji etiketi standart test koşullarına göre hazırlanır. Gerçek tüketim, kullanım alışkanlıklarınıza göre değişir. Çamaşır makinesini her zaman yüksek sıcaklıkta yıkayan bir evde tüketim etikettekinden yüksek olur. Bu yüzden verimli bir cihaz almak kadar onu verimli kullanmak da önemlidir.
+
+## Sık yapılan hatalar
+
+- **Eski ve yeni ölçeği karıştırmak:** Eski A+++ ile yeni A aynı anlama gelmez.
+- **Kapasiteyi göz ardı etmek:** Büyük cihazın toplam tüketimi daha fazla olabilir.
+- **Sadece satın alma fiyatına bakmak:** Kullanım ömrü boyunca harcanan enerji maliyeti çoğu zaman fiyat farkından büyüktür.

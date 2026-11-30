@@ -1,7 +1,7 @@
 ---
 title: Yazın Evi Klimasız Serin Tutmanın 10 Yolu
 slug: yazin-evi-klimasiz-serin-tutmanin-10-yolu
-description: Sıcak yaz günlerinde evi serin tutmak için perde, havalandırma saatleri, vantilatör ve ısı kaynaklarını azaltma gibi klima kullanmadan uygulanabilecek yöntemler.
+description: 'Yazın evi klimasız serin tutmanın 10 yolu: güneşi engelleme, doğru saatte havalandırma, vantilatör kullanımı ve ısı kaynaklarını azaltma önerileri.'
 category: tasarruf
 date: '2026-11-30'
 draft: true
@@ -12,6 +12,8 @@ faq:
   a: Kuru iklimlerde buharlaşma ile bir miktar serinlik sağlayabilir; nemli bölgelerde nemi artırarak bunaltıcı olabilir.
 - q: Buz kalıbını vantilatörün önüne koymak serinletir mi?
   a: Kısa süreli ve sınırlı bir etki sağlar.
+- q: Evi serin tutmak için hangi saatlerde pencere açılmalı?
+  a: Dış havanın içeriden serin olduğu sabah erken saatler ve güneş battıktan sonraki akşam ve gece saatleri havalandırma için en uygun zamanlardır. Gün ortasında pencereleri kapalı tutmak sıcak havanın içeri girmesini önler.
 ---
 
 Klima her evde bulunmayabilir ya da sürekli kullanmak bütçeyi zorlayabilir. Birkaç basit yöntemle evinizin sıcaklığını birkaç derece düşürmek mümkündür.
@@ -59,3 +61,25 @@ Nemli sıcak hava daha bunaltıcıdır. Banyodan sonra aspiratör çalıştırı
 ## Sıcak çarpmasına dikkat
 
 Aşırı sıcak günlerde bol su için, en sıcak saatlerde dışarı çıkmaktan kaçının. Yaşlılar, bebekler ve kronik hastalığı olanlar sıcaktan daha çok etkilenir. Baş dönmesi, bulantı ve bilinç bulanıklığı gibi belirtilerde tıbbi yardım alın.
+
+## Yatak odasında serin bir gece
+
+Sıcak yaz gecelerinde uykuyu kolaylaştırmak için yatak odasının perdelerini gün boyu kapalı tutun ve akşam güneş battıktan sonra pencereleri açarak odayı havalandırın. Pamuklu ve keten nevresimler teri emer ve vücudun serin kalmasına yardımcı olur. Yatmadan önce ılık bir duş almak da vücut ısısını düşürür. Mümkünse yaz aylarında evin en serin odasında, genellikle kuzeye bakan ya da alt kattaki odada uyumak iyi bir seçenektir.
+
+## Balkon ve teras
+
+Güneş alan balkonlar evin içine ısı taşır. Balkona tente, bambu perde ya da sarmaşık bitkiler yerleştirmek hem balkonu serinletir hem de içeriye giren ısıyı azaltır. Balkon zeminini akşamları suyla ıslatmak, buharlaşma yoluyla çevresini bir miktar serinletebilir.
+
+## Mutfakta serin kalmak
+
+Yaz aylarında ocak ve fırın kullanımını en aza indirmek evin ısınmasını önemli ölçüde azaltır. Soğuk çorbalar, salatalar ve zeytinyağlılar yaz menüsü için idealdir. Pişirme gerekiyorsa sabah erken ya da akşam saatlerinde yapın ve aspiratörü çalıştırarak sıcak havayı dışarı atın. Elektrikli su ısıtıcısı ve düdüklü tencere gibi kısa sürede pişiren aletler mutfağı daha az ısıtır.
+
+## Su için
+
+Sıcak havalarda vücudun serin kalması için bol su içmek en önemli önlemdir. Susamayı beklemeden gün içine yayarak su içmek ve kafeinli, şekerli içecekleri sınırlamak sıcak çarpması riskini azaltır.
+
+## Sık yapılan hatalar
+
+- **Gündüz pencereleri açık bırakmak:** Dışarıdaki sıcak hava içeri dolar.
+- **Koyu renkli kalın perdeler:** Güneşin ısısını emip odaya yayar.
+- **Vantilatörü kapalı odada uzun süre çalıştırmak:** Sadece sıcak havayı döndürür.

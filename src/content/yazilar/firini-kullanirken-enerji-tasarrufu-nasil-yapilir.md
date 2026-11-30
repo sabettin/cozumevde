@@ -12,6 +12,10 @@ faq:
   a: Kullanılmayan tepsiler ısının dağılımını etkileyebilir; ihtiyaç yoksa çıkarın.
 - q: Doğalgazlı fırın daha mı ekonomik?
   a: Enerji fiyatlarına ve cihazın verimine bağlıdır; bölgenizdeki birim fiyatları karşılaştırmak gerekir.
+- q: Fırın camı kirli olunca enerji tüketimi artar mı?
+  a: Kirli cam doğrudan tüketimi artırmaz, ancak içerisini göremediğiniz için kapağı daha sık açmanıza neden olur. Bu da ısı kaybına ve pişirme süresinin uzamasına yol açar.
+- q: Ankastre fırın mı, set üstü mini fırın mı daha tasarruflu?
+  a: Küçük porsiyonlar için mini fırınlar daha küçük bir hacmi ısıttığı için genellikle daha az enerji harcar. Büyük tepsiler ve kalabalık sofralar için ise ankastre fırın daha verimlidir.
 ---
 
 Elektrikli fırın yüksek güçte çalışan bir cihazdır. Sık kullanılan fırın, elektrik faturasında fark edilir bir pay alabilir. Birkaç kullanım alışkanlığı hem enerji hem de zaman kazandırır.
@@ -47,3 +51,25 @@ Az miktarda yemeği ısıtmak ya da küçük porsiyon pişirmek için mikrodalga
 ## Doğru kap seçimi
 
 Cam ve seramik kaplar ısıyı iyi tutar; bazı tariflerde sıcaklığı bir miktar düşürmeye imkân tanır.
+
+## Fırın içinde doğru yerleşim
+
+Fırının içinde tepsiyi doğru rafa yerleştirmek pişirmenin eşit olmasını sağlar ve gereksiz uzun pişirmeyi önler. Çoğu yemek için orta raf idealdir. Fanlı modda birden fazla tepsi kullanılabilir, ancak tepsilerin arasında havanın dolaşabileceği kadar boşluk bırakın. Fırının tabanına folyo sermek ısı dağılımını bozabileceği için önerilmez.
+
+## Tencere ve tepsi boyutu
+
+Az miktarda yemek için büyük bir tepsi kullanmak, ısının gereksiz yere geniş bir yüzeyi ısıtmasına neden olur. Yemek miktarına uygun boyutta bir kap seçmek hem pişirme süresini kısaltır hem de yemeğin kurumasını önler. Koyu renkli metal tepsiler ısıyı daha hızlı emer; bu tepsilerde sıcaklığı bir miktar düşürmek gerekebilir.
+
+## Toplu pişirme
+
+Hafta içi yemeklerini hafta sonu toplu olarak pişirip porsiyonlara ayırmak, fırını her gün ayrı ayrı çalıştırmaktan çok daha tasarrufludur. Fırın zaten sıcakken ekmek kızartmak, sebze közlemek ya da granola gibi atıştırmalıkları hazırlamak, aynı ısıdan birden fazla şekilde yararlanmanızı sağlar.
+
+## Kendi kendini temizleme programı
+
+Pirolitik temizleme programı olan fırınlarda bu program çok yüksek sıcaklıklarda çalıştığı için önemli miktarda enerji harcar. Programı ancak fırın gerçekten kirlendiğinde ve mümkünse bir pişirmenin hemen ardından, fırın hâlâ sıcakken başlatmak daha verimlidir.
+
+## Sık yapılan hatalar
+
+- **Fırını boş yere uzun süre ön ısıtmak:** Lamba söndükten sonra yemeği bekletmeden koyun.
+- **Kapağı sık sık açmak:** Isı kaybı pişirme süresini uzatır.
+- **Az miktarda yemek için büyük fırını çalıştırmak:** Küçük cihazlar bu iş için daha ekonomiktir.

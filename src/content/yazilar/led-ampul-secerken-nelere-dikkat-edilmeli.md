@@ -12,6 +12,8 @@ faq:
   a: Uyumsuz dimmer, kalitesiz sürücü devresi ya da elektrik tesisatındaki dalgalanmalar neden olabilir.
 - q: Kapalı armatürde LED kullanılır mı?
   a: LED'ler ısıya duyarlıdır; kapalı armatürler için uygun olduğu belirtilen modelleri seçin.
+- q: LED ampul bozulunca nereye atılır?
+  a: LED ampuller elektronik bileşen içerdiği için evsel çöpe değil, elektronik atık toplama noktalarına bırakılmalıdır. Bazı marketler ve belediyeler bu tür atıklar için toplama kutuları bulundurur.
 ---
 
 LED ampuller enerji tasarrufu ve uzun ömür sağlar. Ancak raflarda onlarca seçenek olduğunda hangisinin doğru olduğunu bilmek zorlaşır. Eski akkor ampullerde baktığımız "watt" değeri artık parlaklığı tam olarak göstermez.
@@ -51,3 +53,29 @@ Işık ayarlı (dimmer) anahtar kullanıyorsanız ambalajda "dimmable" yazan LED
 ## Enerji etiketi ve ömür
 
 Ambalajda yazan saat cinsinden ömür ve enerji sınıfı, karşılaştırma yapmanızı sağlar. Çok ucuz ve markasız ürünlerde ömür ve ışık kalitesi beklentinin altında kalabilir.
+
+## Odalara göre öneriler
+
+- **Salon ve yatak odası:** 2700-3000K sıcak beyaz ışık, gerekirse dimmer uyumlu ampullerle akşamları daha loş bir ortam.
+- **Mutfak:** Tezgâh üstü için 4000K nötr beyaz ve yüksek CRI değerli ampuller; yemeklerin rengini doğal gösterir.
+- **Banyo:** Ayna çevresinde 4000K civarında, renkleri doğru gösteren bir ışık makyaj ve tıraş için idealdir. Islak alanlarda kullanılacak armatürlerin neme dayanıklı olmasına dikkat edin.
+- **Çalışma alanı:** 4000K ve yeterli lümen değeri göz yorgunluğunu azaltır.
+- **Koridor ve antre:** Hareket sensörlü armatürlerle kullanılan düşük lümenli LED'ler yeterlidir.
+
+## Işık açısı
+
+Spot lambalarda ışık açısı önemlidir. Dar açılı spotlar belirli bir noktayı aydınlatmak için, geniş açılı spotlar ise genel aydınlatma için uygundur. Tavanınız alçaksa geniş açılı spotlar daha eşit bir ışık sağlar. Bu bilgi genellikle ambalajda derece cinsinden yazılır.
+
+## LED ömrünü uzatmak
+
+LED ampullerin ömrü ısıdan etkilenir. Havalandırması olmayan kapalı armatürlerde kullanılacaksa ambalajda bu tür armatürler için uygun olduğu belirtilen ampulleri seçin. Ampulü çok sık açıp kapatmak LED'lere eski ampuller kadar zarar vermez, ancak düşük kaliteli sürücü devreleri erken arızalanabilir.
+
+## Tasarruf ne kadar?
+
+LED ampuller, aynı ışığı veren akkor ampullere göre çok daha az enerji harcar ve kat kat uzun ömürlüdür. Evdeki en çok kullanılan lambalardan başlayarak LED'e geçmek, faturada en hızlı farkı yaratır. Az kullanılan depo ve kiler lambalarını ise mevcut ampuller bozuldukça değiştirmek yeterlidir.
+
+## Sık yapılan hatalar
+
+- **Sadece watt değerine bakmak:** Parlaklık için lümen değerine bakın.
+- **Bütün evde aynı renk sıcaklığını kullanmak:** Her alan farklı bir ışık ihtiyacına sahiptir.
+- **Dimmer'a uyumsuz ampul takmak:** Titreme ve kısa ömür sorunlarına yol açar.
