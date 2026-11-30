@@ -12,6 +12,8 @@ faq:
   a: Rüzgâr ve hava basıncı değişimleri kanalizasyon havalandırma borusundaki akışı etkileyebilir. Sifonlar doluysa kokunun içeri girmemesi gerekir.
 - q: Yumurta kokusu geliyorsa?
   a: Kanalizasyon gazı olabilir. Doğalgaz kokusundan şüpheleniyorsanız hemen ortamı havalandırın ve 187 Doğalgaz Acil hattını arayın.
+- q: Banyodaki koku için oda spreyi kullanmak doğru mu?
+  a: Oda spreyi kokuyu yalnızca kısa süreliğine örter ve kaynağı ortadan kaldırmaz. Kaynağı bulup temizledikten sonra hafif bir koku isterseniz karbonat ya da kurutulmuş lavanta gibi doğal yöntemleri tercih edebilirsiniz.
 ---
 
 Banyo yeni temizlendiği halde kötü kokuyorsa sorun genellikle görünmeyen bir yerdedir. Kokunun türüne ve geldiği yere göre nedeni tespit edebilirsiniz.
@@ -47,3 +49,38 @@ Kurumayan tekstiller kısa sürede ekşi bir koku yayar. Havluları açık şeki
 ## Geçici çözümler
 
 Bir kase karbonat, kurutulmuş lavanta ya da kahve telvesi kokuyu yumuşatabilir. Ancak kaynağı bulmadan kalıcı çözüm olmaz.
+
+## Kokunun türüne göre ipucu
+
+- **Kanalizasyon kokusu:** Kurumuş sifon, gevşek gider bağlantısı ya da bozulmuş klozet contası.
+- **Ekşi ve rutubet kokusu:** Nemli havlu, paspas ve küf.
+- **Keskin amonyak kokusu:** Klozet çevresinde, tabanında ya da zemin derzlerinde biriken idrar.
+- **Çürük yumurta kokusu:** Kanalizasyon gazı; acil olarak tesisat kontrolü gerektirebilir.
+
+Kokunun hangi saatlerde ve hangi durumda arttığını not etmek, kaynağını bulmayı kolaylaştırır.
+
+## Klozet çevresi ve zemin derzleri
+
+Klozetin dış gövdesi, arka kısmı ve zemine birleştiği bölge, en çok gözden kaçan koku kaynaklarıdır. Özellikle erkeklerin bulunduğu evlerde idrar sıçramaları klozetin dış yüzeyinde ve çevresindeki zemin derzlerinde birikir. Bu bölgeleri haftada bir deterjanlı suyla ve gerekiyorsa seyreltilmiş çamaşır suyuyla silin. Derzler sararmış ve kokuyorsa derz temizliği yapmak kokuyu belirgin şekilde azaltır.
+
+## Çamaşır sepeti
+
+Banyoda duran kirli çamaşır sepeti de koku kaynağı olabilir. Islak havlu ve kıyafetler kirli sepetinde nemli kalarak kısa sürede kokar. Islak çamaşırları sepete atmadan önce kurumaya bırakın ve havalandırma delikli bir sepet tercih edin.
+
+## Banyo çöp kovası
+
+Banyo çöp kovası küçük olduğu için çoğu zaman daha geç boşaltılır. Kapaklı bir kova kullanın, torbayı haftada en az iki kez değiştirin ve kovayı ayda bir yıkayın.
+
+## Ne zaman tesisatçı gerekir?
+
+Temizliğe ve havalandırmaya rağmen kanalizasyon kokusu devam ediyorsa, koku özellikle başka dairelerde su kullanıldığında artıyorsa ya da zeminde nem ve sararma görülüyorsa sorun tesisatta olabilir. Bu durumda bir tesisatçının gider bağlantılarını ve havalandırma borusunu kontrol etmesi gerekir.
+
+## Gerekli malzemeler
+
+- Sıvı deterjan ve sünger
+- Çamaşır suyu ve eldiven
+- Eski bir diş fırçası
+- El aynası ya da telefon kamerası (klozet kenarı altını görmek için)
+- Plastik gider teli
+
+Bu malzemelerle kokunun kaynaklarının büyük çoğunluğunu tek seferde kontrol edip temizleyebilirsiniz.

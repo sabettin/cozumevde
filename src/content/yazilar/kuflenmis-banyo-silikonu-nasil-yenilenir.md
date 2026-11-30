@@ -12,6 +12,10 @@ faq:
   a: Önerilmez; yeni silikon eskisine iyi yapışmaz ve küf altta yaşamaya devam eder.
 - q: Silikon neden hemen küfleniyor?
   a: Uygulama öncesi yüzey tam kurumamış ya da banyo yetersiz havalandırılıyor olabilir.
+- q: Silikon kaç yılda bir yenilenmeli?
+  a: Kullanım yoğunluğuna ve banyo havalandırmasına bağlı olarak silikon genellikle birkaç yıl dayanır. Küf silikonun içine işlemişse, silikon sertleşip çatlamışsa ya da kenarlardan kalkmışsa süreye bakmaksızın yenilenmelidir.
+- q: Silikon kuruması ne kadar sürer?
+  a: Silikonun yüzeyi genellikle kısa sürede kabuk bağlar, ancak tamamen kürlenmesi için ürün talimatına göre en az bir gün gerekir. Bu süre dolmadan duş almak ve silikonu ıslatmak yeni silikonun bozulmasına yol açabilir.
 ---
 
 Küvet, duşakabin ve lavabo kenarlarındaki silikon, suyun alttaki boşluklara sızmasını önler. Zamanla küflenip siyahlaşan silikon hem çirkin görünür hem de su yalıtımını kaybedebilir.
@@ -43,3 +47,27 @@ Yüzeysel küf lekeleri seyreltilmiş çamaşır suyuna batırılmış pamuk ya 
 ## Küvet ipucu
 
 Küvet kenarına silikon çekmeden önce küveti suyla doldurmak, küvetin ağırlıkla hafifçe aşağı inmesini sağlar. Silikon bu konumda kuruduğunda, küvet kullanılırken çatlama riski azalır.
+
+## Doğru silikonu seçmek
+
+Banyoda kullanılacak silikonun ambalajında "sıhhi", "banyo-mutfak" ya da "küf önleyici" ibaresi bulunmalıdır. Genel amaçlı ya da şeffaf cam silikonları nemli ortamda daha çabuk küflenebilir. Renk seçerken mevcut derz ve seramiklerle uyumlu bir ton tercih edin; beyaz silikon küf ve kiri daha belirgin gösterirken şeffaf silikon alttaki yüzeyin rengini alır.
+
+## Silikon çekerken sık yapılan hatalar
+
+- **Yüzeyi tam kurutmamak:** Silikon yapışmaz, kısa sürede kenarlardan kalkar ve altına su girer.
+- **Eski silikon parçalarını bırakmak:** Yeni silikon eski kalıntıların üzerinde düzgün tutunmaz.
+- **Çok kalın şerit çekmek:** Kalın silikon geç kurur ve yüzeyinde kırışıklıklar oluşur.
+- **Bantları silikon kuruduktan sonra çekmek:** Bant çekilirken silikon kenarları yırtılır.
+- **Erken suya maruz bırakmak:** Kurumamış silikon suyla temas edince yüzeyi bozulur ve küf tutar.
+
+## Silikonun ömrünü uzatmak
+
+Silikon yeniledikten sonra küf oluşumunu geciktirmek için her duştan sonra silikon kenarları bir bezle kurulayın. Banyoyu iyi havalandırın ve silikonun üzerinde şampuan, sabun gibi ürünlerin uzun süre kalmasına izin vermeyin. Ayda bir silikon kenarları sulandırılmış çamaşır suyuyla silmek, küf lekelerinin başlamasını önler.
+
+## Ne zaman profesyonel destek almalı?
+
+Silikonun altında su sızıntısı izleri, kabarmış fayans ya da alt kattaki tavanda leke görüyorsanız sorun yalnızca silikonla sınırlı olmayabilir. Bu durumda su yalıtımının kontrol edilmesi gerekir.
+
+## Silikon sökme sırasında dikkat
+
+Eski silikonu sökerken maket bıçağını seramik ve küvet yüzeyine paralel tutun. Bıçağın ucuyla yüzeyi kazımak akrilik küvetlerde ve parlak seramiklerde kalıcı çizikler bırakabilir. Plastik silikon sökme aparatları bu risk açısından daha güvenlidir.

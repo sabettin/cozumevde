@@ -12,6 +12,10 @@ faq:
   a: Dolabın tabanına bir kâğıt havlu sermek, olası damlamaları erken fark etmenizi sağlar.
 - q: Banyo dolabı ne sıklıkla düzenlenmeli?
   a: Üç ayda bir kısa bir ayıklama yeterlidir.
+- q: Küçük banyoda dolap yoksa ne yapılabilir?
+  a: Lavabo üstüne ince bir ayna dolap, klozet üstüne bir raf ünitesi ya da kapı arkasına asılan bir organizer takmak, dolabı olmayan küçük banyolarda yeterli depolama alanı sağlar.
+- q: Parfüm banyoda saklanır mı?
+  a: Parfümler ısı, ışık ve nem değişiminden etkilenir. Banyonun sürekli değişen sıcaklığı ve nemi parfümün kokusunu zamanla bozabilir. Parfümleri serin, karanlık bir dolapta, örneğin yatak odasında saklamak daha uygundur.
 ---
 
 Banyo dolabı, kullanılmayan şampuan şişeleri, unutulmuş krem tüpleri ve yarım kalmış temizlik ürünleriyle kolayca karmaşaya döner. Küçük bir düzenleme hem yer açar hem de sabah hazırlığını hızlandırır.
@@ -53,3 +57,31 @@ Temizlik ürünlerini ve ilaçları çocukların ulaşamayacağı yükseklikte y
 ## 6. Yedek stoku sınırlayın
 
 Her üründen en fazla bir yedek tutmak dolabın taşmasını önler.
+
+## Gerekli malzemeler
+
+- Şeffaf ve istiflenebilir kutular
+- Küçük sepetler ya da bölmeli organizerler
+- Yapışkanlı kancalar ve kapak içi sepetler
+- Etiket ve kalem
+- Nemli bez ve temizleyici (dolap içini silmek için)
+
+## Dolap içini temizleyin
+
+Dolabı boşalttığınızda iç rafları ve tabanı deterjanlı suyla silin. Dökülen şampuan, krem ve diş macunu izleri raflarda yapışkan lekeler bırakır. Lavabo altındaki dolapta su sızıntısı izi, şişme ya da küf olup olmadığını da kontrol edin. Rafların tamamen kuruduğundan emin olduktan sonra ürünleri yerleştirin; rafların tabanına silinebilir bir raf örtüsü sermek bir sonraki temizliği kolaylaştırır.
+
+## Sık kullanılanlar öne
+
+Her gün kullandığınız diş macunu, yüz temizleyici ve deodorant gibi ürünleri göz hizasında ve kolay ulaşılabilir bir yere koyun. Haftada bir kullandığınız maskeler ve bakım ürünlerini bir üst rafa, yedek ürünleri ise en arkaya ya da en üste yerleştirin. Bu düzen sabahları ürün aramakla vakit kaybetmenizi önler.
+
+## Ürünlerin ömrünü kontrol edin
+
+Kozmetik ürünler açıldıktan sonra belirli bir süre içinde kullanılmalıdır. Kremlerde ayrışma, renk ve koku değişimi, maskaralarda kuruma görüldüğünde ürünün süresi dolmuştur. Güneş kremleri de genellikle bir sezon sonra etkisini kaybedebilir. Yeni aldığınız ürünü eskisinin arkasına koymak, ürünlerin sırayla kullanılmasını sağlar.
+
+## Düzeni korumak
+
+Kullandığınız ürünü her seferinde aynı kutuya geri koymayı alışkanlık hâline getirin. Ayda bir dolabı kısaca gözden geçirip boşalan ambalajları ve süresi dolan ürünleri atmak, büyük düzenleme ihtiyacını ortadan kaldırır.
+
+## Aile üyelerine göre bölümler
+
+Kalabalık evlerde her aile üyesine dolapta ayrı bir kutu ya da raf ayırmak, ürünlerin karışmasını ve kaybolmasını önler. Çocukların ürünlerini alçak ve güvenli bir rafa, yetişkinlerin ürünlerini ise üst raflara yerleştirmek hem düzeni hem de güvenliği sağlar.
