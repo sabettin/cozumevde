@@ -1,21 +1,34 @@
 ---
 title: Baharat Dolabı Nasıl Düzenlenir? Tazelik ve Saklama
 slug: baharat-dolabi-nasil-duzenlenir
-description: Baharatları aroma kaybetmeden saklamak, dolapta kolay bulmak ve ne zaman yenilemek gerektiğini bilmek için pratik öneriler.
+description: >-
+  Baharatları aroma kaybetmeden saklamak, dolapta kolay bulmak ve ne zaman
+  yenilemek gerektiğini bilmek için pratik öneriler.
 category: duzen-depolama
-date: '2026-11-30'
+date: 2026-12-15T02:39
+updated: 2026-11-30
 draft: true
+image: /images/pexels-polina-tankilevitch-3735147.jpg
+imageType: temsili
 featured: false
 popular: false
 faq:
-- q: Kırmızı pul biberi buzdolabında saklamalı mıyım?
-  a: Serin ve kuru bir dolap genellikle yeterlidir; çok sıcak bölgelerde, sıkı kapalı kavanozda buzdolabında saklamak düşünülebilir. Buzdolabından çıkarıp açarken nem yoğuşmasına dikkat edin.
-- q: Baharatta küçük böcekler çıktı, ne yapmalıyım?
-  a: Bulaşmış baharatları atın, dolabı temizleyin ve diğer kuru gıdaları kontrol edin.
-- q: Baharatlar dondurucuda saklanır mı?
-  a: Bütün baharatlar ve yağlı tohumlar uzun süreli saklama için hava almayan kaplarda dondurucuya konabilir. Ancak her kullanımda kabı dışarı çıkarmak nem yoğuşmasına yol açtığı için günlük kullanılan baharatları oda sıcaklığında saklamak daha pratiktir.
+  - q: Kırmızı pul biberi buzdolabında saklamalı mıyım?
+    a: >-
+      Serin ve kuru bir dolap genellikle yeterlidir; çok sıcak bölgelerde, sıkı
+      kapalı kavanozda buzdolabında saklamak düşünülebilir. Buzdolabından
+      çıkarıp açarken nem yoğuşmasına dikkat edin.
+  - q: Baharatta küçük böcekler çıktı, ne yapmalıyım?
+    a: >-
+      Bulaşmış baharatları atın, dolabı temizleyin ve diğer kuru gıdaları
+      kontrol edin.
+  - q: Baharatlar dondurucuda saklanır mı?
+    a: >-
+      Bütün baharatlar ve yağlı tohumlar uzun süreli saklama için hava almayan
+      kaplarda dondurucuya konabilir. Ancak her kullanımda kabı dışarı çıkarmak
+      nem yoğuşmasına yol açtığı için günlük kullanılan baharatları oda
+      sıcaklığında saklamak daha pratiktir.
 ---
-
 Baharat dolabı genellikle aynı baharattan üç paket, adı silinmiş kavanozlar ve ne zaman alındığı bilinmeyen poşetlerle dolar. Düzenli bir baharat alanı hem yemek yapmayı kolaylaştırır hem de baharatların tazeliğini korur.
 
 ## Baharatın düşmanları
