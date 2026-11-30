@@ -49,3 +49,33 @@ Kimlik numarası, banka bilgisi ya da adres içeren eski belgeleri çöpe atmada
 ## Düzeni korumak
 
 Gelen her yeni belgeyi bir "bekleyenler" kutusuna koyun ve ayda bir bu kutuyu boşaltıp dosyalara yerleştirin.
+
+## Gerekli malzemeler
+
+- Etiketli klasörler ya da körüklü dosya
+- Şeffaf poşet dosyalar
+- Suya ve yangına dayanıklı bir belge kutusu
+- Etiket ve kalem
+- Kâğıt öğütücü ya da makas
+
+## Dijital arşiv kurmak
+
+Telefonunuzun tarama özelliği ya da bir tarama uygulamasıyla belgelerinizi PDF olarak kaydedebilirsiniz. Dijital arşivde de fiziksel arşivdeki kategorileri kullanmak ve dosyalara tarih ve belge türünü içeren açıklayıcı isimler vermek arama yapmayı kolaylaştırır. Örneğin "2026-03 Elektrik Faturası" gibi bir isim, yıllar sonra bile aradığınız belgeyi hızla bulmanızı sağlar. Dijital kopyaları en az iki farklı yerde, örneğin bir bulut hesabında ve harici bir diskte yedeklemek veri kaybı riskini azaltır.
+
+## Acil durum dosyası
+
+Deprem, yangın ya da sel gibi durumlarda yanınıza alabileceğiniz küçük bir acil durum dosyası hazırlayın. Bu dosyada kimlik ve pasaport fotokopileri, tapu ve sigorta poliçesi kopyaları, önemli telefon numaraları ve sağlık bilgileri bulunsun. Dosyayı acil durum çantanızın yanında ya da kolay ulaşılabilir bir yerde tutun.
+
+## Aile üyeleri bilsin
+
+Arşivin nerede olduğunu ve hangi belgenin hangi klasörde bulunduğunu evdeki diğer yetişkinlerin de bilmesi önemlidir. Bir acil durumda ya da siz evde yokken bir belgeye ihtiyaç duyulduğunda, bu bilgi büyük kolaylık sağlar.
+
+## Sık yapılan hatalar
+
+- **Her belgeyi saklamak:** Gereksiz broşür ve zarflar arşivi şişirir.
+- **Asıl belgeleri tek kopya olarak bırakmak:** Kayıp ya da hasar durumunda yedek yoktur.
+- **Kişisel bilgi içeren kâğıtları parçalamadan atmak:** Kimlik bilgileri kötüye kullanılabilir.
+
+## Yılda bir gözden geçirme
+
+Yılın belirli bir gününde, örneğin yıl başında arşivi kısa bir gözden geçirmeden geçirin. Süresi dolan garanti belgelerini, artık geçerli olmayan sigorta poliçelerini ve saklamanız gerekmeyen eski faturaları ayırın. Bu kısa düzenleme arşivin yıllar içinde şişmesini önler.

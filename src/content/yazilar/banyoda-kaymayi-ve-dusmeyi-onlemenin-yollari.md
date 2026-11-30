@@ -12,6 +12,10 @@ faq:
   a: Vantuzlar kirli ya da zemin sabunlu olabilir. Paspası ve zemini temizleyip vantuzların tam oturmasını sağlayın.
 - q: Tutunma barını kendim takabilir miyim?
   a: Takılabilir; ancak duvar malzemesine uygun dübel kullanılmalı ve bar ağırlık testi yapılmalıdır. Emin değilseniz bir ustaya yaptırın.
+- q: Banyoda en çok nerede düşme olur?
+  a: Düşmeler çoğunlukla küvete girip çıkarken, duş sonrası ıslak zemine basarken ve klozetten kalkarken yaşanır. Tutunma barları ve kaymaz paspaslar bu noktalara yerleştirildiğinde en çok faydayı sağlar.
+- q: Kaymaz bant mı, kaymaz paspas mı?
+  a: Kaymaz bantlar sürekli yerinde kalır ve altında su birikmediği için küf yapmaz. Paspaslar ise daha geniş bir alanı kaplar ama düzenli olarak kaldırılıp kurutulması gerekir. Temizlik kolaylığı isteyenler için bant daha pratiktir.
 ---
 
 Banyo, ev kazalarının en sık yaşandığı yerlerden biridir. Islak ve kaygan zemin, sert yüzeyler ve dar alan düşme riskini artırır. Özellikle evde yaşlı ya da küçük çocuk varsa birkaç önlem büyük fark yaratır.
@@ -48,3 +52,25 @@ Küvet ve klozet yanına monte edilen tutunma barları, özellikle yaşlılar i�
 - Banyo suyunu kullanmadan önce sıcaklığını kontrol edin; termostatik batarya haşlanma riskini azaltır.
 - Küçük çocukları küvette asla yalnız bırakmayın.
 - Temizlik ürünlerini ve ilaçları kilitli dolapta saklayın.
+
+## Zemin seçimi
+
+Tadilat düşünüyorsanız banyo zemininde kaymaz yüzeyli seramikler tercih edin. Parlak ve cilalı seramikler göze hoş görünse de ıslandığında çok kaygan olur. Küçük ebatlı fayanslar daha fazla derz çizgisi içerdiği için ayağın tutunmasına yardımcı olur. Mevcut zemininizi değiştirmeden kaymazlık sağlamak için uygulanan şeffaf kaydırmaz kaplama ürünleri de bulunur; bunların uygulamasında üretici talimatlarına uyun.
+
+## Duş sonrası alışkanlıklar
+
+Düşmelerin önemli bir kısmı duştan çıkarken yaşanır. Duştan çıkmadan önce havluya duş alanının içinde uzanmak, ıslak ayakla zemine basmadan önce bir paspasa adım atmak ve acele etmemek bu riski azaltır. Duş sırasında şampuan ve sabun şişelerine eğilmek yerine göz hizasında bir raf ya da askılı organizer kullanmak da dengeyi korumayı kolaylaştırır.
+
+## Banyoda elektrik güvenliği
+
+Banyoda saç kurutma makinesi, düzleştirici ve elektrikli tıraş makinesi kullanırken cihazları suya ve ıslak zemine yakın tutmayın. Prizlerin kapaklı ve banyo için uygun olması, elektrik tesisatında kaçak akım rölesi bulunması önemlidir. Cihazları ıslak elle prize takıp çıkarmayın.
+
+## Acil durumda
+
+Evde yalnız yaşayan yaşlı bireyler için banyoda düşme sonrası yardım çağırabilecekleri bir yöntem bulunması önemlidir. Telefonu banyoya yakın bir yerde tutmak, banyo kapısını kilitlememek ya da dışarıdan açılabilen bir kilit kullanmak, olası bir düşmede yardımın daha hızlı ulaşmasını sağlar.
+
+## Sık yapılan hatalar
+
+- **Havlu askısını tutunma barı gibi kullanmak:** Askı kopabilir ve düşmeye yol açar.
+- **Kaymaz paspası hiç kaldırmamak:** Altı küflenir ve zamanla vantuzlar tutmaz.
+- **Islak zeminde terliksiz yürümek:** Kaymaz tabanlı banyo terlikleri riski azaltır.

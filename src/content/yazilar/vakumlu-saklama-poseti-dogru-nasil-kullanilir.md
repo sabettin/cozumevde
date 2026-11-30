@@ -12,6 +12,10 @@ faq:
   a: Eşyalar nemliyse evet. Tamamen kuru eşya koymak şarttır.
 - q: Kaç kez kullanılabilir?
   a: Poşetler dikkatli kullanıldığında birçok kez kullanılabilir; valf ya da fermuar bozulursa hava tutmaz.
+- q: Vakumlu poşetin havası neden geri giriyor?
+  a: Fermuar tam kapanmamış, valf kapağı gevşek kalmış ya da poşette görünmeyen küçük bir delik oluşmuş olabilir. Fermuarı kapatma klipsiyle yeniden kapatın, valfi kontrol edin ve sorun devam ediyorsa poşeti değiştirin.
+- q: Vakumlu poşette kıyafetler ne kadar saklanabilir?
+  a: Temiz ve kuru kıyafetler bir sezon boyunca vakumlu poşette sorunsuz saklanabilir. Daha uzun süreli saklamalarda eşyaları yılda en az bir kez çıkarıp havalandırmak lif ve tüylerin yapısını korur.
 ---
 
 Vakumlu poşetler yorgan, battaniye ve mevsim dışı kıyafetlerin hacmini önemli ölçüde azaltır. Ancak her eşya için uygun değildir ve doğru kullanılmazsa kumaşa zarar verebilir.
@@ -45,3 +49,26 @@ Poşetleri keskin köşelerden ve sivri nesnelerden uzak tutun. Zamanla küçük
 ## Açtıktan sonra
 
 Vakumdan çıkan eşyaları birkaç saat havalandırın ve silkeleyin. Yorgan ve yastıklar eski hacmine dönmek için zaman ister.
+
+## Vakumlu poşet seçimi
+
+Piyasada valfli büyük poşetler, elle sarılarak havası çıkarılan seyahat poşetleri ve askıya asılabilen vakumlu kılıflar bulunur. Yorgan ve battaniye için büyük valfli poşetler, bavulda yer kazanmak için elle sarılan seyahat poşetleri pratiktir. Askılı kılıflar ise montları dolapta daha az yer kaplayacak şekilde saklamanızı sağlar. Poşetin kalınlığı ve fermuar kalitesi, ne kadar süre hava geçirmeden kalacağını belirler.
+
+## Poşetin içine ne konmalı?
+
+Aynı poşete benzer kumaşları koymak hem vakumlamayı kolaylaştırır hem de kırışıklığı azaltır. Kıyafetleri poşete atmak yerine katlayarak düz bir şekilde yerleştirin. Poşetin içine küçük bir nem alıcı paket ya da lavanta kesesi eklemek kokunun taze kalmasına yardım eder. Sivri uçlu fermuar, toka ve metal düğmeleri içe doğru katlayarak poşetin delinmesini önleyin.
+
+## Nerede saklanmalı?
+
+Vakumlu poşetler yatak altında, dolap üstünde ve gardırobun en alt bölümünde düz olarak saklanabilir. Poşetlerin üzerine ağır eşya koymak ve keskin köşelere yaslamak delinme riskini artırır. Çok sıcak çatı katlarında ve nemli bodrumlarda saklamak poşet malzemesini yıpratabilir.
+
+## Sık yapılan hatalar
+
+- **Nemli eşyaları vakumlamak:** Hapsolan nem küf ve kötü koku yapar.
+- **Poşeti sonuna kadar sıkıştırmak:** Lifler ve tüyler daha fazla zarar görür.
+- **Fermuarı tam kapatmamak:** Hava kısa sürede geri girer.
+- **Yıllarca açmadan bırakmak:** Eşyaları yılda en az bir kez çıkarıp havalandırmak gerekir.
+
+## Seyahatte vakumlu poşet
+
+Vakumlu poşetler bavulda ciddi yer kazandırır, ancak bavulun ağırlığını azaltmaz. Hava yolu ile seyahatte bagaj ağırlık sınırını aşmamaya dikkat edin. Elle sarılarak havası çıkarılan seyahat poşetleri, dönüş yolunda süpürge bulunmayan otellerde de kullanılabildiği için bu iş için daha pratiktir. Kirli kıyafetleri temizlerden ayırmak için ayrı bir poşet kullanmak da bavuldaki kokunun yayılmasını önler.

@@ -12,6 +12,8 @@ faq:
   a: Yemeği uzun süre oda sıcaklığında bekletmemek önemlidir. Genel öneri, pişmiş yemeğin birkaç saat içinde, sığ kaplara bölünerek hızla soğutulup buzdolabına konmasıdır.
 - q: Yumurtalar yıkanmalı mı?
   a: Yıkamak kabuktaki koruyucu tabakayı bozabilir. Kullanmadan hemen önce kirli ise silin.
+- q: Buzdolabı kapağında süt saklanır mı?
+  a: Kapak buzdolabının en sıcak ve sıcaklığı en çok değişen bölümüdür. Süt bu nedenle iç raflarda daha uzun süre taze kalır. Kapakta su, meyve suyu ve dayanıklı soslar saklamak daha uygundur.
 ---
 
 Buzdolabının her yeri aynı soğuklukta değildir. Kapak bölmesi en sıcak, alt raflar genellikle en soğuk bölgelerdir. Yiyecekleri doğru yere yerleştirmek hem tazeliği uzatır hem de gıda güvenliğini artırır.
@@ -60,3 +62,26 @@ Domates (lezzeti azalır), patates, soğan, sarımsak ve muz genellikle oda sıc
 - "Önce giren önce çıkar" kuralı: Yeni alınanları arkaya, eskileri öne koyun.
 - Açılış tarihini kapağa yazın.
 - Buzdolabını aşırı doldurmayın; soğuk hava dolaşamaz.
+
+## Doğru sıcaklık ayarı
+
+Buzdolabı bölmesinin yaklaşık 4 derece, dondurucunun ise eksi 18 derece civarında olması önerilir. Çoğu buzdolabında sıcaklık bir düğmeyle 1 ile 7 arasında ayarlanır ve bu rakamlar doğrudan dereceyi göstermez. Gerçek sıcaklığı öğrenmek için buzdolabının orta rafına küçük bir termometre koyabilirsiniz. Yazın ve buzdolabı çok dolu olduğunda ayarı biraz yükseltmek gerekebilir.
+
+## Bölmelere göre kutular
+
+Buzdolabında küçük şeffaf kutular kullanmak, raflarda yiyeceklerin dağılmasını önler. Örneğin kahvaltılıklar için bir kutu, sosların ve kavanozların bulunduğu bir kutu, çocuklar için atıştırmalık kutusu oluşturmak hem düzeni korur hem de buzdolabının kapağını açık tutma süresini kısaltır. Kutuları dışarı çekip içindekileri görmek, raflarda arkada kalan ürünlerin unutulmasını önler.
+
+## Gıda israfını azaltmak
+
+Buzdolabının ön tarafına "önce tüketilecekler" için küçük bir alan ayırın. Son kullanma tarihi yaklaşan, açılmış ya da artık yemeklerin bulunduğu bu alan, hangi yiyeceği önce tüketmeniz gerektiğini hatırlatır. Haftalık alışverişten önce buzdolabını kontrol etmek ve elinizde olanları listeye yazmamak da gereksiz alımı önler.
+
+## Sık yapılan hatalar
+
+- **Buzdolabını ağzına kadar doldurmak:** Soğuk hava dolaşamaz, bazı bölgeler yeterince soğumaz.
+- **Arka duvara yiyecek dayamak:** Yiyecekler donabilir, arka duvarda buzlanma oluşabilir.
+- **Açık konserve kutusunu buzdolabında saklamak:** Yiyeceği kapaklı bir kaba aktarın.
+- **Çiğ eti üst raflara koymak:** Sızan su diğer yiyecekleri bulaştırır.
+
+## Dondurucu düzeni
+
+Dondurucuda da düzen önemlidir. Yiyecekleri düz poşetlerde dondurmak, kitap gibi dik dizmenizi ve yer kazanmanızı sağlar. Her poşetin üzerine içeriği ve dondurma tarihini yazın. Et, sebze, ekmek ve hazır yemekler için ayrı çekmeceler ayırmak, dondurucuda unutulan yiyecek miktarını azaltır.
