@@ -1,23 +1,39 @@
 ---
 title: Bekleme Modundaki Cihazlar Ne Kadar Elektrik Harcar?
 slug: bekleme-modundaki-cihazlar-ne-kadar-elektrik-harcar
-description: Televizyon, modem, şarj aletleri ve küçük ev aletlerinin kapalıyken bile tükettiği "fantom" elektrik ve bunu azaltmanın yolları.
+description: >-
+  Televizyon, modem, şarj aletleri ve küçük ev aletlerinin kapalıyken bile
+  tükettiği "fantom" elektrik ve bunu azaltmanın yolları.
 category: tasarruf
-date: '2026-11-30'
+date: 2026-12-15T04:07
+updated: 2026-11-30
 draft: true
+image: /images/pexels-fauxels-3184451.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Cihazları sürekli takıp çıkarmak zarar verir mi?
-  a: Normal kullanımda genellikle hayır. Ancak bazı cihazlar ayarlarını kaybedebilir.
-- q: Akıllı ev cihazları bekleme tüketimini artırır mı?
-  a: Sürekli bağlı oldukları için az miktarda tüketim yaparlar; enerji etiketlerine bakmak faydalıdır.
-- q: Bekleme modu cihazlara zarar verir mi?
-  a: Hayır, bekleme modu cihazların normal çalışma şeklinin bir parçasıdır ve zarar vermez. Ancak uzun süre kullanmayacağınız cihazları tamamen kapatmak hem tasarruf sağlar hem de elektrik dalgalanmalarına karşı ek koruma sunar.
-- q: Şarj aleti prizde bırakılırsa tehlikeli mi?
-  a: Kaliteli ve sağlam şarj aletleri prizde bırakıldığında genellikle tehlike oluşturmaz, ancak az da olsa elektrik çeker. Isınan, hasarlı ya da kalitesiz adaptörler ise yangın riski taşıyabilir; bunları prizde bırakmamak ve değiştirmek gerekir.
+  - q: Cihazları sürekli takıp çıkarmak zarar verir mi?
+    a: >-
+      Normal kullanımda genellikle hayır. Ancak bazı cihazlar ayarlarını
+      kaybedebilir.
+  - q: Akıllı ev cihazları bekleme tüketimini artırır mı?
+    a: >-
+      Sürekli bağlı oldukları için az miktarda tüketim yaparlar; enerji
+      etiketlerine bakmak faydalıdır.
+  - q: Bekleme modu cihazlara zarar verir mi?
+    a: >-
+      Hayır, bekleme modu cihazların normal çalışma şeklinin bir parçasıdır ve
+      zarar vermez. Ancak uzun süre kullanmayacağınız cihazları tamamen kapatmak
+      hem tasarruf sağlar hem de elektrik dalgalanmalarına karşı ek koruma
+      sunar.
+  - q: Şarj aleti prizde bırakılırsa tehlikeli mi?
+    a: >-
+      Kaliteli ve sağlam şarj aletleri prizde bırakıldığında genellikle tehlike
+      oluşturmaz, ancak az da olsa elektrik çeker. Isınan, hasarlı ya da
+      kalitesiz adaptörler ise yangın riski taşıyabilir; bunları prizde
+      bırakmamak ve değiştirmek gerekir.
 ---
-
 Kumandadan kapattığınız televizyon, aslında tamamen kapanmaz. Kırmızı ışığıyla bekleyen bu cihazlar ve prize takılı bırakılan şarj aletleri sürekli az miktarda elektrik çeker. Buna bekleme modu ya da fantom tüketim denir.
 
 ## Hangi cihazlar bekleme modunda tüketir?
