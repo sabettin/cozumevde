@@ -1,19 +1,27 @@
 ---
-title: 'Bulaşık Makinesi Temizliği: Filtre, Kollar ve Conta'
+title: "Bulaşık Makinesi Temizliği: Filtre, Kollar ve Conta"
 slug: bulasik-makinesi-temizligi
-description: Bulaşık makinesi nasıl temizlenir? Filtre, püskürtme kolları, kapı contası ve bakım yıkaması adım adım; kötü koku ve iyi yıkamama sorunlarına çözüm.
+description: >-
+  Bulaşık makinesi nasıl temizlenir? Filtre, püskürtme kolları, kapı contası ve
+  bakım yıkaması adım adım; kötü koku ve iyi yıkamama sorunlarına çözüm.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T03:23
+updated: 2026-11-30
 draft: true
+image: /images/pexels-wendelinjacober-1447956.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Bulaşıkları makineye koymadan durulamak gerekir mi?
-  a: Büyük artıkları kazımak yeterlidir. Fazla durulamak su israfıdır; modern deterjanlar biraz kire ihtiyaç duyar.
-- q: Makine kapağını açık bırakmak gerekir mi?
-  a: Yıkama bittikten sonra kapağı aralık bırakmak içerideki nemin çıkmasını ve koku oluşmamasını sağlar.
+  - q: Bulaşıkları makineye koymadan durulamak gerekir mi?
+    a: >-
+      Büyük artıkları kazımak yeterlidir. Fazla durulamak su israfıdır; modern
+      deterjanlar biraz kire ihtiyaç duyar.
+  - q: Makine kapağını açık bırakmak gerekir mi?
+    a: >-
+      Yıkama bittikten sonra kapağı aralık bırakmak içerideki nemin çıkmasını ve
+      koku oluşmamasını sağlar.
 ---
-
 Bulaşık makinesi kendini yıkıyor gibi görünse de içinde yemek artıkları, yağ ve kireç birikir. Sonuç: kötü koku, bulaşıkların üzerinde kalıntı ve zamanla verim kaybı. Ayda bir yapılan kısa bir bakım bu sorunların çoğunu önler.
 
 ## 1. Filtreyi temizleyin
