@@ -64,6 +64,10 @@ content:
           values:
             - { value: temsili, label: Temsili (yapay zekâ) }
             - { value: kendi, label: Kendi fotoğrafım }
+            - { value: stok, label: Stok fotoğraf (Pexels / Unsplash) }
+      - name: imageCredit
+        label: Görsel kaynağı (ör. Karola G / Pexels)
+        type: string
       - name: shortAnswer
         label: Kısa cevap (yazının başındaki kutu)
         type: text
