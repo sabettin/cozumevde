@@ -1,23 +1,38 @@
 ---
 title: Bitki Yaprakları Nasıl Temizlenir ve Parlatılır?
 slug: bitki-yapraklari-nasil-temizlenir-ve-parlatilir
-description: Ev bitkilerinin yapraklarındaki toz ışık alımını azaltır. Yaprakları güvenle temizleme yöntemleri ve parlatıcı ürünler hakkında bilinmesi gerekenler.
+description: >-
+  Ev bitkilerinin yapraklarındaki toz ışık alımını azaltır. Yaprakları güvenle
+  temizleme yöntemleri ve parlatıcı ürünler hakkında bilinmesi gerekenler.
 category: bitki
-date: '2026-11-30'
+date: 2026-12-15T04:20
+updated: 2026-11-30
 draft: true
+image: /images/pexels-karoriproduction-41201038.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Yaprakları sirkeli suyla silebilir miyim?
-  a: Seyreltilmiş sirke kireç lekelerinde kullanılabilir ama hassas yapraklara zarar verebilir; önce küçük bir alanda deneyin.
-- q: Yapraklarda beyaz lekeler var, nedir?
-  a: Sert sudaki kireç kalıntısı olabilir. Yumuşak suyla silmek genellikle geçirir.
-- q: Yaprak parlatıcı sprey bitkiye zarar verir mi?
-  a: Bazı yaprak parlatıcılar yaprak gözeneklerini kapatabilir ve toz çekmesine neden olabilir. Temiz ve sağlıklı yaprakların zaten doğal bir parlaklığı vardır; parlatıcı kullanacaksanız bitkiler için üretilmiş ürünleri seyrek kullanın.
-- q: Yapraklar ne kadar sıklıkla silinmeli?
-  a: Evinizdeki toz miktarına bağlı olarak ayda bir silmek çoğu bitki için yeterlidir. Pencere kenarında ya da yoğun trafikli bir caddeye bakan evlerde daha sık temizlik gerekebilir.
+  - q: Yaprakları sirkeli suyla silebilir miyim?
+    a: >-
+      Seyreltilmiş sirke kireç lekelerinde kullanılabilir ama hassas yapraklara
+      zarar verebilir; önce küçük bir alanda deneyin.
+  - q: Yapraklarda beyaz lekeler var, nedir?
+    a: >-
+      Sert sudaki kireç kalıntısı olabilir. Yumuşak suyla silmek genellikle
+      geçirir.
+  - q: Yaprak parlatıcı sprey bitkiye zarar verir mi?
+    a: >-
+      Bazı yaprak parlatıcılar yaprak gözeneklerini kapatabilir ve toz çekmesine
+      neden olabilir. Temiz ve sağlıklı yaprakların zaten doğal bir parlaklığı
+      vardır; parlatıcı kullanacaksanız bitkiler için üretilmiş ürünleri seyrek
+      kullanın.
+  - q: Yapraklar ne kadar sıklıkla silinmeli?
+    a: >-
+      Evinizdeki toz miktarına bağlı olarak ayda bir silmek çoğu bitki için
+      yeterlidir. Pencere kenarında ya da yoğun trafikli bir caddeye bakan
+      evlerde daha sık temizlik gerekebilir.
 ---
-
 Ev bitkilerinin yaprakları zamanla toz tutar. Toz yalnızca görüntüyü bozmaz; ışığın yaprağa ulaşmasını engelleyerek fotosentezi azaltabilir ve zararlıların fark edilmesini zorlaştırır.
 
 ## Büyük ve düz yapraklı bitkiler
