@@ -5,7 +5,7 @@ description: >-
   Televizyon, modem, şarj aletleri ve küçük ev aletlerinin kapalıyken bile
   tükettiği "fantom" elektrik ve bunu azaltmanın yolları.
 category: tasarruf
-date: '2026-12-03T15:00'
+date: 2026-12-03T15:00
 updated: 2026-11-30
 draft: false
 image: /images/pexels-fauxels-3184451.jpg
@@ -34,7 +34,7 @@ faq:
       kalitesiz adaptörler ise yangın riski taşıyabilir; bunları prizde
       bırakmamak ve değiştirmek gerekir.
 ---
-Kumandadan kapattığınız televizyon, aslında tamamen kapanmaz. Kırmızı ışığıyla bekleyen bu cihazlar ve prize takılı bırakılan şarj aletleri sürekli az miktarda elektrik çeker. Buna bekleme modu ya da fantom tüketim denir.
+Kumandadan kapattığınız televizyon, aslında tamamen kapanmaz. Kırmızı ışığıyla bekleyen bu cihazlar ve prize takılı bırakılan şarj aletleri sürekli az miktarda elektrik çeker. Buna bekleme modu ya da fantom tüketim denir. Ben, evden ayrılacağım zaman zorunlu olanlar haricinde modemin dahi fişini çekerek çıkıyorum ve sizlere de bunu tavsiye ediyorum. 
 
 ## Hangi cihazlar bekleme modunda tüketir?
 
@@ -69,11 +69,11 @@ Prize takılan enerji ölçer (wattmetre) cihazları, bir cihazın hem çalış�
 - Güvenlik sistemleri ve alarmlar
 - Kombi ve termostatlar
 
-Modem gibi cihazları kapatmak istiyorsanız ev halkının internet ihtiyacını ve akıllı cihazların bağlantı gereksinimini göz önünde bulundurun.
+Modem gibi cihazları kapatmak istiyorsanız ev halkının internet ihtiyacını ve akıllı cihazların bağlantı gereksinimini göz önünde bulundurun. Eğer evde kimse kalmıyorsa veya internete bir süre ihtiyaç olmayacaksa elektrik tüketimini azaltmak için modemin fişini de çekebilirsiniz. 
 
 ## Akşam rutini oluşturun
 
-Bekleme tüketimini azaltmanın en kolay yolu, yatmadan önce kısa bir kapatma rutini oluşturmaktır. Televizyon köşesindeki anahtarlı çoklu prizi kapatmak, şarjı dolan cihazların adaptörlerini çekmek ve kullanılmayan bilgisayarı tamamen kapatmak birkaç saniyenizi alır. Bu alışkanlık kısa sürede otomatik hâle gelir.
+Bekleme tüketimini azaltmanın en kolay yolu, yatmadan önce kısa bir kapatma rutini oluşturmaktır. Televizyon köşesindeki anahtarlı çoklu prizi kapatmak, şarjı dolan cihazların adaptörlerini çekmek ve kullanılmayan bilgisayarı tamamen kapatmak birkaç saniyenizi alır. Bu alışkanlık kısa sürede otomatik hâle gelir. Bu alışkanlık sayesinde faturanızdaki düşüşü ay sonunda görmeniz mümkün olacaktır. 
 
 ## Yeni cihaz alırken
 
