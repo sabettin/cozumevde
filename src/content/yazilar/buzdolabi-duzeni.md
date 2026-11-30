@@ -1,21 +1,33 @@
 ---
-title: 'Buzdolabı Düzeni: Hangi Yiyecek Hangi Rafta?'
+title: "Buzdolabı Düzeni: Hangi Yiyecek Hangi Rafta?"
 slug: buzdolabi-duzeni
-description: Buzdolabının bölmeleri farklı sıcaklıklara sahiptir. Yiyecekleri doğru rafa yerleştirerek tazeliği uzatın ve çapraz bulaşmayı önleyin.
+description: >-
+  Buzdolabının bölmeleri farklı sıcaklıklara sahiptir. Yiyecekleri doğru rafa
+  yerleştirerek tazeliği uzatın ve çapraz bulaşmayı önleyin.
 category: duzen-depolama
-date: '2026-11-30'
+date: 2026-12-15T04:28
+updated: 2026-11-30
 draft: true
+image: /images/pexels-artbovich-6508357.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Sıcak yemek buzdolabına konur mu?
-  a: Yemeği uzun süre oda sıcaklığında bekletmemek önemlidir. Genel öneri, pişmiş yemeğin birkaç saat içinde, sığ kaplara bölünerek hızla soğutulup buzdolabına konmasıdır.
-- q: Yumurtalar yıkanmalı mı?
-  a: Yıkamak kabuktaki koruyucu tabakayı bozabilir. Kullanmadan hemen önce kirli ise silin.
-- q: Buzdolabı kapağında süt saklanır mı?
-  a: Kapak buzdolabının en sıcak ve sıcaklığı en çok değişen bölümüdür. Süt bu nedenle iç raflarda daha uzun süre taze kalır. Kapakta su, meyve suyu ve dayanıklı soslar saklamak daha uygundur.
+  - q: Sıcak yemek buzdolabına konur mu?
+    a: >-
+      Yemeği uzun süre oda sıcaklığında bekletmemek önemlidir. Genel öneri,
+      pişmiş yemeğin birkaç saat içinde, sığ kaplara bölünerek hızla soğutulup
+      buzdolabına konmasıdır.
+  - q: Yumurtalar yıkanmalı mı?
+    a: >-
+      Yıkamak kabuktaki koruyucu tabakayı bozabilir. Kullanmadan hemen önce
+      kirli ise silin.
+  - q: Buzdolabı kapağında süt saklanır mı?
+    a: >-
+      Kapak buzdolabının en sıcak ve sıcaklığı en çok değişen bölümüdür. Süt bu
+      nedenle iç raflarda daha uzun süre taze kalır. Kapakta su, meyve suyu ve
+      dayanıklı soslar saklamak daha uygundur.
 ---
-
 Buzdolabının her yeri aynı soğuklukta değildir. Kapak bölmesi en sıcak, alt raflar genellikle en soğuk bölgelerdir. Yiyecekleri doğru yere yerleştirmek hem tazeliği uzatır hem de gıda güvenliğini artırır.
 
 ## Üst raflar
