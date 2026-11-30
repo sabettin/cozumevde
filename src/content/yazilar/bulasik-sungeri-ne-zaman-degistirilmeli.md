@@ -1,19 +1,26 @@
 ---
 title: Bulaşık Süngeri Ne Zaman Değiştirilmeli?
 slug: bulasik-sungeri-ne-zaman-degistirilmeli
-description: Mutfaktaki bulaşık süngeri en çok bakteri barındıran eşyalardan biridir. Süngeri temiz tutmanın yolları ve değiştirme sıklığı.
+description: >-
+  Mutfaktaki bulaşık süngeri en çok bakteri barındıran eşyalardan biridir.
+  Süngeri temiz tutmanın yolları ve değiştirme sıklığı.
 category: mutfak
-date: '2026-11-30'
+date: 2026-12-15T03:24
+updated: 2026-11-30
 draft: true
+image: /images/pexels-rdne-5591896.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Süngeri bulaşık makinesinde yıkayabilir miyim?
-  a: Yüksek sıcaklıktaki programda üst sepete koymak bakteri sayısını azaltabilir, ancak süngerin ömrünü uzatmak için tek başına yeterli değildir.
-- q: Tel süngerde de aynı kurallar geçerli mi?
-  a: Evet; paslanmaya başlayan ya da parçalanan tel süngerleri değiştirin.
+  - q: Süngeri bulaşık makinesinde yıkayabilir miyim?
+    a: >-
+      Yüksek sıcaklıktaki programda üst sepete koymak bakteri sayısını
+      azaltabilir, ancak süngerin ömrünü uzatmak için tek başına yeterli
+      değildir.
+  - q: Tel süngerde de aynı kurallar geçerli mi?
+    a: Evet; paslanmaya başlayan ya da parçalanan tel süngerleri değiştirin.
 ---
-
 Bulaşık süngeri sürekli nemli, gözenekli ve yemek artığıyla temas eden bir eşyadır. Bu üç özellik onu mikroorganizmalar için ideal bir ortam yapar. Araştırmalar mutfak süngerlerinin evdeki en yoğun bakteri barındıran eşyalar arasında olduğunu göstermektedir.
 
 ## Ne sıklıkla değiştirilmeli?
