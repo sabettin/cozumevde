@@ -8,7 +8,7 @@ category: mutfak
 date: 2026-12-15T03:50
 updated: 2026-11-30
 draft: true
-image: /images/pexels-enginakyurt-1435909.jpg
+image: /images/pexels-szymon-26951394-6798863.jpg
 imageType: stok
 featured: false
 popular: false
