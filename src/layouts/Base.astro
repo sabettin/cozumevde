@@ -19,7 +19,7 @@ const cats = await activeCategories();
 <title>{fullTitle}</title>
 <meta name="description" content={description}>
 <link rel="canonical" href={canonical}>
-{noindex && <meta name="robots" content="noindex">}
+<meta name="robots" content={noindex ? 'noindex' : 'max-image-preview:large'}>
 <meta property="og:site_name" content={SITE.name}>
 <meta property="og:locale" content="tr_TR">
 <meta property="og:type" content={type}>
