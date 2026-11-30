@@ -12,6 +12,10 @@ faq:
   a: Kokular, tuvalet temizliği ve ortadaki dağınıklık. Toz ve zemin genellikle daha az fark edilir.
 - q: Kirli bulaşıklar görünürse ne yapmalı?
   a: Makineye yerleştirmek ya da lavaboda üzerini kapatmak yeterlidir.
+- q: Toplama sepetindeki eşyalar ne zaman yerleştirilmeli?
+  a: Misafir gittikten sonra ya da ertesi gün sepeti boşaltıp eşyaları yerlerine koyun. Sepetin uzun süre beklemesi yeni bir dağınıklık kaynağına dönüşür.
+- q: Robot süpürge misafir öncesi işe yarar mı?
+  a: Toplama işi bittikten sonra robot süpürgeyi çalıştırmak, siz diğer işlerle uğraşırken zemini temizlemesini sağlar. Robotun önüne kablo ve küçük eşya bırakmamaya dikkat edin.
 ---
 
 Kapıda misafir olduğunu öğrendiğinizde tüm evi temizlemeye zaman yoktur. Önemli olan misafirin göreceği alanlara odaklanmak ve en çok fark yaratan işleri öncelikli yapmaktır.
@@ -59,3 +63,25 @@ Antre, salon, misafir tuvaleti ve mutfağın görünen kısımları. Yatak odala
 - Günlük 10 dakikalık toplama alışkanlığı bu tür telaşları azaltır.
 - Misafir tuvaletinde yedek havlu ve sabunu hazır tutun.
 - Dolapta her zaman ikram edilebilecek birkaç kalıcı ürün bulundurun.
+
+## Misafir sepeti hazırlayın
+
+Sık misafir ağırlıyorsanız bir "misafir sepeti" hazırlamak işinizi kolaylaştırır. Bu sepette temiz el havlusu, yedek tuvalet kâğıdı, sıvı sabun, oda kokusu ve birkaç temiz bez bulundurun. Misafir haberi geldiğinde sepeti alıp tuvalete ve salona gerekenleri dağıtmanız birkaç dakikanızı alır.
+
+## Önceden hazırlanabilecek ikramlar
+
+Ani misafirler için dolapta ve dondurucuda her zaman bir iki ikramlık bulundurmak, toplamaya ayıracağınız zamanı korur. Dondurucuda kurabiye, poğaça ya da börek; dolapta kuru pasta, kuruyemiş ve kaliteli çay ve kahve hazır olduğunda, toplama bittikten sonra ikram hazırlığı da birkaç dakikada tamamlanır.
+
+## Işık ve ortam
+
+Toplama bittikten sonra ortamın ışığını ayarlamak evi daha davetkâr gösterir. Gündüz perdeleri açarak doğal ışık alın, akşam ise tavan lambası yerine abajur ve ambiyans ışıklarını yakın. Yumuşak bir ışık, gözden kaçmış küçük tozları da daha az belirgin hâle getirir. Hafif bir müzik açmak da ortamı rahatlatır.
+
+## Çocuklarla birlikte toplamak
+
+Evde çocuk varsa toplamayı bir oyuna dönüştürmek hem işi hızlandırır hem de çocukların katkı vermesini sağlar. Her çocuğa bir sepet verip kendi oyuncaklarını toplamalarını istemek ya da zamanlayıcıyla yarış yapmak, birkaç dakika içinde salonun düzenlenmesine yardımcı olur.
+
+## Sık yapılan hatalar
+
+- **Detay temizliğe dalmak:** Kısa sürede ana alanlar yarım kalır.
+- **Yatak odalarını düzeltmeye çalışmak:** Kapılarını kapatmak yeterlidir.
+- **Tuvaleti unutmak:** Misafirlerin en çok dikkat ettiği alanlardan biridir.

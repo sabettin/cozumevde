@@ -1,7 +1,7 @@
 ---
 title: Yeni Taşınılan Ev Nasıl Temizlenir?
 slug: yeni-tasinilan-ev-nasil-temizlenir
-description: Yeni eve taşınmadan önce ya da taşındıktan hemen sonra yapılacak kapsamlı temizlik için oda oda kontrol listesi ve öncelikler.
+description: Yeni taşınılan ev nasıl temizlenir? Eşyalar gelmeden önce yapılacak güvenlik kontrolleri, oda oda temizlik sıralaması, gizli noktalar ve boya önerileri.
 category: temizlik
 date: '2026-11-30'
 draft: true
@@ -12,6 +12,8 @@ faq:
   a: Çok kirli ya da büyük evlerde zaman kazandırır; ancak çoğu ev bir iki günlük düzenli çalışmayla temizlenebilir.
 - q: Halılar evde kalmışsa?
   a: Önceki sakinlerden kalan halıları yıkatmak hijyen ve koku açısından iyi bir fikirdir.
+- q: Yeni evde ilk hangi oda temizlenmeli?
+  a: İlk gün kullanılacak mutfak, banyo ve yatak odası öncelikli olmalıdır. Bu alanlar hazır olduğunda diğer odaları eşyalar yerleştikçe sırayla temizleyebilirsiniz.
 ---
 
 Yeni bir eve taşınırken eşyaları yerleştirmeden önce yapılan temizlik, en kapsamlı temizliği yapabileceğiniz tek fırsattır. Boş bir ev, dolap içlerinden süpürgeliklere kadar her köşeye ulaşmanızı sağlar.
@@ -60,3 +62,34 @@ Tavandan başlayıp zemine doğru ilerleyin. Önce kuru işler (toz alma, süpü
 ## Boya
 
 Duvarlarda leke, delik ya da koku varsa eşyalar gelmeden boyamak en kolay zamandır.
+
+## Gerekli malzemeler
+
+- Çok amaçlı temizleyici, cam temizleyici ve kireç sökücü
+- Dezenfektan
+- Bol miktarda mikrofiber bez ve sünger
+- Süpürge, paspas ve kova
+- Merdiven
+- Eldiven ve maske
+- Çöp torbaları
+
+## Taşınma gününden önce temizlik
+
+Mümkünse taşınma gününden bir iki gün önce eve girerek temizliği tamamlayın. Eşyalar gelmeden yapılan temizlik çok daha hızlı ve kapsamlı olur. Bu mümkün değilse en azından mutfak dolaplarının içini, banyoyu ve yatak odasını temizledikten sonra eşyaları bu alanlara yerleştirin. Diğer odaları eşyalar yerleştikçe sırayla temizleyebilirsiniz.
+
+## Haşere kontrolü
+
+Boş bir evde temizlik yaparken dolap köşelerinde, lavabo altlarında ve beyaz eşya arkalarında böcek ya da kemirgen izi olup olmadığına dikkat edin. Hamam böceği dışkısı, yumurta kapsülleri ya da kemirme izleri görürseniz eşyalarınızı yerleştirmeden önce ilaçlama yaptırmak çok daha kolay ve etkilidir.
+
+## Kokuları gidermek
+
+Uzun süre kapalı kalmış evlerde rutubet, sigara ya da evcil hayvan kokusu olabilir. Temizlik süresince pencereleri açık tutun. Koku duvarlara sinmişse boya öncesi koku kapatıcı astar kullanmak gerekir. Halı ve tekstiller evle birlikte geldiyse bunları profesyonel olarak yıkatmak en iyisidir.
+
+## İş bölümü
+
+Yeni eve taşınma yorucu bir süreçtir. Temizlik görevlerini aile üyeleri ve yardım eden yakınlar arasında oda oda paylaştırmak işi hızlandırır. Bir kişinin mutfağı, bir kişinin banyoyu üstlenmesi, işin birkaç saat içinde bitmesini sağlar.
+
+## Sık yapılan hatalar
+
+- **Eşyaları temizlikten önce yerleştirmek:** Dolap içleri ve köşeler bir daha temizlenmez.
+- **Kilitleri değiştirmeyi ertelemek:** Önceki sakinlerde anahtar kalmış olabilir.
