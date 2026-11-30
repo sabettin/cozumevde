@@ -1,21 +1,31 @@
 ---
 title: Duvara Raf Nasıl Takılır? Dübel Seçimi Rehberi
 slug: duvara-raf-nasil-takilir
-description: Beton, tuğla ve alçıpan duvarlara raf takarken doğru dübel ve vida seçimi, delmeden önce kontrol edilmesi gerekenler ve adım adım montaj.
+description: >-
+  Beton, tuğla ve alçıpan duvarlara raf takarken doğru dübel ve vida seçimi,
+  delmeden önce kontrol edilmesi gerekenler ve adım adım montaj.
 category: bakim-onarim
-date: '2026-11-30'
+date: 2026-12-15T02:05
+updated: 2026-11-30
 draft: true
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Dübel neden boşta dönüyor?
-  a: Delik dübelden geniş açılmış olabilir. Daha büyük dübel kullanın ya da deliği doldurup yeniden delin.
-- q: Yapışkanlı askılar raf taşır mı?
-  a: Hafif eşyalar için uygundur; kitap gibi ağır yükler için güvenilir değildir.
-- q: Matkap yoksa raf takılabilir mi?
-  a: Beton ve tuğla duvarlarda matkapsız raf takmak pek mümkün değildir. Matkabı hırdavatçılardan ya da bazı yapı marketlerinden kiralayabilir veya hafif eşyalar için yapışkanlı raf ve askıları tercih edebilirsiniz.
+  - q: Dübel neden boşta dönüyor?
+    a: >-
+      Delik dübelden geniş açılmış olabilir. Daha büyük dübel kullanın ya da
+      deliği doldurup yeniden delin.
+  - q: Yapışkanlı askılar raf taşır mı?
+    a: >-
+      Hafif eşyalar için uygundur; kitap gibi ağır yükler için güvenilir
+      değildir.
+  - q: Matkap yoksa raf takılabilir mi?
+    a: >-
+      Beton ve tuğla duvarlarda matkapsız raf takmak pek mümkün değildir.
+      Matkabı hırdavatçılardan ya da bazı yapı marketlerinden kiralayabilir veya
+      hafif eşyalar için yapışkanlı raf ve askıları tercih edebilirsiniz.
 ---
-
 Duvara raf takmak basit bir iş gibi görünse de yanlış dübel ya da yanlış yer seçimi, rafın düşmesine ya da duvar içindeki bir kablo veya boruya zarar verilmesine neden olabilir.
 
 ## Delmeden önce: Kablo ve boru kontrolü
