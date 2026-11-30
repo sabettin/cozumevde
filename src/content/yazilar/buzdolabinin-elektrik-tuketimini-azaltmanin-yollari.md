@@ -1,23 +1,37 @@
 ---
 title: Buzdolabının Elektrik Tüketimini Azaltmanın Yolları
 slug: buzdolabinin-elektrik-tuketimini-azaltmanin-yollari
-description: 7/24 çalışan buzdolabının enerji tüketimini düşürmek için doğru yerleşim, sıcaklık ayarı, conta kontrolü ve kullanım alışkanlıkları.
+description: >-
+  7/24 çalışan buzdolabının enerji tüketimini düşürmek için doğru yerleşim,
+  sıcaklık ayarı, conta kontrolü ve kullanım alışkanlıkları.
 category: tasarruf
-date: '2026-11-30'
+date: 2026-12-15T04:30
+updated: 2026-11-30
 draft: true
+image: /images/pexels-polina-tankilevitch-5418581.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Buzdolabını tatilde kapatmalı mıyım?
-  a: Uzun tatillerde boşaltıp kapatabilir, kapağını aralık bırakarak koku ve küfü önleyebilirsiniz. Kısa tatillerde açık bırakmak daha pratiktir.
-- q: Buzdolabının üstüne eşya koymak zararlı mı?
-  a: Mikrodalga gibi ısı üreten cihazlar ya da havalandırmayı engelleyen eşyalar verimi düşürebilir.
-- q: Buzdolabı kapağı açık kalırsa ne olur?
-  a: Kapak uzun süre açık kalırsa içerideki sıcaklık yükselir, kompresör uzun süre çalışarak fazla enerji harcar ve gıdaların güvenliği risk altına girebilir. Kapak açık uyarısı olan modeller bu konuda yardımcı olur.
-- q: Yeni buzdolabı ne kadar tasarruf sağlar?
-  a: Tasarruf, eski cihazın yaşına ve verimine bağlıdır. Enerji etiketindeki yıllık tüketim değerini eski cihazınızın tahmini tüketimiyle karşılaştırarak yaklaşık farkı hesaplayabilirsiniz.
+  - q: Buzdolabını tatilde kapatmalı mıyım?
+    a: >-
+      Uzun tatillerde boşaltıp kapatabilir, kapağını aralık bırakarak koku ve
+      küfü önleyebilirsiniz. Kısa tatillerde açık bırakmak daha pratiktir.
+  - q: Buzdolabının üstüne eşya koymak zararlı mı?
+    a: >-
+      Mikrodalga gibi ısı üreten cihazlar ya da havalandırmayı engelleyen
+      eşyalar verimi düşürebilir.
+  - q: Buzdolabı kapağı açık kalırsa ne olur?
+    a: >-
+      Kapak uzun süre açık kalırsa içerideki sıcaklık yükselir, kompresör uzun
+      süre çalışarak fazla enerji harcar ve gıdaların güvenliği risk altına
+      girebilir. Kapak açık uyarısı olan modeller bu konuda yardımcı olur.
+  - q: Yeni buzdolabı ne kadar tasarruf sağlar?
+    a: >-
+      Tasarruf, eski cihazın yaşına ve verimine bağlıdır. Enerji etiketindeki
+      yıllık tüketim değerini eski cihazınızın tahmini tüketimiyle
+      karşılaştırarak yaklaşık farkı hesaplayabilirsiniz.
 ---
-
 Buzdolabı evde hiç kapanmayan tek büyük cihazdır. Bu yüzden küçük verimlilik kayıpları yıl boyunca birikerek faturaya yansır. Neyse ki buzdolabını daha verimli çalıştırmak için yapılabilecek çok şey var.
 
 ## Doğru yerleşim
