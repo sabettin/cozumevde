@@ -1,21 +1,33 @@
 ---
 title: Çocuk Odasında Oyuncak Düzeni Nasıl Sağlanır?
 slug: cocuk-odasinda-oyuncak-duzeni-nasil-saglanir
-description: Oyuncakların her yere yayılmasını önlemek için kutu sistemi, rotasyon yöntemi ve çocuğun kendi toplayabileceği düzen önerileri.
+description: >-
+  Oyuncakların her yere yayılmasını önlemek için kutu sistemi, rotasyon yöntemi
+  ve çocuğun kendi toplayabileceği düzen önerileri.
 category: duzen-depolama
-date: '2026-11-30'
+date: 2026-12-15T03:42
+updated: 2026-11-30
 draft: true
+image: /images/pexels-artbovich-7031881.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Çok fazla oyuncak sorun mu?
-  a: Fazla seçenek bazen çocuğun bir oyuncağa odaklanmasını zorlaştırabilir. Rotasyon bu sorunu hafifletir.
-- q: Lego parçaları nasıl düzenlenir?
-  a: Renk yerine set ya da parça tipine göre ayırmak daha pratik olabilir; çocuğun yaşına göre basit tutun.
-- q: Çocuk oyuncaklarını toplamak istemiyorsa ne yapmalı?
-  a: Toplamayı ceza gibi değil, günün doğal bir parçası gibi sunmak işe yarar. Kısa süreli ve somut hedefler koymak (örneğin önce tüm arabalar), birlikte toplamak ve çabasını takdir etmek çocuğun bu alışkanlığı kazanmasını kolaylaştırır.
+  - q: Çok fazla oyuncak sorun mu?
+    a: >-
+      Fazla seçenek bazen çocuğun bir oyuncağa odaklanmasını zorlaştırabilir.
+      Rotasyon bu sorunu hafifletir.
+  - q: Lego parçaları nasıl düzenlenir?
+    a: >-
+      Renk yerine set ya da parça tipine göre ayırmak daha pratik olabilir;
+      çocuğun yaşına göre basit tutun.
+  - q: Çocuk oyuncaklarını toplamak istemiyorsa ne yapmalı?
+    a: >-
+      Toplamayı ceza gibi değil, günün doğal bir parçası gibi sunmak işe yarar.
+      Kısa süreli ve somut hedefler koymak (örneğin önce tüm arabalar), birlikte
+      toplamak ve çabasını takdir etmek çocuğun bu alışkanlığı kazanmasını
+      kolaylaştırır.
 ---
-
 Çocuk odasında düzen, çocuğun kendisinin de sürdürebileceği kadar basit olmalıdır. Karmaşık sistemler kısa sürede bozulur. Amaç her şeyin bir "evi" olması ve çocuğun bu evi tanımasıdır.
 
 ## 1. Ayıklayın
