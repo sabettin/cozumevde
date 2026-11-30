@@ -1,36 +1,50 @@
 ---
-title: "Lavabo tıkanıklığı nasıl açılır? Usta çağırmadan 5 yöntem"
+title: Lavabo tıkanıklığı nasıl açılır? Usta çağırmadan 5 yöntem
 slug: lavabo-tikanikligi-nasil-acilir
-description: "Banyo ve mutfak lavabosu tıkanınca evde deneyebileceğiniz 5 yöntem: sıcak su, karbonat ve sirke, vantuz, sifon temizliği ve spiral. Kimyasal kullanırken dikkat edilecekler."
+description: >-
+  Banyo ve mutfak lavabosu tıkanınca evde deneyebileceğiniz 5 yöntem: sıcak su,
+  karbonat ve sirke, vantuz, sifon temizliği ve spiral. Kimyasal kullanırken
+  dikkat edilecekler.
 category: bakim-onarim
 date: 2026-11-29
-imageType: temsili
-shortAnswer: "Önce gidere çok sıcak musluk suyu dökün. Açılmazsa yarım su bardağı karbonat ve bir su bardağı sirke dökün, 15-20 dakika sonra sıcak suyla durulayın. Sonuç alamazsanız vantuz kullanın ya da lavabonun altındaki sifonu söküp temizleyin."
-featured: false
-popular: true
+updated: 2026-11-30
 draft: true
+image: /images/pexels-karola-g-4239112.jpg
+imageType: stok
+shortAnswer: >-
+  Önce gidere çok sıcak musluk suyu dökün. Açılmazsa yarım su bardağı karbonat
+  ve bir su bardağı sirke dökün, 15-20 dakika sonra sıcak suyla durulayın. Sonuç
+  alamazsanız vantuz kullanın ya da lavabonun altındaki sifonu söküp temizleyin.
+featured: true
+popular: true
 faq:
-  - q: "Lavabo açıcı kimyasallar zarar verir mi?"
-    a: "Güçlü kimyasallar eski ve metal borulara zarar verebilir, cilde ve göze yakıcıdır. Paketteki talimata uyun, eldiven kullanın ve farklı ürünleri karıştırmayın."
-  - q: "Kaynar su PVC boruya zarar verir mi?"
-    a: "Çok sık ve uzun süre kaynar su dökmek PVC boruları yumuşatabilir. Bunun yerine musluktan gelen en sıcak suyu kullanmak daha güvenlidir."
-  - q: "Mutfak lavabosu neden sık tıkanır?"
-    a: "En yaygın sebep yağ birikimidir. Yağlı suyu ve kızartma yağını lavaboya dökmeyin; kâğıt havluyla silip çöpe atın."
+  - q: Lavabo açıcı kimyasallar zarar verir mi?
+    a: >-
+      Güçlü kimyasallar eski ve metal borulara zarar verebilir, cilde ve göze
+      yakıcıdır. Paketteki talimata uyun, eldiven kullanın ve farklı ürünleri
+      karıştırmayın.
+  - q: Kaynar su PVC boruya zarar verir mi?
+    a: >-
+      Çok sık ve uzun süre kaynar su dökmek PVC boruları yumuşatabilir. Bunun
+      yerine musluktan gelen en sıcak suyu kullanmak daha güvenlidir.
+  - q: Mutfak lavabosu neden sık tıkanır?
+    a: >-
+      En yaygın sebep yağ birikimidir. Yağlı suyu ve kızartma yağını lavaboya
+      dökmeyin; kâğıt havluyla silip çöpe atın.
 ---
-
-Su lavabodan yavaş akmaya başladıysa ya da hiç akmıyorsa tıkanıklık büyük ihtimalle gidere yakın bir yerdedir. Banyo lavabolarında saç ve sabun artığı, mutfak lavabolarında ise yağ ve yemek artıkları en sık sebeplerdir. Aşağıdaki yöntemleri en basitinden başlayarak sırayla deneyin.
+Su lavabodan yavaş akmaya başladıysa ya da hiç akmıyorsa tıkanıklık büyük ihtimalle gidere yakın bir yerdedir. Saç ve sabun artıkları genelde banyo giderlerinin tıkanmasına neden olurken, yağ ve yemek artıkları da mutfak giderlerinin tıkanmasına neden olmaktadır. Tıkanan giderin açılması için aşağı yer alan yöntemleri en basitinden başlayarak deneyebilirsiniz. n.
 
 ## 1. Sıcak su
 
-Hafif tıkanıklıklarda, özellikle yağ birikiminde işe yarar.
+Yağ birikintilerinin giderilmesinde ve hafif tıkanıklıkların açılmasında etkili yöntem. 
 
 1. Lavabodaki suyu mümkün olduğunca boşaltın.
-2. Musluktan gelen en sıcak suyu ya da ılımış kaynar suyu yavaşça gidere dökün.
-3. Birkaç dakika bekleyip tekrarlayın.
+2. Musluktan gelen sıcak suyun yanı sıra kaynattığınız suyu da dökebilirsiniz. 
+3. Birkaç dakika bekledikten sonra bu işlemi tekrarlayabilirsiniz.
 
 ## 2. Karbonat ve sirke
 
-1. Gidere yarım su bardağı karbonat dökün.
+1. Tıkanan gidere yarım su bardağı kadar karbonat dökün.
 2. Üzerine 1 su bardağı sirke ekleyin. Köpürme normaldir.
 3. Gider tıpasını kapatıp 15-20 dakika bekleyin.
 4. Sıcak suyla durulayın.
@@ -48,7 +62,7 @@ Tıkanıklığın çoğu lavabonun altındaki kıvrımlı borudadır (sifon).
 
 1. Sifonun altına bir kova koyun.
 2. Plastik somunları elle saat yönünün tersine çevirip sökün.
-3. İçindeki saç ve tortuyu temizleyin, boruyu yıkayın.
+3. İçinde biriken, saç, sabun artığı gibi tortuları temizleyin.
 4. Contaları yerine oturtup sıkıca takın. Suyu açıp sızıntı olup olmadığını kontrol edin.
 
 ## 5. Gider spirali
@@ -60,8 +74,8 @@ Sorun daha derindeyse hırdavatçılarda satılan esnek spirali gidere sokup çe
 ## Tıkanıklığı önlemek için
 
 - Banyo lavabosuna saç tutucu süzgeç takın.
-- Yağı lavaboya dökmeyin.
-- Ayda bir sıcak su ve karbonat-sirke uygulaması yapın.
+- Hem yeraltı sularının kirlenmemesi hem de en giderlerin tıkanmaması için yağsal atıkları lavaboya dökmeyin.
+- Ayda bir sıcak su ve karbonat-sirke uygulaması yaparak giderde tortu vb. şeyler oluşmasını engelleyebilrisiniz.
 
 Bu yöntemlerin hiçbiri işe yaramıyorsa ya da evdeki birden fazla gider aynı anda tıkandıysa sorun ana hatta olabilir. Bu durumda bir tesisatçı çağırın.
 
@@ -71,7 +85,7 @@ Su yavaş akıyor ama tamamen durmadıysa sıcak su ile karbonat-sirke yöntemi 
 
 ## Sık yapılan hatalar
 
-- **Farklı kimyasalları peş peşe dökmek:** İki farklı gider açıcıyı ya da gider açıcıyla çamaşır suyunu karıştırmak tehlikeli gazlar açığa çıkarabilir.
+- **Farklı kimyasalları peş peşe dökmek:** İki farklı gider açıcıyı ya da gider açıcıyla çamaşır suyunu karıştırmak tehlikeli gazlar açığa çıkarabilir. Bu hem sağlığınıza zarar verebilir hem de tesisatın zarar görmesine neden olabilir. Bundan dolayı gider açıcı maddeleri aynı anda kullanmamaya özen gösterilmesi gerekmektedir.
 - **Kimyasal döktükten sonra vantuz kullanmak:** Vantuz, kimyasallı suyu yüzünüze ve gözünüze sıçratabilir. Kimyasal kullandıysanız önce bol suyla durulayın.
 - **Kızgın yağı gidere dökmek:** Soğuyunca borunun içinde katılaşır. Yağı bir kavanozda biriktirip atık yağ toplama noktasına verin.
 - **Sifonu sökerken altına kap koymamak:** Sifonun içi kirli suyla doludur.
