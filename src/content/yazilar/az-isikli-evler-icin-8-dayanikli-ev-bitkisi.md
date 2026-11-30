@@ -1,9 +1,11 @@
 ---
 title: Az Işıklı Evler İçin 8 Dayanıklı Ev Bitkisi
 slug: az-isikli-evler-icin-8-dayanikli-ev-bitkisi
-description: 'Az ışıklı evler için 8 dayanıklı ev bitkisi: paşa kılıcı, ZZ, salon sarmaşığı, barış zambağı ve diğerleri; az ışıkta bakım ve sulama önerileri.'
+description: >-
+  Az ışıklı evler için 8 dayanıklı ev bitkisi: paşa kılıcı, ZZ, salon sarmaşığı,
+  barış zambağı ve diğerleri; az ışıkta bakım ve sulama önerileri.
 category: bitki
-date: '2026-12-03T12:00'
+date: 2026-12-03T12:00
 updated: 2026-11-30
 draft: false
 image: /images/pexels-107014568-9550951.jpg
@@ -11,18 +13,25 @@ imageType: temsili
 featured: false
 popular: false
 faq:
-- q: Penceresiz banyoda bitki yaşar mı?
-  a: Doğal ışık olmadan uzun süre yaşamaları zordur. Yapay aydınlatma ya da düzenli olarak ışıklı bir yere taşımak gerekir.
-- q: Bitkimin ışık aldığını nasıl anlarım?
-  a: Gündüz bitkinin olduğu yerde rahatça kitap okuyabiliyorsanız orta-az ışık vardır.
-- q: Az ışıklı odada bitki ne sıklıkla sulanmalı?
-  a: Az ışıkta bitkiler suyu daha yavaş kullanır. Takvime göre değil, toprağın üst birkaç santimetresi kuruduğunda sulamak en güvenli yöntemdir; bu genellikle parlak bir odaya göre daha uzun aralıklar demektir.
+  - q: Penceresiz banyoda bitki yaşar mı?
+    a: >-
+      Doğal ışık olmadan uzun süre yaşamaları zordur. Yapay aydınlatma ya da
+      düzenli olarak ışıklı bir yere taşımak gerekir.
+  - q: Bitkimin ışık aldığını nasıl anlarım?
+    a: >-
+      Gündüz bitkinin olduğu yerde rahatça kitap okuyabiliyorsanız orta-az ışık
+      vardır.
+  - q: Az ışıklı odada bitki ne sıklıkla sulanmalı?
+    a: >-
+      Az ışıkta bitkiler suyu daha yavaş kullanır. Takvime göre değil, toprağın
+      üst birkaç santimetresi kuruduğunda sulamak en güvenli yöntemdir; bu
+      genellikle parlak bir odaya göre daha uzun aralıklar demektir.
 ---
 Her ev bol güneş almaz. Kuzey cepheli daireler, alt katlar ve iç koridorlar için doğru bitki seçimi önemlidir. Unutmayın: "Az ışığa dayanıklı" ifadesi, bitkinin karanlıkta yaşayabileceği anlamına gelmez. Bu bitkiler, dolaylı ve sınırlı ışıkta yaşamını sürdürebilir ama daha yavaş büyür.
 
 ## 1. Paşa kılıcı (Sansevieria)
 
-Sert ve dik yapraklı bu bitki, az ışığa ve ihmalkâr sulamaya oldukça dayanıklıdır. Fazla sulama en büyük düşmanıdır.
+Sert ve dik yapraklı bu bitki, az ışığa ve ihmalkâr sulamaya oldukça dayanıklıdır. Fazla sulama en büyük düşmanıdır. Bu bitki apartmanımızın koridorunda senelerdir yaşıyor. Çetin şartlara oldukça dayanıklı.
 
 ## 2. ZZ bitkisi (Zamioculcas)
 
@@ -30,7 +39,7 @@ Parlak koyu yeşil yaprakları ve toprak altındaki su depolayan kökleriyle uzu
 
 ## 3. Salon sarmaşığı (Pothos / Epipremnum)
 
-Sarkan ya da tırmanan formu ile popüler bir bitkidir. Az ışıkta yaprak desenleri solabilir ama yaşamaya devam eder. Çelikle kolayca çoğaltılır.
+Sarkan ya da tırmanan formu ile popüler bir bitkidir. Az ışıkta yaprak desenleri solabilir ama yaşamaya devam eder. Çelikle kolayca çoğaltılır. 
 
 ## 4. Barış zambağı (Spathiphyllum)
 
