@@ -1,23 +1,37 @@
 ---
 title: Bitkilerde Yaprak Biti ve Unlu Bit ile Mücadele
 slug: bitkilerde-yaprak-biti-ve-unlu-bit-ile-mucadele
-description: Ev ve balkon bitkilerinde sık görülen yaprak biti ve unlu biti tanıma, sabunlu su ve alkolle mücadele, yayılmayı önleme yöntemleri.
+description: >-
+  Ev ve balkon bitkilerinde sık görülen yaprak biti ve unlu biti tanıma, sabunlu
+  su ve alkolle mücadele, yayılmayı önleme yöntemleri.
 category: bitki
-date: '2026-11-30'
+date: 2026-12-15T03:19
+updated: 2026-11-30
 draft: true
+image: /images/pexels-maria-r-2151357627-39613000.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Bulaşık deterjanı kullanılabilir mi?
-  a: Bazı deterjanlardaki katkı maddeleri yapraklara zarar verebilir; katkısız sıvı sabun daha güvenlidir.
-- q: Unlu bit köklerde ise ne yapmalı?
-  a: Bitkiyi saksıdan çıkarıp kökleri temizleyin, toprağı tamamen değiştirin ve saksıyı yıkayın.
-- q: Yaprak biti insanlara zarar verir mi?
-  a: Yaprak biti ve unlu bit insanları ısırmaz ve sağlık açısından doğrudan zarar vermez. Ancak bitkilere zarar verdikleri ve hızla çoğaldıkları için erken müdahale önemlidir.
-- q: Unlu bit kendiliğinden geçer mi?
-  a: Hayır, unlu bitler kendiliğinden kaybolmaz ve zamanla çoğalarak bitkiyi zayıflatır. Erken fark edildiğinde alkol ve sabunlu su uygulamalarıyla kontrol altına alınabilir.
+  - q: Bulaşık deterjanı kullanılabilir mi?
+    a: >-
+      Bazı deterjanlardaki katkı maddeleri yapraklara zarar verebilir; katkısız
+      sıvı sabun daha güvenlidir.
+  - q: Unlu bit köklerde ise ne yapmalı?
+    a: >-
+      Bitkiyi saksıdan çıkarıp kökleri temizleyin, toprağı tamamen değiştirin ve
+      saksıyı yıkayın.
+  - q: Yaprak biti insanlara zarar verir mi?
+    a: >-
+      Yaprak biti ve unlu bit insanları ısırmaz ve sağlık açısından doğrudan
+      zarar vermez. Ancak bitkilere zarar verdikleri ve hızla çoğaldıkları için
+      erken müdahale önemlidir.
+  - q: Unlu bit kendiliğinden geçer mi?
+    a: >-
+      Hayır, unlu bitler kendiliğinden kaybolmaz ve zamanla çoğalarak bitkiyi
+      zayıflatır. Erken fark edildiğinde alkol ve sabunlu su uygulamalarıyla
+      kontrol altına alınabilir.
 ---
-
 Yaprak biti ve unlu bit, bitki özsuyunu emerek beslenen küçük zararlılardır. Bitkiyi zayıflatır, yaprakları kıvırır ve yapışkan bir salgı bırakırlar. Erken fark edildiklerinde evde basit yöntemlerle kontrol altına alınabilirler.
 
 ## Tanıma
