@@ -12,6 +12,10 @@ faq:
   a: Havalandırma delikli kutular nem birikmesini azaltır. Kutuyu düzenli olarak temizleyin ve kırıntılarını alın.
 - q: Ekmeği buzdolabında saklamak hiç mi doğru değil?
   a: Çok sıcak ve nemli iklimlerde küflenmeyi önlemek için tercih edilebilir; ama dondurmak genellikle daha iyi bir seçenektir.
+- q: Dondurulmuş ekmek ne kadar dayanır?
+  a: İyi paketlenmiş ekmek dondurucuda uzun süre lezzetini korur. Kalite açısından birkaç ay içinde tüketmek önerilir; poşetin üzerine dondurma tarihini yazmak takibi kolaylaştırır.
+- q: Bayat ekmek nasıl yumuşatılır?
+  a: Hafif bayatlamış ekmeğin kabuğunu suyla hafifçe ıslatıp önceden ısıtılmış fırında birkaç dakika ısıtmak ekmeği yumuşatır. Bu yöntemle tazelenen ekmek hızla yeniden bayatladığı için hemen tüketilmelidir.
 ---
 
 Ekmek israfı birçok evde günlük bir sorundur. Ekmeğin bayatlaması, içindeki nişastanın zamanla kristalleşip sertleşmesiyle olur. Doğru saklama yöntemi bu süreci yavaşlatabilir.
@@ -50,3 +54,25 @@ Hafif bayatlamış somun ekmeğin kabuğunu suyla hafifçe ıslatıp önceden ı
 ## Küflenen ekmek
 
 Ekmekte küf görürseniz yalnızca o kısmı kesip atmak yeterli değildir. Küf mantarı ipliksi yapısıyla ekmeğin içine yayılabilir. Küflenmiş ekmeği tamamen atın ve hayvanlara da vermeyin.
+
+## Ekmek türüne göre saklama
+
+- **Somun ve kabuklu ekmekler:** Bez torba ya da ekmek kutusunda kabuğunu korur. Plastik poşette kabuk yumuşar.
+- **Tost ve sandviç ekmekleri:** Kendi poşetinde, ağzı kapalı olarak saklanır. Bu ekmeklerin yumuşak dokusu kurumaya hassastır.
+- **Tam buğday ve çavdar ekmekleri:** Daha nemli oldukları için küflenmeye yatkındır. Birkaç gün içinde tüketilmeyecekse dondurmak en iyisidir.
+- **Lavaş ve yufka:** Kuruyup kırılmaması için hava almayan bir poşette saklanır. Uzun süreli saklama için dondurulabilir.
+- **Ev yapımı ekmek:** Katkı maddesi içermediği için daha çabuk bayatlar. Tamamen soğuduktan sonra saklayın; sıcak ekmeği poşete koymak buhar oluşturur ve küflenmeyi hızlandırır.
+
+## Ne kadar ekmek almalı?
+
+Ekmek israfını azaltmanın en etkili yolu, ihtiyaç kadar almaktır. Evinizde günde ne kadar ekmek tüketildiğini birkaç gün gözlemleyin ve alışverişinizi buna göre ayarlayın. Yarım ekmek satın alabildiğiniz fırınları tercih etmek, küçük hanelerde israfı belirgin şekilde azaltır. Fazla aldığınız ekmeği ise henüz tazeyken dondurmayı alışkanlık hâline getirin.
+
+## Ekmek kutusunun bakımı
+
+Ekmek kutusunda zamanla kırıntılar birikir ve bu kırıntılar küfün yayılmasına zemin hazırlar. Kutuyu haftada bir boşaltıp kırıntıları silkeleyin, ayda bir de ılık sirkeli suyla silip tamamen kurutun. Bez ekmek torbalarını da düzenli olarak yıkayın.
+
+## Sık yapılan hatalar
+
+- **Sıcak ekmeği hemen poşetlemek:** Nem birikir, küflenme hızlanır.
+- **Ekmeği buzdolabında saklamak:** Bayatlama hızlanır.
+- **Küflü kısmı kesip kalanını yemek:** Küf görünmeyen kısımlara da yayılmış olabilir.

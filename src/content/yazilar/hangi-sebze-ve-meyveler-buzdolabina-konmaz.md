@@ -12,6 +12,10 @@ faq:
   a: Kısa süre buzdolabında saklanabilir ama çok soğuk bölgelerde doku bozulabilir; sebzeliğin önünde, çok soğuk olmayan bir yerde tutun.
 - q: Turunçgiller nerede saklanmalı?
   a: Birkaç gün oda sıcaklığında tutulabilir; daha uzun saklamak için buzdolabının sebzeliği uygundur.
+- q: Biber buzdolabında saklanır mı?
+  a: Evet, biber buzdolabının sebzeliğinde saklanabilir. Ancak çok soğuk bölümlerde uzun süre kalırsa yüzeyinde yumuşama ve lekeler oluşabileceği için birkaç gün içinde tüketmek en iyisidir.
+- q: Soğan buzdolabında saklanır mı?
+  a: Bütün kuru soğan serin, kuru ve havadar bir yerde daha iyi saklanır. Kesilmiş soğan ise kapaklı bir kapta buzdolabında saklanmalı ve birkaç gün içinde kullanılmalıdır.
 ---
 
 Her sebze ve meyve soğuktan hoşlanmaz. Bazı ürünler buzdolabında lezzetini kaybeder, dokusu bozulur ya da daha hızlı çürür. Doğru saklama yeri hem tazeliği hem de tadı korur.
@@ -44,3 +48,21 @@ Elma, armut, muz, domates ve avokado olgunlaşırken etilen gazı salar. Bu gaz,
 ## Yıkama zamanı
 
 Sebze ve meyveleri saklamadan önce değil, yemeden hemen önce yıkayın. Nem çürümeyi hızlandırır.
+
+## Soğuktan zarar gören diğer ürünler
+
+Bazı tropikal kökenli ürünler, buzdolabının soğuğunda soğuk hasarı denilen bir bozulmaya uğrar. Patlıcan, biber ve salatalık uzun süre çok soğukta kaldığında yüzeylerinde çökme, kahverengi lekeler ve yumuşama görülebilir. Bu ürünleri buzdolabının en soğuk bölümünde değil, sebzeliğin ön kısmında saklamak ve birkaç gün içinde tüketmek daha iyi sonuç verir. Ananas, mango ve papaya gibi tropik meyveler de olgunlaşana kadar oda sıcaklığında tutulmalıdır.
+
+## Sebzeliğin nem ayarı
+
+Birçok buzdolabının sebzelik çekmecesinde nem ayarı bulunur. Yüksek nem ayarı yapraklı yeşillikler, havuç ve brokoli gibi nemini kolay kaybeden sebzeler için uygundur. Düşük nem ayarı ise elma, armut ve diğer meyvelerin çürümesini geciktirir. İki sebzelik çekmeceniz varsa birini sebzelere, diğerini meyvelere ayırmak hem nem hem de etilen açısından en doğru düzendir.
+
+## Mutfakta saklama alanı
+
+Buzdolabına girmeyen ürünler için mutfakta serin, karanlık ve havadar bir köşe ayırın. Fırın ve ocak gibi ısı kaynaklarından uzak bir dolap ya da kiler bu iş için idealdir. Patates ve soğanı delikli sepetlerde ya da file torbalarda saklamak hava dolaşımını sağlar. Plastik poşette bekletmek ise nem birikmesine ve çürümeye yol açar.
+
+## Sık yapılan hatalar
+
+- **Her şeyi buzdolabına koymak:** Bazı ürünlerin tadı ve dokusu bozulur.
+- **Ürünleri yıkayıp saklamak:** Nem çürümeyi hızlandırır.
+- **Patates ile soğanı aynı sepete koymak:** Birbirlerinin bozulmasını hızlandırır.

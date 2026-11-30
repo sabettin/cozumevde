@@ -12,6 +12,10 @@ faq:
   a: Buzdolabında çözdürülmüş çiğ et, kalite kaybıyla tekrar dondurulabilir. Soğuk suda ya da mikrodalgada çözdürüldüyse önce pişirip sonra dondurun.
 - q: Et neden çözülünce çok su bırakıyor?
   a: Donma sırasında oluşan buz kristalleri hücre yapısına zarar verir. Hızlı dondurma bu kaybı azaltır.
+- q: Çözülmüş et buzdolabında kaç gün bekler?
+  a: Buzdolabında çözdürülen çiğ et ve tavuğu genellikle bir iki gün içinde pişirmek önerilir. Kıyma ve tavuk gibi daha hassas ürünleri mümkün olan en kısa sürede pişirin.
+- q: Donmuş et doğrudan tencereye konur mu?
+  a: Küçük ve ince parçalar ile kıyma doğrudan donmuş hâlde pişirilebilir; pişme süresi uzar. Büyük parçalarda dış kısım pişerken iç kısım çiğ kalabileceği için önce çözdürmek daha iyi sonuç verir.
 ---
 
 Donmuş eti tezgâhın üzerinde bırakıp çözdürmek yaygın ama riskli bir alışkanlıktır. Etin dış yüzeyi oda sıcaklığına ulaştığında, iç kısım hâlâ donmuşken bile bakteriler çoğalmaya başlayabilir. Güvenli çözdürmenin üç yolu vardır.
@@ -49,3 +53,25 @@ Bazı yiyecekler (köfte, ince dilimler, donmuş balık filetoları) doğrudan d
 - Çözülen etin suyunu lavaboya, tezgâha ya da diğer yiyeceklere bulaştırmayın.
 - Eti tuttuktan sonra ellerinizi sabunla yıkayın.
 - Kullanılan tabak ve tezgâhı temizleyin.
+
+## Ne kadar süre önceden planlamalı?
+
+Buzdolabında çözdürme en güvenli yöntem olduğu için, ertesi gün pişireceğiniz eti bir akşam önceden dondurucudan buzdolabına almayı alışkanlık hâline getirin. Haftalık yemek planı yapıyorsanız çözdürme gününü de plana eklemek bu işi kolaylaştırır. Unutulan durumlar için soğuk su yöntemi iyi bir yedek plandır.
+
+## Balık ve deniz ürünleri
+
+Balık filetoları ince olduğu için buzdolabında genellikle birkaç saat içinde çözülür. Acele ediyorsanız sızdırmaz bir poşet içinde soğuk suda çözdürebilirsiniz. Karides gibi küçük deniz ürünleri ise bir süzgeç içinde soğuk akan su altında kısa sürede çözülür. Çözülen balık ve deniz ürünlerini bekletmeden pişirmek, lezzet ve güvenlik açısından en doğrusudur.
+
+## Bütün tavuk ve büyük parçalar
+
+Bütün tavuk ve büyük et parçaları buzdolabında bir iki gün sürebilir. Bu ürünleri buzdolabının en alt rafında, kenarları olan bir tepsi içinde çözdürün. Çözüldükten sonra iç kısmın da tamamen yumuşadığını kontrol edin; içi hâlâ donmuş tavuk eşit pişmez ve iç kısmı yeterince pişmeden dışı kuruyabilir.
+
+## Kıymayı hızlı çözdürmek
+
+Kıymayı dondururken poşet içinde ince ve düz bir tabaka hâlinde yaymak, çözülmesini çok hızlandırır. Bu şekilde dondurulmuş kıyma soğuk suda kısa sürede çözülür ve ihtiyaç duyduğunuz miktarı kırarak ayırmak da kolaylaşır.
+
+## Sık yapılan hatalar
+
+- **Eti tezgâhta saatlerce bırakmak:** Bakteri çoğalması için uygun ortam oluşur.
+- **Sıcak suda çözdürmek:** Etin dış kısmı güvensiz sıcaklığa ulaşır.
+- **Çözülen etin suyunu temizlememek:** Çapraz bulaşmaya yol açar.

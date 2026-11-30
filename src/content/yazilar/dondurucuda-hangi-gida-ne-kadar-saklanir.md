@@ -12,6 +12,8 @@ faq:
   a: Güvenlik açısından genellikle sorun yoktur; yanık kısımları keserek pişirebilirsiniz, ancak lezzet azalmış olabilir.
 - q: Sebzeler neden haşlanıp dondurulur?
   a: Kısa süreli haşlama (blanşe) sebzelerdeki enzimleri durdurarak renk, lezzet ve doku kaybını yavaşlatır.
+- q: Dondurucuda unutulan et yenir mi?
+  a: -18 derecede sürekli donmuş kalan et güvenlik açısından genellikle sorun oluşturmaz, ancak uzun sürede tadı ve dokusu bozulabilir. Paket yırtılmışsa ya da belirgin dondurucu yanığı varsa kalite düşük olacaktır.
 ---
 
 Dondurucu, gıda israfını azaltmanın en etkili araçlarından biridir. -18 derecede gıdalardaki mikroorganizmaların gelişimi durur. Ancak zaman geçtikçe lezzet, renk ve doku bozulabilir. Bu yüzden saklama süreleri genellikle güvenlik değil kalite açısından önerilir.
@@ -55,3 +57,21 @@ Buzdolabında çözdürülmüş çiğ gıdalar genellikle kalite kaybıyla tekra
 ## Dondurucu sıcaklığı
 
 Dondurucunun -18 derece ya da altında olduğunu kontrol edin. Elektrik kesintisinde kapağı açmamak içerideki soğuğu daha uzun korur.
+
+## Dondurmadan önce hazırlık
+
+Gıdayı dondurmadan önce kullanıma hazır hâle getirmek, çözdükten sonra işinizi kolaylaştırır. Eti porsiyonlara ayırıp gerekiyorsa doğrayın, kıymayı poşet içinde ince ve düz bir tabaka hâlinde yayın; böylece hem daha hızlı donar hem de daha hızlı çözülür. Sebzeleri yıkayıp doğradıktan sonra kısa süre haşlayıp soğuk suya alarak (blanşe ederek) dondurmak renk ve dokularını korur. Meyveleri ise tepsi üzerinde tek tek dondurup ardından poşete aktarmak, birbirine yapışmalarını önler.
+
+## Dondurucuyu düzenli tutmak
+
+Dondurucu çekmecelerini et, sebze, hazır yemek ve hamur işi gibi kategorilere ayırın. Paketleri üst üste yığmak yerine kitap gibi dik dizmek, neyin nerede olduğunu görmenizi sağlar. Dondurucunun kapağına ya da yanına içindekilerin bir listesini asmak, unutulan ve süresi geçen gıdaların önüne geçer.
+
+## Elektrik kesintisi olursa
+
+Elektrik kesildiğinde dondurucunun kapağını açmamak en önemli önlemdir. Dolu ve kapağı kapalı bir dondurucu içindeki gıdaları bir süre donmuş tutabilir. Elektrik geldikten sonra gıdaları kontrol edin; hâlâ buz kristalleri içeren ve soğuk olan gıdalar genellikle tekrar dondurulabilir. Tamamen çözülmüş ve uzun süre ılık kalmış et, tavuk ve balık gibi ürünleri ise atmak daha güvenlidir.
+
+## Sık yapılan hatalar
+
+- **Sıcak yemeği doğrudan dondurucuya koymak:** Diğer gıdalar kısmen çözülebilir.
+- **Etiketsiz paketler:** Ne olduğu ve ne zaman dondurulduğu unutulur.
+- **Dondurucuyu ağzına kadar doldurmak:** Hava dolaşımı bozulur.
