@@ -1,19 +1,27 @@
 ---
 title: Balkonda ve Mutfakta Aromatik Ot Yetiştirme
 slug: balkonda-ve-mutfakta-aromatik-ot-yetistirme
-description: Fesleğen, nane, maydanoz, biberiye ve kekiği saksıda yetiştirmek için ışık, sulama ve hasat önerileri. Hangi otlar birlikte ekilmemeli?
+description: >-
+  Fesleğen, nane, maydanoz, biberiye ve kekiği saksıda yetiştirmek için ışık,
+  sulama ve hasat önerileri. Hangi otlar birlikte ekilmemeli?
 category: bitki
-date: '2026-11-30'
+date: 2026-12-15T03:46
+updated: 2026-11-30
 draft: true
+image: /images/pexels-asya-vlasova-228168-2575375.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Kışın içeride ot yetiştirilebilir mi?
-  a: Aydınlık bir pencere önünde ya da bitki lambasıyla mümkündür; büyüme yavaşlar.
-- q: Otları kurutmak için en iyi yöntem nedir?
-  a: Dalları demet halinde, gölgede ve havadar bir yerde baş aşağı asmak yaygın bir yöntemdir.
+  - q: Kışın içeride ot yetiştirilebilir mi?
+    a: >-
+      Aydınlık bir pencere önünde ya da bitki lambasıyla mümkündür; büyüme
+      yavaşlar.
+  - q: Otları kurutmak için en iyi yöntem nedir?
+    a: >-
+      Dalları demet halinde, gölgede ve havadar bir yerde baş aşağı asmak yaygın
+      bir yöntemdir.
 ---
-
 Saksıda yetiştirilen aromatik otlar hem mutfağa taze lezzet katar hem de balkonu güzel kokutur. Çoğu ot az yer kaplar ve bakımı kolaydır; ancak her birinin farklı ihtiyaçları vardır.
 
 ## Işık
