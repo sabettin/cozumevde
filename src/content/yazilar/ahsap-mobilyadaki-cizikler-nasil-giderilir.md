@@ -1,0 +1,53 @@
+---
+title: Ahşap Mobilyadaki Çizikler Nasıl Giderilir?
+slug: ahsap-mobilyadaki-cizikler-nasil-giderilir
+description: Masa, dolap ve parkelerdeki yüzeysel ve derin çizikleri ceviz, rötuş kalemi, mobilya mumu ve dolgu macunuyla kapatma yöntemleri.
+category: bakim-onarim
+date: '2026-11-30'
+draft: true
+featured: false
+popular: false
+faq:
+- q: Parke çizikleri de aynı yöntemle mi giderilir?
+  a: Yüzeysel parke çiziklerinde rötuş kalemleri ve mum kullanılabilir. Geniş alanlarda parke silimi ve cilası gerekebilir.
+- q: Zeytinyağı ile ahşap parlatılır mı?
+  a: Kısa süreli parlaklık verebilir; ancak zamanla yapışkanlaşıp toz toplayabilir. Mobilya bakım ürünleri daha uygundur.
+---
+
+Ahşap mobilyalar günlük kullanımda kolayca çizilir. Yüzeysel çizikler çoğu zaman evde basit yöntemlerle gizlenebilir; derin çizikler ise biraz daha emek ister.
+
+## Çizik derinliğini belirleyin
+
+- **Yüzeysel çizik:** Sadece cila katmanında, tırnakla hafifçe hissedilir ya da hiç hissedilmez.
+- **Derin çizik:** Ahşaba kadar inmiş, tırnağınızı takılır, altındaki açık renkli ahşap görünür.
+
+## Ceviz yöntemi
+
+Kabuğu soyulmuş bir ceviz içini çiziğin üzerine sürtün. Cevizin yağı ve rengi çiziği koyulaştırarak belirginliğini azaltır. Birkaç dakika bekleyip yumuşak bezle silin. Özellikle orta ve koyu renkli ahşaplarda işe yarar.
+
+## Rötuş kalemleri ve mobilya boya kalemleri
+
+Yapı marketlerde farklı ahşap tonlarında rötuş kalemleri bulunur. Mobilyanızın rengine en yakın kalemi seçin; bir ton açık olanı tercih etmek daha doğal sonuç verebilir. Çiziğe uygulayıp fazlasını hemen silin.
+
+## Mobilya mumu (dolgu mumu)
+
+Derin çizikler ve küçük oyuklar için renkli mobilya mumları kullanılır.
+
+- Mumu çiziğin içine bastırarak doldurun.
+- Fazlasını plastik bir spatula ya da kartla sıyırın.
+- Yumuşak bir bezle parlatın.
+
+## Dolgu macunu (derin hasarlar)
+
+Ahşap dolgu macunu derin çizik ve göçükleri doldurmak için kullanılır. Kuruduktan sonra zımparalanıp boyanması ya da cilalanması gerekir. Bu yöntem genellikle masif ahşapta ve tamamen yenileme yapılırken tercih edilir.
+
+## Lamine ve membran yüzeyler
+
+Ahşap görünümlü lamine yüzeylerde ceviz ve yağ yöntemi işe yaramayabilir. Lamine için üretilmiş rötuş kalemleri ve dolgu ürünleri kullanın.
+
+## Önlemek için
+
+- Mobilya ayaklarına keçe yapıştırın.
+- Seramik ve metal eşyaların altına altlık koyun.
+- Masanın üzerinde yazı yazarken altlık kullanın.
+- Tozu kuru değil, hafif nemli bezle alın; kum taneleri yüzeyi çizebilir.

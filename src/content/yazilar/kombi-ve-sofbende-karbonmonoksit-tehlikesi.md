@@ -1,0 +1,56 @@
+---
+title: Kombi ve Şofbende Karbonmonoksit Tehlikesi
+slug: kombi-ve-sofbende-karbonmonoksit-tehlikesi
+description: Kokusuz ve renksiz karbonmonoksit gazı her kış zehirlenmelere neden olur. Belirtiler, risk durumları, dedektör kullanımı ve alınması gereken önlemler.
+category: bakim-onarim
+date: '2026-11-30'
+draft: true
+featured: false
+popular: false
+faq:
+- q: Gaz kaçağı ile karbonmonoksit aynı şey mi?
+  a: Hayır. Doğalgazın kendisine koku katılır ve kaçak fark edilebilir; karbonmonoksit ise kokusuzdur. Doğalgaz kokusu alırsanız elektrik düğmelerine dokunmadan ortamı havalandırın ve 187 Doğalgaz Acil hattını arayın.
+- q: Dedektör nereye takılır?
+  a: Cihazın bulunduğu alana ve yatak odalarına yakın, üreticinin önerdiği konuma takılmalıdır.
+---
+
+Karbonmonoksit, yakıtın tam yanmadığı durumlarda ortaya çıkan renksiz ve kokusuz bir gazdır. Fark edilmesi çok zordur ve özellikle kapalı ortamlarda hayati tehlike yaratır. Her kış soba, şofben ve hatalı kombilerden kaynaklanan zehirlenmeler yaşanmaktadır.
+
+## Riskli durumlar
+
+- Bacası tıkalı ya da hatalı soba ve kombiler
+- Banyoda ya da yetersiz havalandırılan ortamlarda kullanılan bacasız şofbenler
+- Bakımı yapılmamış doğalgaz cihazları
+- Havalandırma menfezlerinin kapatılması
+- Kapalı alanda mangal, kömür ya da jeneratör kullanımı
+- Rüzgârlı havalarda soba bacasının geri tepmesi
+
+## Zehirlenme belirtileri
+
+Belirtiler grip veya yorgunlukla karıştırılabilir:
+
+- Baş ağrısı ve baş dönmesi
+- Bulantı ve kusma
+- Halsizlik ve uyku hali
+- Nefes darlığı
+- Bilinç bulanıklığı
+
+Evde birden fazla kişide aynı anda bu belirtiler görülüyorsa ve evden çıkınca rahatlama oluyorsa karbonmonoksitten şüphelenin.
+
+## Şüphe durumunda
+
+- Hemen pencere ve kapıları açın.
+- Cihazı kapatın.
+- Herkesi temiz havaya çıkarın.
+- 112 Acil Çağrı Merkezi'ni arayın.
+
+Bilinci kapalı birini kurtarırken kendi güvenliğinizi de düşünün; ortamı hızla havalandırın.
+
+## Önlemler
+
+- **Karbonmonoksit dedektörü:** Yanma ile çalışan her cihazın bulunduğu evde takılmalıdır. Pilini düzenli kontrol edin.
+- **Yıllık bakım:** Kombi ve şofbenleri yetkili servise kontrol ettirin.
+- **Baca temizliği:** Soba ve şömine bacalarını her kış öncesi temizletin.
+- **Havalandırma menfezlerini kapatmayın:** Doğalgaz cihazı olan mekânlardaki menfezler yanma için gerekli havayı sağlar.
+- **Uyurken soba:** Sobayı yatmadan önce tamamen söndürmek ya da güvenli şekilde kısmak, baca çekişinden emin olunmadan uyumamak önemlidir.
+- **Kapalı alanda mangal yakmayın.**

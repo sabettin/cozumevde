@@ -1,0 +1,46 @@
+---
+title: Ev Temizliğine Nereden Başlanır? Odadan Odaya Doğru Sıralama
+slug: ev-temizligine-nereden-baslanir
+description: Temizliğe yanlış yerden başlamak işi ikiye katlar. Yukarıdan aşağıya, kuru işten ıslak işe giden pratik ev temizliği sıralamasını öğrenin.
+category: temizlik
+date: '2026-11-30'
+draft: true
+featured: false
+popular: false
+faq:
+- q: Önce süpürmek mi, toz almak mı?
+  a: Önce toz alınır. Raflardan düşen toz, ardından yapılan süpürmeyle toplanır.
+- q: Paspas suyunu ne sıklıkla değiştirmeliyim?
+  a: Su bulanıklaştığında, en geç her oda ya da iki odada bir. Kirli suyla silmek kiri sadece yayar.
+---
+
+Temizlik yaparken yorulmanın en büyük nedeni, aynı yeri iki kez temizlemek zorunda kalmaktır. Önce yeri silip sonra rafların tozunu almak, tozu tekrar yere indirir. Doğru sıralama hem zaman kazandırır hem de daha temiz bir sonuç verir.
+
+## Temel kural: Yukarıdan aşağıya, kurudan ıslağa
+
+Toz ve kir yerçekimiyle aşağı iner. Bu yüzden her odada önce tavan köşeleri, avize ve dolap üstleri; sonra raflar ve mobilyalar; en son zemin temizlenir. Aynı şekilde önce kuru işler (toz alma, süpürme), ardından ıslak işler (silme, paspas) yapılır.
+
+## Odalar arası sıralama
+
+- **En dağınık odadan değil, en çok "toplama" gerektiren yerden başlayın.** Önce tüm evdeki yerinde olmayan eşyaları bir sepete toplayıp yerlerine dağıtın.
+- **Banyo ve mutfakta ürünü uygulayıp bekletin.** Kireç sökücü veya yağ çözücüyü sıkın, o sırada başka odaya geçin. Ürün etki ederken siz zaman kaybetmemiş olursunuz.
+- **Yatak odaları ve salon ikinci sırada.** Toz alma ve süpürme ağırlıklıdır.
+- **Koridor ve giriş en sona.** Diğer odalardan çıkarken getirdiğiniz kir burada toplanır.
+- **Paspas tüm evde en son, en uzak odadan kapıya doğru.** Böylece ıslak zemine basmazsınız.
+
+## Tek bir odada adım adım
+
+- Pencereyi açın, çöpleri toplayın.
+- Yatak örtülerini değiştirecekseniz önce bunu yapın; çarşaf silkelemek toz kaldırır.
+- Tavan köşesi, lamba ve dolap üstünü silin.
+- Rafları ve mobilyaları nemli bezle silin.
+- Ayna ve camları temizleyin.
+- Süpürün, ardından paspas yapın.
+
+## Zaman kazandıran küçük taktikler
+
+Temizlik malzemelerini kulplu bir sepete koyup odadan odaya taşıyın; her seferinde dolaba gitmek dakikalar kaybettirir. Mikrofiber bezleri renklere ayırın: örneğin mavi cam, sarı mutfak, kırmızı tuvalet. Böylece hijyen karışmaz.
+
+## Haftalık ve günlük işleri ayırın
+
+Her gün tüm evi temizlemek gerekmez. Bulaşık, tezgâh silme ve kısa bir toplama günlük; banyo, süpürme ve çarşaf değişimi haftalık; cam, dolap içi ve perde gibi işler aylık ya da mevsimlik yapılabilir. Bu ayrım, hafta sonunu tamamen temizliğe ayırma zorunluluğunu ortadan kaldırır.

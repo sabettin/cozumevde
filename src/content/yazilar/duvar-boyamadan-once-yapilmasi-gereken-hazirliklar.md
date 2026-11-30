@@ -1,0 +1,65 @@
+---
+title: Duvar Boyamadan Önce Yapılması Gereken Hazırlıklar
+slug: duvar-boyamadan-once-yapilmasi-gereken-hazirliklar
+description: Evi boyarken temiz ve kalıcı sonuç için yüzey hazırlığı, macun, zımpara, astar, maskeleme ve doğru malzeme seçimi. Adım adım boya hazırlığı.
+category: bakim-onarim
+date: '2026-11-30'
+draft: true
+featured: false
+popular: false
+faq:
+- q: Boya ne kadar gerekir?
+  a: Ambalajdaki metrekare başına sarfiyat bilgisini, duvar alanınız ve kat sayısıyla çarparak hesaplayın.
+- q: Boyadan sonra odada ne kadar beklemek gerekir?
+  a: Su bazlı boyalarda koku genellikle kısa sürede azalır; iyi havalandırma önemlidir.
+---
+
+Duvar boyamada sonucun kalitesini belirleyen şey, boyanın kendisinden çok hazırlık aşamasıdır. İyi hazırlanmamış bir duvara sürülen pahalı boya bile kısa sürede kabarabilir, lekeli görünebilir ya da dökülebilir.
+
+## 1. Odayı boşaltın ve koruyun
+
+- Mobilyaları odanın ortasına toplayıp naylon örtüyle kapatın.
+- Zemini kalın örtü ya da kartonla koruyun.
+- Priz ve anahtar kapaklarını sökün ya da maskeleme bandıyla kapatın. Kapakları sökecekseniz önce ilgili sigortayı kapatın.
+
+## 2. Duvarı inceleyin
+
+- Çatlak, delik ve kabarmaları belirleyin.
+- Nem lekesi ya da küf varsa önce nedenini çözün ve küfü temizleyin.
+- Yağlı ve kirli bölgeleri (mutfak, anahtar çevreleri) deterjanlı suyla silin.
+
+## 3. Onarım
+
+- Gevşek boya ve sıvaları spatula ile kazıyın.
+- Delik ve çatlakları duvar macunuyla doldurun.
+- Kuruduktan sonra zımparalayın; yüzey düz ve pürüzsüz olmalıdır.
+- Zımpara tozunu nemli bezle ya da süpürgeyle alın.
+
+## 4. Astar
+
+Astar, boyanın yüzeye iyi tutunmasını sağlar ve emiciliği eşitler. Şu durumlarda astar gereklidir:
+
+- Yeni sıva ya da alçıpan yüzey
+- Macunlu ve tamir edilmiş bölgeler
+- Koyu renkten açık renge geçiş
+- Su, sigara ya da isli lekeler (leke kapatıcı astar)
+- Yağlı boyadan su bazlı boyaya geçiş (uygun geçiş astarı)
+
+## 5. Maskeleme
+
+Kapı kasası, pencere kenarları, süpürgelik ve tavan birleşim yerlerine maskeleme bandı (kâğıt bant) yapıştırın. Bandı boya henüz tamamen kurumadan, dışa doğru açıyla çekmek temiz kenar bırakır.
+
+## 6. Doğru malzeme
+
+- Duvarlar için uygun tüylü rulo, kenarlar için kesik uçlu fırça
+- Boya teknesi ve ızgara
+- Uzatma sapı (tavan için)
+- Islak ortamlar için neme dayanıklı, silinebilir boya
+
+## 7. Hava koşulları
+
+Boya yaparken ortamı havalandırın ama doğrudan güneş ve çok soğuk ortamdan kaçının. Ürün ambalajında önerilen sıcaklık aralığına uyun.
+
+## Boyama sırası
+
+Önce tavan, sonra duvarlar, en son kapı ve süpürgelikler boyanır. Genellikle iki kat boya uygulanır; ikinci kat için ilk katın kuruma süresini bekleyin.

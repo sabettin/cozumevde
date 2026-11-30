@@ -1,0 +1,51 @@
+---
+title: 'Priz ve Uzatma Kablosu Güvenliği: Yangın Riskini Azaltın'
+slug: priz-ve-uzatma-kablosu-guvenligi
+description: Evde elektrik kaynaklı yangınları önlemek için priz, çoklu priz ve uzatma kablosu kullanımında dikkat edilmesi gerekenler.
+category: bakim-onarim
+date: '2026-11-30'
+draft: true
+featured: false
+popular: false
+faq:
+- q: Telefon şarjını gece prizde bırakmak tehlikeli mi?
+  a: Kaliteli ve orijinal şarj aletleri genellikle güvenlidir; ancak yatak ya da yastık altında şarj etmekten kaçının.
+- q: Toprak hattı neden önemli?
+  a: Arıza durumunda kaçak akımın güvenli şekilde toprağa iletilmesini sağlayarak elektrik çarpması riskini azaltır.
+---
+
+Elektrik kaynaklı yangınların önemli bir kısmı aşırı yüklenmiş çoklu prizler, hasarlı kablolar ve yanlış kullanılan uzatma kablolarından kaynaklanır. Birkaç basit kurala dikkat etmek bu riski ciddi şekilde azaltır.
+
+## Çoklu priz ve uzatma kablosu kuralları
+
+- **Ucu uca eklemeyin:** Bir çoklu prizi başka bir çoklu prize takmak aşırı yük ve ısınma riskini artırır.
+- **Yüksek güçlü cihazları doğrudan duvara takın:** Elektrikli ısıtıcı, su ısıtıcısı, ütü, fırın, klima ve saç kurutma makinesi gibi cihazlar yüksek akım çeker.
+- **Taşıma kapasitesine dikkat edin:** Çoklu prizlerin üzerinde maksimum güç (watt) ya da akım (amper) değeri yazar. Bağlı cihazların toplam gücü bu değeri aşmamalıdır.
+- **Kaliteli ürün seçin:** Akım korumalı, sertifikalı ve topraklı ürünler tercih edin.
+- **Kabloyu tamamen açın:** Makaralı uzatma kablolarını yüksek güçte kullanırken tamamen açın; sarılı kablo ısınabilir.
+
+## Kablo güvenliği
+
+- Kabloları halı ve mobilya altından geçirmeyin; ezilme ve ısınma fark edilemez.
+- Kapı aralıklarına sıkıştırmayın.
+- Fişi kablodan değil fişin kendisinden tutarak çekin.
+- Çatlak, soyulmuş ya da bantla tamir edilmiş kabloları kullanmayın.
+
+## Prizlerde tehlike işaretleri
+
+- Priz ya da fişte ısınma
+- Kararma, yanık izi ya da erime
+- Fiş takıldığında kıvılcım
+- Yanık plastik kokusu
+- Fişin prizde gevşek durması
+
+Bu belirtilerden herhangi biri varsa prizi kullanmayı bırakın ve elektrikçiye kontrol ettirin.
+
+## Çocuklu evlerde
+
+- Kullanılmayan prizlere çocuk güvenlik kapakları takın ya da çocuk korumalı prizler tercih edin.
+- Uzatma kablolarını çocukların ulaşamayacağı yerlerde tutun.
+
+## Nemli ortamlar
+
+Banyo ve mutfak gibi ıslak ortamlarda uzatma kablosu kullanmaktan kaçının. Bu alanlardaki prizlerin kaçak akım rölesi korumalı bir hatta olması önemlidir.
