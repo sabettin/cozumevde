@@ -1,34 +1,46 @@
 ---
-title: "Buzdolabındaki koku nasıl gider? Kalıcı çözüm için 6 adım"
+title: Buzdolabındaki koku nasıl gider? Kalıcı çözüm için 6 adım
 slug: buzdolabindaki-koku-nasil-gider
-description: "Buzdolabındaki kötü kokunun sebepleri ve kalıcı olarak gidermenin yolları: karbonatlı su temizliği, conta ve tahliye deliği bakımı, koku emici doğal malzemeler."
+description: >-
+  Buzdolabındaki kötü kokunun sebepleri ve kalıcı olarak gidermenin yolları:
+  karbonatlı su temizliği, conta ve tahliye deliği bakımı, koku emici doğal
+  malzemeler.
 category: mutfak
 date: 2026-11-29
-imageType: temsili
-shortAnswer: "Buzdolabını boşaltın, bozulmuş gıdaları atın ve iç yüzeyi 1 litre ılık suya 2 yemek kaşığı karbonat katarak silin. Contaları ve arka duvardaki tahliye deliğini de temizleyin. Ardından bir kase karbonatı rafa koyun; kokuları emer."
-featured: false
-popular: false
+updated: 2026-11-30
 draft: true
+image: /images/pexels-polina-tankilevitch-4443442.jpg
+imageType: stok
+shortAnswer: >-
+  Buzdolabını boşaltın, bozulmuş gıdaları atın ve iç yüzeyi 1 litre ılık suya 2
+  yemek kaşığı karbonat katarak silin. Contaları ve arka duvardaki tahliye
+  deliğini de temizleyin. Ardından bir kase karbonatı rafa koyun; kokuları emer.
+featured: true
+popular: true
 faq:
-  - q: "Buzdolabı kaç derece olmalı?"
-    a: "Buzdolabı bölmesinin 4 derece ve altında, dondurucunun eksi 18 derece civarında olması önerilir. Daha yüksek sıcaklık gıdaların çabuk bozulmasına ve kokuya yol açar."
-  - q: "Kahve telvesi koku giderir mi?"
-    a: "Kurutulmuş kahve telvesi açık bir kapta kokuları bir süre emer. Karbonat ve aktif kömür de iyi alternatiflerdir."
+  - q: Buzdolabı kaç derece olmalı?
+    a: >-
+      Buzdolabı bölmesinin 4 derece ve altında, dondurucunun eksi 18 derece
+      civarında olması önerilir. Daha yüksek sıcaklık gıdaların çabuk
+      bozulmasına ve kokuya yol açar.
+  - q: Kahve telvesi koku giderir mi?
+    a: >-
+      Kurutulmuş kahve telvesi açık bir kapta kokuları bir süre emer. Karbonat
+      ve aktif kömür de iyi alternatiflerdir.
 ---
-
-Buzdolabının kapağını açınca gelen kötü koku genellikle unutulmuş bir yiyecekten, dökülen sıvılardan ya da tıkanmış tahliye deliğinden kaynaklanır. Koku gidericiler sorunu kısa süre örter; kalıcı çözüm için kaynağı temizlemek gerekir.
+Buzdolabının kapağını açınca gelen kötü koku genellikle unutulmuş bir yiyecekten, dökülen sıvılardan ya da tıkanmış tahliye deliğinden kaynaklanır. Koku gidericiler sorunu çözmekten ziyade kokunun üzerini örter, bundan dolayı kokunun kaynağının tespit edilmesi ve gerekli temizliğin yapılması oldukça önemlidir.
 
 ## 1. Buzdolabını boşaltın
 
-Tüm yiyecekleri çıkarın. Tarihi geçmiş, bozulmuş ya da emin olamadığınız gıdaları atın. Sağlam yiyecekleri temizlik bitene kadar serin bir yerde ya da soğutma çantasında tutun.
+Dolabın içindeki tüm yiyecekleri çıkarın. Bozulmuş, tazeliğinden emin olamadığınız ve varsa tarihi geçmiş ürünleri kesinlikle çöpe atın. Sağlam olan gıdaları temizliğin sonuna kadar serin bir yerde tutun.
 
 ## 2. Rafları ve çekmeceleri yıkayın
 
-Çıkarılabilen raf ve çekmeceleri ılık sabunlu suyla yıkayın. Soğuk cam rafları sıcak suya sokmayın; ani ısı farkı camı çatlatabilir. Oda sıcaklığına gelmesini bekleyin.
+Çıkarılabilen raf ve çekmeceleri ılık sabunlu suyla yıkayın. Sıcak suyun içine soğuk cam raflarını koymayın veya üzerine dökmeyin, ısı farkından dolayı camlar çatlayabilir. Camların oda sıcaklığına gelmesini bekleyin.
 
 ## 3. İç yüzeyi karbonatlı suyla silin
 
-1 litre ılık suya 2 yemek kaşığı karbonat ekleyin. Bu karışımla buzdolabının duvarlarını, tabanını ve kapak raflarını silin. Karbonat hem temizler hem de kokuyu nötrler. Ardından kuru bezle kurulayın.
+1 litre ılık suya 2 yemek kaşığı karbonat ekleyin. Bu karışımla buzdolabının duvarlarını, tabanını ve kapak raflarını silin. Karbonat hem temizler hem de mevcut kötü kokuyu ortadan kaldırır. Ardından kuru bezle kurulayın.
 
 ## 4. Contaları temizleyin
 
@@ -36,7 +48,7 @@ Kapak contasının kıvrımlarında yemek artığı ve küf birikebilir. Karbona
 
 ## 5. Tahliye deliğini açın
 
-Birçok buzdolabının arka duvarının alt kısmında suyun aktığı küçük bir oluk ve delik vardır. Bu delik tıkanırsa su birikir ve kötü koku yapar. Bir pipet ya da kulak temizleme çubuğuyla deliği açın, ardından içine biraz ılık su dökerek akışı kontrol edin.
+Birçok buzdolabının arka duvarının alt kısmında suyun aktığı küçük bir oluk ve delik vardır. Bu delik tıkanırsa su birikir ve zamanla kötü koku yapar. Bir pipet ya da kulak temizleme çubuğuyla deliği açın, ardından içine biraz ılık su dökün ve suyun akışını kontrol edin. 
 
 ## 6. Koku emici koyun
 
