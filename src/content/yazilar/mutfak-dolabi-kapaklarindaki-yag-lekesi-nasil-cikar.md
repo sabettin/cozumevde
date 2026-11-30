@@ -40,3 +40,40 @@ Kulpların çevresi en kirli bölgedir. Eski bir diş fırçasıyla deterjanlı 
 - Pişirme sırasında aspiratörü çalıştırın ve bitince bir süre açık bırakın.
 - Haftada bir ocak çevresindeki kapakları nemli bezle silin.
 - Dolap üstlerine yağ emici kâğıt sermek temizliği kolaylaştırır.
+
+## Gerekli malzemeler
+
+- Sıvı bulaşık deterjanı ve sıcak su
+- Karbonat
+- İki üç mikrofiber bez
+- Eski bir diş fırçası
+- Yumuşak bir sünger
+
+## Adım adım kapsamlı temizlik
+
+1. Kapakların önündeki eşyaları kaldırın, tezgâhın üzerine bir havlu serin.
+2. Önce kuru bir bezle yüzeydeki tozu alın. Toz yağla karışınca çamurlaşır ve silmeyi zorlaştırır.
+3. Deterjanlı suya batırdığınız bezi iyice sıkın ve kapakları yukarıdan aşağıya silin.
+4. İnatçı bölgelerde deterjanlı suyu birkaç dakika bekletip yağın yumuşamasını sağlayın.
+5. Kulpların çevresini ve kapak kenarlarını diş fırçasıyla temizleyin.
+6. Temiz nemli bezle deterjan kalıntısını alın.
+7. Kuru bir bezle hemen kurulayın.
+
+## Kapak iç yüzleri ve dolap üstleri
+
+Yağlı buhar yalnızca kapakların dış yüzüne değil, ocağın üstündeki dolapların iç yüzlerine ve dolap üstlerine de yerleşir. Kapsamlı temizlikte kapakları açıp iç yüzleri ve rafların ön kenarlarını da silin. Dolap üstleri ise genellikle kalın, yapışkan bir toz tabakasıyla kaplıdır. Bu bölgeyi sıcak deterjanlı suyla birkaç kez silmek gerekebilir. Temizlikten sonra dolap üstüne gazete ya da yağlı kâğıt sermek, bir sonraki temizliği kâğıdı değiştirmekten ibaret hâle getirir.
+
+## Sık yapılan hatalar
+
+- **Çok ıslak bezle silmek:** Kapak kenarlarından ve birleşim yerlerinden su sızarak kaplamanın kalkmasına ve şişmeye yol açar.
+- **Yağı soğuk suyla silmek:** Soğuk su yağı çözmez, yüzeye yayar.
+- **Mutfak kâğıdıyla parlak yüzeyleri ovmak:** Akrilik ve lake yüzeylerde ince çizikler bırakır.
+- **Temizliği aylarca ertelemek:** Taze yağ birkaç dakikada çıkar; aylarca biriken yağ ise kahverengi ve sert bir tabakaya dönüşür.
+
+## Temizlik sıklığı
+
+Ocağa yakın kapakları haftada bir hızlıca silmek, tüm dolapları ise üç ayda bir kapsamlı temizlemek, mutfağın her zaman bakımlı görünmesini sağlar.
+
+## Hazır yağ çözücü kullanacaksanız
+
+Bulaşık deterjanının yetmediği durumlarda hazır mutfak yağ çözücüleri kullanılabilir. Ancak bu ürünlerin bir kısmı güçlü bazik maddeler içerir ve lake, parlak akrilik ya da ahşap yüzeylerde matlaşmaya yol açabilir. Ürünü önce kapağın iç yüzünde küçük bir alanda deneyin, doğrudan kapağa değil bir beze sıkarak uygulayın ve ardından temiz nemli bezle mutlaka durulayın.

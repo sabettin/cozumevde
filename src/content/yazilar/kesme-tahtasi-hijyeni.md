@@ -43,3 +43,36 @@ Soğan, sarımsak ya da balık kokusu için tahtaya kaba tuz serpip yarım limon
 ## Ne zaman değiştirilmeli?
 
 Derin oluklar, çatlaklar, siyahlaşmış bölgeler veya kalıcı koku varsa tahtayı yenileyin.
+
+## Doğru kesme tahtası nasıl seçilir?
+
+İyi bir kesme tahtası, bıçağı köreltmeyecek kadar yumuşak, derin oluk oluşmayacak kadar da sert olmalıdır. Ahşap tahtalarda tek parça ya da kenar birleştirmeli sert ağaçlar uzun ömürlüdür. Plastik tahtalarda kalın ve kaymaz tabanlı modeller hem güvenli hem de daha dayanıklıdır. Tahtanın kenarında meyve suyunu toplayan bir oluk olması, et ve meyve doğrarken tezgâhın kirlenmesini önler.
+
+## Tahta kaymasını önleyin
+
+Kayan bir tahta, bıçakla yaşanan mutfak kazalarının en yaygın sebeplerinden biridir. Tahtanın altına nemli bir bez ya da kaymaz bir silikon altlık koymak, tahtayı sabitleyerek hem güvenli hem de daha rahat doğrama yapmanızı sağlar.
+
+## Ahşap tahtayı yağlama adımları
+
+1. Tahtayı yıkayıp tamamen kurumasını bekleyin.
+2. Gıdaya uygun mineral yağ ya da ahşap bakım yağını temiz bir beze alın.
+3. Tahtanın tüm yüzeylerine, kenarlarına ve altına ince bir tabaka sürün.
+4. Birkaç saat ya da bir gece emmesine izin verin.
+5. Fazla yağı kuru bir bezle silin.
+
+Ayçiçek ve zeytinyağı gibi mutfak yağları zamanla acıyıp kötü koku yapabileceği için bu iş için önerilmez.
+
+## Sık yapılan hatalar
+
+- **Tek tahta kullanmak:** Çiğ tavuk doğradıktan sonra aynı tahtada salata hazırlamak, en yaygın çapraz bulaşma nedenidir.
+- **Tahtayı yatay kurutmak:** Altında kalan nem ahşapta küf ve kararma yapar.
+- **Sadece suyla durulamak:** Yağ ve protein artıkları ancak deterjanla temizlenir.
+- **Çatlak tahtayı kullanmaya devam etmek:** Çatlakların içi temizlenemez ve bakteri barındırır.
+
+## Kesme tahtası ne sıklıkla temizlenmeli?
+
+Kesme tahtası her kullanımdan sonra yıkanmalıdır. Aynı yemek hazırlığı sırasında çiğ etten sonra sebzeye geçecekseniz tahtayı araya deterjanla yıkamadan kullanmayın ya da ikinci bir tahtaya geçin. Ahşap tahtalara haftada bir tuz ve limonla koku temizliği, ayda bir de yağ bakımı yapmak tahtanın ömrünü uzatır.
+
+## Tahtayı nerede saklamalı?
+
+Tahtaları dik olarak, aralarında hava dolaşacak şekilde saklayın. Kapalı ve nemli bir dolapta üst üste yığılmış tahtalar geç kurur ve kokmaya başlar. Ahşap tahtayı ocağın ya da fırının hemen yanında tutmak da ahşabın kurumasına ve çatlamasına yol açar. Tezgâh üzerinde dik duran bir tahta standı ya da duvara asılı bir tutucu en pratik çözümdür.

@@ -46,3 +46,31 @@ Hızlı ve pratiktir ama bazıları çok agresif metal kaldırarak bıçağın �
 - Cam, mermer ya da porselen yüzeyde kesmeyin; ahşap ya da plastik tahta kullanın.
 - Bulaşık makinesi yerine elde yıkayın.
 - Çekmecede başıboş bırakmak yerine bıçaklık ya da mıknatıslı şerit kullanın.
+
+## Bileme açısı neden önemli?
+
+Bıçak ağzının açısı, keskinliği ve dayanıklılığı belirler. Batı tipi mutfak bıçakları genellikle her tarafta yaklaşık 20 derece, Japon tipi bıçaklar ise daha dar, yaklaşık 15 derece açıyla bilenir. Daha dar açı daha keskin ama daha hassas bir kenar verir. Açıyı sabit tutmak için bıçağın sırtının altına iki bozuk para koyup başlangıç açısını hissetmek ya da bileme taşıyla birlikte satılan açı kılavuzlarından yararlanmak işi kolaylaştırır.
+
+## Bıçağınız ne sıklıkla bilenmeli?
+
+Evde her gün kullanılan bir bıçağı kullanımdan önce masattan birkaç kez geçirmek, keskinliği uzun süre korur. Taşla bileme ise genellikle yılda bir iki kez yeterlidir. Masat kullanımına rağmen bıçak domatesin kabuğunu kesmeden kayıyorsa, taşla bileme zamanı gelmiş demektir.
+
+## Bileme sırasında güvenlik
+
+- Parmaklarınızı her zaman bıçak ağzının gidiş yolunun dışında tutun.
+- Taşı ıslak bir bezin ya da kaymaz altlığın üzerine yerleştirin.
+- Acele etmeyin; hız değil, sabit açı önemlidir.
+- Bilediğiniz bıçağı yıkarken süngeri sırttan ağza doğru değil, sırt tarafından tutarak gezdirin.
+- Bileme sonrası metal tozlarını tezgâhtan ve taştan temizleyin.
+
+## Profesyonel bileme
+
+Değerli bıçaklarda, çentik oluşmuş ya da ucu kırılmış bıçaklarda profesyonel bir bileyiciye başvurmak en doğrusudur. Bıçak ağzındaki çentiklerin giderilmesi için kaba taşta uzun süre çalışmak gerekir ve yanlış yapıldığında bıçağın formu bozulabilir.
+
+## Hangi bıçaklar evde bilenmemeli?
+
+Seramik bıçaklar çok sert ve kırılgan olduğu için standart taş ve masatla bilenmez; özel elmas bileyiciler ya da üreticinin bileme hizmeti gerekir. Ekmek bıçağı gibi tırtıklı bıçaklarda her bir diş tek tek ince bir bileme çubuğuyla bilendiği için bu iş sabır ister. Tırtıklı bıçaklar zaten uzun süre keskin kaldığından çoğu evde yıllarca bilemeye gerek duyulmaz.
+
+## Bıçağı yıkama ve kurulama
+
+Bıçakları kullanımdan hemen sonra elde yıkayın ve kurulayın. Lavaboda diğer bulaşıklarla birlikte bekleyen bıçaklar hem ağzını kaybeder hem de suyun içinde görünmediği için yaralanmaya yol açar. Karbon çeliği bıçaklar nemli bırakıldığında kısa sürede pas lekesi tutar; bunları özellikle hemen kurulamak gerekir.

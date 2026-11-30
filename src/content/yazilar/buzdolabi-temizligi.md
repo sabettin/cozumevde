@@ -1,7 +1,7 @@
 ---
 title: 'Buzdolabı Temizliği: Adım Adım Rehber ve Koku Önleme'
 slug: buzdolabi-temizligi
-description: Buzdolabını içten temizlemenin doğru sırası, raf ve contaların bakımı, kötü kokuyu önlemenin yolları ve temizlik sıklığı.
+description: Buzdolabı temizliği nasıl yapılır? Raflar, çekmeceler, kapı contası ve tahliye deliği için adım adım rehber; kötü kokuyu önleme ve doğru saklama önerileri.
 category: mutfak
 date: '2026-11-30'
 draft: true
@@ -46,3 +46,34 @@ Tüm yüzeyleri kuru bezle silin, rafları yerine takın. Yiyecekleri yerleştir
 ## Arka ızgara ve kondenser
 
 Eski tip buzdolaplarında arkadaki ızgarada biriken toz verimi düşürür. Fişi çektikten sonra yumuşak fırçalı süpürge başlığıyla tozu alabilirsiniz.
+
+## Gerekli malzemeler
+
+- Ilık su ve karbonat
+- Sıvı bulaşık deterjanı
+- Mikrofiber bezler ve eski bir diş fırçası
+- Kuru havlu
+- Soğuk çanta ya da buz aküleri
+
+## Dondurucu bölmesi
+
+No-frost olmayan buzdolaplarında dondurucuda buz tabakası oluşur. Bu tabaka 5 milimetreyi geçtiğinde soğutma verimi düşer ve cihaz daha fazla elektrik harcar. Buz çözmek için fişi çekin, dondurucudaki gıdaları soğuk çantaya alın ve kapağı açık bırakın. Altına havlu sererek eriyen suyu toplayın. Buzu bıçak ya da sivri bir aletle kazımayın; soğutma borularını delebilirsiniz. Çözülme bittikten sonra iç yüzeyi karbonatlı suyla silip iyice kurulayın, ardından cihazı çalıştırın ve gıdaları ancak dondurucu yeniden soğuduktan sonra yerleştirin.
+
+## Sebzelik çekmecesi
+
+Sebzelik, buzdolabının en çabuk kirlenen bölümüdür. Çürüyen bir sebze kısa sürede tüm çekmeceye koku ve küf yayar. Çekmecenin tabanına bir kat kâğıt havlu sermek, sebzelerden çıkan nemi emer ve temizliği kolaylaştırır. Kâğıdı haftada bir değiştirmek yeterlidir.
+
+## Temizlikte kaçınılması gerekenler
+
+- **Kokulu temizlik ürünleri:** Kokular plastik yüzeye ve yiyeceklere geçebilir.
+- **Aşındırıcı süngerler:** İç yüzeyde çizikler oluşur ve bu çiziklerde kir birikir.
+- **Sıcak suyu soğuk cam raflara dökmek:** Ani ısı farkı camı çatlatabilir.
+- **Cihazı çalışırken temizlemek:** Uzun süre açık kalan kapak buzdolabını zorlar. Kapsamlı temizlikte fişi çekin.
+
+## Temizlik sonrası doğru yerleşim
+
+Kapsamlı temizlik, buzdolabının düzenini yeniden kurmak için de iyi bir fırsattır. Hazır yiyecekleri üst raflara, çiğ et ve tavuğu en alt rafa kapalı bir kapta, sebzeleri sebzeliğe yerleştirin. Bu düzen hem çapraz bulaşmayı önler hem de neyin nerede olduğunu görmenizi kolaylaştırır.
+
+## Ne sıklıkla temizlemeli?
+
+Döküntüleri hemen silmek, haftada bir raflara göz atıp eskiyen yiyecekleri ayıklamak ve üç ayda bir kapsamlı temizlik yapmak çoğu ev için yeterli bir düzendir. Yaz aylarında ve kalabalık evlerde kapsamlı temizliği daha sık yapmak gerekebilir.

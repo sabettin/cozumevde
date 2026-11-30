@@ -1,7 +1,7 @@
 ---
 title: Cam Seramik Ocak Nasıl Temizlenir?
 slug: cam-seramik-ocak-nasil-temizlenir
-description: Cam seramik ve indüksiyon ocaklarda yanık, taşma lekesi ve kireç izlerini çizmeden temizlemenin yolları.
+description: Cam seramik ocak nasıl temizlenir? Yanık ve kabuklaşmış lekeler, kireç izleri ve şeker taşmaları için doğru yöntemler; ocağı çizmeden temizleme.
 category: mutfak
 date: '2026-11-30'
 draft: true
@@ -48,3 +48,38 @@ Beyazımsı halkalar genellikle tencerenin dibinden kalan sert su izidir. Sirkel
 - Tabanı pürüzlü ya da kirli tencere kullanmayın.
 - Tencere dipleri kuru olmalıdır.
 - Özel cam seramik bakım kremleri yüzeyde koruyucu bir film bırakır ve sonraki temizliği kolaylaştırır.
+
+## Gerekli malzemeler
+
+- Cam seramik ocak kazıyıcısı
+- Karbonat
+- Sıvı bulaşık deterjanı
+- Yumuşak sünger ve iki mikrofiber bez
+- İsteğe bağlı: cam seramik bakım kremi
+
+## Hangi tencere kullanılmalı?
+
+Cam seramik ocakta tabanı düz, temiz ve kuru tencereler kullanılmalıdır. Tabanı eğri tencereler ısıyı verimsiz iletir ve kenarlarında taşmalara daha yatkındır. Tencere çapını ısıtıcı halkaya uygun seçmek de hem enerji tasarrufu sağlar hem de tencere dışına taşan alevsiz ısının yüzeyde yanık lekesi bırakmasını önler. Alüminyum ve bakır tabanlı tencereler yüzeyde metalik izler bırakabilir; bu izler genellikle cam seramik temizleyicisiyle çıkar.
+
+## Taşmayı önlemek için
+
+- Süt, makarna ve pilav gibi taşmaya yatkın yemekleri pişirirken ocağın başından ayrılmayın.
+- Tencereyi en fazla üçte iki oranında doldurun.
+- Kaynama başladığında ateşi kısın.
+- Kapağı hafif aralık bırakmak taşmayı azaltır.
+
+## İndüksiyon ve cam seramik farkı
+
+İki ocak da dışarıdan benzer görünür ama çalışma şekli farklıdır. Cam seramik ocakta yüzeyin kendisi ısınır, bu yüzden taşan yemek hemen yanar. İndüksiyon ocakta ise ısı doğrudan tencerenin tabanında oluşur; yüzey sadece tencereden geçen ısıyla ısınır. Bu nedenle indüksiyon ocaklarda yanık lekesi daha az oluşur, ancak temizlik malzemeleri ve kaçınılması gerekenler ikisinde de aynıdır.
+
+## Temizlik sıklığı
+
+Her kullanımdan sonra ocak soğuyunca nemli bezle hızlı bir silme yapmak, lekelerin yanıp kabuklaşmasını önler. Haftada bir karbonat ve kazıyıcıyla daha kapsamlı bir temizlik yapmak yüzeyi uzun yıllar ilk günkü gibi tutar.
+
+## Çizik ve renk değişimi
+
+Cam seramik yüzeyde oluşan ince çizikler genellikle kalıcıdır ve ocağın çalışmasını etkilemez. Bazı lekeler ise çizik gibi görünse de yüzeyde kalan metal izleri ya da kireç kalıntısıdır; cam seramik temizleyicisiyle silindiğinde kaybolur. Yüzeyde gökkuşağı renginde parlak lekeler oluştuysa bu genellikle yanmış yağ ya da kireçtir ve sirkeli bezle çıkar.
+
+## Çatlak varsa ocağı kullanmayın
+
+Ocağın camında çatlak ya da kırık fark ederseniz ocağı hemen kapatın ve sigortasını indirin. Çatlak camdan içeri giren sıvı elektrik çarpmasına yol açabilir. Cam yüzey yalnızca yetkili servis tarafından değiştirilmelidir.

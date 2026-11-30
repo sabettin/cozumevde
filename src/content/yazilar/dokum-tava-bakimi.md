@@ -47,3 +47,27 @@ Pas yüzeyseldir ve çoğu zaman temizlenebilir. Paslı bölgeleri çelik yünü
 ## Hangi yağ?
 
 Duman noktası yüksek bitkisel yağlar (ayçiçek, kanola, mısırözü) yaygın olarak kullanılır. Zeytinyağı da kullanılabilir ama çok ince sürülmelidir.
+
+## Döküm tavada neler pişirilir?
+
+Döküm tava ısıyı uzun süre tuttuğu için et mühürlemek, köfte ve biftek pişirmek, sebze kavurmak ve fırında ekmek ya da tart yapmak için idealdir. Yeni bir tavada ilk haftalarda kızartma ve sote gibi yağlı yemekler pişirmek, yağlama tabakasının güçlenmesine yardım eder. Tabaka oturduktan sonra yumurta ve krep gibi yapışmaya yatkın yiyecekler de rahatça pişer.
+
+## Doğru ısıtma
+
+Döküm tava yavaş ve eşit ısınmayı sever. Tavayı orta ateşte birkaç dakika ısıtmak, ardından yemeği eklemek en iyi sonucu verir. Boş tavayı en yüksek ateşte uzun süre bırakmak tabakayı yakar ve tavada sıcak noktalar oluşturur. Tavanın sapı da gövde kadar ısınır; mutlaka tutacak ya da fırın eldiveni kullanın.
+
+## Saklama
+
+Tavayı her zaman tamamen kuru olarak saklayın. Nemli ortamda bekleyen tavada birkaç gün içinde pas lekeleri oluşabilir. Üst üste tava koyacaksanız aralarına kâğıt havlu yerleştirin; hem yüzey çizilmez hem de kâğıt havlu nemi emer. Kapağıyla birlikte saklıyorsanız kapağı tam kapatmayın, hava dolaşması için aralık bırakın.
+
+## Yapışma sorunu yaşıyorsanız
+
+Yemek tavaya yapışıyorsa genellikle sebep üç şeyden biridir: tava yeterince ısınmamıştır, az yağ kullanılmıştır ya da yağlama tabakası henüz yeterince oturmamıştır. Tavayı biraz daha uzun ısıtın, yemeği ekledikten sonra hemen çevirmeye çalışmayın; et ve köfte kızardıkça kendiliğinden tavadan ayrılır. Sorun devam ediyorsa fırında birkaç kez daha yağlama yapın.
+
+## Ne zaman yeniden yağlanmalı?
+
+Yüzey matlaşıp grileştiyse, yemekler eskisinden fazla yapışmaya başladıysa ya da pas temizliği yaptıysanız fırında yağlama işlemini tekrarlayın. Düzenli kullanılan bir tavada her pişirme tabakayı biraz daha güçlendirir.
+
+## Emaye kaplı döküm farklıdır
+
+İç yüzeyi renkli ya da beyaz emaye kaplı döküm tencere ve tavalar yağlama gerektirmez. Bu ürünler normal bulaşık deterjanıyla yıkanabilir, ancak emayeyi çizen metal spatula ve tel süngerlerden uzak durmak gerekir. Emaye kaplamada kalan yanıkları karbonatla kaynatarak çıkarmak çoğu zaman yeterlidir. Ani sıcaklık değişimleri emayede çatlamalara neden olabileceği için sıcak tencereyi soğuk suyla doldurmayın.

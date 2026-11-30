@@ -42,3 +42,34 @@ Kapaklı kovalar kokuyu ve sinekleri sınırlar. Kovayı fırın, bulaşık maki
 ## Geri dönüşüm kutusu
 
 Plastik ve cam ambalajları kısaca çalkalayarak atmak, geri dönüşüm kutusunun da kokmasını önler.
+
+## Kovayı yıkarken adım adım
+
+1. Kovayı boşaltın ve varsa iç kovayı çıkarın.
+2. Dibe biriken sıvıyı kâğıt havluyla alın.
+3. Sıcak su ve bulaşık deterjanıyla tüm iç yüzeyi uzun saplı bir fırçayla ovun.
+4. Kapak menteşesi ve pedal çevresini eski bir diş fırçasıyla temizleyin.
+5. Bol suyla durulayın.
+6. Kovayı ters çevirerek, mümkünse güneş alan bir yerde tamamen kurutun.
+
+## Doğru kova seçimi
+
+Kapağı sıkı kapanan, pedallı ya da sensörlü kovalar koku ve sinek sorununu en aza indirir. Kova boyutunu ailenizin günlük çöp miktarına göre seçin. Çok büyük bir kova çöpün günlerce içinde beklemesine, çok küçük bir kova ise torbanın taşmasına ve sızıntıya yol açar. Çıkarılabilir iç kovası olan modeller yıkamayı kolaylaştırır.
+
+## Mevsime göre önlemler
+
+Yaz aylarında sıcaklık çürümeyi ve kokuyu birkaç kat hızlandırır. Bu dönemde ıslak atıkları her gün çıkarın, kovayı iki haftada bir yıkayın ve et, balık gibi atıkları çöp günü gelene kadar dondurucuda bir poşette bekletmeyi düşünün. Kışın ise kalorifer yakınındaki kovalar aynı sorunu yaşatabilir. Kovanın yerini mevsime göre gözden geçirin.
+
+## Sık yapılan hatalar
+
+- **Torbayı ağzına kadar doldurmak:** Torba çıkarılırken yırtılır ve sızıntı yapar.
+- **Sıvıları doğrudan çöpe dökmek:** Çay demi, çorba artığı ve süt gibi sıvıları lavaboya dökün, çöpe değil.
+- **Kokuyu parfümle örtmek:** Kovanın içine sıkılan koku spreyleri kalıntı bırakır ve kokuyla karışarak daha ağır bir hava oluşturur.
+
+## Banyo ve oda çöp kovaları
+
+Mutfak dışındaki küçük çöp kovaları da ihmal edildiğinde koku yapabilir. Banyo çöp kovasında ıslak mendil, pamuk ve kâğıt havlu gibi atıklar nemle birlikte kısa sürede kokar. Bu kovalara da torba kullanın, haftada en az iki kez boşaltın ve ayda bir yıkayın. Kapaklı ve küçük modeller banyo için daha uygundur.
+
+## Çöpü dışarı çıkarırken
+
+Torbanın ağzını sıkıca bağlayın ve apartman koridorunda ya da kapının önünde bekletmeyin. Hem koku apartmana yayılır hem de haşerelerin ilgisini çeker. Çöpü doğrudan çöp konteynerine atmak, kokunun eve geri dönmesini de önler.

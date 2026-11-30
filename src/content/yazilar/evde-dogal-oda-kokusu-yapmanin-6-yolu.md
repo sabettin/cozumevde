@@ -43,3 +43,34 @@ Pencere önünde biberiye, nane ya da fesleğen yetiştirmek hem mutfağınıza 
 ## Esansiyel yağlarda dikkat
 
 Esansiyel yağlar konsantredir. Evcil hayvanlar, özellikle kediler, bazı yağlara (çay ağacı, okaliptüs, narenciye yağları gibi) duyarlı olabilir. Evde hayvan varsa difüzör kullanmadan önce veterinerinize danışın. Bebek ve astımlı bireylerin bulunduğu ortamlarda yoğun kokulardan kaçının.
+
+## Önce kokunun kaynağını bulun
+
+Hoş koku ancak temel bir ortamda işe yarar. Evdeki kötü kokunun en yaygın kaynakları şunlardır:
+
+- **Çöp kovası:** Kovanın dibine sızan sıvı, poşet değişse bile koku yapar. Kovayı ayda bir yıkayın.
+- **Gider:** Lavabo ve banyo giderlerinde biriken saç ve yağ kokuya yol açar.
+- **Nem:** Dolap içleri ve banyolarda rutubet kokusu küfün habercisidir.
+- **Tekstil:** Perde, halı ve koltuklar yemek ve sigara kokusunu emer.
+
+Bu kaynaklar temizlenmeden kullanılan her koku, sadece iki kokunun karışımını oluşturur.
+
+## Havalandırma en doğal oda kokusudur
+
+Günde iki üç kez, 5-10 dakika boyunca karşılıklı pencereleri açarak yapılan kısa ve tam havalandırma, kapalı ortamda biriken yemek, ter ve nem kokusunu dışarı atar. Kışın pencereyi saatlerce aralık bırakmak yerine bu kısa havalandırmalar hem evi daha az soğutur hem de daha etkilidir.
+
+## Kokuyu oda oda düşünün
+
+- **Antre:** Ayakkabılığa karbonat ya da kahve telvesi koyun; misafirin ilk fark ettiği koku burasıdır.
+- **Salon:** Hafif ve tatlı kokular; lavanta keseleri ya da narenciye kavanozu.
+- **Mutfak:** Kaynayan koku tenceresi yemek kokusunu bastırmak için idealdir.
+- **Banyo:** Karbonatlı koku kavanozu hem nemi hem kokuyu azaltır.
+- **Yatak odası:** Yastıkların yakınında yoğun kokulardan kaçının; çarşaflarınızı açık havada kurutmak en doğal ferahlığı verir.
+
+## Doğal kokular ne kadar dayanır?
+
+Narenciye kabuklu kavanozlar ve karbonat karışımları genellikle birkaç hafta etkili kalır. Lavanta keseleri birkaç ay koku verir. Koku azaldığında içerikleri yenileyin; eski karbonatı lavabo giderine sıcak suyla dökerek son bir kez kullanabilirsiniz.
+
+## Hazır oda spreyleri yerine neden doğal yöntemler?
+
+Hazır oda spreylerinin çoğu kokuyu yok etmez, yalnızca daha güçlü bir kokuyla örter. Kapalı ve küçük alanlarda yoğun kullanıldığında bazı kişilerde baş ağrısı ve solunum yollarında tahrişe yol açabilir. Doğal yöntemler ise genellikle daha hafif ve daha az rahatsız edici bir koku bırakır. Yine de "doğal" olması her durumda zararsız olduğu anlamına gelmez; koku hassasiyeti olan kişileri göz önünde bulundurun ve hangi yöntemi seçerseniz seçin az ve kısa süreli kullanmayı tercih edin.

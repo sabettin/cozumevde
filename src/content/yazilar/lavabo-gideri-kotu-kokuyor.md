@@ -46,3 +46,26 @@ Kızartma yağı ve yemek yağı gidere döküldüğünde soğuyup katılaşır 
 ## Ne zaman tesisatçı çağırmalı?
 
 Koku birden fazla giderde aynı anda varsa, su çok yavaş akıyorsa ya da gider gurulduyorsa sorun ana hatta veya havalandırma borusunda olabilir. Bu durumda profesyonel destek alın.
+
+## Gider süzgeci ve tıpanın altı
+
+Lavabonun gider deliğindeki süzgecin ya da açılır kapanır tıpanın altı, kokunun en sık gözden kaçan kaynağıdır. Saç, sabun artığı ve yemek parçaları bu parçanın alt kısmında birikerek kayganlaşır ve koku yapar. Çoğu tıpa elle çevrilerek ya da yukarı çekilerek çıkarılabilir. Çıkardığınız parçayı eski bir diş fırçası ve sıcak deterjanlı suyla temizleyin. Gider deliğinin görünen kısmını da fırçalayıp sıcak su dökün.
+
+## Kokunun nedenini anlamak için
+
+- **Sadece lavabo kullanıldığında koku geliyorsa:** Sifonda ya da tıpa altında birikinti vardır.
+- **Lavabo kullanılmadığında koku geliyorsa:** Sifondaki su kurumuş ya da sifon bağlantısında gevşeklik olabilir.
+- **Çürük yumurta gibi bir koku varsa:** Kanalizasyon gazı içeri sızıyor olabilir; sifon bağlantılarını ve contaları kontrol edin.
+- **Küf kokusu varsa:** Taşma deliği ve lavabo dolabının içi nemlenmiş olabilir.
+
+## Lavabo dolabını kontrol edin
+
+Lavabonun altındaki dolapta biriken nem de koku yapabilir. Dolabı boşaltıp sifon ve bağlantı yerlerinde damlama olup olmadığına bakın. Bağlantıların altına bir kâğıt havlu koyup birkaç saat sonra ıslanıp ıslanmadığını kontrol etmek, gözle görülmeyen küçük sızıntıları ortaya çıkarır. Islak dolap tabanında küf ve şişme başlamadan önce sızıntıyı gidermek önemlidir.
+
+## Düzenli bakım
+
+Haftada bir gidere sıcak musluk suyu akıtmak, ayda bir karbonat ve sirke uygulaması yapmak ve gider süzgecini temiz tutmak çoğu evde kokunun tekrar oluşmasını önler. Mutfak lavabosunda bulaşıkları yıkamadan önce tabakları çöpe sıyırmak, gidere giden yağ ve yemek artığı miktarını belirgin şekilde azaltır.
+
+## Plastik ve metal sifon farkı
+
+Plastik sifonlar elle kolayca sökülür ve temizlenir. Krom kaplı metal sifonlar ise daha sıkı olabilir; somunları açarken bir bez sararak anahtar kullanın ki kaplama çizilmesin. Metal sifonlarda iç yüzeyde kireç ve pas da birikebilir. Söktüğünüz sifonun contaları sertleşmiş ya da çatlamışsa hırdavatçıdan aynı ölçüde yenisini alın; eski conta ile takılan sifon, koku ve sızıntı sorununun devam etmesine neden olur.

@@ -44,3 +44,31 @@ Balık ya da patlamış mısır kokusu kaldıysa, içine bir kase karbonat koyup
 ## Kirlenmeyi önlemek
 
 Isıtırken yiyeceğin üstüne mikrodalgaya uygun bir kapak ya da ters çevrilmiş bir tabak koyun. Sıçramaların büyük kısmı önlenir.
+
+## Limon yoksa başka ne kullanılır?
+
+Limonun yerine bir yemek kaşığı beyaz sirke, bir tatlı kaşığı limon tuzu ya da sadece sade su da kullanılabilir. Asıl işi gören buhardır; limon ve sirke yalnızca yağın daha kolay çözülmesine ve kokunun azalmasına yardımcı olur. Sirke kullandıysanız temizlikten sonra kapağı birkaç dakika açık bırakarak kokunun dağılmasını sağlayın.
+
+## İnatçı ve yanmış lekeler
+
+Buhar yönteminden sonra hâlâ çıkmayan lekeler genellikle uzun süredir yanmış yağ ya da şekerdir. Bu lekelere az suyla karıştırılmış karbonat macunu sürüp 10-15 dakika bekletin, ardından yumuşak bir süngerle silin. Macunu iç tavana ve mika plakaya sürmeyin. Gerekirse buhar işlemini bir kez daha tekrarlayıp yeniden silin.
+
+## Döner tabla ve tekerlekli halka
+
+Cam tabla bulaşık makinesinde yıkanabilir; kılavuzunuz aksini söylemiyorsa üst sepete yerleştirin. Tablanın altındaki tekerlekli plastik halkayı ve tablanın oturduğu yuvayı da silin. Bu bölgede biriken kırıntılar tablanın düzgün dönmesini engeller ve dönerken ses yapmasına neden olur. Tabla ve halka tamamen kurumadan yerine takmayın.
+
+## Grilli ve fırın özellikli modeller
+
+Izgara ve fırın fonksiyonu olan mikrodalgalarda iç tavanda ısıtıcı rezistanslar bulunur. Bu modellerde yağ sıçramaları rezistansın üzerinde yanarak kötü koku yapar. Rezistansın kendisine su ve temizlik ürünü sürmeyin; cihaz soğukken yalnızca nemli bir bezle çevresini silin. Izgara rafını normal bulaşık gibi yıkayabilirsiniz.
+
+## Ne sıklıkla temizlemeli?
+
+Her gün kullanılan bir mikrodalgayı haftada bir buhar yöntemiyle temizlemek, kirin kabuklaşmasını önler. Sıçrama olduğunda hemen nemli bezle silmek ise haftalık temizliği birkaç dakikalık bir işe dönüştürür. Temiz bir mikrodalga yemeği daha eşit ısıtır, çünkü iç yüzeyde kalan yemek parçaları da enerji emerek ısınır ve zamanla yanık izlerine dönüşür.
+
+## Dış yüzey ve havalandırma delikleri
+
+Mikrodalganın üst ve yan yüzeylerindeki havalandırma ızgaraları zamanla toz ve yağ tutar. Bu delikler cihazın soğumasını sağladığı için tıkanmaları ömrünü kısaltır. Fişi çektikten sonra ızgaraları kuru bir fırça ya da süpürgenin dar başlığıyla temizleyin; deliklere sıvı püskürtmeyin. Mikrodalganın üstüne eşya koymamak ve arkasında birkaç santimetre boşluk bırakmak da havalandırmayı korur.
+
+## Kapak camı
+
+Kapak camının iç yüzü, yemek buharının en çok yoğunlaştığı yerdir. Buhar yönteminden hemen sonra camı nemli bir bezle silip kuru bir bezle bitirin. Camın içindeki metal ızgara, mikrodalga ışınlarının dışarı çıkmasını engeller; çizik ya da hasar fark ederseniz cihazı kullanmayı bırakıp servise danışın.

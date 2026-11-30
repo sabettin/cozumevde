@@ -43,3 +43,30 @@ Sık kızartma yapılan mutfaklarda ayda bir, normal kullanımda iki üç ayda b
 ## Davlumbaz gövdesi
 
 Dış yüzey ve ızgara kısımları deterjanlı ılık suyla silinebilir. Paslanmaz çelik yüzeylerde lif yönünde silmek iz kalmasını azaltır.
+
+## Çok yağlı ve sararmış filtreler için
+
+Aylarca temizlenmemiş filtrelerde yağ kalın, yapışkan bir tabakaya dönüşür ve normal deterjanlı suyla çözülmez. Bu durumda filtreyi büyük bir tencereye ya da fırın tepsisine sığdırıp üzerini kaynar suyla örtün, suya birkaç kaşık karbonat ekleyin. Su soğuyana kadar bekletin; sıcaklık yağı yumuşatır. Ardından yumuşak bir fırçayla ovun. Gerekirse işlemi bir kez daha tekrarlayın. Alüminyum filtrelerde güçlü fırın temizleyicileri ve çamaşır sodası metali karartıp aşındırabilir; bunları kullanmadan önce üretici talimatına bakın.
+
+## Aspiratörü doğru kullanmak filtreyi korur
+
+Aspiratörü pişirmeye başlamadan birkaç dakika önce çalıştırın ve pişirme bittikten sonra 10-15 dakika daha çalışmaya bırakın. Böylece buhar ve yağ zerrecikleri dolaplara ve tavana yayılmadan çekilir. Pişirme sırasında en uygun hız kademesini kullanmak, düşük hızda saatlerce çalıştırmaktan daha etkilidir. Tencere kapaklarını mümkün olduğunca kapalı tutmak da filtreye ulaşan yağ miktarını azaltır.
+
+## Filtreyi takmadan önce kontrol edin
+
+Filtre tamamen kurumadan yerine takılmamalıdır; içinde kalan su motor bölümüne damlayabilir. Filtrenin çerçevesinde çatlak, delik ya da ezilme varsa yenisini alın; hasarlı filtre yağı motora geçirir ve motorun ömrünü kısaltır.
+
+## Güvenlik notu
+
+Aspiratör filtresinde biriken yağ yanıcıdır. Yüksek ateşte yapılan kızartmalarda ya da tavada alevlenme olduğunda yağlı filtre yangının yayılmasına yol açabilir. Düzenli filtre temizliği, mutfak yangınlarına karşı alınabilecek en basit önlemlerden biridir.
+
+## Karbon filtre nasıl değiştirilir?
+
+Karbon filtreler genellikle metal yağ filtresinin arkasında bulunur. Önce yağ filtresini çıkarın, ardından karbon filtreyi kılavuzdaki gösterime göre çevirerek ya da klipslerinden kurtararak çıkarın. Yeni filtreyi aynı yönde yerleştirin. Filtre satın alırken aspiratörünüzün marka ve model numarasını yanınıza alın; farklı modellerin filtreleri birbirine uymaz. Bazı yeni aspiratörlerde filtre değişim zamanını gösteren bir uyarı ışığı bulunur. Filtreyi değiştirdikten sonra bu uyarıyı kılavuzda anlatıldığı şekilde sıfırlamayı unutmayın.
+
+## Gerekli malzemeler
+
+- Sıvı bulaşık deterjanı ve karbonat
+- Yumuşak bir fırça (eski diş fırçası da olur)
+- Lavabo ya da filtrenin sığacağı büyük bir leğen
+- Kuru bir havlu
