@@ -1,23 +1,37 @@
 ---
 title: Ekmek Bayatlamadan Nasıl Saklanır?
 slug: ekmek-bayatlamadan-nasil-saklanir
-description: Ekmeği daha uzun süre taze tutmak için oda sıcaklığında saklama, dondurma ve bayat ekmeği değerlendirme yöntemleri. Buzdolabı neden yanlış tercih?
+description: >-
+  Ekmeği daha uzun süre taze tutmak için oda sıcaklığında saklama, dondurma ve
+  bayat ekmeği değerlendirme yöntemleri. Buzdolabı neden yanlış tercih?
 category: mutfak
-date: '2026-11-30'
+date: 2026-12-15T01:05
+updated: 2026-11-30
 draft: true
+image: /images/pexels-cottonbro-10202985.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Ekmek kutusu küflenmeyi önler mi?
-  a: Havalandırma delikli kutular nem birikmesini azaltır. Kutuyu düzenli olarak temizleyin ve kırıntılarını alın.
-- q: Ekmeği buzdolabında saklamak hiç mi doğru değil?
-  a: Çok sıcak ve nemli iklimlerde küflenmeyi önlemek için tercih edilebilir; ama dondurmak genellikle daha iyi bir seçenektir.
-- q: Dondurulmuş ekmek ne kadar dayanır?
-  a: İyi paketlenmiş ekmek dondurucuda uzun süre lezzetini korur. Kalite açısından birkaç ay içinde tüketmek önerilir; poşetin üzerine dondurma tarihini yazmak takibi kolaylaştırır.
-- q: Bayat ekmek nasıl yumuşatılır?
-  a: Hafif bayatlamış ekmeğin kabuğunu suyla hafifçe ıslatıp önceden ısıtılmış fırında birkaç dakika ısıtmak ekmeği yumuşatır. Bu yöntemle tazelenen ekmek hızla yeniden bayatladığı için hemen tüketilmelidir.
+  - q: Ekmek kutusu küflenmeyi önler mi?
+    a: >-
+      Havalandırma delikli kutular nem birikmesini azaltır. Kutuyu düzenli
+      olarak temizleyin ve kırıntılarını alın.
+  - q: Ekmeği buzdolabında saklamak hiç mi doğru değil?
+    a: >-
+      Çok sıcak ve nemli iklimlerde küflenmeyi önlemek için tercih edilebilir;
+      ama dondurmak genellikle daha iyi bir seçenektir.
+  - q: Dondurulmuş ekmek ne kadar dayanır?
+    a: >-
+      İyi paketlenmiş ekmek dondurucuda uzun süre lezzetini korur. Kalite
+      açısından birkaç ay içinde tüketmek önerilir; poşetin üzerine dondurma
+      tarihini yazmak takibi kolaylaştırır.
+  - q: Bayat ekmek nasıl yumuşatılır?
+    a: >-
+      Hafif bayatlamış ekmeğin kabuğunu suyla hafifçe ıslatıp önceden ısıtılmış
+      fırında birkaç dakika ısıtmak ekmeği yumuşatır. Bu yöntemle tazelenen
+      ekmek hızla yeniden bayatladığı için hemen tüketilmelidir.
 ---
-
 Ekmek israfı birçok evde günlük bir sorundur. Ekmeğin bayatlaması, içindeki nişastanın zamanla kristalleşip sertleşmesiyle olur. Doğru saklama yöntemi bu süreci yavaşlatabilir.
 
 ## Buzdolabı neden önerilmez?
