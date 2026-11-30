@@ -24,7 +24,7 @@ LED'lerde parlaklık lümen (lm) ile ölçülür. Kabaca:
 - Yaklaşık 800 lümen, eski 60 watt akkor ampule
 - Yaklaşık 1100 lümen, eski 75 watt akkor ampule
 
-denk gelir. Ambalajlarda genellikle bu eşdeğerlik de yazılıdır.
+Bu değerler eski akkor ampullerin yaklaşık karşılıklarıdır; ambalajlarda genellikle bu eşdeğerlik de yazılıdır.
 
 ## Renk sıcaklığı (Kelvin)
 

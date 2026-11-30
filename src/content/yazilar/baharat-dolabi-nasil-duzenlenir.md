@@ -9,9 +9,11 @@ featured: false
 popular: false
 faq:
 - q: Kırmızı pul biberi buzdolabında saklamalı mıyım?
-  a: Serin ve kuru bir dolap genellikle yeterlidir; çok sıcak bölgelerde, sıkı kapalı kavanozda buzdolabında
+  a: Serin ve kuru bir dolap genellikle yeterlidir; çok sıcak bölgelerde, sıkı kapalı kavanozda buzdolabında saklamak düşünülebilir. Buzdolabından çıkarıp açarken nem yoğuşmasına dikkat edin.
 - q: Baharatta küçük böcekler çıktı, ne yapmalıyım?
   a: Bulaşmış baharatları atın, dolabı temizleyin ve diğer kuru gıdaları kontrol edin.
+- q: Baharatlar dondurucuda saklanır mı?
+  a: Bütün baharatlar ve yağlı tohumlar uzun süreli saklama için hava almayan kaplarda dondurucuya konabilir. Ancak her kullanımda kabı dışarı çıkarmak nem yoğuşmasına yol açtığı için günlük kullanılan baharatları oda sıcaklığında saklamak daha pratiktir.
 ---
 
 Baharat dolabı genellikle aynı baharattan üç paket, adı silinmiş kavanozlar ve ne zaman alındığı bilinmeyen poşetlerle dolar. Düzenli bir baharat alanı hem yemek yapmayı kolaylaştırır hem de baharatların tazeliğini korur.
@@ -49,4 +51,36 @@ Baharatlar genellikle bozulmaz ama aromasını kaybeder. Kokladığınızda zay�
 
 Aktarlardan ya da açık satan yerlerden ihtiyacınız kadar almak, uzun süre bekleyip aroma kaybeden baharatları önler.
 
-saklamak düşünülebilir. Buzdolabından çıkarıp açarken nem yoğuşmasına dikkat edin.
+## Gerekli malzemeler
+
+- Aynı boyutta, kapağı sıkı kapanan cam kavanozlar
+- Etiket ve kalem
+- Kademeli baharat rafı ya da çekmece içi baharat düzenleyici
+- Küçük huni (kavanoza aktarmak için)
+
+## Adım adım baharat düzeni
+
+1. Tüm baharatları dolaptan çıkarın.
+2. Aroması kaybolmuş, topaklanmış ya da böceklenmiş olanları ayırın.
+3. Aynı baharattan birden fazla paket varsa birleştirin.
+4. Baharatları temiz ve kuru kavanozlara aktarın.
+5. Kavanozlara adını ve dolum tarihini yazın.
+6. Seçtiğiniz sıralama yöntemine göre yerleştirin.
+
+## Baharatın tazeliğini anlamak
+
+Baharatın hâlâ işe yarayıp yaramadığını anlamak için avucunuza biraz alıp parmaklarınızla ovuşturun ve koklayın. Güçlü ve belirgin bir koku geliyorsa baharat hâlâ tazedir. Koku zayıfsa ya da hiç gelmiyorsa, baharat yemeğe beklenen lezzeti vermez ve yenilenmelidir. Toz baharatlar genellikle bütün baharatlardan daha çabuk aroma kaybeder.
+
+## Baharat karışımları
+
+Sık kullandığınız baharat karışımlarını, örneğin köfte baharatı ya da tavuk baharatı, önceden hazırlayıp ayrı kavanozlarda saklamak yemek hazırlığını hızlandırır. Karışımları da etiketleyin ve içindeki baharatları etiketin arkasına yazın.
+
+## Sık yapılan hatalar
+
+- **Baharatları ocağın üstünde saklamak:** Isı ve buhar aromayı hızla kaçırır.
+- **Etiketsiz kavanoz kullanmak:** Kırmızı toz biberle paprika ya da kimyonla kişniş kolayca karışır.
+- **Çok büyük paketler almak:** Baharat aroması kaybolmadan bitmez.
+
+## Küçük mutfaklarda baharat
+
+Dolabı küçük olan mutfaklarda baharatları çekmece içinde yatay dizmek ya da dolap kapağının iç yüzüne ince bir baharat rafı monte etmek ek yer sağlar. Manyetik kapaklı baharat kutuları buzdolabının yan yüzüne ya da metal bir panele tutturularak tezgâh ve dolap alanından tasarruf ettirir; ancak bu kutuları ocak ve buhar kaynaklarından uzak tutmayı unutmayın.

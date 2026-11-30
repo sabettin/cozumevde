@@ -9,7 +9,7 @@ featured: false
 popular: false
 faq:
 - q: Termosifonu sürekli açık tutmak mı, kapatıp açmak mı daha ekonomik?
-  a: İyi yalıtımlı tanklarda ısı kaybı azdır; ancak uzun süre kullanılmayacaksa kapatmak
+  a: İyi yalıtımlı tanklarda ısı kaybı azdır; ancak uzun süre kullanılmayacaksa kapatmak genellikle tasarruf sağlar.
 - q: Ani su ısıtıcı mı, depolu termosifon mu?
   a: Ani ısıtıcılar yüksek güç çeker ve elektrik tesisatının buna uygun olması gerekir; kullanım alışkanlıklarına göre değerlendirilmelidir.
 ---
@@ -45,4 +45,3 @@ Daha kısa duşlar ve tasarruflu duş başlıkları, ısıtılması gereken su m
 - Elektrik bağlantısı topraklı ve kaçak akım rölesi bulunan bir hatta olmalıdır.
 - Uzun süre kullanılmayacaksa kapatılabilir.
 
-genellikle tasarruf sağlar.

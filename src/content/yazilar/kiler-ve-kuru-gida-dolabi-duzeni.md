@@ -12,6 +12,8 @@ faq:
   a: Paket üzerindeki tarihe uyun; serin, kuru ve kapalı kapta saklamak ömrünü korur.
 - q: Konserveler nerede saklanmalı?
   a: Serin ve kuru bir yerde. Şişmiş, paslanmış ya da ezik konserveleri kullanmayın.
+- q: Un böceklenmesi nasıl anlaşılır?
+  a: Unun içinde küçük hareket eden böcekler, ince ağ benzeri lifler ya da topaklanma görülüyorsa un böceklenmiştir. Bu unu kullanmayın, dolabı temizleyin ve aynı raftaki diğer kuru gıdaları da kontrol edin.
 ---
 
 Kiler ya da kuru gıda dolabı düzenli olduğunda alışveriş listesi kolaylaşır, aynı ürünü iki kez almazsınız ve gıda israfı azalır. Düzensiz bir kiler ise böceklenme ve unutulan ürünler demektir.
@@ -53,3 +55,32 @@ Yeni aldığınız ürünleri arkaya, eskileri öne koyun. Bu basit kural tarihi
 ## 6. Stok listesi
 
 Dolabın iç kapağına bir liste asıp biten ürünleri not etmek alışverişi kolaylaştırır.
+
+## Gerekli malzemeler
+
+- Kapağı sıkı kapanan cam ya da gıdaya uygun plastik kaplar
+- Etiket ve kalem
+- Raf ara bölücüleri ve sepetler
+- Nemli bez ve süpürge (raf temizliği için)
+
+## Kap seçimi
+
+Kuru gıdalar için kare ya da dikdörtgen kaplar, yuvarlak kaplara göre raflarda daha az boşluk bırakır ve alanı daha verimli kullanır. Şeffaf kaplar, içerideki ürünün miktarını görmenizi sağlar. Un ve şeker gibi sık kullanılan ürünler için geniş ağızlı kaplar, ölçü kabıyla doğrudan almayı kolaylaştırır. Kapakların silikon contalı olması nemi ve böcekleri dışarıda tutar.
+
+## Raflara göre yerleşim
+
+Sık kullanılan ürünleri göz hizasındaki raflara, ağır ürünleri (konserve, sıvı yağ, büyük bakliyat paketleri) alt raflara, az kullanılan ve hafif ürünleri ise üst raflara koyun. Atıştırmalıkları çocukların ulaşabileceği bir rafta tutmak, onların kendi atıştırmalıklarını almasını kolaylaştırır; şekerli ürünleri ise üst rafa koymak tüketimi azaltır.
+
+## Kileri temiz tutmak
+
+Kileri ve kuru gıda dolabını üç ayda bir tamamen boşaltıp rafları süpürün ve silin. Raf köşelerinde biriken un, şeker ve kırıntılar böceklerin en çok ilgisini çeken yerlerdir. Rafları sildikten sonra tamamen kurumasını bekleyin ve ürünleri yerleştirmeden önce tarihlerini kontrol edin.
+
+## Sık yapılan hatalar
+
+- **Açılmış paketleri ağzı açık bırakmak:** Böceklenme ve nem kapma riski artar.
+- **Yeni ürünleri eski ürünlerin önüne koymak:** Eski ürünlerin tarihi geçer.
+- **Dolabı ocak veya fırın yanına konumlandırmak:** Isı ürünlerin bozulmasını hızlandırır.
+
+## Alışverişi kolaylaştıran düzen
+
+Kiler düzenli olduğunda neyin bittiğini ve neyin fazla olduğunu bir bakışta görürsünüz. Alışverişe çıkmadan önce kilere kısa bir göz atmak, aynı ürünü ikinci kez almanızı önler. Temel ürünler (pirinç, makarna, un, şeker, sıvı yağ) için evde her zaman bir yedek bulundurmak ve yedek kullanılmaya başlandığında listeye eklemek, hem israfı hem de son dakika market telaşını azaltır.

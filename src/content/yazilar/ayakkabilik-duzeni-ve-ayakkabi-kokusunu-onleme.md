@@ -1,9 +1,7 @@
 ---
 title: Ayakkabılık Düzeni ve Ayakkabı Kokusunu Önleme
 slug: ayakkabilik-duzeni-ve-ayakkabi-kokusunu-onleme
-description: >-
-  Taşan ayakkabılıkları düzenlemek, mevsimlik ayakkabıları saklamak ve
-  ayakkabılıktaki kötü kokuyu önlemek için pratik öneriler.
+description: Taşan ayakkabılıkları düzenlemek, mevsimlik ayakkabıları saklamak ve ayakkabılıktaki kötü kokuyu önlemek için pratik öneriler.
 category: duzen-depolama
 date: 2026-12-15T03:27
 updated: 2026-11-30
@@ -13,12 +11,14 @@ imageType: temsili
 featured: false
 popular: false
 faq:
-  - q: Ayakkabı kokusu için sprey işe yarar mı?
-    a: >-
-      Ayakkabıya özel antibakteriyel spreyler yardımcı olabilir; ancak
-      ayakkabıları kurutmak ve dönüşümlü giymek daha etkilidir.
-  - q: Aynı ayakkabıyı her gün giymek koku yapar mı?
-    a: Evet; ayakkabının tamamen kuruması için 24 saat dinlenmesi önerilir.
+- q: Ayakkabı kokusu için sprey işe yarar mı?
+  a: Ayakkabıya özel antibakteriyel spreyler yardımcı olabilir; ancak ayakkabıları kurutmak ve dönüşümlü giymek daha etkilidir.
+- q: Aynı ayakkabıyı her gün giymek koku yapar mı?
+  a: Evet; ayakkabının tamamen kuruması için 24 saat dinlenmesi önerilir.
+- q: Ayakkabılık ne sıklıkla düzenlenmeli?
+  a: Mevsim geçişlerinde, yılda iki kez kapsamlı bir düzenleme yapmak yeterlidir. Ayda bir rafları silmek ve giyilmeyen ayakkabıları ayırmak ise düzenin korunmasını sağlar.
+- q: Ayakkabılıkta nem alıcı kullanmak işe yarar mı?
+  a: Kapalı ayakkabılıklarda hazır nem alıcı kutular ya da silika jel paketleri havadaki nemi azaltarak koku ve küf oluşumunu yavaşlatır. Ancak ayakkabıları kurutmadan yerleştirmek ve havalandırmayı ihmal etmek nem alıcının etkisini azaltır.
 ---
 Kapı girişindeki ayakkabılık genellikle evdeki en hızlı dağılan alanlardan biridir. Her mevsimin ayakkabıları bir arada durduğunda hem yer kalmaz hem de koku sorunu başlar.
 
@@ -51,3 +51,33 @@ Her aile üyesi için ayakkabılıkta belirli bir alan ayırın. Alan dolunca ye
 ## Mevsimlik saklama
 
 Ayakkabıları saklamadan önce temizleyin, deri olanları bakım kremiyle besleyin. İçlerine kâğıt doldurarak şekillerini koruyun. Kapaklı kutularda ve serin, kuru bir yerde saklayın.
+
+## Gerekli malzemeler
+
+- Karbonat ya da kahve telvesi ve küçük kaplar
+- Deterjanlı su ve bez
+- Ayakkabı kalıpları ya da kâğıt
+- Raf ara bölücüleri
+- Etiketli kutular (mevsimlik ayakkabılar için)
+
+## Ayakkabı kokusunun kaynağı
+
+Ayakkabı kokusu, ayak terinin ayakkabının içinde nemli bir ortam oluşturması ve bu ortamda bakterilerin çoğalmasıyla ortaya çıkar. Kapalı ve havasız bir ayakkabılık bu nemin kurumasını engeller ve koku diğer ayakkabılara da siner. Bu yüzden ayakkabılık kokusuyla mücadele, ayakkabıların kurutulmasıyla başlar. Ayakkabıyı çıkardıktan sonra içine bir parça gazete ya da kâğıt havlu koymak nemi emer.
+
+## Ayakkabılık seçimi
+
+Havalandırma delikli ya da kapaksız raflı ayakkabılıklar, kapalı dolaplara göre koku birikimini çok daha iyi önler. Kapaklı ayakkabılık tercih ediyorsanız arkasında ya da kapaklarında hava delikleri olan modelleri seçin. Ayakkabılığın raflarının silinebilir bir malzemeden olması temizliği kolaylaştırır. Dar antrelerde ince ve yatay açılır kapaklı modeller yer kazandırır.
+
+## Deri ve süet ayakkabılar
+
+Deri ve süet ayakkabılar nefes almaya ihtiyaç duyar ve nemli ortamda küflenebilir. Bu ayakkabıları sıkışık şekilde değil, aralarında boşluk bırakarak yerleştirin. Uzun süre giymeyeceğiniz deri ayakkabıları bez torbalarda saklamak tozdan korur ve nefes almalarını sağlar.
+
+## Sık yapılan hatalar
+
+- **Islak ayakkabıyı hemen ayakkabılığa koymak:** Koku ve küf başlar.
+- **Ayakkabıları üst üste yığmak:** Şekilleri bozulur ve hava dolaşmaz.
+- **Ayakkabılığı hiç silmemek:** Raflarda biriken toprak ve nem koku kaynağı olur.
+
+## Çocuk ayakkabıları
+
+Çocuklar ayakkabı numarasını hızla büyüttüğü için ayakkabılıkta küçülen ayakkabılar birikir. Her mevsim başında çocuk ayakkabılarını deneyip küçülenleri ayırmak, ayakkabılıkta gereksiz yer kaplamalarını önler. Küçülen ama sağlam ayakkabıları bağışlamak ya da küçük kardeşe saklamak iyi bir seçenektir.

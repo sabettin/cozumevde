@@ -11,7 +11,7 @@ faq:
 - q: Nemlendiriciye esansiyel yağ konabilir mi?
   a: Yalnızca üretici izin veriyorsa; bazı modellerde yağ cihaza zarar verir.
 - q: Bebek odasında nemlendirici kullanılabilir mi?
-  a: Kullanılabilir; ancak sıcak buharlı modeller yanık riski taşıdığı için soğuk buharlı modeller tercih edilir ve cihaz bebeğin
+  a: Kullanılabilir; ancak sıcak buharlı modeller yanık riski taşıdığı için soğuk buharlı modeller tercih edilir ve cihaz bebeğin ulaşamayacağı yerde olmalıdır.
 ---
 
 Kış aylarında kaloriferin çalışmasıyla evdeki hava belirgin şekilde kurur. Kuru hava; ciltte kuruluk, dudak çatlaması, boğaz ve burunda kuruluk, statik elektrik ve ahşap mobilyalarda çatlamaya neden olabilir.
@@ -45,4 +45,3 @@ Odaları gereğinden fazla ısıtmak havayı daha da kurutur. Oda sıcaklığın
 
 Kuru hava nedeniyle burun kanaması, sürekli öksürük ya da nefes alma güçlüğü yaşıyorsanız bir hekime danışın.
 
-ulaşamayacağı yerde olmalıdır.

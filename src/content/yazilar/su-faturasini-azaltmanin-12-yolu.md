@@ -9,7 +9,7 @@ featured: false
 popular: false
 faq:
 - q: Damlayan musluk nasıl tamir edilir?
-  a: Genellikle conta ya da kartuş değişimi gerekir. Ana vanayı kapatıp parçayı yapı marketten benzeriyle değiştirebilir ya da bir
+  a: Genellikle conta ya da kartuş değişimi gerekir. Ana vanayı kapatıp parçayı yapı marketten benzeriyle değiştirebilir ya da bir tesisatçı çağırabilirsiniz.
 - q: Küvette banyo mu, duş mu?
   a: Kısa bir duş, dolu bir küvete göre genellikle daha az su harcar.
 ---
@@ -47,4 +47,3 @@ Su, hem bütçe hem de kaynakların korunması açısından dikkatli kullanılma
 
 Su faturanızdaki aylık tüketimi (metreküp) takip edin. Ani artışlar genellikle bir kaçağın işaretidir.
 
-tesisatçı çağırabilirsiniz.

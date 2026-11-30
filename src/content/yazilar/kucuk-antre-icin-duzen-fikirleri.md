@@ -12,6 +12,10 @@ faq:
   a: Altında damlama tepsisi olan bir şemsiyelik, zeminin ıslanmasını önler.
 - q: Antrede bitki olur mu?
   a: Gün ışığı alan antrelerde az bakım isteyen bitkiler girişe canlılık katar.
+- q: Antre için en gerekli mobilya hangisidir?
+  a: Küçük bir antrede en çok işe yarayan mobilya, üzeri oturmalık olarak da kullanılabilen alçak bir ayakkabılıktır. Duvar askıları ve bir ayna ile birleştiğinde temel ihtiyaçların neredeyse tamamını karşılar.
+- q: Anahtarları nerede tutmak güvenli?
+  a: Anahtarları kapının hemen yanında ama dışarıdan ya da posta yuvasından görünmeyecek ve uzanılamayacak bir yerde tutun. Kapaklı bir anahtar kutusu ya da antredeki dolabın içi güvenli seçeneklerdir.
 ---
 
 Antre, eve girip çıkarken ilk ve son durduğunuz yerdir. Burada düzen olmazsa anahtarlar kaybolur, çantalar yere bırakılır ve sabahları gereksiz telaş yaşanır.
@@ -50,3 +54,29 @@ Gelen postalar için duvara asılı küçük bir cep ya da kutu kullanın. Hafta
 ## Mevsim dışı eşyaları kaldırın
 
 Yazın kalın montlar, kışın ise yazlık şapka ve sandaletler antrede yer kaplamasın.
+
+## Duvarı akıllıca kullanın
+
+Küçük antrelerde zemin alanı çok sınırlı olduğu için duvarlar en değerli depolama alanıdır. Kapı yanına ince bir duvar rafı, altına askılar ve en alta dar bir ayakkabılık yerleştirmek, birkaç metrekarelik bir alanı işlevsel bir giriş köşesine dönüştürür. Duvara asılan dar dolaplar ya da cep düzenleyiciler, anahtar, şarj aleti ve güneş gözlüğü gibi küçük eşyaları toplamak için idealdir.
+
+## Aydınlatma
+
+Antreler genellikle evin en karanlık bölümüdür. Yeterli aydınlatma hem alanı daha geniş gösterir hem de eşyaları bulmayı kolaylaştırır. Tavanda tek bir lamba yetersiz kalıyorsa ayna kenarına ya da raf altına pilli veya şarjlı LED şeritler eklemek pratik bir çözümdür. Hareket sensörlü aydınlatma, elleriniz doluyken eve girdiğinizde büyük kolaylık sağlar.
+
+## Paspas seçimi
+
+Kapının dışına sert kıllı bir paspas, içine ise emici bir paspas koymak eve taşınan kir ve nemin büyük kısmını antrede tutar. Bu, evin geri kalanının temiz kalmasına doğrudan katkı sağlar. Paspasın altının kaymaz olmasına ve kapının açılıp kapanmasını engellememesine dikkat edin.
+
+## Aile için düzen
+
+Kalabalık ailelerde her bireye bir askı, bir sepet ya da raf bölmesi ayırmak, girişteki karmaşayı ciddi şekilde azaltır. Çocukların okul çantası ve montları için alçak askılar, ertesi günün hazırlığını kolaylaştırır.
+
+## Sık yapılan hatalar
+
+- **Antreyi depo gibi kullanmak:** Mevsim dışı eşyalar ve kutular alanı daraltır.
+- **Her şeyi zemine bırakmak:** Hem dağınık görünür hem de takılma riski oluşturur.
+- **Kapının arkasını boş bırakmak:** Kapı arkası askılarla değerlendirilebilecek değerli bir alandır.
+
+## Mevsime göre değişim
+
+Kış aylarında antre montlar, botlar ve şemsiyelerle dolarken yazın hafif ceketler ve sandaletler yeterlidir. Her mevsim başında antredeki eşyaları gözden geçirip mevsim dışı olanları başka bir yere kaldırmak, küçük antrenin her zaman ferah kalmasını sağlar.
