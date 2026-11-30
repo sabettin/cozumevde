@@ -1,21 +1,32 @@
 ---
 title: Elektrikli Isıtıcı Güvenli ve Ekonomik Nasıl Kullanılır?
 slug: elektrikli-isitici-guvenli-ve-ekonomik-nasil-kullanilir
-description: Elektrikli soba, yağlı radyatör ve fanlı ısıtıcı kullanırken yangın riskini azaltmak ve elektrik faturasını kontrol altında tutmak için öneriler.
+description: >-
+  Elektrikli soba, yağlı radyatör ve fanlı ısıtıcı kullanırken yangın riskini
+  azaltmak ve elektrik faturasını kontrol altında tutmak için öneriler.
 category: tasarruf
-date: '2026-11-30'
+date: 2026-12-15T03:11
+updated: 2026-11-30
 draft: true
+image: /images/pexels-drmkhawarnazir-30025336.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Klima mı, elektrikli ısıtıcı mı daha ekonomik?
-  a: Modern ısı pompalı klimalar genellikle aynı ısıyı daha az elektrikle üretir.
-- q: Isıtıcı havayı kurutur mu?
-  a: Bazı ısıtıcılar havayı kuru hissettirebilir; bir kap su ya da nemlendirici yardımcı olabilir.
-- q: Elektrikli ısıtıcı gece açık bırakılır mı?
-  a: Uyurken ısıtıcıyı açık bırakmak önerilmez. Gece ısınma ihtiyacı varsa yatmadan önce odayı ısıtıp ısıtıcıyı kapatmak ya da zamanlayıcıyla belirli bir süre sonra kapanmasını sağlamak daha güvenlidir.
+  - q: Klima mı, elektrikli ısıtıcı mı daha ekonomik?
+    a: >-
+      Modern ısı pompalı klimalar genellikle aynı ısıyı daha az elektrikle
+      üretir.
+  - q: Isıtıcı havayı kurutur mu?
+    a: >-
+      Bazı ısıtıcılar havayı kuru hissettirebilir; bir kap su ya da nemlendirici
+      yardımcı olabilir.
+  - q: Elektrikli ısıtıcı gece açık bırakılır mı?
+    a: >-
+      Uyurken ısıtıcıyı açık bırakmak önerilmez. Gece ısınma ihtiyacı varsa
+      yatmadan önce odayı ısıtıp ısıtıcıyı kapatmak ya da zamanlayıcıyla belirli
+      bir süre sonra kapanmasını sağlamak daha güvenlidir.
 ---
-
 Elektrikli ısıtıcılar ani ısınma ihtiyacında pratik bir çözümdür. Ancak yüksek güç çektikleri için hem faturayı hızla artırabilir hem de yanlış kullanıldığında yangın riski oluşturabilirler.
 
 ## Güvenlik kuralları
