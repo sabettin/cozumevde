@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2026-12-15T02:05
 updated: 2026-11-30
 draft: true
+image: /images/pexels-cottonbro-5789769.jpg
 imageType: stok
 featured: false
 popular: false
