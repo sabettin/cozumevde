@@ -1,23 +1,37 @@
 ---
 title: Donmuş Et Nasıl Güvenle Çözdürülür?
 slug: donmus-et-nasil-guvenle-cozdurulur
-description: Donmuş et, tavuk ve balığı buzdolabında, soğuk suda ve mikrodalgada güvenli şekilde çözdürmenin yolları. Tezgâhta çözdürmek neden riskli?
+description: >-
+  Donmuş et, tavuk ve balığı buzdolabında, soğuk suda ve mikrodalgada güvenli
+  şekilde çözdürmenin yolları. Tezgâhta çözdürmek neden riskli?
 category: mutfak
-date: '2026-11-30'
+date: 2026-12-15T22:50
+updated: 2026-11-30
 draft: true
+image: /images/pexels-shliftik-7333264.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Çözülen et tekrar dondurulabilir mi?
-  a: Buzdolabında çözdürülmüş çiğ et, kalite kaybıyla tekrar dondurulabilir. Soğuk suda ya da mikrodalgada çözdürüldüyse önce pişirip sonra dondurun.
-- q: Et neden çözülünce çok su bırakıyor?
-  a: Donma sırasında oluşan buz kristalleri hücre yapısına zarar verir. Hızlı dondurma bu kaybı azaltır.
-- q: Çözülmüş et buzdolabında kaç gün bekler?
-  a: Buzdolabında çözdürülen çiğ et ve tavuğu genellikle bir iki gün içinde pişirmek önerilir. Kıyma ve tavuk gibi daha hassas ürünleri mümkün olan en kısa sürede pişirin.
-- q: Donmuş et doğrudan tencereye konur mu?
-  a: Küçük ve ince parçalar ile kıyma doğrudan donmuş hâlde pişirilebilir; pişme süresi uzar. Büyük parçalarda dış kısım pişerken iç kısım çiğ kalabileceği için önce çözdürmek daha iyi sonuç verir.
+  - q: Çözülen et tekrar dondurulabilir mi?
+    a: >-
+      Buzdolabında çözdürülmüş çiğ et, kalite kaybıyla tekrar dondurulabilir.
+      Soğuk suda ya da mikrodalgada çözdürüldüyse önce pişirip sonra dondurun.
+  - q: Et neden çözülünce çok su bırakıyor?
+    a: >-
+      Donma sırasında oluşan buz kristalleri hücre yapısına zarar verir. Hızlı
+      dondurma bu kaybı azaltır.
+  - q: Çözülmüş et buzdolabında kaç gün bekler?
+    a: >-
+      Buzdolabında çözdürülen çiğ et ve tavuğu genellikle bir iki gün içinde
+      pişirmek önerilir. Kıyma ve tavuk gibi daha hassas ürünleri mümkün olan en
+      kısa sürede pişirin.
+  - q: Donmuş et doğrudan tencereye konur mu?
+    a: >-
+      Küçük ve ince parçalar ile kıyma doğrudan donmuş hâlde pişirilebilir;
+      pişme süresi uzar. Büyük parçalarda dış kısım pişerken iç kısım çiğ
+      kalabileceği için önce çözdürmek daha iyi sonuç verir.
 ---
-
 Donmuş eti tezgâhın üzerinde bırakıp çözdürmek yaygın ama riskli bir alışkanlıktır. Etin dış yüzeyi oda sıcaklığına ulaştığında, iç kısım hâlâ donmuşken bile bakteriler çoğalmaya başlayabilir. Güvenli çözdürmenin üç yolu vardır.
 
 ## 1. Buzdolabında çözdürme (en güvenli)
