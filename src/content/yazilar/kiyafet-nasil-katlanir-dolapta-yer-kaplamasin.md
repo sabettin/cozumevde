@@ -1,22 +1,34 @@
 ---
-title: "Kıyafetler dolapta yer kaplamadan nasıl katlanır?"
+title: Kıyafetler dolapta yer kaplamadan nasıl katlanır?
 slug: kiyafet-nasil-katlanir-dolapta-yer-kaplamasin
-description: "Tişört, kazak, pantolon, çorap ve havluyu dikey ve rulo katlama yöntemleriyle katlayarak dolapta yer kazanma rehberi."
+description: >-
+  Tişört, kazak, pantolon, çorap ve havluyu dikey ve rulo katlama yöntemleriyle
+  katlayarak dolapta yer kazanma rehberi.
 category: duzen-depolama
 date: 2026-11-29
-imageType: temsili
-shortAnswer: "Kıyafetleri, kendi kendine dik durabilecek küçük dikdörtgenler hâlinde katlayıp çekmecede kitap gibi yan yana dizin. Tişört ve kazaklar dikey katlamaya, çoraplar ve iç çamaşırları rulo katlamaya uygundur. Böylece hem daha fazla kıyafet sığar hem de hepsi bir bakışta görünür."
-featured: false
-popular: false
-draft: true
+updated: 2026-11-30
+draft: false
+image: /images/pexels-pixabay-325876.jpg
+imageType: stok
+shortAnswer: >-
+  Kıyafetleri, kendi kendine dik durabilecek küçük dikdörtgenler hâlinde
+  katlayıp çekmecede kitap gibi yan yana dizin. Tişört ve kazaklar dikey
+  katlamaya, çoraplar ve iç çamaşırları rulo katlamaya uygundur. Böylece hem
+  daha fazla kıyafet sığar hem de hepsi bir bakışta görünür.
+featured: true
+popular: true
 faq:
-  - q: "Hangi kıyafetler katlanmak yerine asılmalı?"
-    a: "Gömlek, ceket, elbise, kumaş pantolon ve kolay kırışan kıyafetleri asmak daha doğrudur. Örgü kazaklar ise askıda uzayabileceği için katlanarak saklanmalıdır."
-  - q: "Rulo katlama kırışıklık yapar mı?"
-    a: "Pamuklu tişört ve örgü kumaşlarda genellikle belirgin kırışıklık yapmaz. Keten ve kolay kırışan kumaşlar için uygun değildir."
+  - q: Hangi kıyafetler katlanmak yerine asılmalı?
+    a: >-
+      Gömlek, ceket, elbise, kumaş pantolon ve kolay kırışan kıyafetleri asmak
+      daha doğrudur. Örgü kazaklar ise askıda uzayabileceği için katlanarak
+      saklanmalıdır.
+  - q: Rulo katlama kırışıklık yapar mı?
+    a: >-
+      Pamuklu tişört ve örgü kumaşlarda genellikle belirgin kırışıklık yapmaz.
+      Keten ve kolay kırışan kumaşlar için uygun değildir.
 ---
-
-Aynı çekmeceye, katlama şeklini değiştirerek neredeyse iki kat kıyafet sığdırabilirsiniz. Üst üste yığılan kıyafetler hem yer kaplar hem de alttakileri görmeyi zorlaştırır. Dikey katlamada ise her parça yan yana durur ve bir bakışta görünür.
+Aynı çekmeceye, katlama şeklini değiştirerek neredeyse iki kat kıyafet sığdırabilirsiniz. Üst üste yığılan kıyafetler hem yer kaplar hem de alttakileri görmeyi zorlaştırır. Dikey katlamada ise her parça yan yana durur ve bir bakışta görünür. Böylece hem alandan tasarruf etmenizi sağlar hem de doğru saklama tekniği sayesinde kıyafetlerin ömrü uzar.
 
 ## Temel prensip: Dik duran dikdörtgenler
 
