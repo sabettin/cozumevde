@@ -1,21 +1,32 @@
 ---
 title: Boyalı Duvar Nasıl Silinir? Kalem ve Kir Lekeleri
 slug: boyali-duvar-nasil-silinir
-description: Boyalı duvarlardaki el izi, çocuk karalaması, yağ ve kir lekelerini boyaya zarar vermeden temizleme yöntemleri. Boya türüne göre dikkat edilecekler.
+description: >-
+  Boyalı duvarlardaki el izi, çocuk karalaması, yağ ve kir lekelerini boyaya
+  zarar vermeden temizleme yöntemleri. Boya türüne göre dikkat edilecekler.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T02:21
+updated: 2026-11-30
 draft: true
+image: /images/pexels-polina-tankilevitch-5583116.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Duvarları ne sıklıkla silmeliyim?
-  a: Çoğu duvar için yılda bir iki kez yeterlidir; anahtar çevreleri ve kapı kenarları daha sık silinebilir.
-- q: Duvar kâğıdı nasıl temizlenir?
-  a: Yıkanabilir duvar kâğıtları nemli bezle silinebilir; yıkanamaz olanlar için sadece kuru toz alma uygundur.
-- q: Duvardaki is ve sigara lekesi silinir mi?
-  a: Hafif is ve sigara lekeleri deterjanlı suyla açılabilir. Ancak uzun süre biriken sararmalar genellikle boyanın içine işler; bu durumda leke önleyici astar sürüp yeniden boyamak gerekir.
+  - q: Duvarları ne sıklıkla silmeliyim?
+    a: >-
+      Çoğu duvar için yılda bir iki kez yeterlidir; anahtar çevreleri ve kapı
+      kenarları daha sık silinebilir.
+  - q: Duvar kâğıdı nasıl temizlenir?
+    a: >-
+      Yıkanabilir duvar kâğıtları nemli bezle silinebilir; yıkanamaz olanlar
+      için sadece kuru toz alma uygundur.
+  - q: Duvardaki is ve sigara lekesi silinir mi?
+    a: >-
+      Hafif is ve sigara lekeleri deterjanlı suyla açılabilir. Ancak uzun süre
+      biriken sararmalar genellikle boyanın içine işler; bu durumda leke
+      önleyici astar sürüp yeniden boyamak gerekir.
 ---
-
 Duvarlar özellikle kapı çevresi, ışık anahtarları ve çocuk odalarında hızla kirlenir. Doğru yöntemle silindiğinde boyayı bozmadan çoğu lekeyi çıkarabilirsiniz. Önemli olan, duvarınızdaki boyanın silinebilir olup olmadığını bilmektir.
 
 ## Boya türünü tanıyın
