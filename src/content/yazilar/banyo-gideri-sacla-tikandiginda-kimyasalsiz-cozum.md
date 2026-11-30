@@ -1,23 +1,39 @@
 ---
 title: Banyo Gideri Saçla Tıkandığında Kimyasalsız Çözüm
 slug: banyo-gideri-sacla-tikandiginda-kimyasalsiz-cozum
-description: Duş ve lavabo giderlerinde saç tıkanıklığını pompa, gider teli ve sifon temizliğiyle kimyasal kullanmadan açmanın adımları.
+description: >-
+  Duş ve lavabo giderlerinde saç tıkanıklığını pompa, gider teli ve sifon
+  temizliğiyle kimyasal kullanmadan açmanın adımları.
 category: bakim-onarim
-date: '2026-11-30'
+date: 2026-12-15T03:46
+updated: 2026-11-30
 draft: true
+image: /images/pexels-artbovich-7005271.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Karbonat ve sirke gideri açar mı?
-  a: Hafif tıkanıklıklarda ve koku gidermede yardımcı olabilir; saç kümesini çözmez.
-- q: Ne zaman tesisatçı çağırmalı?
-  a: Birden çok gider aynı anda tıkanıyorsa ya da su geri geliyorsa ana hatta sorun olabilir.
-- q: Gider teli nereden alınır?
-  a: Plastik gider telleri hırdavatçılarda, yapı marketlerde ve marketlerin temizlik reyonlarında uygun fiyata satılır. Tek kullanımlık olarak düşünülebilir; kullandıktan sonra saçlarla birlikte atmak en hijyenik yoldur.
-- q: Gider tıkanınca kaynar su dökmek işe yarar mı?
-  a: Kaynar su sabun ve yağ birikintisini yumuşatabilir, ancak saç tıkanıklığını tek başına açmaz. Ayrıca plastik borularda ve contalarda hasara yol açabilir. Musluktan gelen en sıcak suyu kullanmak daha güvenlidir.
+  - q: Karbonat ve sirke gideri açar mı?
+    a: >-
+      Hafif tıkanıklıklarda ve koku gidermede yardımcı olabilir; saç kümesini
+      çözmez.
+  - q: Ne zaman tesisatçı çağırmalı?
+    a: >-
+      Birden çok gider aynı anda tıkanıyorsa ya da su geri geliyorsa ana hatta
+      sorun olabilir.
+  - q: Gider teli nereden alınır?
+    a: >-
+      Plastik gider telleri hırdavatçılarda, yapı marketlerde ve marketlerin
+      temizlik reyonlarında uygun fiyata satılır. Tek kullanımlık olarak
+      düşünülebilir; kullandıktan sonra saçlarla birlikte atmak en hijyenik
+      yoldur.
+  - q: Gider tıkanınca kaynar su dökmek işe yarar mı?
+    a: >-
+      Kaynar su sabun ve yağ birikintisini yumuşatabilir, ancak saç
+      tıkanıklığını tek başına açmaz. Ayrıca plastik borularda ve contalarda
+      hasara yol açabilir. Musluktan gelen en sıcak suyu kullanmak daha
+      güvenlidir.
 ---
-
 Banyo giderlerini tıkayan en yaygın neden saçtır. Saç, sabun kalıntısıyla birleşerek borunun içinde yoğun bir tıkaç oluşturur. Kimyasal gider açıcılara başvurmadan önce mekanik yöntemleri denemek hem daha güvenli hem de genellikle daha etkilidir.
 
 ## 1. Süzgeci çıkarıp temizleyin
