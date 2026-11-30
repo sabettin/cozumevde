@@ -44,7 +44,7 @@ Dolabın içindeki tüm yiyecekleri çıkarın. Bozulmuş, tazeliğinden emin ol
 
 ## 4. Contaları temizleyin
 
-Kapak contasının kıvrımlarında yemek artığı ve küf birikebilir. Karbonatlı suya batırılmış bir diş fırçasıyla contaları temizleyin ve kurulayın.
+Kapak contasının kıvrımlarında yemek artığı ve küf birikebilir. Karbonatlı suya batırılmış bir diş fırçasıyla contaları temizleyin ve kurulayın. 
 
 ## 5. Tahliye deliğini açın
 
