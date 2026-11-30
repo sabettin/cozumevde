@@ -1,23 +1,38 @@
 ---
 title: Deterjan Dozu Nasıl Ayarlanır? Az mı, Çok mu?
 slug: deterjan-dozu-nasil-ayarlanir
-description: Fazla deterjan çamaşırı daha temiz yapmaz; aksine kalıntı ve koku bırakır. Su sertliği ve kir miktarına göre doğru deterjan dozu.
+description: >-
+  Fazla deterjan çamaşırı daha temiz yapmaz; aksine kalıntı ve koku bırakır. Su
+  sertliği ve kir miktarına göre doğru deterjan dozu.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T03:47
+updated: 2026-11-30
 draft: true
+image: /images/pexels-rdne-5591578.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Toz mu, sıvı mı?
-  a: Toz deterjanlar genellikle beyazlar ve yoğun kirde daha etkilidir; sıvı deterjanlar düşük sıcaklıkta daha iyi çözünür ve renkliler için uygundur.
-- q: Kapsüller doğrudan tamburun içine mi konur?
-  a: Evet, çamaşırlardan önce tamburun dibine konur. Çocukların ulaşamayacağı yerde saklayın.
-- q: Çok kirli çamaşır için deterjanı ikiye katlamak doğru mu?
-  a: Hayır. Dozu ikiye katlamak yerine paketteki çok kirli yük dozunu kullanın, lekelere önceden deterjanla ön işlem yapın ve gerekirse ön yıkama seçeneğini açın. Fazla deterjan temizliği artırmaz, durulamayı zorlaştırır.
-- q: Deterjanı çekmeceye mi, tambura mı koymalı?
-  a: Toz ve sıvı deterjanlar genellikle çekmecenin ana yıkama bölmesine konur. Kapsüller ise her zaman tamburun dibine, çamaşırlardan önce yerleştirilir. Kullandığınız ürünün ambalajındaki talimata uyun.
+  - q: Toz mu, sıvı mı?
+    a: >-
+      Toz deterjanlar genellikle beyazlar ve yoğun kirde daha etkilidir; sıvı
+      deterjanlar düşük sıcaklıkta daha iyi çözünür ve renkliler için uygundur.
+  - q: Kapsüller doğrudan tamburun içine mi konur?
+    a: >-
+      Evet, çamaşırlardan önce tamburun dibine konur. Çocukların ulaşamayacağı
+      yerde saklayın.
+  - q: Çok kirli çamaşır için deterjanı ikiye katlamak doğru mu?
+    a: >-
+      Hayır. Dozu ikiye katlamak yerine paketteki çok kirli yük dozunu kullanın,
+      lekelere önceden deterjanla ön işlem yapın ve gerekirse ön yıkama
+      seçeneğini açın. Fazla deterjan temizliği artırmaz, durulamayı
+      zorlaştırır.
+  - q: Deterjanı çekmeceye mi, tambura mı koymalı?
+    a: >-
+      Toz ve sıvı deterjanlar genellikle çekmecenin ana yıkama bölmesine konur.
+      Kapsüller ise her zaman tamburun dibine, çamaşırlardan önce yerleştirilir.
+      Kullandığınız ürünün ambalajındaki talimata uyun.
 ---
-
 "Biraz fazla koyayım da iyice temizlensin" düşüncesi çamaşırda en yaygın hatalardan biridir. Fazla deterjan durulanamaz, kumaşta kalır ve hem kir tutar hem de cilt hassasiyetine yol açabilir. Az deterjan ise kiri tam çıkaramaz.
 
 ## Ambalajdaki dozaj tablosu
