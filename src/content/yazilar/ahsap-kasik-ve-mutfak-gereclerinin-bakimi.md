@@ -1,19 +1,25 @@
 ---
 title: Ahşap Kaşık ve Mutfak Gereçlerinin Bakımı
 slug: ahsap-kasik-ve-mutfak-gereclerinin-bakimi
-description: Ahşap kaşık, spatula ve servis gereçlerinin çatlamasını ve koku tutmasını önleyen yıkama, kurutma ve yağlama yöntemleri.
+description: >-
+  Ahşap kaşık, spatula ve servis gereçlerinin çatlamasını ve koku tutmasını
+  önleyen yıkama, kurutma ve yağlama yöntemleri.
 category: mutfak
-date: '2026-11-30'
+date: 2026-12-15T10:10
+updated: 2026-11-30
 draft: true
+image: /images/pexels-cup-of-couple-7303795.jpg
+imageType: temsili
 featured: false
 popular: false
 faq:
-- q: Ahşap kaşık bakteri tutar mı?
-  a: Düzgün yıkanıp kurutulan ahşap gereçler günlük kullanımda güvenli kabul edilir. Çiğ et için kullanılan gereçlerde ekstra özen gösterin.
-- q: Zeytin ağacı kaşıklar farklı mı?
-  a: Zeytin ağacı sert ve yoğun bir ahşaptır, daha az su emer; bakımı aynıdır.
+  - q: Ahşap kaşık bakteri tutar mı?
+    a: >-
+      Düzgün yıkanıp kurutulan ahşap gereçler günlük kullanımda güvenli kabul
+      edilir. Çiğ et için kullanılan gereçlerde ekstra özen gösterin.
+  - q: Zeytin ağacı kaşıklar farklı mı?
+    a: Zeytin ağacı sert ve yoğun bir ahşaptır, daha az su emer; bakımı aynıdır.
 ---
-
 Ahşap mutfak gereçleri teflon tavaları çizmez, ısıyı iletmez ve elde rahat tutulur. Doğru bakımla yıllarca kullanılabilirler. En büyük düşmanları uzun süreli nem ve yüksek ısıdır.
 
 ## Yıkama
