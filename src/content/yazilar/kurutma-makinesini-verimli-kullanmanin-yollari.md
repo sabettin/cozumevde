@@ -12,6 +12,10 @@ faq:
   a: Yüksek ısı, özellikle pamuklu ve yün kıyafetlerde çekmeye neden olabilir. Etiketteki kurutma simgelerine dikkat edin.
 - q: Kurutma makinesi kötü kokuyorsa?
   a: Filtreler ve kondenser bölmesinde biriken tiftik ve nem koku yapabilir; temizleyin.
+- q: Kurutma makinesi gece çalıştırılabilir mi?
+  a: Çok zamanlı tarifeye sahip evlerde gece kullanımı daha ekonomik olabilir. Ancak yangın güvenliği açısından uzun süre gözetimsiz çalıştırmamak, tiftik filtresini temiz tutmak ve cihazın etrafında yanıcı eşya bulundurmamak önemlidir.
+- q: Kurutma makinesinin su haznesi ne sıklıkla boşaltılmalı?
+  a: Yoğuşmalı ve ısı pompalı makinelerde su haznesi genellikle her kurutmadan sonra boşaltılmalıdır. Bazı modeller doğrudan gidere bağlanabilir; bu durumda hazne boşaltmaya gerek kalmaz.
 ---
 
 Kurutma makinesi pratiktir ama evdeki en çok enerji tüketen cihazlardan biri olabilir. Doğru kullanımla hem kurutma süresini kısaltabilir hem de faturayı düşürebilirsiniz.
@@ -44,3 +48,25 @@ Kumaşları fazla kurutmak hem enerji israfıdır hem de kırışıklığı ve k
 ## Hava güzelse
 
 Güneşli ve rüzgârlı günlerde çamaşırları açık havada kurutmak hem ücretsizdir hem de beyazlara doğal ferahlık verir.
+
+## Kurutma makinesi programları
+
+Çoğu kurutma makinesinde pamuklu, sentetik, hassas, ütü kuruluğu ve dolap kuruluğu gibi programlar bulunur. Ütü kuruluğu programı çamaşırları ütülemeye uygun, hafif nemli bırakır ve hem enerji tasarrufu sağlar hem de ütüyü kolaylaştırır. Dolap kuruluğu ise doğrudan katlanıp kaldırılabilecek seviyede kurutur. Hassas ve sentetik kumaşlar için düşük ısılı programları seçmek kumaşların ömrünü uzatır.
+
+## Yıkamadan hemen sonra kurutun
+
+Çamaşırları yıkama bittikten sonra uzun süre makinede bekletmek kırışıklığı artırır ve rutubet kokusuna yol açabilir. Ayrıca kumaşlar soğudukça kurutma makinesinde ısınmaları daha uzun sürer. Yıkama bittiğinde çamaşırları silkeleyerek hemen kurutma makinesine aktarmak, hem süreyi kısaltır hem de daha düzgün sonuç verir.
+
+## Ard arda kurutma
+
+Birden fazla yük kurutacaksanız bunları ard arda yapmak, makinenin önceki kurutmadan kalan ısısından yararlanmasını sağlar. Bu yöntem soğuk makineyi her seferinde baştan ısıtmaktan daha verimlidir. Her yük arasında tiftik filtresini temizlemeyi unutmayın.
+
+## Makinenin yeri
+
+Kurutma makinesini çok soğuk bir ortamda, örneğin ısıtılmayan bir balkonda ya da depoda kullanmak verimi düşürebilir ve kurutma süresini uzatabilir. Üreticinin önerdiği ortam sıcaklığı aralığını kılavuzdan kontrol edin. Makinenin etrafında hava dolaşımı için yeterli boşluk bırakın.
+
+## Sık yapılan hatalar
+
+- **Tiftik filtresini temizlememek:** Verim düşer ve yangın riski artar.
+- **Çamaşır makinesinde düşük devirde sıkmak:** Kurutma süresi uzar.
+- **Etiketinde kurutma makinesi yasak olan kıyafetleri atmak:** Çekme ve hasar oluşur.

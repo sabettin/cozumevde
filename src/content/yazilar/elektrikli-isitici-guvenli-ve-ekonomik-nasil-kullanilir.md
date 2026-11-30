@@ -12,6 +12,8 @@ faq:
   a: Modern ısı pompalı klimalar genellikle aynı ısıyı daha az elektrikle üretir.
 - q: Isıtıcı havayı kurutur mu?
   a: Bazı ısıtıcılar havayı kuru hissettirebilir; bir kap su ya da nemlendirici yardımcı olabilir.
+- q: Elektrikli ısıtıcı gece açık bırakılır mı?
+  a: Uyurken ısıtıcıyı açık bırakmak önerilmez. Gece ısınma ihtiyacı varsa yatmadan önce odayı ısıtıp ısıtıcıyı kapatmak ya da zamanlayıcıyla belirli bir süre sonra kapanmasını sağlamak daha güvenlidir.
 ---
 
 Elektrikli ısıtıcılar ani ısınma ihtiyacında pratik bir çözümdür. Ancak yüksek güç çektikleri için hem faturayı hızla artırabilir hem de yanlış kullanıldığında yangın riski oluşturabilirler.
@@ -41,3 +43,29 @@ Elektrikli ısıtıcılar ani ısınma ihtiyacında pratik bir çözümdür. Anc
 - **Konvektör ve infrared ısıtıcılar:** Farklı ısı dağılım biçimleri sunar.
 
 Hepsinde tüketim, cihazın gücüne (watt) ve çalışma süresine bağlıdır.
+
+## Tüketim nasıl hesaplanır?
+
+Bir elektrikli ısıtıcının ne kadar elektrik harcadığını bulmak için cihazın gücünü (kilowatt) çalıştığı saat sayısıyla çarpın. Örneğin 2000 watt yani 2 kilowatt gücündeki bir ısıtıcı tam güçte bir saat çalıştığında 2 kWh elektrik tüketir. Bu değeri faturanızdaki birim fiyatla çarparak saatlik maliyeti bulabilirsiniz. Termostatlı modellerde cihaz oda ısındıkça devreye girip çıktığı için gerçek tüketim tam güçteki hesaplamadan daha düşük olur.
+
+## Doğru konumlandırma
+
+Isıtıcıyı odanın ortasına, insanların yürüme yolunun dışına ve düz, sağlam bir zemine yerleştirin. Halı ve kilim gibi yumuşak zeminler cihazın dengesini bozabilir ve alttaki hava girişlerini kapatabilir. Fanlı ısıtıcılarda hava girişinin ve çıkışının önünün açık olması hem verim hem de aşırı ısınmayı önlemek açısından önemlidir. Isıtıcıyı pencere önüne koymak, ısının bir kısmının soğuk camdan kaybolmasına yol açar.
+
+## Satın alırken dikkat edilecekler
+
+- Termostat ve birden fazla güç kademesi bulunsun.
+- Devrilme emniyeti ve aşırı ısınma koruması olsun.
+- Kablo ve fiş sağlam ve kalın görünümlü olsun.
+- Ürünün CE işareti ve Türkçe kullanım kılavuzu bulunsun.
+- Çocuklu evlerde yüzeyi fazla ısınmayan modeller tercih edilsin.
+
+## Bakım
+
+Fanlı ısıtıcıların hava girişlerinde toz birikir. Biriken toz hem kötü koku yapar hem de cihazın aşırı ısınmasına neden olabilir. Sezon başında cihazı fişten çekip soğukken hava girişlerini süpürgenin fırça başlığıyla temizleyin. Sezon sonunda ise cihazı tozdan korumak için kutusunda ya da bir torba içinde saklayın.
+
+## Sık yapılan hatalar
+
+- **Isıtıcıyı tüm gün çalıştırmak:** Fatura hızla yükselir.
+- **Çoklu prize takmak:** Kablo ısınır ve yangın riski oluşur.
+- **Islak çamaşır kurutmak için kullanmak:** Hem yangın hem de elektrik çarpması riski taşır.

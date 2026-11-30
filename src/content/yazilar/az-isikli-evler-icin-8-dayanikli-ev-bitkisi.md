@@ -1,9 +1,7 @@
 ---
 title: Az Işıklı Evler İçin 8 Dayanıklı Ev Bitkisi
 slug: az-isikli-evler-icin-8-dayanikli-ev-bitkisi
-description: >-
-  Kuzey cepheli, az güneş alan ev ve ofisler için az ışığa toleranslı, bakımı
-  kolay ev bitkileri ve bakım ipuçları.
+description: 'Az ışıklı evler için 8 dayanıklı ev bitkisi: paşa kılıcı, ZZ, salon sarmaşığı, barış zambağı ve diğerleri; az ışıkta bakım ve sulama önerileri.'
 category: bitki
 date: 2026-12-15T02:34
 updated: 2026-11-30
@@ -13,14 +11,12 @@ imageType: temsili
 featured: false
 popular: false
 faq:
-  - q: Penceresiz banyoda bitki yaşar mı?
-    a: >-
-      Doğal ışık olmadan uzun süre yaşamaları zordur. Yapay aydınlatma ya da
-      düzenli olarak ışıklı bir yere taşımak gerekir.
-  - q: Bitkimin ışık aldığını nasıl anlarım?
-    a: >-
-      Gündüz bitkinin olduğu yerde rahatça kitap okuyabiliyorsanız orta-az ışık
-      vardır.
+- q: Penceresiz banyoda bitki yaşar mı?
+  a: Doğal ışık olmadan uzun süre yaşamaları zordur. Yapay aydınlatma ya da düzenli olarak ışıklı bir yere taşımak gerekir.
+- q: Bitkimin ışık aldığını nasıl anlarım?
+  a: Gündüz bitkinin olduğu yerde rahatça kitap okuyabiliyorsanız orta-az ışık vardır.
+- q: Az ışıklı odada bitki ne sıklıkla sulanmalı?
+  a: Az ışıkta bitkiler suyu daha yavaş kullanır. Takvime göre değil, toprağın üst birkaç santimetresi kuruduğunda sulamak en güvenli yöntemdir; bu genellikle parlak bir odaya göre daha uzun aralıklar demektir.
 ---
 Her ev bol güneş almaz. Kuzey cepheli daireler, alt katlar ve iç koridorlar için doğru bitki seçimi önemlidir. Unutmayın: "Az ışığa dayanıklı" ifadesi, bitkinin karanlıkta yaşayabileceği anlamına gelmez. Bu bitkiler, dolaylı ve sınırlı ışıkta yaşamını sürdürebilir ama daha yavaş büyür.
 
@@ -66,3 +62,24 @@ Sarkan yürek şeklinde yapraklarıyla salon sarmaşığına benzer; az ve orta 
 ## Evcil hayvan uyarısı
 
 Bu listedeki bazı bitkiler (örneğin salon sarmaşığı, barış zambağı, ZZ, aglaonema, philodendron ve paşa kılıcı) kedi ve köpekler için zararlı olabilir. Evde hayvan varsa bitkileri ulaşamayacakları yerlere yerleştirin ya da hayvan dostu türleri tercih edin.
+
+## Evinizdeki ışığı tanıyın
+
+Bir odanın gerçekten ne kadar ışık aldığını anlamak için basit bir test yapabilirsiniz. Gün ortasında bitkiyi koymak istediğiniz yere elinizi tutun ve gölgesine bakın. Belirgin ve keskin bir gölge oluşuyorsa orta-parlak ışık vardır. Gölge soluk ve bulanıksa az ışık söz konusudur. Neredeyse hiç gölge oluşmuyorsa o nokta bitkiler için fazla karanlık olabilir. Pencereden uzaklaştıkça ışık şiddeti hızla azaldığı için bitkiyi pencereye bir iki metre yaklaştırmak bile büyük fark yaratır.
+
+## Az ışıkta gübreleme
+
+Az ışıkta yaşayan bitkiler daha yavaş büyüdüğü için daha az besine ihtiyaç duyar. Bu bitkilere bol ışık alan bitkiler kadar sık gübre vermek kök yanmasına ve toprakta tuz birikimine yol açabilir. Büyüme mevsiminde paketteki dozun yarısını, daha seyrek aralıklarla vermek genellikle yeterlidir.
+
+## Yapay ışık desteği
+
+Penceresiz banyo, koridor ve ofis gibi doğal ışığın çok az olduğu alanlarda bitki yetiştirme lambaları iyi bir çözümdür. Günümüzde normal bir ampul görünümünde, tam spektrumlu LED bitki lambaları bulunur. Bu lambaları günde birkaç saat çalıştırmak, bitkinin sağlıklı kalmasını sağlar. Zamanlayıcılı priz kullanmak bu işi otomatik hâle getirir.
+
+## Bitkinin ışık yetersizliği belirtileri
+
+- Yeni yapraklar eskilerden küçük çıkıyor.
+- Saplar uzayıp incelerek ışığa doğru eğiliyor.
+- Desenli yapraklarda desenler soluyor.
+- Bitki uzun süre yeni yaprak çıkarmıyor.
+
+Bu belirtiler görüldüğünde bitkiyi daha aydınlık bir noktaya taşımak gerekir.

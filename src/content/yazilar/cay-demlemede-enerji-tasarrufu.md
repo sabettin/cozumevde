@@ -12,6 +12,12 @@ faq:
   a: Evet, tekrar tekrar su ısıtma ihtiyacını azaltır.
 - q: Kettle'da su bekletmek sakıncalı mı?
   a: Kireçlenmeyi artırır; kullandıktan sonra boşaltmak daha iyidir.
+- q: Çaydanlığın altı kararınca enerji tüketimi artar mı?
+  a: Ocak tarafındaki is ve kararma ısı iletimini bir miktar azaltabilir. Asıl etkili olan ise çaydanlığın içindeki kireç tabakasıdır. Düzenli kireç temizliği kaynama süresini kısaltır.
+- q: Kettle mi, ocak mı daha ekonomik?
+  a: Küçük miktarda suyu kaynatmak için elektrikli kettle genellikle hızlı ve verimlidir. Doğalgazlı ocağın ekonomik olup olmadığı ise bölgenizdeki gaz ve elektrik fiyatlarına bağlıdır. İki yöntemde de ihtiyacınız kadar su kaynatmak en büyük tasarrufu sağlar.
+- q: Demlik altı ısıtıcı ne kadar elektrik harcar?
+  a: Demlik altı ısıtıcılar genellikle düşük güçte çalışır, ancak saatlerce açık bırakıldığında toplam tüketim artar. Çay içilmeyeceği zamanlarda kapatmak hem tasarruf sağlar hem de çayın acılaşmasını önler.
 ---
 
 Türkiye'de birçok evde gün boyu çay demlenir. Su kaynatma, küçük ama sık tekrarlanan bir enerji tüketimidir. Doğru yöntem seçimi ve birkaç alışkanlık, yıl boyunca fark yaratabilir.
@@ -37,3 +43,25 @@ Elektrikli su ısıtıcılarında rezistans suyla doğrudan temas eder ve ısı 
 ## Elektrikli çay makineleri
 
 Çay makineleri, suyu kaynatıp demi sıcak tutan pratik cihazlardır. Demi sıcak tutma fonksiyonu uzun süre açık kalırsa sürekli tüketim yapar; ihtiyaç kalmayınca kapatın.
+
+## Kaç bardak su kaynatmalı?
+
+Çay demlemek için genellikle çaydanlığın alt kısmına konacak su ve demliğe konacak su birlikte düşünülür. Kaç kişinin kaç bardak çay içeceğini tahmin edip suyu buna göre koymak, her seferinde dolu çaydanlık kaynatmaktan çok daha tasarrufludur. Çaydanlığınızın kaç bardak su aldığını bir kez ölçerek öğrenmek, bu tahmini kolaylaştırır.
+
+## Kettle ve çaydanlık birlikte
+
+Pratik bir yöntem, suyu kettle'da hızlıca kaynatıp ardından çaydanlığın alt kısmına aktarmak ve demlemeyi kısık ateşte yapmaktır. Böylece suyu ocakta uzun süre kaynatma gerekmez ve demleme için gereken ısı daha az enerjiyle sağlanır.
+
+## Tavşan kanı çay için doğru demleme
+
+Çayı lezzetli demlemek de tasarrufun bir parçasıdır. Çay demlendikten sonra çok uzun süre ocakta bekletildiğinde acılaşır ve dökülür, bu da hem çay hem de enerji israfıdır. Demi taze ve kısık ateşte yaklaşık 10-15 dakika demlemek, ardından ocağı kapatıp demliği sıcak tutacak bir örtü ya da termos kullanmak hem lezzeti korur hem de enerji tüketimini azaltır.
+
+## Kireçli su
+
+Çaydanlıkta ve kettle'da biriken kireç, ısının suya geçmesini zorlaştırır ve kaynama süresini uzatır. Ayda bir limon tuzu ya da sirke ile yapılacak kısa bir temizlik, hem çayın tadını iyileştirir hem de her kaynatmada harcanan enerjiyi azaltır.
+
+## Sık yapılan hatalar
+
+- **Kettle'ı her seferinde ağzına kadar doldurmak:** Fazla su boşuna ısıtılır.
+- **Çayı saatlerce ocakta tutmak:** Enerji israfı ve acı çay.
+- **Kaynayan suyu tekrar tekrar kaynatmak:** Hem enerji harcanır hem de suyun tadı değişir.
