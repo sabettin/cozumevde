@@ -1,23 +1,36 @@
 ---
 title: Çiğ Tavuk Pişirmeden Önce Yıkanmalı mı?
 slug: cig-tavuk-pisirmeden-once-yikanmali-mi
-description: Gıda güvenliği uzmanları çiğ tavuğu yıkamayı neden önermiyor? Çapraz bulaşma riski, güvenli hazırlık ve doğru pişirme sıcaklığı.
+description: >-
+  Gıda güvenliği uzmanları çiğ tavuğu yıkamayı neden önermiyor? Çapraz bulaşma
+  riski, güvenli hazırlık ve doğru pişirme sıcaklığı.
 category: mutfak
-date: '2026-11-30'
+date: 2026-12-15T02:40
+updated: 2026-11-30
 draft: true
+image: /images/pexels-karyna-panchenko-10842246.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Sirke ya da limonla yıkamak bakterileri öldürür mü?
-  a: Bakterileri güvenilir şekilde öldürmez; yeterli pişirme şarttır.
-- q: Kırmızı et ve balık da yıkanmamalı mı?
-  a: Benzer şekilde çiğ et yıkamak genellikle önerilmez. Balık ve deniz ürünlerinde temizlik gerekiyorsa sıçratmadan ve ardından alanı temizleyerek yapın.
-- q: Tavuğu tuzlu suda bekletmek bakterileri öldürür mü?
-  a: Tuzlu su (salamura) tavuğu daha sulu ve lezzetli yapmak için kullanılır, ancak bakterileri öldürmez. Salamuralı tavuğu da buzdolabında bekletmek ve iyice pişirmek gerekir.
-- q: Tavuk derisi yenir mi?
-  a: Yeterince pişmiş tavuk derisi güvenle yenebilir. Ancak deri yağ oranı yüksek olduğu için tüketim miktarını beslenme tercihlerinize göre ayarlayabilirsiniz.
+  - q: Sirke ya da limonla yıkamak bakterileri öldürür mü?
+    a: Bakterileri güvenilir şekilde öldürmez; yeterli pişirme şarttır.
+  - q: Kırmızı et ve balık da yıkanmamalı mı?
+    a: >-
+      Benzer şekilde çiğ et yıkamak genellikle önerilmez. Balık ve deniz
+      ürünlerinde temizlik gerekiyorsa sıçratmadan ve ardından alanı
+      temizleyerek yapın.
+  - q: Tavuğu tuzlu suda bekletmek bakterileri öldürür mü?
+    a: >-
+      Tuzlu su (salamura) tavuğu daha sulu ve lezzetli yapmak için kullanılır,
+      ancak bakterileri öldürmez. Salamuralı tavuğu da buzdolabında bekletmek ve
+      iyice pişirmek gerekir.
+  - q: Tavuk derisi yenir mi?
+    a: >-
+      Yeterince pişmiş tavuk derisi güvenle yenebilir. Ancak deri yağ oranı
+      yüksek olduğu için tüketim miktarını beslenme tercihlerinize göre
+      ayarlayabilirsiniz.
 ---
-
 Birçok mutfakta çiğ tavuğu pişirmeden önce musluk altında yıkamak alışkanlıktır. Ancak gıda güvenliği kuruluşları bu uygulamayı önermemektedir. Bunun nedeni, yıkamanın faydadan çok risk getirmesidir.
 
 ## Neden yıkamak önerilmez?
