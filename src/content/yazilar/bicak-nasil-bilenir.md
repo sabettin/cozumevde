@@ -9,7 +9,7 @@ date: 2026-12-15T22:13
 updated: 2026-11-30
 draft: true
 image: /images/pexels-sash2s-17216356.jpg
-imageType: temsili
+imageType: stok
 featured: false
 popular: false
 faq:
