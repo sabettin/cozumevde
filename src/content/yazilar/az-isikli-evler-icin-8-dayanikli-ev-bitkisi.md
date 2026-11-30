@@ -1,19 +1,27 @@
 ---
 title: Az Işıklı Evler İçin 8 Dayanıklı Ev Bitkisi
 slug: az-isikli-evler-icin-8-dayanikli-ev-bitkisi
-description: Kuzey cepheli, az güneş alan ev ve ofisler için az ışığa toleranslı, bakımı kolay ev bitkileri ve bakım ipuçları.
+description: >-
+  Kuzey cepheli, az güneş alan ev ve ofisler için az ışığa toleranslı, bakımı
+  kolay ev bitkileri ve bakım ipuçları.
 category: bitki
-date: '2026-11-30'
+date: 2026-12-15T02:34
+updated: 2026-11-30
 draft: true
+image: /images/pexels-107014568-9550951.jpg
+imageType: temsili
 featured: false
 popular: false
 faq:
-- q: Penceresiz banyoda bitki yaşar mı?
-  a: Doğal ışık olmadan uzun süre yaşamaları zordur. Yapay aydınlatma ya da düzenli olarak ışıklı bir yere taşımak gerekir.
-- q: Bitkimin ışık aldığını nasıl anlarım?
-  a: Gündüz bitkinin olduğu yerde rahatça kitap okuyabiliyorsanız orta-az ışık vardır.
+  - q: Penceresiz banyoda bitki yaşar mı?
+    a: >-
+      Doğal ışık olmadan uzun süre yaşamaları zordur. Yapay aydınlatma ya da
+      düzenli olarak ışıklı bir yere taşımak gerekir.
+  - q: Bitkimin ışık aldığını nasıl anlarım?
+    a: >-
+      Gündüz bitkinin olduğu yerde rahatça kitap okuyabiliyorsanız orta-az ışık
+      vardır.
 ---
-
 Her ev bol güneş almaz. Kuzey cepheli daireler, alt katlar ve iç koridorlar için doğru bitki seçimi önemlidir. Unutmayın: "Az ışığa dayanıklı" ifadesi, bitkinin karanlıkta yaşayabileceği anlamına gelmez. Bu bitkiler, dolaylı ve sınırlı ışıkta yaşamını sürdürebilir ama daha yavaş büyür.
 
 ## 1. Paşa kılıcı (Sansevieria)
