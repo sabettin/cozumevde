@@ -1,19 +1,27 @@
 ---
 title: Aspiratör Filtresi Nasıl Temizlenir?
 slug: aspirator-filtresi-nasil-temizlenir
-description: Davlumbaz ve aspiratörün metal yağ filtresini evde temizleme yöntemleri, karbon filtrenin değişim zamanı ve yangın riskine karşı önlemler.
+description: >-
+  Davlumbaz ve aspiratörün metal yağ filtresini evde temizleme yöntemleri,
+  karbon filtrenin değişim zamanı ve yangın riskine karşı önlemler.
 category: mutfak
-date: '2026-11-30'
+date: 2026-12-15T01:19
+updated: 2026-11-30
 draft: true
+image: /images/pexels-artbovich-7534297.jpg
+imageType: temsili
 featured: false
 popular: false
 faq:
-- q: Filtre yağdan sarardı, çıkar mı?
-  a: Sıcak su ve karbonat yöntemini birkaç kez tekrarlamak çoğu zaman sonuç verir.
-- q: Aspiratörü yemekten sonra ne kadar çalıştırmalıyım?
-  a: Pişirme bittikten sonra 10–15 dakika daha çalıştırmak buhar ve kokunun tamamen çekilmesini sağlar.
+  - q: Filtre yağdan sarardı, çıkar mı?
+    a: >-
+      Sıcak su ve karbonat yöntemini birkaç kez tekrarlamak çoğu zaman sonuç
+      verir.
+  - q: Aspiratörü yemekten sonra ne kadar çalıştırmalıyım?
+    a: >-
+      Pişirme bittikten sonra 10–15 dakika daha çalıştırmak buhar ve kokunun
+      tamamen çekilmesini sağlar.
 ---
-
 Davlumbazın yağ filtresi, pişirme sırasında yükselen yağ buharını tutar. Filtre doldukça çekiş gücü azalır, mutfakta koku kalır ve birikmiş yağ yangın riski oluşturabilir. Bu yüzden düzenli temizlik önemlidir.
 
 ## Filtre türleri
