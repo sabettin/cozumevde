@@ -1,23 +1,37 @@
 ---
 title: Çim ve Toprak Lekesi Nasıl Çıkar?
 slug: cim-ve-toprak-lekesi-nasil-cikar
-description: Çocuk kıyafetleri ve spor giysilerindeki yeşil çim ve toprak lekelerini çıkarmanın pratik yöntemleri. Kurumadan önce ve kuruduktan sonra müdahale.
+description: >-
+  Çocuk kıyafetleri ve spor giysilerindeki yeşil çim ve toprak lekelerini
+  çıkarmanın pratik yöntemleri. Kurumadan önce ve kuruduktan sonra müdahale.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T03:36
+updated: 2026-11-30
 draft: true
+image: /images/pexels-ann-hannes-45017-6589323.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Sirke çim lekesini çıkarır mı?
-  a: Hafif lekelerde yardımcı olabilir; enzimli deterjan genellikle daha etkilidir.
-- q: Beyaz futbol çorapları nasıl beyazlar?
-  a: Oksijenli ağartıcıyla sıcak suda bir gece bekletip yüksek sıcaklıkta yıkamak çoğu zaman sonuç verir.
-- q: Eski çim lekeleri çıkar mı?
-  a: Birkaç kez yıkanıp kurutulmuş çim lekeleri daha zor çıkar. Enzimli leke çıkarıcıyla uzun süre bekletmek ve gerekirse alkolle tamponlamak lekeyi belirgin şekilde açabilir, ancak tamamen kaybolmayabilir.
-- q: Çim lekesi için diş macunu işe yarar mı?
-  a: Beyaz ve jel olmayan diş macunu hafif aşındırıcı olduğu için küçük lekelerde bir miktar etkili olabilir. Ancak enzimli leke çıkarıcı ve sıvı deterjan çok daha güvenilir sonuç verir ve kumaşı aşındırmaz.
+  - q: Sirke çim lekesini çıkarır mı?
+    a: >-
+      Hafif lekelerde yardımcı olabilir; enzimli deterjan genellikle daha
+      etkilidir.
+  - q: Beyaz futbol çorapları nasıl beyazlar?
+    a: >-
+      Oksijenli ağartıcıyla sıcak suda bir gece bekletip yüksek sıcaklıkta
+      yıkamak çoğu zaman sonuç verir.
+  - q: Eski çim lekeleri çıkar mı?
+    a: >-
+      Birkaç kez yıkanıp kurutulmuş çim lekeleri daha zor çıkar. Enzimli leke
+      çıkarıcıyla uzun süre bekletmek ve gerekirse alkolle tamponlamak lekeyi
+      belirgin şekilde açabilir, ancak tamamen kaybolmayabilir.
+  - q: Çim lekesi için diş macunu işe yarar mı?
+    a: >-
+      Beyaz ve jel olmayan diş macunu hafif aşındırıcı olduğu için küçük
+      lekelerde bir miktar etkili olabilir. Ancak enzimli leke çıkarıcı ve sıvı
+      deterjan çok daha güvenilir sonuç verir ve kumaşı aşındırmaz.
 ---
-
 Parkta oynayan çocukların pantolon dizleri ve maç sonrası spor kıyafetleri çim ve toprak lekeleriyle eve gelir. Çim lekesi, bitkinin klorofil ve diğer pigmentlerinden oluşur ve kumaşa sıkı tutunur.
 
 ## Toprak ve çamur lekesi
