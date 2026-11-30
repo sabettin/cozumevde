@@ -1,21 +1,33 @@
 ---
 title: Depreme Karşı Evdeki Eşyaları Sabitleme Rehberi
 slug: depreme-karsi-evdeki-esyalari-sabitleme-rehberi
-description: Deprem sırasında devrilen dolap, raf ve televizyonlar ciddi yaralanmalara neden olabilir. Ev eşyalarını sabitlemenin yolları ve deprem çantası.
+description: >-
+  Deprem sırasında devrilen dolap, raf ve televizyonlar ciddi yaralanmalara
+  neden olabilir. Ev eşyalarını sabitlemenin yolları ve deprem çantası.
 category: bakim-onarim
-date: '2026-11-30'
+date: 2026-12-15T22:41
+updated: 2026-11-30
 draft: true
+image: /images/pexels-artbovich-7546725.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Kiralık evde duvara delik açabilir miyim?
-  a: Ev sahibiyle konuşmak gerekir; ancak güvenlik amaçlı sabitleme çoğu zaman makul karşılanır. Delik gerektirmeyen yapışkanlı sabitleme ürünleri hafif eşyalar için bir alternatif olabilir.
-- q: Sabitleme için usta gerekli mi?
-  a: Basit L demiri montajı kendiniz yapılabilir; duvar yapısından emin değilseniz bir ustadan destek alın.
-- q: Deprem çantası nerede durmalı?
-  a: Deprem çantası çıkış kapısına yakın, kolay ulaşılabilir ve üzerine eşya düşmeyecek bir yerde saklanmalıdır. Evdeki herkes çantanın yerini bilmelidir.
+  - q: Kiralık evde duvara delik açabilir miyim?
+    a: >-
+      Ev sahibiyle konuşmak gerekir; ancak güvenlik amaçlı sabitleme çoğu zaman
+      makul karşılanır. Delik gerektirmeyen yapışkanlı sabitleme ürünleri hafif
+      eşyalar için bir alternatif olabilir.
+  - q: Sabitleme için usta gerekli mi?
+    a: >-
+      Basit L demiri montajı kendiniz yapılabilir; duvar yapısından emin
+      değilseniz bir ustadan destek alın.
+  - q: Deprem çantası nerede durmalı?
+    a: >-
+      Deprem çantası çıkış kapısına yakın, kolay ulaşılabilir ve üzerine eşya
+      düşmeyecek bir yerde saklanmalıdır. Evdeki herkes çantanın yerini
+      bilmelidir.
 ---
-
 Deprem sırasında yaralanmaların önemli bir kısmı devrilen mobilya ve düşen eşyalardan kaynaklanır. Türkiye gibi deprem riski yüksek bir ülkede evdeki eşyaları sabitlemek, alınabilecek en etkili ve ucuz önlemlerden biridir.
 
 ## Öncelik sırası
