@@ -1,23 +1,38 @@
 ---
 title: Bulaşıkları Elde Yıkamanın Doğru Sırası
 slug: bulasiklari-elde-yikamanin-dogru-sirasi
-description: Elde bulaşık yıkarken su ve deterjandan tasarruf etmenin, hijyenik ve hızlı yıkamanın yolları. Hangi bulaşık önce yıkanmalı?
+description: >-
+  Elde bulaşık yıkarken su ve deterjandan tasarruf etmenin, hijyenik ve hızlı
+  yıkamanın yolları. Hangi bulaşık önce yıkanmalı?
 category: mutfak
-date: '2026-11-30'
+date: 2026-12-15T03:27
+updated: 2026-11-30
 draft: true
+image: /images/pexels-kampus-7964651.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Ne kadar deterjan yeterli?
-  a: Bir leğen su için genellikle bir iki yemek kaşığı yeterlidir. Fazla köpük daha temiz demek değildir.
-- q: Tahta kaşıklar suda bekletilir mi?
-  a: Hayır; ahşap şişer ve çatlar. Hemen yıkayıp kurulayın.
-- q: Bulaşığı sıcak suyla mı soğuk suyla mı yıkamalı?
-  a: Yağı çözmek ve deterjanın etkili olması için ılık-sıcak su daha iyidir. Ancak süt, yumurta ve hamur gibi protein ve nişastalı artıklar sıcak suyla yapışabileceği için bu kapları önce soğuk suyla çalkalamak işi kolaylaştırır.
-- q: Bulaşıkları kurulamak mı daha hijyenik, kendi kendine kurumaya bırakmak mı?
-  a: Temiz bir bulaşıklıkta kendi kendine kuruyan bulaşık genellikle daha hijyeniktir. Kurulama bezi kullanacaksanız bezin temiz ve kuru olmasına dikkat edin ve her gün değiştirin.
+  - q: Ne kadar deterjan yeterli?
+    a: >-
+      Bir leğen su için genellikle bir iki yemek kaşığı yeterlidir. Fazla köpük
+      daha temiz demek değildir.
+  - q: Tahta kaşıklar suda bekletilir mi?
+    a: Hayır; ahşap şişer ve çatlar. Hemen yıkayıp kurulayın.
+  - q: Bulaşığı sıcak suyla mı soğuk suyla mı yıkamalı?
+    a: >-
+      Yağı çözmek ve deterjanın etkili olması için ılık-sıcak su daha iyidir.
+      Ancak süt, yumurta ve hamur gibi protein ve nişastalı artıklar sıcak suyla
+      yapışabileceği için bu kapları önce soğuk suyla çalkalamak işi
+      kolaylaştırır.
+  - q: >-
+      Bulaşıkları kurulamak mı daha hijyenik, kendi kendine kurumaya bırakmak
+      mı?
+    a: >-
+      Temiz bir bulaşıklıkta kendi kendine kuruyan bulaşık genellikle daha
+      hijyeniktir. Kurulama bezi kullanacaksanız bezin temiz ve kuru olmasına
+      dikkat edin ve her gün değiştirin.
 ---
-
 Bulaşık makinesi olmayan ya da az bulaşık için makine çalıştırmak istemeyen evlerde elde yıkama hâlâ yaygındır. Doğru sıralama, hem daha az su ve deterjan harcamanızı hem de daha temiz bir sonuç almanızı sağlar.
 
 ## Hazırlık
