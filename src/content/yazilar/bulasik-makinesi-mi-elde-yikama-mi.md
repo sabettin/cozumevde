@@ -1,23 +1,39 @@
 ---
 title: Bulaşık Makinesi mi, Elde Yıkama mı? Hangisi Daha Tasarruflu?
 slug: bulasik-makinesi-mi-elde-yikama-mi
-description: Bulaşık makinesi mi, elde yıkama mı daha tasarruflu? Su ve enerji karşılaştırması, makineyi verimli kullanma ve elde yıkamada tasarruf yöntemleri.
+description: >-
+  Bulaşık makinesi mi, elde yıkama mı daha tasarruflu? Su ve enerji
+  karşılaştırması, makineyi verimli kullanma ve elde yıkamada tasarruf
+  yöntemleri.
 category: tasarruf
-date: '2026-11-30'
+date: 2026-12-15T02:21
+updated: 2026-11-30
 draft: true
+image: /images/pexels-karola-g-5237888.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Bulaşık makinesi gece mi çalıştırılmalı?
-  a: Çok zamanlı tarifeniz varsa gece daha ucuz olabilir. Ancak su kaçağı riskine karşı makineyi uyurken ya da evden çıkarken çalıştırma konusunda temkinli olun.
-- q: Hızlı program tasarruflu mu?
-  a: Kısa sürer ama genellikle yüksek sıcaklıkta çalıştığı için eko programa göre daha fazla enerji harcayabilir.
-- q: Bulaşık makinesi günde kaç kez çalıştırılmalı?
-  a: Makineyi belirli bir sayıya göre değil, doluluğuna göre çalıştırmak en doğrusudur. Kalabalık evlerde günde bir kez, küçük evlerde ise birkaç günde bir tam yükle çalıştırmak genellikle yeterlidir.
-- q: Bulaşık makinesinde ön durulama programı gerekli mi?
-  a: Makineyi hemen çalıştırmayacaksanız ve bulaşıklar birkaç gün bekleyecekse, kısa ön durulama programı artıkların kurumasını ve kokuyu önler. Aynı gün çalıştıracaksanız gerek yoktur.
+  - q: Bulaşık makinesi gece mi çalıştırılmalı?
+    a: >-
+      Çok zamanlı tarifeniz varsa gece daha ucuz olabilir. Ancak su kaçağı
+      riskine karşı makineyi uyurken ya da evden çıkarken çalıştırma konusunda
+      temkinli olun.
+  - q: Hızlı program tasarruflu mu?
+    a: >-
+      Kısa sürer ama genellikle yüksek sıcaklıkta çalıştığı için eko programa
+      göre daha fazla enerji harcayabilir.
+  - q: Bulaşık makinesi günde kaç kez çalıştırılmalı?
+    a: >-
+      Makineyi belirli bir sayıya göre değil, doluluğuna göre çalıştırmak en
+      doğrusudur. Kalabalık evlerde günde bir kez, küçük evlerde ise birkaç
+      günde bir tam yükle çalıştırmak genellikle yeterlidir.
+  - q: Bulaşık makinesinde ön durulama programı gerekli mi?
+    a: >-
+      Makineyi hemen çalıştırmayacaksanız ve bulaşıklar birkaç gün bekleyecekse,
+      kısa ön durulama programı artıkların kurumasını ve kokuyu önler. Aynı gün
+      çalıştıracaksanız gerek yoktur.
 ---
-
 Birçok kişi bulaşık makinesinin daha fazla su ve elektrik harcadığını düşünür. Oysa modern bulaşık makineleri, özellikle tam doluyken çalıştırıldığında, elde yıkamaya göre genellikle çok daha az su kullanır.
 
 ## Neden makine daha tasarruflu olabilir?
