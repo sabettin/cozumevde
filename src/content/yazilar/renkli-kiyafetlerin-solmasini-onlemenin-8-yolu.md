@@ -12,6 +12,8 @@ faq:
   a: Bu yöntemler yaygın olarak önerilse de fabrika boyalı kıyafetlerde etkisi sınırlıdır. Soğuk su ve ayrı yıkama daha belirleyicidir.
 - q: Siyah kıyafetler neden griye döner?
   a: Deterjan kalıntısı ve solma. Siyahlar için özel deterjan ve az doz kullanın.
+- q: Solmuş kıyafetin rengi geri getirilebilir mi?
+  a: Solan rengi tamamen geri getirmek mümkün değildir. Ancak koyu renkli ve pamuklu kıyafetlerde kumaş boyası kullanarak rengi yenilemek mümkündür. Bu işlem için boya paketindeki talimatlara dikkatle uyun.
 ---
 
 Kıyafetlerin rengi her yıkamada biraz daha kaybolur. Sürtünme, sıcak su, güneş ve yanlış deterjan bu süreci hızlandırır. Birkaç basit alışkanlık renk ömrünü belirgin şekilde uzatır.
@@ -51,3 +53,33 @@ Her kullanımdan sonra yıkanması gerekmeyen kıyafetleri (kot, kazak, ceket) h
 ## İlk yıkama
 
 Yeni ve koyu renkli kıyafetler ilk yıkamalarda boya bırakabilir. İlk birkaç yıkamada ayrı yıkayın. Renk tutucu mendiller, akan boyayı yakalayarak diğer çamaşırlara geçmesini azaltabilir.
+
+## Renk akıtıp akıtmadığını test edin
+
+Yeni bir kıyafeti diğer çamaşırlarla yıkamadan önce kısa bir test yapın. Kumaşın görünmeyen bir köşesini ıslatıp üzerine beyaz bir bezi bastırın. Bezde renk izi kalıyorsa kıyafet boya akıtıyor demektir; ilk birkaç yıkamada mutlaka ayrı ve soğuk suda yıkayın.
+
+## Siyah kıyafetler için özel önlemler
+
+Siyah kıyafetlerin solması en kolay fark edilen renk kaybıdır. Siyahları ayrı bir yıkamada, ters çevirerek ve siyahlar için üretilmiş deterjanlarla yıkamak rengin daha uzun süre derin kalmasını sağlar. Toz deterjanlar siyah kumaşlarda beyaz kalıntı bırakabileceği için sıvı deterjan tercih edin. Siyahları renkli ve tüy bırakan havlu gibi kumaşlarla yıkamamak da tüylenmeyi önler.
+
+## Deterjan dozu ve renk
+
+Fazla deterjan kumaşta kalıntı bırakarak renkleri matlaştırır; az deterjan ise kirin kumaşta kalmasına ve renklerin donuk görünmesine yol açar. Paketteki doz, suyun sertliği ve çamaşırın kirliliğine göre ayarlanmalıdır. Az kirli renkli kıyafetler için genellikle önerilen en düşük doz yeterlidir.
+
+## Baskılı ve işlemeli kıyafetler
+
+Baskılı tişörtler ve işlemeli kıyafetler ters çevrilerek ve düşük sıcaklıkta yıkanmalıdır. Baskının üzerine doğrudan ütü yapmayın; gerekirse tersinden ve düşük ısıda ütüleyin. Kurutma makinesinin ısısı baskıların çatlamasına neden olur.
+
+## Sık yapılan hatalar
+
+- **Renkleri karıştırmak:** Kırmızı ve lacivert gibi koyu renkler açık renklere boya geçirebilir.
+- **Kıyafeti ıslak bırakmak:** Makinede bekleyen ıslak çamaşırlar birbirine boya geçirebilir.
+- **Leke çıkarıcıyı test etmeden kullanmak:** Bazı ürünler renkli kumaşta açık lekeler bırakır.
+
+## Kurutma askısında dikkat
+
+Renkli kıyafetleri askıda kuruturken kumaşın kıvrımlı kalan yerleri farklı hızda kurur ve özellikle güneşte bu bölgelerde renk farklılıkları oluşabilir. Kıyafetleri düzgün bir şekilde, kıvrımsız asmak ve kuruduktan sonra bekletmeden toplamak hem solmayı hem de kırışıklığı azaltır.
+
+## Kısa kontrol listesi
+
+Ters çevirdiniz mi, renklere göre ayırdınız mı, sıcaklık 30 derece mi, renkliler için deterjan mı kullandınız ve kurutma için gölgede bir yer var mı? Bu beş soruya evet diyebiliyorsanız, kıyafetleriniz renklerini çok daha uzun süre korur.

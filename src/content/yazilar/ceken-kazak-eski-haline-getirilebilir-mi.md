@@ -12,6 +12,8 @@ faq:
   a: Bazı kaynaklar sirkeli suyu önerse de saç kremi yöntemi daha yaygın ve etkili kabul edilir.
 - q: Pamuklu tişört çekti, esnetilebilir mi?
   a: Islakken nazikçe esneterek biraz düzeltilebilir; pamuk yün kadar iyi tepki vermez.
+- q: Kazak esnetme işlemi kaç kez tekrarlanabilir?
+  a: İlk denemede yeterli sonuç alamazsanız işlemi iki üç kez tekrarlayabilirsiniz. Her denemede lifler biraz daha gevşer. Ancak birkaç denemeden sonra ölçüler değişmiyorsa keçeleşme kalıcı hâle gelmiş demektir.
 ---
 
 Yanlış sıcaklıkta yıkanan bir kazak birkaç beden küçülebilir. İyi haber şu ki, liflerin tamamen keçeleşmediği durumlarda kazağı kısmen geri esnetmek mümkündür. Bu yöntem özellikle yün ve kaşmir gibi hayvansal liflerde işe yarar.
@@ -41,3 +43,32 @@ Bu yöntem genellikle kazağı bir miktar geri kazandırır; ancak tamamen eski 
 ## Tekrar çekmesini önlemek
 
 Kazağı yün programında, soğuk suda yıkayın ve düz kurutun. Kurutma makinesi ve sıcak su yünün en büyük düşmanlarıdır.
+
+## Neden çeker?
+
+Yün ve kaşmir gibi hayvansal liflerin yüzeyinde mikroskobik pullar bulunur. Sıcak su, sürtünme ve deterjan bu pulların açılmasına ve birbirine kenetlenmesine yol açar. Lifler birbirine sıkıca tutunduğunda kumaş küçülür ve sertleşir. Saç kremi bu pulları kaygan hâle getirerek liflerin bir miktar birbirinden ayrılmasına yardım eder; bu yüzden yöntem tam keçeleşmemiş kazaklarda işe yarar.
+
+## Ne zaman denemeli?
+
+Kazağın çektiğini fark ettiğiniz anda, kurumadan önce bu işlemi denemek en iyi sonucu verir. Kurumuş ve bir süre giyilmiş bir kazakta lifler yeni konumlarına daha sıkı yerleşmiş olur. Yine de kurumuş bir kazakta da denemeye değer; kaybedeceğiniz bir şey yoktur.
+
+## Daha iyi sonuç için ipuçları
+
+- Esnetme işlemini acele etmeden, birkaç seferde yapın. Kazak kurudukça yeniden nemlendirip esnetmeye devam edebilirsiniz.
+- Kazağın eski ölçülerini bilmek için aynı bedendeki başka bir kazağı yanına koyup referans olarak kullanın.
+- Kenarları sabitlemek için havlu üzerinde toplu iğne kullanabilirsiniz.
+- Kurutma sırasında kazağı ara sıra çevirin ki her iki yüzü de eşit kurusun.
+
+## Kazak kurtarılamazsa
+
+Tamamen keçeleşmiş bir kazak giyilemeyecek kadar küçüldüyse farklı amaçlarla kullanılabilir. Keçeleşmiş yün kalın ve dayanıklı bir kumaş hâline gelir; minder kılıfı, bardak altlığı, sıcak tencere tutacağı ya da kedi köpek yatağı yapmak için idealdir. Kesildiğinde kenarları sökülmez.
+
+## Pamuklu kazaklarda durum farklı
+
+Pamuklu kazaklar yünden farklı olarak keçeleşmez; çekme genellikle liflerin sıcaklıkla büzülmesinden kaynaklanır. Bu nedenle pamuklu kazakları nemliyken esnetmek çoğu zaman yünden daha iyi sonuç verir. Kazağı ıslatıp havluyla suyunu aldıktan sonra yavaşça esnetin ve düz kurutun.
+
+## Çekmeyi önlemenin altın kuralları
+
+Yünlü kazakları her zaman etiketteki en düşük sıcaklıkta yıkayın, yıkama ve durulama suyunun aynı sıcaklıkta olmasına dikkat edin, makinede yalnızca yün programını kullanın ve sıkma devrini düşük tutun. Kazağı asla kurutma makinesine ya da kaloriferin üzerine koymayın. Bu dört kurala uyulduğunda yün kazaklar yıllarca formunu korur.
+
+Değerli ve sevdiğiniz kazaklar için riske girmek istemiyorsanız, yıkamayı kuru temizlemeciye bırakmak da her zaman güvenli bir seçenektir.
