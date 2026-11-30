@@ -1,9 +1,7 @@
 ---
 title: Balkonda Domates Nasıl Yetiştirilir?
 slug: balkonda-domates-nasil-yetistirilir
-description: >-
-  Saksıda domates yetiştirmek için tür seçimi, saksı boyutu, güneş, sulama,
-  destek ve gübreleme önerileri. Küçük balkonlarda bol ürün almanın yolları.
+description: Balkonda saksıda domates nasıl yetiştirilir? Tür ve saksı seçimi, güneş ihtiyacı, sulama, destek, budama ve gübreleme ile bol ürün için öneriler.
 category: bitki
 date: 2026-12-15T01:42
 updated: 2026-11-30
@@ -13,12 +11,14 @@ imageType: stok
 featured: false
 popular: false
 faq:
-  - q: Çiçekler dökülüyor, neden?
-    a: Aşırı sıcak, düzensiz sulama ya da tozlaşma eksikliği neden olabilir.
-  - q: Domates yaprakları kıvrılıyor?
-    a: >-
-      Sıcak stres, fazla budama ya da bazen zararlılar neden olabilir; diğer
-      belirtilere bakın.
+- q: Çiçekler dökülüyor, neden?
+  a: Aşırı sıcak, düzensiz sulama ya da tozlaşma eksikliği neden olabilir.
+- q: Domates yaprakları kıvrılıyor?
+  a: Sıcak stres, fazla budama ya da bazen zararlılar neden olabilir; diğer belirtilere bakın.
+- q: Balkonda domates ne zaman ekilir?
+  a: Domates fideleri, gece sıcaklıklarının istikrarlı şekilde ılık seyrettiği ve don riskinin geçtiği ilkbahar sonunda dikilmelidir. Bölgenizin iklimine göre bu dönem değişebilir.
+- q: Bir domates bitkisi kaç kilo ürün verir?
+  a: Verim tür, saksı boyutu, güneş ve bakıma göre büyük ölçüde değişir. Saksıda iyi bakılan çeri domatesler sezon boyunca düzenli olarak ürün verir; büyük meyveli türler ise daha az ama iri meyve verir.
 ---
 Kendi yetiştirdiğiniz domatesin tadı marketten alınandan çok farklıdır. Güneş alan bir balkonunuz varsa saksıda domates yetiştirmek oldukça mümkündür.
 
@@ -58,3 +58,35 @@ Bitki büyüdükçe bir sırık ya da kafes ile destekleyin. Sırık türlerde g
 ## Tozlaşma
 
 Balkonda arı az olabilir. Çiçek açmış dalları hafifçe sallamak tozlaşmaya yardımcı olur.
+
+## Gerekli malzemeler
+
+- Bitki başına en az 20-30 litrelik drenaj delikli saksı
+- Kaliteli, besin içeriği yüksek saksı toprağı
+- Domates fidesi ya da tohum
+- Sırık, kafes ya da destek çubuğu ve yumuşak bağlama ipi
+- Domates gübresi
+
+## Fide mi, tohum mu?
+
+Balkonda domates yetiştirmeye yeni başlıyorsanız fideyle başlamak daha kolaydır. İlkbaharda fidancılarda ve pazarlarda satılan sağlıklı, kalın gövdeli ve koyu yeşil yapraklı fideleri seçin. Tohumdan yetiştirmek ise daha fazla çeşit seçeneği sunar, ancak tohumları havaların ısınmasından birkaç hafta önce iç mekânda çimlendirmeyi gerektirir.
+
+## Saksıda malçlama
+
+Toprağın yüzeyini saman, kuru yaprak ya da ağaç kabuğu gibi bir malç tabakasıyla örtmek, sıcak yaz günlerinde toprağın hızla kurumasını önler. Malç aynı zamanda toprak sıcaklığını dengeler ve sulama sırasında toprağın yapraklara sıçramasını engelleyerek hastalık riskini azaltır.
+
+## Hasat
+
+Domatesler renklerini tamamen aldığında ve hafifçe bastırıldığında hafif esneklik gösterdiğinde toplanmaya hazırdır. Domatesi saptan nazikçe çevirerek ya da makasla keserek toplayın. Sezon sonunda olgunlaşmamış yeşil domatesleri toplayıp oda sıcaklığında bekletmek, bir kısmının olgunlaşmasını sağlar.
+
+## Yaygın sorunlar
+
+- **Yapraklarda sararma:** Alt yaprakların yaşlanması normaldir; yaygın sararma besin eksikliği ya da düzensiz sulamaya işaret edebilir.
+- **Meyvede çatlama:** Kuruyan toprağın birden çok sulanmasıyla oluşur.
+- **Çiçek dökümü:** Aşırı sıcak, rüzgâr ya da yetersiz tozlaşma nedeniyle görülebilir.
+
+## Sık yapılan hatalar
+
+- **Küçük saksı kullanmak:** Toprak sürekli kurur, verim düşer.
+- **Desteksiz bırakmak:** Meyve yüküyle dallar kırılır.
+- **Fideyi soğuk havada dikmek:** Gelişme durur.
