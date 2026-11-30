@@ -8,7 +8,8 @@ category: temizlik
 date: 2026-12-15T22:54
 updated: 2026-11-30
 draft: true
-imageType: temsili
+image: /images/pexels-curtis-adams-1694007-16501255.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
