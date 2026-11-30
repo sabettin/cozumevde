@@ -1,25 +1,39 @@
 ---
-title: 'Çay Demlemede Enerji Tasarrufu: Kettle mi, Ocak mı?'
+title: "Çay Demlemede Enerji Tasarrufu: Kettle mi, Ocak mı?"
 slug: cay-demlemede-enerji-tasarrufu
-description: Su kaynatırken elektrikli su ısıtıcısı mı, ocak mı daha verimli? Demlik ve çaydanlık kullanımında enerji tasarrufu sağlayan pratik öneriler.
+description: >-
+  Su kaynatırken elektrikli su ısıtıcısı mı, ocak mı daha verimli? Demlik ve
+  çaydanlık kullanımında enerji tasarrufu sağlayan pratik öneriler.
 category: tasarruf
-date: '2026-11-30'
+date: 2026-12-15T04:35
+updated: 2026-11-30
 draft: true
+image: /images/pexels-anna-pou-8329912.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Termostan çay içmek tasarruf sağlar mı?
-  a: Evet, tekrar tekrar su ısıtma ihtiyacını azaltır.
-- q: Kettle'da su bekletmek sakıncalı mı?
-  a: Kireçlenmeyi artırır; kullandıktan sonra boşaltmak daha iyidir.
-- q: Çaydanlığın altı kararınca enerji tüketimi artar mı?
-  a: Ocak tarafındaki is ve kararma ısı iletimini bir miktar azaltabilir. Asıl etkili olan ise çaydanlığın içindeki kireç tabakasıdır. Düzenli kireç temizliği kaynama süresini kısaltır.
-- q: Kettle mi, ocak mı daha ekonomik?
-  a: Küçük miktarda suyu kaynatmak için elektrikli kettle genellikle hızlı ve verimlidir. Doğalgazlı ocağın ekonomik olup olmadığı ise bölgenizdeki gaz ve elektrik fiyatlarına bağlıdır. İki yöntemde de ihtiyacınız kadar su kaynatmak en büyük tasarrufu sağlar.
-- q: Demlik altı ısıtıcı ne kadar elektrik harcar?
-  a: Demlik altı ısıtıcılar genellikle düşük güçte çalışır, ancak saatlerce açık bırakıldığında toplam tüketim artar. Çay içilmeyeceği zamanlarda kapatmak hem tasarruf sağlar hem de çayın acılaşmasını önler.
+  - q: Termostan çay içmek tasarruf sağlar mı?
+    a: Evet, tekrar tekrar su ısıtma ihtiyacını azaltır.
+  - q: Kettle'da su bekletmek sakıncalı mı?
+    a: Kireçlenmeyi artırır; kullandıktan sonra boşaltmak daha iyidir.
+  - q: Çaydanlığın altı kararınca enerji tüketimi artar mı?
+    a: >-
+      Ocak tarafındaki is ve kararma ısı iletimini bir miktar azaltabilir. Asıl
+      etkili olan ise çaydanlığın içindeki kireç tabakasıdır. Düzenli kireç
+      temizliği kaynama süresini kısaltır.
+  - q: Kettle mi, ocak mı daha ekonomik?
+    a: >-
+      Küçük miktarda suyu kaynatmak için elektrikli kettle genellikle hızlı ve
+      verimlidir. Doğalgazlı ocağın ekonomik olup olmadığı ise bölgenizdeki gaz
+      ve elektrik fiyatlarına bağlıdır. İki yöntemde de ihtiyacınız kadar su
+      kaynatmak en büyük tasarrufu sağlar.
+  - q: Demlik altı ısıtıcı ne kadar elektrik harcar?
+    a: >-
+      Demlik altı ısıtıcılar genellikle düşük güçte çalışır, ancak saatlerce
+      açık bırakıldığında toplam tüketim artar. Çay içilmeyeceği zamanlarda
+      kapatmak hem tasarruf sağlar hem de çayın acılaşmasını önler.
 ---
-
 Türkiye'de birçok evde gün boyu çay demlenir. Su kaynatma, küçük ama sık tekrarlanan bir enerji tüketimidir. Doğru yöntem seçimi ve birkaç alışkanlık, yıl boyunca fark yaratabilir.
 
 ## Kettle (elektrikli su ısıtıcısı)
