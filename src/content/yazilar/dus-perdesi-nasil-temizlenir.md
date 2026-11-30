@@ -1,21 +1,30 @@
 ---
 title: Duş Perdesi Nasıl Temizlenir? Küf ve Sabun Lekesi
 slug: dus-perdesi-nasil-temizlenir
-description: Plastik ve kumaş duş perdelerindeki pembe-siyah lekeleri ve sabun kalıntısını çamaşır makinesinde ya da elde temizlemenin yolları.
+description: >-
+  Plastik ve kumaş duş perdelerindeki pembe-siyah lekeleri ve sabun kalıntısını
+  çamaşır makinesinde ya da elde temizlemenin yolları.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T22:52
+updated: 2026-11-30
 draft: true
+image: /images/pexels-andreaedavis-9139239.jpg
+imageType: temsili
 featured: false
 popular: false
 faq:
-- q: Pembe leke nedir?
-  a: Genellikle nemli yüzeylerde çoğalan bir bakteri türünün oluşturduğu lekedir. Düzenli temizlik ve kurutma ile önlenir.
-- q: Perde ne sıklıkla yıkanmalı?
-  a: Ayda bir yıkamak lekelerin oluşmasını büyük ölçüde engeller.
-- q: Plastik duş perdesinde siyah küf çıkar mı?
-  a: Küf plastiğin yüzeyindeyse seyreltilmiş çamaşır suyuyla silinerek çıkar. Ancak küf perdenin içine işlemiş ve kalıcı lekeler bırakmışsa perdeyi değiştirmek daha hijyenik bir çözümdür.
+  - q: Pembe leke nedir?
+    a: >-
+      Genellikle nemli yüzeylerde çoğalan bir bakteri türünün oluşturduğu
+      lekedir. Düzenli temizlik ve kurutma ile önlenir.
+  - q: Perde ne sıklıkla yıkanmalı?
+    a: Ayda bir yıkamak lekelerin oluşmasını büyük ölçüde engeller.
+  - q: Plastik duş perdesinde siyah küf çıkar mı?
+    a: >-
+      Küf plastiğin yüzeyindeyse seyreltilmiş çamaşır suyuyla silinerek çıkar.
+      Ancak küf perdenin içine işlemiş ve kalıcı lekeler bırakmışsa perdeyi
+      değiştirmek daha hijyenik bir çözümdür.
 ---
-
 Duş perdesinin alt kısmında oluşan pembe ya da siyah lekeler, nemli ortamda çoğalan bakteri ve küflerdir. Perde sürekli ıslak kaldığında bu lekeler hızla yayılır. Neyse ki çoğu duş perdesi kolayca temizlenebilir.
 
 ## Kumaş (polyester) perdeler
