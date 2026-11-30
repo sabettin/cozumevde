@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Card from '../components/Card.astro';
-import { getPosts, postUrl, readMin } from '../data/posts';
+import { getPosts, postUrl, readMin, activeCategories } from '../data/posts';
 import { SITE, CATEGORIES, catBySlug } from '../data/site';
 import authorData from '../data/yazar.json';
 
@@ -11,6 +11,7 @@ const rest = posts.filter((p) => p !== hero);
 let popular = posts.filter((p) => p.data.popular);
 if (popular.length < 5) popular = [...popular, ...rest.filter((p) => !popular.includes(p))].slice(0, 5);
 const latest = rest.slice(0, 9);
+const cats = await activeCategories();
 const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url + '/',
   potentialAction: { '@type': 'SearchAction', target: SITE.url + '/ara/?q={q}', 'query-input': 'required name=q' } }];
 ---
@@ -38,7 +39,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
 <section class="sec">
 <h2>Kategoriler</h2>
 <div class="cat-grid">
-{CATEGORIES.map((c) => <a href={`/kategori/${c.slug}/`} class="cat-card"><strong>{c.name}</strong><span>{c.desc}</span></a>)}
+{cats.map((c) => <a href={`/kategori/${c.slug}/`} class="cat-card"><strong>{c.name}</strong><span>{c.desc}</span></a>)}
 </div>
 </section>
 

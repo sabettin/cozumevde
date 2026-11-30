@@ -29,7 +29,7 @@ if (kind === 'post') {
   schema = [
     { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description,
       image: d.image ? [new URL(d.image, SITE.url).href] : undefined, datePublished: d.date.toISOString(),
-      dateModified: (d.updated || d.date).toISOString(), author, publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+      dateModified: (d.updated || d.date).toISOString(), author, publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url, logo: { '@type': 'ImageObject', url: `${SITE.url}/favicon.svg` } },
       mainEntityOfPage: url },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
