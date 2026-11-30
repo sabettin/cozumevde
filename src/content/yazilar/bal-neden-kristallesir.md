@@ -9,7 +9,7 @@ date: 2026-12-15T02:39
 updated: 2026-11-30
 draft: true
 image: /images/pexels-pixabay-315420.jpg
-imageType: temsili
+imageType: stok
 featured: false
 popular: false
 faq:
