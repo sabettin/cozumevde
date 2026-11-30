@@ -8,7 +8,8 @@ category: mutfak
 date: 2026-12-15T03:52
 updated: 2026-11-30
 draft: true
-imageType: temsili
+image: /images/pexels-kevin-malik-9031968.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
