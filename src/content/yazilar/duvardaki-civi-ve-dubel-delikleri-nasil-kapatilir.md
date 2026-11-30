@@ -1,23 +1,35 @@
 ---
 title: Duvardaki Çivi ve Dübel Delikleri Nasıl Kapatılır?
 slug: duvardaki-civi-ve-dubel-delikleri-nasil-kapatilir
-description: Taşınırken ya da tablo değiştirirken kalan çivi ve dübel deliklerini macun ile kapatma, zımparalama ve rötuş boyama adımları.
+description: >-
+  Taşınırken ya da tablo değiştirirken kalan çivi ve dübel deliklerini macun ile
+  kapatma, zımparalama ve rötuş boyama adımları.
 category: bakim-onarim
-date: '2026-11-30'
+date: 2026-12-15T04:07
+updated: 2026-11-30
 draft: true
+image: /images/pexels-polina-tankilevitch-5583051.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Diş macunu ile delik kapatılır mı?
-  a: Geçici bir çözüm olarak bazen kullanılır; ancak kurudukça çatlar ve boyanmaya uygun değildir. Duvar macunu çok daha kalıcıdır.
-- q: Macun kurumadan boya yapılabilir mi?
-  a: Hayır; macun tamamen kuruyup zımparalanmadan boya yapılmamalıdır.
-- q: Duvar macunu ne kadar sürede kurur?
-  a: Kuruma süresi macunun türüne, uygulanan kalınlığa ve ortamın sıcaklığı ile nemine göre değişir. Küçük çivi delikleri genellikle kısa sürede kururken derin dübel delikleri daha uzun sürer; ambalajdaki süreye uyun.
-- q: Alçıpan duvardaki delik nasıl kapatılır?
-  a: Küçük delikler normal duvar macunuyla kapatılabilir. Daha büyük deliklerde file yama ya da alçıpan tamir parçası kullanılarak üzeri macunlanır ve zımparalandıktan sonra boyanır.
+  - q: Diş macunu ile delik kapatılır mı?
+    a: >-
+      Geçici bir çözüm olarak bazen kullanılır; ancak kurudukça çatlar ve
+      boyanmaya uygun değildir. Duvar macunu çok daha kalıcıdır.
+  - q: Macun kurumadan boya yapılabilir mi?
+    a: Hayır; macun tamamen kuruyup zımparalanmadan boya yapılmamalıdır.
+  - q: Duvar macunu ne kadar sürede kurur?
+    a: >-
+      Kuruma süresi macunun türüne, uygulanan kalınlığa ve ortamın sıcaklığı ile
+      nemine göre değişir. Küçük çivi delikleri genellikle kısa sürede kururken
+      derin dübel delikleri daha uzun sürer; ambalajdaki süreye uyun.
+  - q: Alçıpan duvardaki delik nasıl kapatılır?
+    a: >-
+      Küçük delikler normal duvar macunuyla kapatılabilir. Daha büyük deliklerde
+      file yama ya da alçıpan tamir parçası kullanılarak üzeri macunlanır ve
+      zımparalandıktan sonra boyanır.
 ---
-
 Tablo, ayna ya da raf söktükten sonra duvarda kalan delikler göze batar. Kiralık evden çıkarken de bu deliklerin kapatılması beklenebilir. Küçük delikleri kapatmak, doğru malzemeyle oldukça kolaydır.
 
 ## Gerekli malzemeler
