@@ -1,23 +1,37 @@
 ---
 title: Bavul Nasıl Hazırlanır? Az Yer, Çok Eşya
 slug: bavul-nasil-hazirlanir
-description: Seyahat için bavul hazırlarken liste yapma, kıyafet kombinleme, rulo katlama ve sıvı kuralları gibi yer kazandıran pratik öneriler.
+description: >-
+  Seyahat için bavul hazırlarken liste yapma, kıyafet kombinleme, rulo katlama
+  ve sıvı kuralları gibi yer kazandıran pratik öneriler.
 category: duzen-depolama
-date: '2026-11-30'
+date: 2026-12-15T02:05
+updated: 2026-11-30
 draft: true
+image: /images/pexels-vlada-karpovich-7365329.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Bavul ağırlığını nasıl kontrol ederim?
-  a: El tipi bagaj tartısı ucuz ve pratik bir çözümdür.
-- q: Dönüş için yer nasıl bırakılır?
-  a: Bavulun dörtte birini boş bırakmak ya da katlanabilir ek bir çanta almak alışveriş için alan sağlar.
-- q: Kabin bagajına neler konmalı?
-  a: Kimlik ve seyahat belgeleri, ilaçlar, değerli eşyalar, elektronik cihazlar ve şarj aletleri ile bir günlük yedek kıyafet kabin bagajında taşınmalıdır. Sıvılar ve pil gibi eşyalar için havayolu şirketinin güncel kurallarını kontrol edin.
-- q: Bavul hazırlamaya ne zaman başlamalı?
-  a: Liste hazırlamaya seyahatten birkaç gün önce başlamak, eksik eşyaları zamanında tamamlamanızı sağlar. Bavulu ise bir iki gün önce hazırlayıp son gün yalnızca diş fırçası ve şarj aleti gibi günlük eşyaları eklemek en rahat yöntemdir.
+  - q: Bavul ağırlığını nasıl kontrol ederim?
+    a: El tipi bagaj tartısı ucuz ve pratik bir çözümdür.
+  - q: Dönüş için yer nasıl bırakılır?
+    a: >-
+      Bavulun dörtte birini boş bırakmak ya da katlanabilir ek bir çanta almak
+      alışveriş için alan sağlar.
+  - q: Kabin bagajına neler konmalı?
+    a: >-
+      Kimlik ve seyahat belgeleri, ilaçlar, değerli eşyalar, elektronik cihazlar
+      ve şarj aletleri ile bir günlük yedek kıyafet kabin bagajında
+      taşınmalıdır. Sıvılar ve pil gibi eşyalar için havayolu şirketinin güncel
+      kurallarını kontrol edin.
+  - q: Bavul hazırlamaya ne zaman başlamalı?
+    a: >-
+      Liste hazırlamaya seyahatten birkaç gün önce başlamak, eksik eşyaları
+      zamanında tamamlamanızı sağlar. Bavulu ise bir iki gün önce hazırlayıp son
+      gün yalnızca diş fırçası ve şarj aleti gibi günlük eşyaları eklemek en
+      rahat yöntemdir.
 ---
-
 Bavul hazırlamak, son akşama kalınca hem stresli hem de eksik bir sürece dönüşür. Basit bir sistemle daha az eşyayla, ihtiyacınız olan her şeyi götürebilirsiniz.
 
 ## 1. Liste yapın
