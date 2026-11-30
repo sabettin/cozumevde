@@ -58,3 +58,18 @@ Lavabonun altındaki ara vanaları kapatın. Ara vana yoksa evin ana vanasını 
 Vanaları yavaşça açın, musluğu birkaç kez açıp kapatın ve damlama ya da sızıntı olup olmadığına bakın.
 
 > **Dikkat:** Parçalarda yoğun kireç varsa sirkeli suda bir süre bekletip temizleyin. Kireç yeni contanın tam oturmasını engelleyebilir. Değişimden sonra damlama sürüyorsa ya da gövdeden su sızıyorsa bir tesisatçıya danışın.
+
+## Sık yapılan hatalar
+
+- **Musluğu daha sıkı kapatmak:** Damlayan musluğu zorla kapatmak contayı daha çabuk ezer ve sorunu büyütür.
+- **Ana vanayı kontrol etmeden sökmek:** Ara musluk kapalı sanılıp açık kalırsa, parçayı söktüğünüz anda su fışkırır. Sökmeden önce musluğu açıp suyun tamamen kesildiğini görün.
+- **Yanlış ölçüde parça almak:** Conta ve kartuşların ölçüsü markaya ve modele göre değişir. Eski parçayı yanınıza alıp hırdavatçıda karşılaştırarak alın.
+- **Krom yüzeyi çıplak anahtarla sıkmak:** Anahtarın altına bir bez koyun; aksi halde musluğun kaplaması çizilir.
+
+## Damlamanın gerçek maliyeti
+
+Saniyede bir damlayan bir musluk, bir ayda yüzlerce litre suyu boşa akıtabilir. Su faturasında küçük görünse de lavabo ve bataryada kireç izi bırakır, uzun vadede parçaları da yıpratır. Bu yüzden damlamayı fark ettiğiniz anda ilgilenmek en ucuz çözümdür.
+
+## Ne zaman usta çağırmalı?
+
+Conta veya kartuşu değiştirdiğiniz halde damlama sürüyorsa, musluğun gövdesinde çatlak varsa ya da su musluk ağzından değil gövdenin altından veya duvar bağlantısından geliyorsa bir tesisatçıya başvurun. Duvar içi bağlantı kaçakları zamanla sıva ve fayansa zarar verebilir.

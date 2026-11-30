@@ -64,3 +64,18 @@ Sorun daha derindeyse hırdavatçılarda satılan esnek spirali gidere sokup çe
 - Ayda bir sıcak su ve karbonat-sirke uygulaması yapın.
 
 Bu yöntemlerin hiçbiri işe yaramıyorsa ya da evdeki birden fazla gider aynı anda tıkandıysa sorun ana hatta olabilir. Bu durumda bir tesisatçı çağırın.
+
+## Hangi yöntemi ne zaman denemeli?
+
+Su yavaş akıyor ama tamamen durmadıysa sıcak su ile karbonat-sirke yöntemi çoğu zaman yeterlidir. Su hiç gitmiyorsa ve lavabo dolu duruyorsa doğrudan vantuzla başlayın. Banyo lavabosunda tıkanıklığın sebebi çoğunlukla saç ve sabun birikintisidir; burada sifonu sökmek en kesin sonucu verir. Mutfak lavabosunda ise yağ birikintisi daha yaygındır ve sıcak su ile deterjan işe yarar.
+
+## Sık yapılan hatalar
+
+- **Farklı kimyasalları peş peşe dökmek:** İki farklı gider açıcıyı ya da gider açıcıyla çamaşır suyunu karıştırmak tehlikeli gazlar açığa çıkarabilir.
+- **Kimyasal döktükten sonra vantuz kullanmak:** Vantuz, kimyasallı suyu yüzünüze ve gözünüze sıçratabilir. Kimyasal kullandıysanız önce bol suyla durulayın.
+- **Kızgın yağı gidere dökmek:** Soğuyunca borunun içinde katılaşır. Yağı bir kavanozda biriktirip atık yağ toplama noktasına verin.
+- **Sifonu sökerken altına kap koymamak:** Sifonun içi kirli suyla doludur.
+
+## Ne zaman usta çağırmalı?
+
+Evdeki birden fazla gider aynı anda tıkanıyorsa, lavabo açıldıktan kısa süre sonra yeniden tıkanıyorsa ya da gider açıldığında başka bir giderden su veya kötü koku geliyorsa sorun ana hatta olabilir. Bu durumda bir tesisatçının kamera veya makineyle bakması gerekir.

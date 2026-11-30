@@ -54,3 +54,21 @@ Petekleriniz üst kısımdan soğuk, alt kısımdan sıcaksa ya da peteklerden �
 ## Hava aldım ama petek hâlâ ısınmıyor
 
 Petek havası alındığı hâlde ısınmıyorsa petek vanası kapalı olabilir ya da peteğin içinde tortu birikmiş olabilir. Vanayı kontrol edin. Sorun sürüyorsa petek temizliği (tesisat temizliği) için yetkili servise başvurun.
+
+## Ne sıklıkla hava alınmalı?
+
+Kalorifer sezonu başlarken, yani kombiyi ilk çalıştırdığınızda bütün peteklerin havasını almak iyi bir alışkanlıktır. Sezon içinde bir petekte üst kısım soğuk, alt kısım sıcaksa ya da peteklerden şırıltı sesi geliyorsa tekrar kontrol edin. Tesisata su eklediyseniz de birkaç gün sonra havayı yeniden almanız gerekebilir.
+
+## Hangi petekten başlamalı?
+
+Çok katlı evlerde ve dubleks dairelerde en alttaki peteklerden başlayıp yukarı doğru ilerleyin; hava sistemin en üst noktalarına toplanır. Tek katlı dairede ise kombiye en yakın petekten başlayıp en uzaktakine doğru gitmek pratik bir sıradır.
+
+## Güvenlik için
+
+- Hava alırken kombiyi kapatın ve peteklerin biraz soğumasını bekleyin. Sıcak sistemden fışkıran su yakabilir.
+- Pürjörü tamamen sökmeyin; yarım tur açmak yeterlidir.
+- Altına mutlaka bez veya kap koyun. Kalorifer suyu siyah ve kirli olabilir, parkede ve halıda leke bırakır.
+
+## Basınca göz atmayı unutmayın
+
+Havası alınan her petekten biraz su da çıkar. Bütün peteklerin havasını aldıktan sonra kombinin basınç göstergesine bakın; soğuk sistemde 1-1,5 bar aralığında olmalıdır. Düştüyse kombinin dolum vanasıyla tamamlayın.

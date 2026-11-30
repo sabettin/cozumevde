@@ -67,3 +67,16 @@ Küf nemli ve az hava alan yüzeylerde ürer. En sık sebepler şunlardır:
 - **Mobilyaları duvardan ayırın:** Dolap ve kanepeleri dış duvardan 5-10 cm uzak tutun.
 - **Banyoda aspiratör kullanın:** Duştan sonra kapıyı ve pencereyi açık bırakın.
 - **Küf önleyici boya:** Temizlik sonrası boya yapacaksanız küf önleyici astar tercih edin.
+
+## Sık yapılan hatalar
+
+- **Küfü kuru fırçayla kazımak:** Sporlar havaya karışır ve evin başka köşelerine yayılır. Yüzeyi her zaman önce nemlendirin, sonra silin.
+- **Sirke ile çamaşır suyunu karıştırmak:** Bu karışım zehirli klor gazı açığa çıkarır. Yöntemleri aynı gün art arda denemeyin; birini kullandıysanız yüzeyi bol suyla durulayıp tamamen kurumasını bekleyin.
+- **Üstüne boya yapmak:** Küfün üstüne atılan boya sorunu yalnızca birkaç hafta gizler. Önce küfü temizleyin, duvar tamamen kuruduktan sonra gerekirse küf önleyici astar ve boya kullanın.
+- **Temizledikten sonra duvarı ıslak bırakmak:** Nemli kalan yüzeyde küf çok hızlı geri gelir. Temizlikten sonra odayı havalandırın, mümkünse kuru bir bezle silin.
+
+## Ne zaman uzmana başvurmalı?
+
+Küflü alan bir metrekareden büyükse, duvarın içinden su geldiğini düşünüyorsanız (boya kabarıyor, sıva dökülüyor) ya da temizlediğiniz küf birkaç hafta içinde aynı yerde tekrar çıkıyorsa sorun yüzeyde değil, yapının içindedir. Bu durumda çatı, tesisat ya da dış cephe kaynaklı bir nem sorunu olabilir; bir yalıtım veya tesisat ustasına baktırmak en doğrusudur.
+
+Evde astım ya da solunum yolu hassasiyeti olan biri, bebek veya yaşlı varsa küf temizliğini onlar evde yokken yapın ve odayı uzun süre havalandırın.

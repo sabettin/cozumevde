@@ -59,3 +59,18 @@ Kapı altlarına rüzgâr önleyici fitil, pencere kenarlarına yapışkanlı iz
 Bakımsız kombi daha verimsiz çalışır. Her yıl ısıtma sezonu başlamadan yetkili servise bakım yaptırın. Sezon içinde de petek havasını almayı unutmayın.
 
 > **İpucu:** Doğalgaz sayacınızı her hafta aynı gün okuyup not alın. Hangi değişikliğin ne kadar fark yarattığını görmek, tasarrufu sürdürmeyi kolaylaştırır.
+
+## Faturayı yükselten yaygın hatalar
+
+- **Evi gün içinde tamamen soğutup akşam hızla ısıtmak:** Soğuyan duvarları ve eşyaları yeniden ısıtmak, sıcaklığı birkaç derece düşük tutmaktan daha fazla gaz harcar.
+- **Peteklerin önünü kapatmak:** Kanepe, kalın perde ya da petek örtüsü ısının odaya yayılmasını engeller; kombi daha uzun çalışır.
+- **Pencereyi uzun süre aralık bırakmak:** Saatlerce aralık kalan pencere, kısa ve tam havalandırmaya göre çok daha fazla ısı kaybettirir.
+- **Sıcak suyu gereğinden sıcak ayarlamak:** Kullanım suyu sıcaklığı çok yüksekse soğuk suyla karıştırarak kullanırsınız ve boşa gaz yakarsınız. Çoğu ev için orta seviye yeterlidir.
+
+## Tüketiminizi takip edin
+
+Sayacınızı her hafta aynı gün okuyup bir kâğıda ya da telefonunuza not edin. Yaptığınız bir değişikliğin (termostat, vana, yalıtım) işe yarayıp yaramadığını en net böyle görürsünüz. Dağıtım şirketinizin mobil uygulaması varsa geçmiş dönem tüketimlerini de oradan karşılaştırabilirsiniz.
+
+## Hangi adımdan başlamalı?
+
+Hiç masraf gerektirmeyenlerle başlayın: sıcaklığı 20-21 dereceye çekmek, petek önlerini açmak ve havalandırmayı kısa tutmak. Ardından düşük maliyetli adımlara geçin: petek arkası yalıtım levhası ve kapı-pencere fitilleri. Termostatik vana ve oda termostatı gibi yatırımları en sona bırakın.

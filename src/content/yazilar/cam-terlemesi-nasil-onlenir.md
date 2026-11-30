@@ -60,3 +60,18 @@ Kullanılmayan odaları tamamen soğuk bırakmak o odalardaki camların ve duvar
 ## Çift camın içi buğulanıyorsa
 
 Isıcam denilen çift camların iki katmanı arasında buğu oluşuyorsa camın sızdırmazlığı bozulmuştur. Bu durum havalandırmayla düzelmez. Camın değiştirilmesi için bir pencere ustasına başvurun.
+
+## Sık yapılan hatalar
+
+- **Pencereyi gün boyu aralık bırakmak:** Bu hem ısı kaybettirir hem de camın kenarlarını soğutup terlemeyi artırabilir. Günde birkaç kez 5-10 dakika tam açıp kapatmak daha etkilidir.
+- **Suyu silip bırakmak:** Cam suyu silinmezse ya da silinip pencere kenarında bırakılırsa, birikinti pervaz ve silikon araları küflenir. Suyu kuru bir bezle alıp bezi de kurutun.
+- **Kalın perdeyi cama yapıştırmak:** Perde ile cam arasında hava dolaşmazsa cam soğuk kalır ve daha çok terler. Perdeyi geceleri camdan biraz uzak tutun.
+- **Çamaşırları kapalı odada kurutmak:** Bir makine çamaşır kururken odaya litrelerce su buharı verir.
+
+## Evin nemini ölçün
+
+Ucuz bir dijital nem ölçer (higrometre) sorunun boyutunu gösterir. Kış aylarında iç ortam nemini yüzde 40-60 aralığında tutmak hem cam terlemesini hem küf riskini azaltır. Nem sürekli yüzde 60'ın üzerindeyse havalandırmayı artırmayı ya da bir nem alma cihazı kullanmayı düşünebilirsiniz.
+
+## Ne zaman pencere değişimi gerekir?
+
+Terleme yalnızca camın dış yüzeyinde ya da odanın içinde oluyorsa bu normaldir ve havalandırmayla azalır. Ancak çift camın iki katmanı arasında buğu oluşuyorsa camın sızdırmazlığı bozulmuştur; silerek düzelmez. Bu durumda yalnızca cam ünitesini değiştirmek genellikle yeterlidir.

@@ -59,3 +59,18 @@ Tekerlekli, kapaklı yatak altı kutuları yedek nevresim, havlu ve sezon dış�
 Yeni bir kıyafet aldığınızda eskilerden birini çıkarın. Bu basit kural dolabın tekrar dolup taşmasını önler.
 
 > **İpucu:** En sık kullandığınız kıyafetleri göz hizasında, nadir kullandıklarınızı en üst ve en alt raflarda tutun.
+
+## Sık yapılan hatalar
+
+- **Ayıklamadan kutu almak:** Önce düzenleyici kutu, sepet alıp sonra eşyaya yer aramak dolabı daha da kalabalık yapar. Önce ayıklayın, sonra neye ihtiyacınız olduğunu ölçün.
+- **Ölçü almadan alışveriş yapmak:** Raf derinliğini ve yüksekliğini ölçmeden alınan kutular ya sığmaz ya da arkada boşluk bırakır.
+- **Her şeyi göz hizasına koymak:** Göz hizası en değerli alandır. Her gün kullandıklarınız buraya, mevsimlik ve nadir kullanılanlar en üste ya da en alta gitmeli.
+- **Kapakları kapalı opak kutular:** İçini göremediğiniz kutular unutulur. Şeffaf kutu kullanın ya da üstüne etiket yapıştırın.
+
+## Haftada 10 dakika kuralı
+
+Düzenli bir dolabı korumak, dağınık bir dolabı toplamaktan çok daha kolaydır. Haftada bir gün 10 dakika ayırıp yerinden kaymış eşyaları geri koyun, askıda kalan boş askıları bir köşeye toplayın ve ayıklanacak kıyafetler için ayrı bir torba tutun. Torba dolduğunda bağışa ya da geri dönüşüme gönderin.
+
+## Bütçe dostu öneriler
+
+Ayakkabı kutuları çekmece bölücüsü olarak, kullanılmayan bir havlu askısı kapı arkasında eşarp askısı olarak işe yarar. Vakumlu poşetler yorgan ve kışlık montlarda yeri yarı yarıya azaltır; ancak yün ve kaz tüyü ürünleri uzun süre vakumlu saklamamak daha iyidir.

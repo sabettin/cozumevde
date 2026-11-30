@@ -55,3 +55,18 @@ Bu durumların hepsinde yetkili servis çağırmanız gerekir. Gizli kaçak hem 
 ## Basınç yüksekse ne yapmalı?
 
 Basınç 2,5 barın üstündeyse kombiyi kapatın, bir peteğin hava alma vidasından kaba biraz su boşaltın ve göstergeyi izleyin. 1,5 bara inince vidayı kapatın.
+
+## Sık yapılan hatalar
+
+- **Basıncı fazla doldurmak:** "Nasılsa düşüyor" diye ibreyi 2,5-3 bara çıkarmak emniyet ventilinin su atmasına yol açabilir. Soğuk sistemde 1,2-1,5 bar yeterlidir.
+- **Dolum vanasını açık unutmak:** Vana açık kalırsa basınç yükselmeye devam eder. Dolum bitince vanayı mutlaka sıkıca kapatın.
+- **Kombi çalışırken doldurmak:** Sıcak sistemde ibre zaten yüksek görünür, bu da yanlış ayar yapmanıza neden olur. Doldurmayı kombi soğukken yapın.
+- **Sürekli düşen basıncı görmezden gelmek:** Her hafta su eklemeniz gerekiyorsa bir yerde kaçak vardır. Sürekli taze su eklemek tesisatta kireç ve korozyonu da artırır.
+
+## Kaçağı kendiniz nasıl kontrol edebilirsiniz?
+
+Petek vanalarının, havalandırma pürjörlerinin ve kombinin altındaki bağlantıların çevresinde nem, pas izi ya da kireç lekesi olup olmadığına bakın. Kombinin altındaki emniyet ventili borusunun ucuna bir kâğıt havlu koyup bir gün bekleyin; ıslanıyorsa su oradan atılıyordur.
+
+## Ne zaman servis çağırmalı?
+
+Görünür bir kaçak bulamıyorsanız, basınç birkaç gün içinde tekrar 1 barın altına iniyorsa ya da kombi ekranında aynı hata kodu sürekli çıkıyorsa yetkili servise başvurun. Genleşme tankının gazı azalmış veya eşanjörde iç kaçak olabilir; bunlar evde onarılacak arızalar değildir.
