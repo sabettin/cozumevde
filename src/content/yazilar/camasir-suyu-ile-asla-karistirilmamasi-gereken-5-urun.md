@@ -1,19 +1,30 @@
 ---
 title: Çamaşır Suyu ile Asla Karıştırılmaması Gereken 5 Ürün
 slug: camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun
-description: Çamaşır suyunu sirke, tuz ruhu, amonyak ve alkolle karıştırmak zehirli gaz açığa çıkarır. Tehlikeli 5 ürünü ve güvenli kullanım kurallarını öğrenin.
+description: >-
+  Çamaşır suyunu sirke, tuz ruhu, amonyak ve alkolle karıştırmak zehirli gaz
+  açığa çıkarır. Tehlikeli 5 ürünü ve güvenli kullanım kurallarını öğrenin.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T03:32
+updated: 2026-11-30
 draft: true
+image: /images/pexels-ron-lach-10566503.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Çamaşır suyu ile deterjan karıştırılır mı?
-  a: Sıradan toz ya da sıvı çamaşır deterjanıyla çamaşır makinesinde birlikte kullanılabilir; ancak içeriğinde amonyak veya asit olan özel temizleyicilerle karıştırılmamalıdır. Emin değilseniz etiketi kontrol edin.
-- q: Karbonat ile çamaşır suyu karışır mı?
-  a: Karbonat bazik olduğu için tehlikeli gaz oluşturmaz; fakat karışım temizlik gücünü belirgin şekilde artırmaz. Ayrı ayrı kullanmak daha mantıklıdır.
+  - q: Çamaşır suyu ile deterjan karıştırılır mı?
+    a: >-
+      Sıradan toz ya da sıvı çamaşır deterjanıyla çamaşır makinesinde birlikte
+      kullanılabilir; ancak içeriğinde amonyak veya asit olan özel
+      temizleyicilerle karıştırılmamalıdır. Emin değilseniz etiketi kontrol
+      edin.
+  - q: Karbonat ile çamaşır suyu karışır mı?
+    a: >-
+      Karbonat bazik olduğu için tehlikeli gaz oluşturmaz; fakat karışım
+      temizlik gücünü belirgin şekilde artırmaz. Ayrı ayrı kullanmak daha
+      mantıklıdır.
 ---
-
 Temizlikte "daha güçlü olsun" diye iki ürünü aynı kovaya dökmek, evlerde en sık yapılan ve en tehlikeli hatalardan biridir. Çamaşır suyu (sodyum hipoklorit) etkili bir dezenfektandır; ancak yanlış ürünle buluştuğunda göz, boğaz ve akciğerleri tahriş eden gazlar oluşturur. Aşağıdaki listeyi mutfak dolabınızın kapağına asmaya değer.
 
 ## 1. Sirke ve asidik temizleyiciler
