@@ -68,7 +68,7 @@ Vanaları yavaşça açın, musluğu birkaç kez açıp kapatın ve damlama ya d
 
 ## Damlamanın gerçek maliyeti
 
-Saniyede bir damlayan bir musluk, bir ayda yüzlerce litre suyu boşa akıtabilir. Su faturasında küçük görünse de lavabo ve bataryada kireç izi bırakır, uzun vadede parçaları da yıpratır. Bu yüzden damlamayı fark ettiğiniz anda ilgilenmek en ucuz çözümdür.
+Saniyede bir damlayan bir musluk, bir ayda yüzlerce litre suyu boşa akıtabilir. Su faturasında küçük görünse de lavabo ve bataryada kireç izi bırakır, uzun vadede parçaları da yıpratır. Bu yüzden damlamayı fark ettiğiniz anda ilgilenmek en ucuz çözümdür. Lavabonuzda su yavaş akıyorsa [lavabo tıkanıklığı nasıl açılır](/lavabo-tikanikligi-nasil-acilir/) yazımıza da göz atın.
 
 ## Ne zaman usta çağırmalı?
 

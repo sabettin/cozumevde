@@ -73,4 +73,4 @@ Sayacınızı her hafta aynı gün okuyup bir kâğıda ya da telefonunuza not e
 
 ## Hangi adımdan başlamalı?
 
-Hiç masraf gerektirmeyenlerle başlayın: sıcaklığı 20-21 dereceye çekmek, petek önlerini açmak ve havalandırmayı kısa tutmak. Ardından düşük maliyetli adımlara geçin: petek arkası yalıtım levhası ve kapı-pencere fitilleri. Termostatik vana ve oda termostatı gibi yatırımları en sona bırakın.
+Hiç masraf gerektirmeyenlerle başlayın: sıcaklığı 20-21 dereceye çekmek, petek önlerini açmak ve havalandırmayı kısa tutmak. Ardından düşük maliyetli adımlara geçin: petek arkası yalıtım levhası ve kapı-pencere fitilleri. Termostatik vana ve oda termostatı gibi yatırımları en sona bırakın. Elektrik tarafında da tasarruf etmek isterseniz [evde elektrik faturasını düşürmenin 15 pratik yolu](/evde-elektrik-faturasini-dusurmenin-15-pratik-yolu/) yazımıza bakabilirsiniz.

@@ -68,6 +68,8 @@ Küf nemli ve az hava alan yüzeylerde ürer. En sık sebepler şunlardır:
 - **Banyoda aspiratör kullanın:** Duştan sonra kapıyı ve pencereyi açık bırakın.
 - **Küf önleyici boya:** Temizlik sonrası boya yapacaksanız küf önleyici astar tercih edin.
 
+Pencere kenarlarında biriken su küfü besler; bunun için [pencere camı terlemesi nasıl önlenir](/cam-terlemesi-nasil-onlenir/) yazımızdaki çözümleri de uygulayın.
+
 ## Sık yapılan hatalar
 
 - **Küfü kuru fırçayla kazımak:** Sporlar havaya karışır ve evin başka köşelerine yayılır. Yüzeyi her zaman önce nemlendirin, sonra silin.

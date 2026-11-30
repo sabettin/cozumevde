@@ -28,7 +28,7 @@ Kışın yazlıklar, yazın kalın montlar dolapta yer kaplamasın. Sezon dış�
 
 ## 3. Dikey katlama yapın
 
-Tişört, kazak ve pantolonları üst üste yığmak yerine dikey olarak, kitap gibi yan yana dizin. Böylece hem daha fazla kıyafet sığar hem de hepsini aynı anda görürsünüz.
+Tişört, kazak ve pantolonları üst üste yığmak yerine dikey olarak, kitap gibi yan yana dizin. Böylece hem daha fazla kıyafet sığar hem de hepsini aynı anda görürsünüz. Adım adım anlatım için [kıyafet nasıl katlanır](/kiyafet-nasil-katlanir-dolapta-yer-kaplamasin/) yazımıza göz atın.
 
 ## 4. İnce ve aynı tip askı kullanın
 
