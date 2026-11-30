@@ -11,7 +11,7 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.3px}
 .site-head{background:#fff;border-bottom:1px solid var(--line)}
 .site-head .wrap{padding-top:18px;padding-bottom:18px;display:flex;flex-wrap:wrap;align-items:center;gap:18px 24px;justify-content:space-between}
 .logo{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:800;font-size:26px;color:var(--green);letter-spacing:-.5px}
-.logo:hover{text-decoration:none}.logo span{color:var(--mustard)}
+.logo:hover{text-decoration:none}.logo span{color:#A86F0E}
 .cats-nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-weight:600;font-size:15px}
 .search{display:flex;align-items:center;gap:8px;border:1px solid #D9D5CC;border-radius:999px;padding:0 6px 0 16px;background:var(--bg)}
 .search input{border:0;background:transparent;font:inherit;font-size:14px;padding:11px 0;width:200px;outline:none}
