@@ -1,23 +1,38 @@
 ---
 title: Banyo Paspası Nasıl Yıkanır? Kaymaz Tabanı Korumak
 slug: banyo-paspasi-nasil-yikanir
-description: Banyo paspasları sürekli nemli kaldığı için hızla kirlenir. Kaymaz tabanlı paspasları zarar vermeden yıkama ve kurutma rehberi.
+description: >-
+  Banyo paspasları sürekli nemli kaldığı için hızla kirlenir. Kaymaz tabanlı
+  paspasları zarar vermeden yıkama ve kurutma rehberi.
 category: temizlik
-date: '2026-11-30'
+date: 2026-12-15T02:48
+updated: 2026-11-30
 draft: true
+image: /images/pexels-artbovich-6580219.jpg
+imageType: stok
 featured: false
 popular: false
 faq:
-- q: Paspas makinede tek başına yıkanır mı?
-  a: Dengesizlik yaratmaması için birkaç havluyla birlikte yıkamak daha uygundur.
-- q: Kaymaz taban banyo zeminini lekeler mi?
-  a: Bazı kauçuk tabanlar uzun süre ıslak zeminde kalırsa leke bırakabilir; paspası kaldırarak kurutmak bunu önler.
-- q: Banyo paspası kurutma makinesine atılır mı?
-  a: Pamuklu ve tabansız paspaslar etiket izin veriyorsa düşük ısıda kurutma makinesine atılabilir. Kaymaz kauçuk ya da lateks tabanlı paspaslar ise ısıdan zarar gördüğü için asla kurutma makinesine konulmamalıdır.
-- q: Banyo paspasına çamaşır suyu konur mu?
-  a: Beyaz pamuklu paspaslarda etiket izin veriyorsa seyreltilmiş çamaşır suyu kullanılabilir. Renkli paspaslarda renk açma, kaymaz tabanlı paspaslarda ise tabanı yıpratma riski olduğu için oksijenli ağartıcı daha güvenli bir seçenektir.
+  - q: Paspas makinede tek başına yıkanır mı?
+    a: >-
+      Dengesizlik yaratmaması için birkaç havluyla birlikte yıkamak daha
+      uygundur.
+  - q: Kaymaz taban banyo zeminini lekeler mi?
+    a: >-
+      Bazı kauçuk tabanlar uzun süre ıslak zeminde kalırsa leke bırakabilir;
+      paspası kaldırarak kurutmak bunu önler.
+  - q: Banyo paspası kurutma makinesine atılır mı?
+    a: >-
+      Pamuklu ve tabansız paspaslar etiket izin veriyorsa düşük ısıda kurutma
+      makinesine atılabilir. Kaymaz kauçuk ya da lateks tabanlı paspaslar ise
+      ısıdan zarar gördüğü için asla kurutma makinesine konulmamalıdır.
+  - q: Banyo paspasına çamaşır suyu konur mu?
+    a: >-
+      Beyaz pamuklu paspaslarda etiket izin veriyorsa seyreltilmiş çamaşır suyu
+      kullanılabilir. Renkli paspaslarda renk açma, kaymaz tabanlı paspaslarda
+      ise tabanı yıpratma riski olduğu için oksijenli ağartıcı daha güvenli bir
+      seçenektir.
 ---
-
 Banyo paspası ıslak ayaklar, su sıçramaları ve sürekli nem nedeniyle evdeki en hızlı kirlenen tekstillerden biridir. Düzenli yıkanmadığında kötü koku ve küf oluşabilir.
 
 ## Ne sıklıkla?
