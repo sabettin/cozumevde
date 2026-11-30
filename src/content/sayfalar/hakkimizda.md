@@ -7,14 +7,14 @@ description: Çözüm Evde nedir, yazıları kim yazıyor ve içerikler nasıl h
 
 ## Yazıları kim hazırlıyor?
 
-Yazılar [Derya Işık](/yazar/derya-isik/) tarafından yazılır ya da düzenlenir. Önerilen yöntemlerin önemli bir kısmı evde bizzat denenir. Denenmemiş bilgiler, üretici talimatları ve güvenilir kaynaklarla kontrol edilerek yazılır.
+Yazılar [Derya Işık](/yazar/derya-isik/) tarafından yazılır ya da düzenlenir. Bilgiler üretici talimatları ve güvenilir kaynaklarla kontrol edilerek yazılır; evde bizzat denenen yöntemler yazının içinde ayrıca belirtilir. Ayrıntılar için [Yayın İlkeleri](/yayin-ilkeleri/) sayfasına bakabilirsiniz.
 
 ## İçerik ilkelerimiz
 
 - **Önce güvenlik:** Birbiriyle karıştırılmaması gereken temizlik ürünleri gibi riskli konularda uyarıları açıkça yazarız.
 - **Kısa ve net:** Her yazının başında kısa bir cevap, ardından adım adım uygulama yer alır.
 - **Güncel tutma:** Yazılar gerektiğinde güncellenir ve güncelleme tarihi sayfada gösterilir.
-- **Görseller:** Bazı yazılarda yapay zekâ ile oluşturulmuş temsili görseller kullanılır ve bu durum görselin altında belirtilir. Kendi çektiğimiz fotoğraflar ayrıca belirtilir.
+- **Görseller:** Yazılarda lisansı serbest stok fotoğraflar (ör. Pexels), kendi çektiğimiz fotoğraflar ya da yapay zekâ ile oluşturulmuş temsili görseller kullanılır. Görselin kaynağı her zaman altında belirtilir.
 
 ## Reklamlar
 
