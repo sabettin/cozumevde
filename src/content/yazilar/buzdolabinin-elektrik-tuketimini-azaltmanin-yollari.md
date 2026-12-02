@@ -5,7 +5,7 @@ description: >-
   7/24 çalışan buzdolabının enerji tüketimini düşürmek için doğru yerleşim,
   sıcaklık ayarı, conta kontrolü ve kullanım alışkanlıkları.
 category: tasarruf
-date: '2026-12-06T15:00'
+date: 2026-12-04T18:00
 updated: 2026-11-30
 draft: false
 image: /images/pexels-polina-tankilevitch-5418581.jpg
@@ -32,7 +32,7 @@ faq:
       yıllık tüketim değerini eski cihazınızın tahmini tüketimiyle
       karşılaştırarak yaklaşık farkı hesaplayabilirsiniz.
 ---
-Buzdolabı evde hiç kapanmayan tek büyük cihazdır. Bu yüzden küçük verimlilik kayıpları yıl boyunca birikerek faturaya yansır. Neyse ki buzdolabını daha verimli çalıştırmak için yapılabilecek çok şey var.
+Buzdolabı evde hiç kapanmayan tek büyük cihazdır. Bu yüzden küçük verimlilik kayıpları yıl boyunca birikerek faturaya yansır. Neyse ki buzdolabını daha verimli çalıştırmak için yapılabilecek çok şey var. Bu yöntemler basit gibi görünse de uzun bir zamana yaydığımızda faturaya olumlu anlamda geri dönüş yapmaktadır. 
 
 ## Doğru yerleşim
 
@@ -46,6 +46,8 @@ Soğutucu bölmenin yaklaşık 4 derece, dondurucunun -18 derece civarında olma
 ## Conta kontrolü
 
 Kapağa bir kâğıt sıkıştırıp kapatın. Kâğıt kolayca kayıyorsa conta tam kapanmıyordur. Contayı temizleyin; düzelmezse değiştirin. Kaçak conta, buzdolabının sürekli çalışmasına neden olur.
+
+Sürekli çalışan dolap, faturaya ek maliyet yansıtmasının yanı sıra motoruna da zarar verebilir. Motor hiç dinlenmeden çalışacağı için zaman içinde arıza verme ihtimali artacaktır. 
 
 ## Kullanım alışkanlıkları
 
@@ -64,7 +66,7 @@ Eski model buzdolaplarında arkadaki kondenser ızgarasında biriken toz ısı a
 
 ## Eski buzdolabı
 
-Çok eski buzdolapları yeni ve verimli modellere göre belirgin şekilde fazla enerji tüketebilir. Değiştirmeyi düşünüyorsanız enerji etiketindeki yıllık tüketimi karşılaştırın.
+Çok eski buzdolapları yeni ve verimli modellere göre belirgin şekilde fazla enerji tüketebilir. Değiştirmeyi düşünüyorsanız enerji etiketindeki yıllık tüketimi karşılaştırın. Enerji verimliliği yüksek olan cihazları tercih edin. 
 
 ## Buzdolabının dolu olması neden önemli?
 
