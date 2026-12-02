@@ -1,13 +1,14 @@
 ---
-title: "Elektrik Faturası Nasıl Hesaplanır? kWh ve Kademe"
+title: Elektrik Faturası Nasıl Hesaplanır? kWh ve Kademe
 slug: elektrik-faturasi-nasil-hesaplanir
 description: >-
   Elektrik faturası nasıl hesaplanır? Watt ve kWh farkı, cihazların tüketimini
   hesaplama, faturadaki kalemler, günlük 8 kWh kademesi ve yıllık destek limiti.
 category: tasarruf
-date: 2026-12-02
+date: 2026-12-02T23:06
 updated: 2026-12-02
-draft: true
+draft: false
+image: /images/pexels-karola-g-4959907.jpg
 imageAlt: Elektrik sayacı ve fatura üzerinde kWh tüketiminin incelenmesi
 imageType: stok
 shortAnswer: >-
@@ -16,20 +17,21 @@ shortAnswer: >-
   Bir cihazın tüketimi için gücünü (W) çalıştığı saatle çarpıp 1.000'e bölün.
   Nisan 2026 tarifesinde 100 kWh'lik mesken faturası 323,8 TL'dir; günlük
   ortalama 8 kWh'i aşan tüketimde birim fiyat yükselir.
+featured: true
+popular: true
 faq:
   - q: 1 kWh kaç TL?
     a: >-
-      Nisan 2026 tarifesinde aylık 100 kWh tüketen mesken abonesi 323,8 TL
-      öder; bu, vergiler dahil yaklaşık 3,24 TL/kWh'e karşılık gelir. Yüksek
-      tüketim kademesinde fiyat daha yüksektir ve tarifeler dönemsel olarak
-      güncellenir.
+      Nisan 2026 tarifesinde aylık 100 kWh tüketen mesken abonesi 323,8 TL öder;
+      bu, vergiler dahil yaklaşık 3,24 TL/kWh'e karşılık gelir. Yüksek tüketim
+      kademesinde fiyat daha yüksektir ve tarifeler dönemsel olarak güncellenir.
   - q: Yıllık 4.000 kWh limitini aşınca ne olur?
     a: >-
       2026 yılında yıllık tüketimi 4.000 kWh'i aşan mesken aboneleri destekli
       son kaynak tarifesinden çıkarak yüksek tüketimli tarifeye geçer. Bu limit
       2027 için 3.000 kWh olarak belirlendi.
 ---
-Elektrik faturasını anlamak, hangi cihazın paranızı yediğini bulmanın ilk adımıdır. Hesap sanıldığından basittir. Tek bilmeniz gereken **watt (W)** ile **kilovatsaat (kWh)** arasındaki farktır.
+Elektrik günlük hayatımızın vazgeçilmezlerinden birisi. Zira elektrik olmadan günlük hayatımızda gerçekleştirdiğimiz işlerin neredeyse hiçbirini gerçekleştiremeyiz. Ancak bir noktada elektrik faturasını oluşturan cihazların neler olduğunu ve hangisinin tüketimde başrolü çektiğini görmek iyi olacaktır. Tek bilmeniz gereken **watt (W)** ile **kilovatsaat (kWh)** arasındaki farktır.
 
 ## Watt ve kWh farkı
 
@@ -43,14 +45,14 @@ Elektrik faturasını anlamak, hangi cihazın paranızı yediğini bulmanın ilk
 ## Ev cihazlarının yaklaşık tüketimi
 
 | Cihaz | Yaygın güç | Örnek kullanım | Aylık tüketim |
-|---|---|---|---|
-| Buzdolabı (yeni) | — | Sürekli | ~20-30 kWh |
-| Çamaşır makinesi (40 °C) | — | Haftada 4 yıkama | ~10-15 kWh |
-| Bulaşık makinesi (eko) | — | Günde 1 | ~25-30 kWh |
-| Elektrikli ısıtıcı | 2.000 W | Günde 3 saat | ~180 kWh |
-| Su ısıtıcı (kettle) | 2.000 W | Günde 15 dk | ~15 kWh |
-| LED ampul | 9 W | 10 ampul, günde 5 saat | ~13 kWh |
-| Televizyon | 100 W | Günde 4 saat | ~12 kWh |
+| ------------------------ | ---------- | ---------------------- | ------------- |
+| Buzdolabı (yeni) | — | Sürekli | \~20-30 kWh |
+| Çamaşır makinesi (40 °C) | — | Haftada 4 yıkama | \~10-15 kWh |
+| Bulaşık makinesi (eko) | — | Günde 1 | \~25-30 kWh |
+| Elektrikli ısıtıcı | 2.000 W | Günde 3 saat | \~180 kWh |
+| Su ısıtıcı (kettle) | 2.000 W | Günde 15 dk | \~15 kWh |
+| LED ampul | 9 W | 10 ampul, günde 5 saat | \~13 kWh |
+| Televizyon | 100 W | Günde 4 saat | \~12 kWh |
 
 Değerler modele ve alışkanlığa göre değişir. Gerçek tüketimi görmek için **enerji ölçerli priz** kullanabilirsiniz.
 
@@ -73,19 +75,10 @@ Elektrik faturanızda genellikle şunlar bulunur:
 Mesken abonelerinde yıllık tüketim belirli bir limiti aşarsa abone destekli **son kaynak tarifesinden** çıkar ve daha yüksek fiyatlı tarifeye geçer:
 
 | Yıl | Yıllık limit | Aylık ortalama karşılığı |
-|---|---|---|
-| 2025 | 5.000 kWh | ~417 kWh |
-| 2026 | 4.000 kWh | ~333 kWh |
-| 2027 | 3.000 kWh | ~250 kWh |
-
-2027'de limitin 3.000 kWh'e inmesiyle, kışın elektrikli ısıtıcı ya da klimayla ısınan evlerin bu sınırı aşma ihtimali artıyor. Kışlık tüketiminizi şimdiden takip etmeniz önemli.
-
-## Örnek hesap
-
-Aylık 220 kWh tüketen bir ev, düşük kademede yaklaşık 3,24 TL/kWh ile:
-220 × 3,24 = yaklaşık **713 TL**
-
-Aynı eve günde 3 saat 2.000 W'lık ısıtıcı eklenirse tüketim 400 kWh'e çıkar; hem günlük 8 kWh sınırı aşılır hem de yıllık limite hızla yaklaşılır.
+| ---- | ------------ | ------------------------ |
+| 2025 | 5.000 kWh | \~417 kWh |
+| 2026 | 4.000 kWh | \~333 kWh |
+| 2027 | 3.000 kWh | \~250 kWh |
 
 ## Faturanızı nasıl düşürürsünüz?
 
