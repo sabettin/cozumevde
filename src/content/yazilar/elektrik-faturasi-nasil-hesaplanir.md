@@ -8,7 +8,7 @@ category: tasarruf
 date: 2026-12-02T23:06
 updated: 2026-12-02
 draft: false
-image: /images/pexels-karola-g-4959907.jpg
+image: /images/kelly-sikkema-7edddu99-8Q-unsplash.jpg
 imageAlt: Elektrik sayacı ve fatura üzerinde kWh tüketiminin incelenmesi
 imageType: stok
 shortAnswer: >-
