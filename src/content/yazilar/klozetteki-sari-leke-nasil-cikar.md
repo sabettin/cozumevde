@@ -1,22 +1,34 @@
 ---
-title: "Klozetteki sarı leke ve kireç nasıl çıkar?"
+title: Klozetteki sarı leke ve kireç nasıl çıkar?
 slug: klozetteki-sari-leke-nasil-cikar
-description: "Klozetin içindeki sarı leke, kireç halkası ve idrar taşı limon tuzu, sirke ve karbonatla nasıl temizlenir? Adım adım yöntem ve güvenlik uyarıları."
+description: >-
+  Klozetin içindeki sarı leke, kireç halkası ve idrar taşı limon tuzu, sirke ve
+  karbonatla nasıl temizlenir? Adım adım yöntem ve güvenlik uyarıları.
 category: temizlik
-date: 2026-11-29
-imageType: temsili
-shortAnswer: "Klozetteki su seviyesini düşürün, lekeli bölgeye 2-3 yemek kaşığı limon tuzu ya da bol sirke dökün ve birkaç saat, mümkünse bir gece bekletin. Ardından klozet fırçasıyla ovup sifonu çekin. İnatçı halkalar için ıslak ponza taşı kullanılabilir."
+date: 2026-12-03T12:00
+updated: 2026-12-02
+draft: false
+image: /images/pexels-jonast-7545637.jpg
+imageType: stok
+shortAnswer: >-
+  Klozetteki su seviyesini düşürün, lekeli bölgeye 2-3 yemek kaşığı limon tuzu
+  ya da bol sirke dökün ve birkaç saat, mümkünse bir gece bekletin. Ardından
+  klozet fırçasıyla ovup sifonu çekin. İnatçı halkalar için ıslak ponza taşı
+  kullanılabilir.
 featured: false
 popular: false
-draft: true
 faq:
-  - q: "Klozet sarı leke neden olur?"
-    a: "Sarı ve kahverengi halkalar genellikle sert suyun bıraktığı kireç ile idrar kalıntılarının birleşmesinden oluşan tortudur. Düzenli temizlenmezse sertleşir."
-  - q: "Ponza taşı klozeti çizer mi?"
-    a: "Islak ponza taşı porseleni genellikle çizmez, ancak kuru kullanılırsa ya da sert bastırılırsa iz bırakabilir. Önce görünmeyen bir noktada deneyin."
+  - q: Klozet sarı leke neden olur?
+    a: >-
+      Sarı ve kahverengi halkalar genellikle sert suyun bıraktığı kireç ile
+      idrar kalıntılarının birleşmesinden oluşan tortudur. Düzenli temizlenmezse
+      sertleşir.
+  - q: Ponza taşı klozeti çizer mi?
+    a: >-
+      Islak ponza taşı porseleni genellikle çizmez, ancak kuru kullanılırsa ya
+      da sert bastırılırsa iz bırakabilir. Önce görünmeyen bir noktada deneyin.
 ---
-
-Klozetin içinde, su seviyesinin hizasında oluşan sarı-kahverengi halka çoğu evde görülen bir sorundur. Bu leke kireç ve idrar kalıntılarının birleşip sertleşmesiyle oluşur ve normal temizlikle kolay kolay çıkmaz. Asidik bir temizleyiciyle yumuşatıp fırçalamak en etkili yoldur.
+Hemen hemen hepimiz klozetin içinde oluşan kireç ve sarı lekeleri görüyoruz. Bu lekelerin oluşmasında kullandığımız suların kireçli olması ve idrar kalıntıları etkili oluyor. Her ne kadar sifonu kullanarak tuvaletin temizliğini yapsak dahi bu lekelerin çıkarılması için ciddi bir temizlik gerekiyor.  Asidik bir temizleyiciyle yumuşatıp fırçalamak ilk etapta en etkili yoldur.
 
 ## Başlamadan önce: Su seviyesini düşürün
 
@@ -50,3 +62,5 @@ Yıllanmış halkalar asitle yumuşadıktan sonra bile kalabilir. Bu durumda hı
 - Klozeti haftada en az bir kez fırçalayın.
 - Ayda bir limon tuzu ya da sirkeyle önleyici temizlik yapın.
 - Rezervuardan sürekli su sızıyorsa tamir ettirin. Sızıntı, su hizasında sürekli kireç birikmesine yol açar.
+
+Klozet sürekli kullanılan bir nesne olmasından dolayı hızlı bir şekilde kirlenmeye çok açıktır. Klozetin hijyeninin sağlanması insan sağlığı için de büyük önem taşımaktadır. Evinizin haricindeki klozetlerin temizliğinden emin değilseniz kullanmamanız tavsiye edilir.
