@@ -5,7 +5,7 @@ description: >-
   Buzdolabı ayda ne kadar elektrik yakar? Enerji etiketinden aylık tüketim ve
   fatura hesabı, eski ve yeni buzdolabı farkı, değiştirmek ne zaman mantıklı.
 category: tasarruf
-date: 2026-12-02T22:55
+date: 2026-12-02T22:58
 updated: 2026-12-02
 draft: false
 image: /images/alex-tyson-IjfDxaiM6bE-unsplash.jpg
