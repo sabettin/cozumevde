@@ -10,8 +10,8 @@ updated: 2026-11-30
 draft: false
 image: /images/pexels-shliftik-7333264.jpg
 imageType: stok
-featured: false
-popular: false
+featured: true
+popular: true
 faq:
   - q: Çözülen et tekrar dondurulabilir mi?
     a: >-
