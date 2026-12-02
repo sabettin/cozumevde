@@ -10,7 +10,9 @@ const hero = posts.find((p) => p.data.featured) ?? posts[0];
 const rest = posts.filter((p) => p !== hero);
 let popular = posts.filter((p) => p.data.popular);
 if (popular.length < 5) popular = [...popular, ...rest.filter((p) => !popular.includes(p))].slice(0, 5);
-const latest = rest.slice(0, 9);
+// Son yazılar, 'En çok okunanlar'da zaten görünenleri tekrar etmesin (yeterli yazı varsa)
+const fresh = rest.filter((p) => !popular.includes(p));
+const latest = (fresh.length >= 6 ? fresh : rest).slice(0, 9);
 const cats = await activeCategories();
 const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url + '/',
   potentialAction: { '@type': 'SearchAction', target: SITE.url + '/ara/?q={q}', 'query-input': 'required name=q' } }];

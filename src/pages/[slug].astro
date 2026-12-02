@@ -58,7 +58,7 @@ const h2s = headings.filter((h) => h.depth === 2);
 <p class="lead">{d.description}</p>
 <div class="byline">
 <div class="av">{authorData.avatar ? <img src={authorData.avatar} alt="" /> : authorData.name[0]}</div>
-<span><a href={`/yazar/${authorData.slug}/`}><strong style="color:var(--ink)">{authorData.name}</strong></a> · {d.updated ? `Güncellendi: ${trDate(d.updated)}` : trDate(d.date)} · {mins} dk okuma</span>
+<span><a href={`/yazar/${authorData.slug}/`}><strong style="color:var(--ink)">{authorData.name}</strong></a> · <time datetime={d.date.toISOString()}>Yayın: {trDate(d.date)}</time>{d.updated && trDate(d.updated) !== trDate(d.date) && <> · <time datetime={d.updated.toISOString()}>Güncellendi: {trDate(d.updated)}</time></>} · {mins} dk okuma</span>
 </div>
 {d.image && (
 <figure class="cover">
