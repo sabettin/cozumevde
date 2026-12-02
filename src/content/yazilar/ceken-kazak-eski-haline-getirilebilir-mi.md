@@ -5,7 +5,7 @@ description: >-
   Yıkamada çeken yün kazağı saç kremi ya da bebek şampuanı yöntemiyle kısmen
   esnetmek mümkün. Adım adım uygulama ve gerçekçi beklentiler.
 category: temizlik
-date: '2026-12-03T18:00'
+date: '2026-12-04T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-arina-krasnikova-5710046.jpg

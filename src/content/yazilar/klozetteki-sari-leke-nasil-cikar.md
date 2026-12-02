@@ -5,7 +5,7 @@ description: >-
   Klozetin içindeki sarı leke, kireç halkası ve idrar taşı limon tuzu, sirke ve
   karbonatla nasıl temizlenir? Adım adım yöntem ve güvenlik uyarıları.
 category: temizlik
-date: 2026-12-03T12:00
+date: '2026-12-03T15:00'
 updated: 2026-12-02
 draft: false
 image: /images/pexels-jonast-7545637.jpg

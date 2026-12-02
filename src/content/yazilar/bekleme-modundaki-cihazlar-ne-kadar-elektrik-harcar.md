@@ -5,7 +5,7 @@ description: >-
   Televizyon, modem, şarj aletleri ve küçük ev aletlerinin kapalıyken bile
   tükettiği "fantom" elektrik ve bunu azaltmanın yolları.
 category: tasarruf
-date: 2026-12-03T15:00
+date: '2026-12-04T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-fauxels-3184451.jpg

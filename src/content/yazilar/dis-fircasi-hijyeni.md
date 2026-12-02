@@ -5,7 +5,7 @@ description: >-
   Diş fırçasını banyoda doğru saklamak, temizlemek ve değiştirmek için öneriler.
   Klozet yakınlığı, kapaklar ve paylaşım hakkında bilinmesi gerekenler.
 category: temizlik
-date: '2026-12-15T12:00'
+date: '2026-12-16T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-nic-scrollstoppingphotos-28248498.jpg

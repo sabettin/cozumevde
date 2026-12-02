@@ -5,7 +5,7 @@ description: >-
   Davlumbaz ve aspiratörün metal yağ filtresini evde temizleme yöntemleri,
   karbon filtrenin değişim zamanı ve yangın riskine karşı önlemler.
 category: mutfak
-date: '2026-12-04T12:00'
+date: '2026-12-05T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-artbovich-7534297.jpg
