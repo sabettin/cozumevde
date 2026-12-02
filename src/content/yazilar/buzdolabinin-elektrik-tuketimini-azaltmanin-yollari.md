@@ -5,7 +5,7 @@ description: >-
   7/24 çalışan buzdolabının enerji tüketimini düşürmek için doğru yerleşim,
   sıcaklık ayarı, conta kontrolü ve kullanım alışkanlıkları.
 category: tasarruf
-date: 2026-12-04T18:00
+date: 2026-12-02T23:00
 updated: 2026-11-30
 draft: false
 image: /images/pexels-polina-tankilevitch-5418581.jpg
