@@ -5,7 +5,7 @@ description: >-
   Donmuş et, tavuk ve balığı buzdolabında, soğuk suda ve mikrodalgada güvenli
   şekilde çözdürmenin yolları. Tezgâhta çözdürmek neden riskli?
 category: mutfak
-date: '2026-12-18T12:00'
+date: 2026-12-04T15:00
 updated: 2026-11-30
 draft: false
 image: /images/pexels-shliftik-7333264.jpg
@@ -70,7 +70,7 @@ Bazı yiyecekler (köfte, ince dilimler, donmuş balık filetoları) doğrudan d
 
 ## Ne kadar süre önceden planlamalı?
 
-Buzdolabında çözdürme en güvenli yöntem olduğu için, ertesi gün pişireceğiniz eti bir akşam önceden dondurucudan buzdolabına almayı alışkanlık hâline getirin. Haftalık yemek planı yapıyorsanız çözdürme gününü de plana eklemek bu işi kolaylaştırır. Unutulan durumlar için soğuk su yöntemi iyi bir yedek plandır.
+Buzdolabında çözdürme en güvenli yöntem olduğu için, ertesi gün pişireceğiniz eti bir akşam önceden dondurucudan buzdolabına almayı alışkanlık hâline getirin. Haftalık yemek planı yapıyorsanız çözdürme gününü de plana eklemek bu işi kolaylaştırır. Unutulan durumlar için soğuk su yöntemi iyi bir yedek plandır. 
 
 ## Balık ve deniz ürünleri
 
@@ -78,7 +78,9 @@ Balık filetoları ince olduğu için buzdolabında genellikle birkaç saat içi
 
 ## Bütün tavuk ve büyük parçalar
 
-Bütün tavuk ve büyük et parçaları buzdolabında bir iki gün sürebilir. Bu ürünleri buzdolabının en alt rafında, kenarları olan bir tepsi içinde çözdürün. Çözüldükten sonra iç kısmın da tamamen yumuşadığını kontrol edin; içi hâlâ donmuş tavuk eşit pişmez ve iç kısmı yeterince pişmeden dışı kuruyabilir.
+Bütün tavuk ve büyük et parçaları buzdolabında bir iki gün sürebilir. Bu ürünleri buzdolabının en alt rafında, kenarları olan bir tepsi içinde çözdürün. Çözüldükten sonra iç kısmın da tamamen yumuşadığını kontrol edin; içi hâlâ donmuş tavuk eşit pişmez ve iç kısmı yeterince pişmeden dışı kuruyabilir. 
+
+Çözüldükten sonra özellikle tavuk ürünlerinin hızlı bir şekilde tüketilmesine ve dışarıda bırakılmamasına azami ölçüde dikkat gösterin.
 
 ## Kıymayı hızlı çözdürmek
 
