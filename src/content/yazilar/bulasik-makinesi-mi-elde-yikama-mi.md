@@ -6,13 +6,13 @@ description: >-
   karşılaştırması, makineyi verimli kullanma ve elde yıkamada tasarruf
   yöntemleri.
 category: tasarruf
-date: '2026-12-17T18:00'
+date: 2026-12-03T18:00
 updated: 2026-11-30
 draft: false
 image: /images/pexels-karola-g-5237888.jpg
 imageType: stok
-featured: false
-popular: false
+featured: true
+popular: true
 faq:
   - q: Bulaşık makinesi gece mi çalıştırılmalı?
     a: >-
@@ -34,11 +34,11 @@ faq:
       kısa ön durulama programı artıkların kurumasını ve kokuyu önler. Aynı gün
       çalıştıracaksanız gerek yoktur.
 ---
-Birçok kişi bulaşık makinesinin daha fazla su ve elektrik harcadığını düşünür. Oysa modern bulaşık makineleri, özellikle tam doluyken çalıştırıldığında, elde yıkamaya göre genellikle çok daha az su kullanır.
+Düşüncelerin aksine yeni nesi bulaşık makineleri, tam dolu olarak çalıştırıldığında elde yıkamaya göre kat kat daha az su tüketimi yapmaktadır. 
 
 ## Neden makine daha tasarruflu olabilir?
 
-Bulaşık makinesi aynı suyu döngüsel olarak tekrar tekrar püskürtür. Elde yıkamada ise musluk açıkken sürekli taze su akar. Yapılan karşılaştırmalar, akan suyla elde yıkamanın bir makine yükünden çok daha fazla su tüketebildiğini göstermektedir.
+Bulaşık makinesi aynı suyu döngüsel olarak tekrar tekrar püskürtür. Elde yıkamada ise musluk açıkken sürekli taze su akar. Yapılan karşılaştırmalar, akan suyla elde yıkamanın bir makine yükünden çok daha fazla su tüketebildiğini göstermektedir. 
 
 ## Elde yıkama ne zaman mantıklı?
 
@@ -56,7 +56,7 @@ Bulaşık makinesi aynı suyu döngüsel olarak tekrar tekrar püskürtür. Elde
 
 ## Doğru yerleştirme
 
-Bulaşıkları üst üste bindirmeden, püskürtme kollarının dönmesini engellemeyecek şekilde yerleştirin. Kötü yerleşim yüzünden ikinci kez yıkanan bulaşık hem zaman hem enerji kaybıdır.
+Bulaşıkları üst üste bindirmeden, püskürtme kollarının dönmesini engellemeyecek şekilde yerleştirin. Kötü yerleşim yüzünden ikinci kez yıkanan bulaşık hem zaman hem enerji kaybıdır. Bu benim pek çok kez başıma geldi ve bulaşıkları bir kez daha yıkamak zorunda kaldım. Tüm bulaşıkları doldurduktan sonra pervane kollarının tam tur dönüp dönmediğini kontrol edin, eğer bir şeye çarpmadan dönebiliyorlarsa sorun olmayacaktır. 
 
 ## Su ve enerji karşılaştırması
 
