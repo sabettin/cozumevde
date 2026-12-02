@@ -10,8 +10,8 @@ updated: 2026-11-30
 draft: false
 image: /images/pexels-karoriproduction-41201038.jpg
 imageType: stok
-featured: false
-popular: false
+featured: true
+popular: true
 faq:
   - q: Yaprakları sirkeli suyla silebilir miyim?
     a: >-
