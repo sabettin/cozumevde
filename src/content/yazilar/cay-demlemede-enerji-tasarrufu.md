@@ -5,13 +5,13 @@ description: >-
   Su kaynatırken elektrikli su ısıtıcısı mı, ocak mı daha verimli? Demlik ve
   çaydanlık kullanımında enerji tasarrufu sağlayan pratik öneriler.
 category: tasarruf
-date: '2026-12-10T18:00'
+date: 2026-12-04T12:00
 updated: 2026-11-30
 draft: false
 image: /images/pexels-anna-pou-8329912.jpg
 imageType: stok
-featured: false
-popular: false
+featured: true
+popular: true
 faq:
   - q: Termostan çay içmek tasarruf sağlar mı?
     a: Evet, tekrar tekrar su ısıtma ihtiyacını azaltır.
@@ -34,7 +34,7 @@ faq:
       açık bırakıldığında toplam tüketim artar. Çay içilmeyeceği zamanlarda
       kapatmak hem tasarruf sağlar hem de çayın acılaşmasını önler.
 ---
-Türkiye'de birçok evde gün boyu çay demlenir. Su kaynatma, küçük ama sık tekrarlanan bir enerji tüketimidir. Doğru yöntem seçimi ve birkaç alışkanlık, yıl boyunca fark yaratabilir.
+Sabah kahvaltılarının bir numaralı ortağı olan çayı kaynatırken hangi yöntemlere başvurursak daha karlı çıkarız? Doğru yöntemle beraber yıl boyunca faturalarda ciddi farklar oluşması mümkün olabilir. 
 
 ## Kettle (elektrikli su ısıtıcısı)
 
@@ -49,7 +49,7 @@ Elektrikli su ısıtıcılarında rezistans suyla doğrudan temas eder ve ısı 
 ## Tasarruf önerileri
 
 - **Sadece ihtiyacınız kadar su kaynatın:** Kettle'ı her seferinde ağzına kadar doldurmak gereksiz enerji tüketimidir. Ancak minimum su seviyesinin altına inmeyin.
-- **Kireci temizleyin:** Kireç tabakası ısı iletimini azaltır ve kaynama süresini uzatır.
+- **Kireci temizleyin:** Kireç tabakası ısı iletimini azaltır ve kaynama süresini uzatır. Sık sık temizliğini yaparak kireç oluşmasına fırsat vermeyin.
 - **Kapağı kapalı tutun:** Çaydanlık ya da tencerede su kapaksız kaynatıldığında daha uzun sürer.
 - **Uygun boy ocak gözü:** Küçük çaydanlığı büyük gözde ya da yüksek alevde ısıtmak ısının kenarlardan kaçmasına neden olur. Alev çaydanlığın tabanını aşmamalıdır.
 - **Çayı demledikten sonra kısık ateşte uzun süre bekletmeyin:** Çay hem acılaşır hem de gereksiz enerji tüketilir. Demlendikten sonra termos ya da demlik altı ısıtıcılar daha az tüketebilir.
