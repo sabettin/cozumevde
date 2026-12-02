@@ -15,8 +15,8 @@ shortAnswer: >-
   ya da bol sirke dökün ve birkaç saat, mümkünse bir gece bekletin. Ardından
   klozet fırçasıyla ovup sifonu çekin. İnatçı halkalar için ıslak ponza taşı
   kullanılabilir.
-featured: false
-popular: false
+featured: true
+popular: true
 faq:
   - q: Klozet sarı leke neden olur?
     a: >-
