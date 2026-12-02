@@ -9,6 +9,7 @@ date: 2026-12-02T23:06
 updated: 2026-12-02
 draft: false
 image: /images/kelly-sikkema-7edddu99-8Q-unsplash.jpg
+imageAlt: " "
 imageType: stok
 shortAnswer: >-
   Elektrik faturası, sayaçtaki kWh tüketiminin birim fiyatla çarpılmasıyla
