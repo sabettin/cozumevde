@@ -1,25 +1,32 @@
 ---
 title: Kombiden Ses Gelmesi Normal mi? Ses Türüne Göre Çözüm
 slug: kombiden-ses-gelmesi
-description: Kombiden ses gelmesi her zaman arıza değildir. Fokurdama, uğultu, tıkırtı ve patlama seslerinin sebeplerini ve servis zamanını öğrenin.
+description: >-
+  Kombiden ses gelmesi her zaman arıza değildir. Fokurdama, uğultu, tıkırtı ve
+  patlama seslerinin sebeplerini ve servis zamanını öğrenin.
 category: bakim-onarim
-date: '2026-12-03'
-draft: true
+date: 2026-12-03T20:41
+updated: 2026-12-03
+draft: false
+image: /images/1.jpg
 imageType: stok
-featured: false
-popular: false
+featured: true
+popular: true
 faq:
-- q: Kombiden ses gelmesi tehlikeli mi?
-  a: Hafif uğultu ve ateşleme tıkırtısı normaldir. Patlama sesi, gaz kokusu ya da sürekli artan gürültü varsa servis çağırın.
-- q: Gece duyulan tıkırtılar neden olur?
-  a: Kombi durup soğuyan boruların büzüşmesi tıkırtıya yol açar. Kısa sürüyorsa normaldir.
-- q: Bakım ses sorununu çözer mi?
-  a: Kireç, tortu ve havadan kaynaklanan seslerin çoğu yıllık bakım ve tesisat temizliğiyle azalır.
+  - q: Kombiden ses gelmesi tehlikeli mi?
+    a: >-
+      Hafif uğultu ve ateşleme tıkırtısı normaldir. Patlama sesi, gaz kokusu ya
+      da sürekli artan gürültü varsa servis çağırın.
+  - q: Gece duyulan tıkırtılar neden olur?
+    a: >-
+      Kombi durup soğuyan boruların büzüşmesi tıkırtıya yol açar. Kısa sürüyorsa
+      normaldir.
+  - q: Bakım ses sorununu çözer mi?
+    a: >-
+      Kireç, tortu ve havadan kaynaklanan seslerin çoğu yıllık bakım ve tesisat
+      temizliğiyle azalır.
 ---
-
 Kombiden gelen hafif uğultu, ateşleme anındaki kısa bir "tık" ve fan sesi normaldir. Fokurdama, düdük, sürekli titreşim ya da ateşleme sırasında patlama sesi ise bir sorunun işaretidir. Sesin türü, sebebi anlamak için en iyi ipucudur.
-
-Kombi şikâyetlerinde gürültülü çalışma ve ateşleme sırasında patlama sesi, ısınmama sorunlarından sonra en sık dile getirilen konular arasında. Bazı kullanıcılar sesin özellikle sıcak su açıldığında arttığını belirtiyor. Aşağıda en yaygın sesleri ve ne yapmanız gerektiğini bulabilirsiniz.
 
 ## Fokurdama ya da su akışı sesi
 
@@ -67,4 +74,3 @@ Kombinin kapağını açmayın. Baş ağrısı, baş dönmesi ya da bulantı gib
 - [Kombi çalışıyor ama petekler ısınmıyor: 7 sebep](/kombi-calisiyor-ama-petekler-isinmiyor/)
 - [Kombi sıcak su vermiyor: nedenleri ve evde çözümü](/kombi-sicak-su-vermiyor/)
 - [Kombi sürekli kapanıp açılıyor: nedenleri ve çözümü](/kombi-surekli-kapanip-aciliyor/)
-- [Kombi ve şofbende karbonmonoksit tehlikesi](/kombi-ve-sofbende-karbonmonoksit-tehlikesi/)
