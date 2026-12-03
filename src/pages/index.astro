@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Card from '../components/Card.astro';
-import { getPosts, postUrl, readMin, activeCategories } from '../data/posts';
+import { getPosts, postUrl, readMin, trDate, activeCategories } from '../data/posts';
 import { SITE, CATEGORIES, catBySlug } from '../data/site';
 import authorData from '../data/yazar.json';
 
@@ -25,7 +25,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
 <span class="kicker">{catBySlug(hero.data.category)?.name} · Öne çıkan</span>
 <h1>{hero.data.title}</h1>
 <p>{hero.data.description}</p>
-<span class="meta">{authorData.name} · {readMin(hero)} dk okuma</span>
+<span class="meta"><time datetime={hero.data.date.toISOString()}>{trDate(hero.data.date)}</time> · {authorData.name} · {readMin(hero)} dk okuma</span>
 </a>
 <aside class="side">
 <h2>En çok okunanlar</h2>

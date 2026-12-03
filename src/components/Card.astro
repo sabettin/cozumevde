@@ -1,5 +1,5 @@
 ---
-import { postUrl, readMin, BGS, type Post } from '../data/posts';
+import { postUrl, readMin, trDate, BGS, type Post } from '../data/posts';
 import { catBySlug } from '../data/site';
 import authorData from '../data/yazar.json';
 interface Props { post: Post; i?: number }
@@ -12,5 +12,5 @@ const d = post.data;
 </div>
 <span class="kicker">{catBySlug(d.category)?.name}</span>
 <h3>{d.title}</h3>
-<span class="meta">{authorData.name} · {readMin(post)} dk okuma</span>
+<span class="meta"><time datetime={post.data.date.toISOString()}>{trDate(post.data.date)}</time> · {authorData.name} · {readMin(post)} dk okuma</span>
 </a>
