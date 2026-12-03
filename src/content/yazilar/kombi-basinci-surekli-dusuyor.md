@@ -10,8 +10,8 @@ updated: 2026-12-03
 draft: false
 image: /images/pexels-heiko-ruth-53441229-7859953.jpg
 imageType: stok
-featured: false
-popular: false
+featured: true
+popular: true
 faq:
   - q: Kombiye ne sıklıkla su basmak normaldir?
     a: >-
