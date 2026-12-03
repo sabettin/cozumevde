@@ -1,37 +1,50 @@
 ---
-title: 'Kombi Çalışıyor Ama Petekler Isınmıyor: 7 Sebep'
+title: "Kombi Çalışıyor Ama Petekler Isınmıyor: 7 Sebep"
 slug: kombi-calisiyor-ama-petekler-isinmiyor
-description: Kombi çalışıyor ama petekler ısınmıyor mu? Hava, vana, basınç ve ayar kontrolleriyle sorunu evde bulun; hangi durumda servis gerektiğini öğrenin.
+description: >-
+  Kombi çalışıyor ama petekler ısınmıyor mu? Hava, vana, basınç ve ayar
+  kontrolleriyle sorunu evde bulun; hangi durumda servis gerektiğini öğrenin.
 category: bakim-onarim
-date: '2026-12-03'
-draft: true
+date: 2026-12-03T20:20
+updated: 2026-12-03
+draft: false
+image: /images/pexels-patrycja-grobelny-57039264-12034871.jpg
 imageType: stok
-featured: false
-popular: false
+featured: true
+popular: true
 faq:
-- q: Sadece bir petek ısınmıyorsa sorun kombide mi?
-  a: Genellikle hayır. Tek peteğin ısınmaması çoğunlukla hava, kapalı vana ya da sıkışmış termostatik vana pimine bağlıdır.
-- q: Peteklerin havası ne sıklıkla alınmalı?
-  a: Isıtma sezonu başında bir kez almak çoğu ev için yeterlidir. Sık sık hava birikiyorsa tesisatı kontrol ettirin.
-- q: Petekler az ısınıyorsa doğalgaz faturası artar mı?
-  a: Kombi aynı sıcaklığa ulaşmak için daha uzun çalışacağı için tüketim artabilir. Hava ve çamur sorununu gidermek verimi iyileştirir.
+  - q: Sadece bir petek ısınmıyorsa sorun kombide mi?
+    a: >-
+      Genellikle hayır. Tek peteğin ısınmaması çoğunlukla hava, kapalı vana ya
+      da sıkışmış termostatik vana pimine bağlıdır.
+  - q: Peteklerin havası ne sıklıkla alınmalı?
+    a: >-
+      Isıtma sezonu başında bir kez almak çoğu ev için yeterlidir. Sık sık hava
+      birikiyorsa tesisatı kontrol ettirin.
+  - q: Petekler az ısınıyorsa doğalgaz faturası artar mı?
+    a: >-
+      Kombi aynı sıcaklığa ulaşmak için daha uzun çalışacağı için tüketim
+      artabilir. Hava ve çamur sorununu gidermek verimi iyileştirir.
 ---
-
 Kombi çalışıyor ama petekler ısınmıyorsa ilk bakılacak yerler kombinin yaz konumunda kalıp kalmadığı, petek sıcaklık ayarı, basınç ve peteklerdeki havadır. Bu dört kontrol sorunların önemli bir kısmını birkaç dakikada çözer. Hiçbiri işe yaramazsa sebep pompa, üç yollu vana ya da tesisat kirliliği olabilir; bunlar servis gerektirir.
 
-Kullanıcı şikâyetlerinde en sık geçen cümlelerden biri şu: "Sıcak su geliyor ama petekler buz gibi." Aşağıdaki sırayla ilerlemek zaman kaybını önler.
+Pek çok sorunu evde malzemeye gerek kalmadan çözmek mümkün. 
 
 ## 1. Kombi yaz konumunda kalmış olabilir
 
 Yaz konumunda kombi yalnızca musluk suyunu ısıtır, peteklere su göndermez. Ekranda ya da düğmede petek simgesinin göründüğünden emin olun. Kış konumu genellikle petek ve musluk simgelerinin birlikte görünmesiyle anlaşılır.
 
+Kombiyi kış moduna aldıktan sonra bu sorun çözülecektir. 
+
 ## 2. Petek sıcaklığı düşük ayarlanmış
 
-Petek sıcaklığı 40–45 derecede ise petekler ılık kalır. Soğuk günlerde 60–70 dereceye çıkarıp sonucu gözleyin. Oda termostatı kullanıyorsanız termostatın ayarı oda sıcaklığının üstünde olmalı; aksi hâlde kombi ısıtma yapmaz.
+Petek sıcaklığı 40–45 derecede ise petekler ılık kalır. Soğuk günlerde 60–70 dereceye çıkarıp sonucu gözleyin. Oda termostatı kullanıyorsanız termostatın ayarı oda sıcaklığının üstünde olmalı; aksi hâlde kombi ısıtma yapmaz. Sebebi ise termostatın sıcaklığı yeterli bulmasından dolayı kombiyi çalışması için tetiklememesi. 
 
 ## 3. Basınç düşük
 
 Basınç 1 barın altındaysa sıcak su peteklerde dolaşamaz. Kombi soğukken su doldurma vanasıyla basıncı yaklaşık 1,5 bara getirin.
+
+Ancak bu noktada basıncın aşırı yükselip kombiye zarar vermediğine emin olmanız tavsiye edilir. 
 
 ## 4. Peteklerde hava var
 
@@ -47,7 +60,7 @@ Tek bir petek ısınmıyorsa önce vanasına bakın. Termostatik vanalar uzun s�
 
 ## 7. Sıcak su açınca petekler kapanıyor
 
-Kombiler musluk suyuna öncelik verir; sıcak suyu açtığınızda ısıtmanın kısa süre durması normaldir. Ancak musluğu kapattıktan sonra kombi tekrar peteklere geçmiyorsa üç yollu vana arızası olabilir. Şikâyet sitelerinde bu sorun özellikle bakım sonrası ve birkaç yıllık kombilerde sıkça dile getiriliyor. Bu parça servis tarafından değiştirilir.
+Kombiler musluk suyuna öncelik verir; sıcak suyu açtığınızda ısıtmanın kısa süre durması normaldir. Ancak musluğu kapattıktan sonra kombi tekrar peteklere geçmiyorsa üç yollu vana arızası olabilir. Bu parça servis tarafından değiştirilir.
 
 ## Ne zaman servis çağırmalı?
 
