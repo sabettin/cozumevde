@@ -1,25 +1,34 @@
 ---
-title: 'Kombi Basıncı Sürekli Düşüyor: Nedenleri ve Çözümü'
+title: "Kombi Basıncı Sürekli Düşüyor: Nedenleri ve Çözümü"
 slug: kombi-basinci-surekli-dusuyor
-description: Kombi basıncı sürekli düşüyorsa sebep çoğu zaman gizli kaçak, genleşme tankı ya da emniyet ventilidir. Evde yapılacak kontroller ve servis zamanı.
+description: >-
+  Kombi basıncı sürekli düşüyorsa sebep çoğu zaman gizli kaçak, genleşme tankı
+  ya da emniyet ventilidir. Evde yapılacak kontroller ve servis zamanı.
 category: bakim-onarim
-date: '2026-12-03'
-draft: true
+date: 2026-12-03T20:05
+updated: 2026-12-03
+draft: false
+image: /images/pexels-heiko-ruth-53441229-7859953.jpg
 imageType: stok
 featured: false
 popular: false
 faq:
-- q: Kombiye ne sıklıkla su basmak normaldir?
-  a: Sağlıklı bir sistemde yılda birkaç kez yeterlidir. Her hafta su basmanız gerekiyorsa bir yerde kaçak ya da arıza vardır.
-- q: Basınç düşükken kombi çalışır mı?
-  a: Bazı modeller kısa süre çalışır ama ısıtma zayıflar. Çoğu kombi 0,5–0,8 barın altında kendini kilitler.
-- q: Fazla su basarsam ne olur?
-  a: Basınç 3 bara yaklaşınca emniyet ventili su atar. Peteklerden birinin pürjörünü açıp biraz su boşaltarak basıncı düşürebilirsiniz.
+  - q: Kombiye ne sıklıkla su basmak normaldir?
+    a: >-
+      Sağlıklı bir sistemde yılda birkaç kez yeterlidir. Her hafta su basmanız
+      gerekiyorsa bir yerde kaçak ya da arıza vardır.
+  - q: Basınç düşükken kombi çalışır mı?
+    a: >-
+      Bazı modeller kısa süre çalışır ama ısıtma zayıflar. Çoğu kombi 0,5–0,8
+      barın altında kendini kilitler.
+  - q: Fazla su basarsam ne olur?
+    a: >-
+      Basınç 3 bara yaklaşınca emniyet ventili su atar. Peteklerden birinin
+      pürjörünü açıp biraz su boşaltarak basıncı düşürebilirsiniz.
 ---
-
 Kombi basıncı sürekli düşüyorsa sistemde bir yerden su kaybı vardır ya da basıncı dengeleyen parçalardan biri görevini yapmıyordur. En sık sebepler peteklerde veya borularda küçük bir kaçak, genleşme tankının havasının bitmesi ve emniyet ventilinin su atmasıdır. Haftada bir su basmak geçici çözümdür; asıl sebep bulunmazsa kombi kış ortasında arıza verip kapanabilir.
 
-Şikâyet sitelerindeki kombi yorumlarına baktığımızda en çok tekrar eden sorunlardan biri tam olarak bu: "Su basıyorum, birkaç gün sonra bar yine düşüyor." Aşağıdaki adımlarla sorunun nerede olduğunu büyük ölçüde kendiniz anlayabilirsiniz.
+Bu durumun önüne geçmek ve kış ortasında yeni kombi alıp masrafa girmemek için bakımlarının zamanında yapılması ve küçük arızaların büyümeden çözülmesi büyük önem taşıyor. 
 
 ## Kombi basıncı kaç olmalı?
 
@@ -28,18 +37,25 @@ Kombi soğukken basınç göstergesi genellikle 1 ile 2 bar arasında olmalıdı
 ## Basınç neden sürekli düşer?
 
 ### 1. Tesisatta gizli su kaçağı
+
 Petek vanalarının altı, pürjörler, petek bağlantı rakorları ve kombinin alt bağlantıları en sık kaçak yapan yerlerdir. Damla çok küçükse su buharlaşır ve fark edilmez. Vanaların altına kâğıt havlu koyup bir gün bekleyin; ıslanan yer kaçağın yeridir.
 
+Bu kaçak tek noktada olabileceği gibi birden çok noktada da olabilir. 
+
 ### 2. Emniyet ventilinin su atması
+
 Basınç yaklaşık 3 bara ulaştığında emniyet ventili fazla suyu dışarı atar. Kombinin altındaki tahliye hortumunun ucuna bakın. Hortumdan su geliyorsa ya fazla su basılmıştır ya da genleşme tankı arızalıdır.
 
 ### 3. Genleşme tankının havasının bitmesi
+
 Isınan su genleşir; genleşme tankı bu fazlalığı karşılar. Tankın havası azalınca kombi çalışırken basınç hızla yükselir, ventil su atar, soğuyunca basınç bu kez düşer. "Isınınca 3 bar, soğuyunca 0,5 bar" görüyorsanız sebep büyük ihtimalle budur. Tankın havasını ayarlamak servis işidir.
 
 ### 4. Yeni hava alınmış petekler
-Peteklerin havasını aldıktan sonra basıncın biraz düşmesi normaldir. Hava çıktığı için sistemdeki su azalır; bir kez su basmak yeterli olur.
+
+Peteklerin havasını aldıktan sonra basıncın biraz düşmesi normaldir. Hava çıktığı için sistemdeki su azalır; bir kez su basmak yeterli olur. Kısa süre içerisinde basınç normal seviyelere gelecektir.
 
 ### 5. Su doldurma vanasının tam kapanmaması veya sıkışması
+
 Kullanıcı şikâyetlerinde dikkat çeken bir durum da su doldurma vanasının sıkışmasıdır. Vana tam kapanmazsa basınç yükselir, hiç açılmazsa su basılamaz. İki durumda da parça değişimi gerekir.
 
 ## Evde yapabileceğiniz kontroller
