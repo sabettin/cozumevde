@@ -2,10 +2,13 @@
 title: "Çamaşır Makinesi Sesli Çalışıyor ve Yürüyor: Çözümü"
 slug: camasir-makinesi-sesli-calisiyor-ve-yuruyor
 description: >-
-  Çamaşır makinesi sıkmada titriyor, zıplıyor ya da yürüyorsa ne yapmalı? Nakliye cıvataları, ayak ayarı, dengesiz yük ve ses türüne göre neden.
+  Çamaşır makinesi sıkmada titriyor, zıplıyor ya da yürüyorsa ne yapmalı?
+  Nakliye cıvataları, ayak ayarı, dengesiz yük ve ses türüne göre neden.
 category: bakim-onarim
-date: 2026-12-02
-draft: true
+date: 2026-12-03T19:53
+updated: 2026-12-03
+draft: false
+image: /images/pexels-vlad-deep-29415806-34397245.jpg
 imageAlt: Çamaşır makinesinin ayaklarının su terazisiyle ayarlanması
 imageType: stok
 shortAnswer: >-
@@ -14,6 +17,8 @@ shortAnswer: >-
   ayarlayıp kontra somunlarını sıkın. Yükü dengeli dağıtın, tek ağır parçayı
   yalnız yıkamayın. Tamburdan metal sürtme ya da tıkırtı geliyorsa bozuk para
   veya sütyen balenı kaçmış olabilir.
+featured: true
+popular: true
 faq:
   - q: Nakliye cıvatası nedir?
     a: >-
@@ -26,7 +31,7 @@ faq:
       Ancak ayarsız ayakları ya da çıkarılmamış nakliye cıvatalarını telafi
       etmez.
 ---
-Sıkma başladığında makinenin gürlemesi, banyo kapısına kadar yürümesi ya da tezgâhın sarsılması hem sinir bozucu hem de makine için zararlıdır. Neyse ki nedenlerin çoğu **kurulum ve yükleme** kaynaklıdır ve evde düzeltilebilir.
+Çamaşır makinesi sıkma işlemine başladığı anda ciddi bir ses çıkarır. Geçtiğimiz günlerde bu bizim de başımıza geldi. Makine çok ciddi şekilde ses çıkarıyor ve yerinde duramıyordu, bilyesi değişti ve sorun çözüldü. Ancak çoğu durum kullanıcının makineyi kullanma biçimiyle ilgili olmaktadır. 
 
 > **Güvenlik:** Kontrollere başlamadan önce fişi çekin ve su musluğunu kapatın.
 
@@ -54,7 +59,7 @@ Tek ağır parça (bornoz, paspas, kot) ya da çok az çamaşır, sıkmada tambu
 ## 4. Ses türüne göre olası neden
 
 | Ses | Olası neden | Ne yapmalı? |
-|---|---|---|
+| ------------------------------------ | ------------------------------------------ | ---------------------------------------------------------------- |
 | Sıkmada gürleme, sarsılma | Ayak ayarı, nakliye cıvatası, dengesiz yük | Yukarıdaki adımlar |
 | Tamburda tıkırtı, metal sürtme | Bozuk para, anahtar, sütyen balenı | Tamburu ve filtreyi kontrol edin |
 | Boşaltmada uğultu, hırıltı | Pompa filtresinde takılan cisim | [Pompa filtresini temizleyin](/camasir-makinesi-su-bosaltmiyor/) |
@@ -76,5 +81,7 @@ Cisim tamburun arkasına düştüyse çıkarmak için makinenin açılması gere
 ## Ne zaman servis çağırmalı?
 
 Ayaklar ayarlı, yük dengeli, tambur boş olduğu hâlde ses ve titreşim sürüyorsa; özellikle sıkmada sürekli artan bir uğultu varsa rulman ya da amortisör arızası olabilir. Bu arızalar ilerledikçe kazana zarar verebileceği için erken servis çağırmak tamir maliyetini azaltır.
+
+Lakin bazı durumlarda makinenin parçaları dahi değişse eski düzeni ve randımanı almak mümkün olmayabiliyor. Servisinizle görüşün, eğer parça maliyeti yeni makine tutarına ulaşıyorsa 0 bir makine almayı düşünebilirsiniz. 
 
 Makinenin genel bakımı için [Çamaşır Makinesi Nasıl Temizlenir?](/camasir-makinesi-nasil-temizlenir/) yazımıza bakabilirsiniz.
