@@ -1,29 +1,38 @@
 ---
-title: 'Kombi Sıcak Su Vermiyor: Nedenleri ve Evde Çözümü'
+title: "Kombi Sıcak Su Vermiyor: Nedenleri ve Evde Çözümü"
 slug: kombi-sicak-su-vermiyor
-description: Kombi sıcak su vermiyorsa ayar, basınç, filtre ve akış kontrollerini sırayla yapın. Petekler ısınıp su soğuksa olası sebepler ve servis zamanı.
+description: >-
+  Kombi sıcak su vermiyorsa ayar, basınç, filtre ve akış kontrollerini sırayla
+  yapın. Petekler ısınıp su soğuksa olası sebepler ve servis zamanı.
 category: bakim-onarim
-date: '2026-12-03'
-draft: true
+date: 2026-12-03T20:28
+updated: 2026-12-03
+draft: false
+image: /images/pexels-huum-sauna-heaters-718199222-36077581.jpg
 imageType: stok
-featured: false
-popular: false
+featured: true
+popular: true
 faq:
-- q: Kombi sıcak su ayarı kaç olmalı?
-  a: Günlük kullanımda 45–55 derece çoğu ev için yeterlidir. Çok yüksek ayar hem yanma riski taşır hem de kireçlenmeyi hızlandırır.
-- q: Yaz konumunda sıcak su gelir mi?
-  a: Evet. Yaz konumu yalnızca peteklere su gönderilmesini durdurur; musluk suyu ısınmaya devam eder.
-- q: Sıcak su neden bir sıcak bir soğuk geliyor?
-  a: Genellikle düşük akış, kireçlenmiş eşanjör ya da arızalı sensör sebep olur. Musluğu tam açtığınız hâlde devam ediyorsa servis çağırın.
+  - q: Kombi sıcak su ayarı kaç olmalı?
+    a: >-
+      Günlük kullanımda 45–55 derece çoğu ev için yeterlidir. Çok yüksek ayar
+      hem yanma riski taşır hem de kireçlenmeyi hızlandırır.
+  - q: Yaz konumunda sıcak su gelir mi?
+    a: >-
+      Evet. Yaz konumu yalnızca peteklere su gönderilmesini durdurur; musluk
+      suyu ısınmaya devam eder.
+  - q: Sıcak su neden bir sıcak bir soğuk geliyor?
+    a: >-
+      Genellikle düşük akış, kireçlenmiş eşanjör ya da arızalı sensör sebep
+      olur. Musluğu tam açtığınız hâlde devam ediyorsa servis çağırın.
 ---
-
 Kombi sıcak su vermiyorsa önce sıcak su sıcaklık ayarına, basınca ve musluğun ne kadar açık olduğuna bakın. Kombiler suyu ısıtmak için belli bir akış miktarına ihtiyaç duyar; musluk az açıldığında ateşleme yapmayabilir. Bu basit kontroller sonuç vermezse sıcak su filtresi tıkanmış, akış sensörü ya da eşanjör arızalanmış olabilir.
 
-Şikâyet sitelerindeki yorumlarda sık görülen tablo şu: Petekler ısınıyor, kombi kış konumunda çalışıyor ama musluktan sıcak su gelmiyor. Bazı kullanıcılar da sıcak suyun bir gelip bir kesildiğinden yakınıyor. Aşağıdaki adımlar bu iki durumu da kapsar.
+Basit kontrollerin ardından eğer çözülemeyecek bir durum varsa servise gitmeniz faydalı olacaktır.
 
 ## 1. Sıcak su ayarını kontrol edin
 
-Musluk simgeli düğme ya da tuşla ayarlanan sıcak su sıcaklığı çok düşükse su ılık gelir. Günlük kullanım için 45–55 derece genellikle yeterlidir. Ayarı yükseltip musluğu tekrar açın.
+Musluk simgeli düğme ya da tuşla ayarlanan sıcak su sıcaklığı çok düşükse su ılık gelir. Günlük kullanım için 45–55 derece genellikle yeterlidir. Ayarı yükseltip musluğu tekrar açın. Eğer tüm bunlara rağmen sıcak su sıcaklığı yükselmiyorsa servise başvurarak kombinizde bir arıza olup olmadığını tespit ettirebilirsiniz. 
 
 ## 2. Musluğu tam açın
 
@@ -35,7 +44,7 @@ Basınç 1 barın altındaysa birçok kombi hem ısıtmayı hem sıcak suyu durd
 
 ## 4. Sorun tek muslukta mı?
 
-Yalnızca bir muslukta sıcak su gelmiyorsa sorun kombide değil, o musluğun perlatöründe ya da ara vanasındadır. Perlatörü söküp sirkeli suda bekletmek kireci çözer.
+Yalnızca bir muslukta sıcak su gelmiyorsa sorun kombide değil, o musluğun perlatöründe ya da ara vanasındadır. Perlatörü söküp sirkeli suda bekletmek kireci çözer. Eğer sorun yine çözülmüyorsa o noktaya giden tesisatın incelenmesi gerekebilir. Sıcak suyu taşıyan borularda kaçak olma olasılığı göz ardı edilmemeli.
 
 ## 5. Sıcak su giriş filtresi tıkanmış olabilir
 
@@ -44,6 +53,8 @@ Kireçli suyun olduğu bölgelerde kombinin soğuk su giriş filtresi zamanla t�
 ## 6. Sıcak suyu açınca petekler kapanıyor
 
 Bu normaldir. Kombi musluk suyuna öncelik verir ve o sırada ısıtmayı durdurur. Musluğu kapattıktan birkaç dakika sonra petekler tekrar ısınmaya başlamalıdır. Başlamıyorsa üç yollu vanada sorun olabilir.
+
+Üç yollu vana sorunu olduğunu düşünüyorsanız eğer servise başvurmanızda fayda var.
 
 ## Servis gerektiren durumlar
 
