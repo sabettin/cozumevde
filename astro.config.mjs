@@ -6,19 +6,25 @@ import path from 'node:path';
 
 // Yayın sırasında /images klasöründeki görselleri küçültür (en fazla 1600 px genişlik)
 // ve sıkıştırır. Dosya adları değişmez; panelden büyük dosya yüklense de site hızlı kalır.
+// Yayın sırasında /images klasöründeki görselleri küçültür (en fazla 1600 px), sıkıştırır,
+// yanına WebP sürümlerini (1600 ve 800 px) üretir ve sayfalardaki <img> etiketlerini
+// WebP destekli <picture> yapısına çevirir; genişlik/yükseklik ekleyerek kaymayı önler.
 const optimizeImages = () => ({
   name: 'gorsel-kucult',
   hooks: {
     'astro:build:done': async ({ dir, logger }) => {
       let sharp;
       try { sharp = (await import('sharp')).default; } catch { logger.warn('sharp bulunamadı, görseller küçültülmedi'); return; }
-      const imgDir = path.join(fileURLToPath(dir), 'images');
+      const root = fileURLToPath(dir);
+      const imgDir = path.join(root, 'images');
+      const info = {};
       let files = [];
       try { files = await readdir(imgDir); } catch { return; }
       for (const f of files) {
         const ext = path.extname(f).toLowerCase();
         if (!['.jpg', '.jpeg', '.png', '.webp'].includes(ext)) continue;
         const p = path.join(imgDir, f);
+        const base = f.slice(0, -ext.length);
         try {
           const input = await readFile(p);
           let img = sharp(input, { failOn: 'none' }).rotate().resize({ width: 1600, withoutEnlargement: true });
@@ -26,9 +32,37 @@ const optimizeImages = () => ({
           else if (ext === '.webp') img = img.webp({ quality: 82 });
           else img = img.jpeg({ quality: 82, progressive: true, mozjpeg: true });
           const out = await img.toBuffer();
-          if (out.length < input.length) await writeFile(p, out);
+          const final = out.length < input.length ? out : input;
+          if (final === out) await writeFile(p, out);
+          const meta = await sharp(final).metadata();
+          const w = meta.width, h = meta.height;
+          const src = sharp(final, { failOn: 'none' });
+          if (ext !== '.webp') await src.clone().webp({ quality: 78 }).toFile(path.join(imgDir, base + '.webp'));
+          const small = w > 800;
+          if (small) await src.clone().resize({ width: 800 }).webp({ quality: 76 }).toFile(path.join(imgDir, base + '-800.webp'));
+          info['/images/' + f] = { w, h, webp: '/images/' + base + '.webp', small: small ? '/images/' + base + '-800.webp' : null };
         } catch (e) { logger.warn(`${f} küçültülemedi: ${e.message}`); }
       }
+      // HTML içindeki görselleri <picture> ile sar
+      const walk = async (d) => (await Promise.all((await readdir(d, { withFileTypes: true }))
+        .map((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]))).flat();
+      const htmls = (await walk(root)).filter((f) => f.endsWith('.html'));
+      const re = /<img\s([^>]*?)src="(\/images\/[^"]+)"([^>]*)>/g;
+      for (const h of htmls) {
+        const html = await readFile(h, 'utf8');
+        const outHtml = html.replace(re, (m, pre, src, post) => {
+          const i = info[decodeURI(src)] || info[src];
+          if (!i) return m;
+          let attrs = pre + 'src="' + src + '"' + post;
+          if (!/\swidth=/.test(' ' + attrs)) attrs += ` width="${i.w}" height="${i.h}"`;
+          if (!/loading=|fetchpriority=/.test(attrs)) attrs += ' loading="lazy" decoding="async"';
+          const set = i.small ? `${i.small} 800w, ${i.webp} ${i.w}w` : `${i.webp} ${i.w}w`;
+          if (src.toLowerCase().endsWith('.webp') && !i.small) return `<img ${attrs}>`;
+          return `<picture><source type="image/webp" srcset="${set}" sizes="(max-width: 820px) 100vw, 820px"><img ${attrs}></picture>`;
+        });
+        if (outHtml !== html) await writeFile(h, outHtml);
+      }
+      logger.info(`${Object.keys(info).length} görsel işlendi, ${htmls.length} sayfa güncellendi`);
     },
   },
 });

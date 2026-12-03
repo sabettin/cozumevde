@@ -1,0 +1,25 @@
+name: IndexNow bildirimi
+on:
+  push:
+    branches: [main]
+    paths: ['src/content/yazilar/**']
+  schedule:
+    - cron: '25 9,12,15 * * *'   # TR 12:25, 15:25, 18:25 (yayın saatlerinden sonra)
+  workflow_dispatch:
+jobs:
+  bildir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Push ise sitenin derlenmesini bekle
+        if: github.event_name == 'push'
+        run: sleep 240
+      - name: Bildir
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            export CHANGED="$(git diff --name-only HEAD~1 HEAD -- src/content/yazilar || true)"
+          fi
+          node .github/scripts/indexnow.mjs

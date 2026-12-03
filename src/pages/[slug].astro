@@ -29,7 +29,7 @@ if (kind === 'post') {
   schema = [
     { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description,
       image: d.image ? [new URL(d.image, SITE.url).href] : undefined, datePublished: d.date.toISOString(),
-      dateModified: (d.updated || d.date).toISOString(), author, publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url, logo: { '@type': 'ImageObject', url: `${SITE.url}/favicon.svg` } },
+      dateModified: (d.updated || d.date).toISOString(), author, publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url, logo: { '@type': 'ImageObject', url: `${SITE.url}/logo.png`, width: 512, height: 512 } },
       mainEntityOfPage: url },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
@@ -75,6 +75,11 @@ const h2s = headings.filter((h) => h.depth === 2);
 {d.faq?.length > 0 && (
 <section class="faq"><h2 id="sss">Sık sorulan sorular</h2>
 {d.faq.map((f: any) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+</section>
+)}
+{related.length > 0 && (
+<section class="also"><h2>Bunlar da işinize yarayabilir</h2>
+<ul>{related.slice(0, 3).map((p) => <li><a href={postUrl(p)}>{p.data.title}</a></li>)}</ul>
 </section>
 )}
 <div class="author-box">
