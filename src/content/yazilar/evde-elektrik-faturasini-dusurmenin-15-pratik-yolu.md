@@ -4,6 +4,7 @@ slug: evde-elektrik-faturasini-dusurmenin-15-pratik-yolu
 description: "Beyaz eşya, aydınlatma, bekleme modu, klima, ısıtıcı ve termosifon kullanımında küçük değişikliklerle evde elektrik faturasını düşürmenin 15 pratik yolu."
 category: tasarruf
 date: 2026-11-30
+updated: 2026-12-03
 draft: false
 image: /images/evde-elektrik-faturasini-dusurmenin-15-pratik-yolu.webp
 imageAlt: "Elinde uzun bir fatura fişini tutup inceleyen kadın"
@@ -80,9 +81,17 @@ Yaz aylarında 24-26 derece hem oda sıcaklığı hem de enerji tüketimi açıs
 
 Elektrikli ısıtıcılar yüksek güç çeker ve uzun süreli kullanımda faturayı ciddi şekilde artırabilir. Isıtıcıyı doğrudan duvar prizine takın, uzatma kablosu kullanmayın. Gözetimsiz bırakmayın, perde ve mobilyadan uzak tutun.
 
-### 14. Termosifonu gün boyu açık tutmayın
+### 14. Elektrikli termosifonda tasarruf yapın
 
-Termosifonu ihtiyaç duyduğunuz saatlerde çalıştırın, termostatı gereğinden yükseğe almayın. Ancak bakteri riskine karşı çok düşük dereceye de indirmeyin; üreticinin önerdiği değeri kullanın.
+Doğalgazı olmayan evlerde termosifon, faturanın en büyük kalemlerinden biridir. Elektrikli termosifon tasarrufu için şunlara dikkat edin:
+
+- **Gün boyu açık tutmayın:** Termosifonu ihtiyaç duyduğunuz saatlerden önce açın, kullanımdan sonra kapatın. Zaman ayarlı priz bu işi kolaylaştırır.
+- **Termostatı en yükseğe almayın:** Ancak bakteri riskine karşı çok düşük dereceye de indirmeyin; üreticinin önerdiği değeri kullanın.
+- **Ucuz saatlerde ısıtın:** Çok zamanlı tarifedeyseniz suyu gece saatlerinde ısıtın.
+- **Kireç bakımını aksatmayın:** Rezistanstaki kireç, suyun geç ısınmasına ve tüketimin artmasına yol açar.
+- **Kısa duş alın:** Isıtılan su azaldıkça termosifonun çalışma süresi de kısalır.
+
+Tüm yöntemler ve örnek tüketim hesabı için [elektrikli termosifon tasarrufu nasıl yapılır](/elektrikli-termosifon-tasarrufu-nasil-yapilir/) yazımıza bakabilirsiniz.
 
 ## Mutfak
 
