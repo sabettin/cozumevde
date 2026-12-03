@@ -1,6 +1,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { readdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -67,8 +68,34 @@ const optimizeImages = () => ({
   },
 });
 
+// Site haritası için yazıların son değişiklik tarihleri (Türkiye saati)
+const lastmods = (() => {
+  const map = {}, dir = 'src/content/yazilar', TR = 3 * 3600 * 1000;
+  const toDate = (v) => {
+    let x = v.replace(' ', 'T');
+    if (x.length === 10) x += 'T00:00:00'; else if (x.length === 16) x += ':00';
+    return new Date(Date.parse(x + 'Z') - TR);
+  };
+  try {
+    for (const f of readdirSync(dir)) {
+      if (!f.endsWith('.md')) continue;
+      const fm = readFileSync(`${dir}/${f}`, 'utf8').split('---')[1] || '';
+      const get = (k) => (fm.match(new RegExp(`^${k}:\\s*['"]?([\\d-]{10}(?:[T ]\\d\\d:\\d\\d(?::\\d\\d)?)?)['"]?\\s*$`, 'm')) || [])[1];
+      const ds = [get('updated'), get('date')].filter(Boolean).map(toDate).filter((x) => !isNaN(x));
+      if (!ds.length) continue;
+      const d = new Date(Math.max(...ds));
+      const slug = (fm.match(/^slug:\s*['"]?([\w-]+)['"]?\s*$/m) || [])[1] || f.replace(/\.md$/, '');
+      map[`https://cozumevde.com/${slug}/`] = d;
+    }
+  } catch {}
+  return map;
+})();
+
 export default defineConfig({
   site: 'https://cozumevde.com',
   trailingSlash: 'always',
-  integrations: [sitemap({ filter: (p) => !p.includes('/ara/') }), optimizeImages()],
+  integrations: [sitemap({
+    filter: (p) => !p.includes('/ara/'),
+    serialize: (item) => { const d = lastmods[item.url]; if (d && !isNaN(d)) item.lastmod = d.toISOString(); return item; },
+  }), optimizeImages()],
 });

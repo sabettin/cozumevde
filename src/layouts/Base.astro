@@ -1,10 +1,28 @@
 ---
+import '@fontsource/inter/latin-400.css';
+import '@fontsource/inter/latin-ext-400.css';
+import '@fontsource/inter/latin-600.css';
+import '@fontsource/inter/latin-ext-600.css';
+import '@fontsource/plus-jakarta-sans/latin-700.css';
+import '@fontsource/plus-jakarta-sans/latin-ext-700.css';
+import '@fontsource/plus-jakarta-sans/latin-800.css';
+import '@fontsource/plus-jakarta-sans/latin-ext-800.css';
 import '../styles/global.css';
+import sharp from 'sharp';
+import path from 'node:path';
 import { SITE } from '../data/site';
 import { activeCategories } from '../data/posts';
 
-interface Props { title: string; description?: string; image?: string | null; type?: string; schema?: object[]; noindex?: boolean }
-const { title, description = SITE.description, image, type = 'website', schema = [], noindex = false } = Astro.props;
+interface Props { title: string; description?: string; image?: string | null; type?: string; schema?: object[]; noindex?: boolean; published?: Date; modified?: Date }
+const { title, description = SITE.description, image, type = 'website', schema = [], noindex = false, published, modified } = Astro.props;
+let ogW = 0, ogH = 0;
+if (image && image.startsWith('/')) {
+  try {
+    const m = await sharp(path.join(process.cwd(), 'public', decodeURI(image))).metadata();
+    const w0 = m.autoOrient?.width ?? m.width, h0 = m.autoOrient?.height ?? m.height;
+    ogW = Math.min(w0, 1600); ogH = Math.round(h0 * ogW / w0);
+  } catch {}
+}
 const fullTitle = title === SITE.name ? `${SITE.name} — Ev ve yaşam için pratik çözümler` : `${title} | ${SITE.name}`;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const ogImage = image ? new URL(image, SITE.url).href : undefined;
@@ -27,6 +45,11 @@ const cats = await activeCategories();
 <meta property="og:description" content={description}>
 <meta property="og:url" content={canonical}>
 {ogImage && <meta property="og:image" content={ogImage}>}
+{ogImage && ogW > 0 && <meta property="og:image:width" content={String(ogW)}>}
+{ogImage && ogH > 0 && <meta property="og:image:height" content={String(ogH)}>}
+{published && <meta property="article:published_time" content={published.toISOString()}>}
+{modified && <meta property="article:modified_time" content={modified.toISOString()}>}
+{type === 'article' && <meta property="article:author" content="Derya Işık">}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="p:domain_verify" content="4cbb2a95a392fe21df69ec540f699800"/>
 {SITE.verify.google && <meta name="google-site-verification" content={SITE.verify.google}>}
@@ -35,11 +58,7 @@ const cats = await activeCategories();
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/logo.png">
 <link rel="sitemap" href="/sitemap-index.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;600&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet"></noscript>
+<link rel="alternate" type="application/rss+xml" title="Çözüm Evde" href="/rss.xml">
 {schema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
 {SITE.adsenseClient && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}`} crossorigin="anonymous"></script>}
 </head>

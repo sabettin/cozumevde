@@ -29,7 +29,7 @@ if (kind === 'post') {
   schema = [
     { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description,
       image: d.image ? [new URL(d.image, SITE.url).href] : undefined, datePublished: d.date.toISOString(),
-      dateModified: (d.updated || d.date).toISOString(), author, publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url, logo: { '@type': 'ImageObject', url: `${SITE.url}/logo.png`, width: 512, height: 512 } },
+      dateModified: (d.updated && d.updated > d.date ? d.updated : d.date).toISOString(), author, publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url, logo: { '@type': 'ImageObject', url: `${SITE.url}/logo.png`, width: 512, height: 512 } },
       mainEntityOfPage: url },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
@@ -50,7 +50,7 @@ const h2s = headings.filter((h) => h.depth === 2);
 </article>
 </Base>
 ) : (
-<Base title={d.title} description={d.description} image={d.image} type="article" schema={schema}>
+<Base title={d.title} description={d.description} image={d.image} type="article" schema={schema} published={d.date} modified={d.updated && d.updated > d.date ? d.updated : d.date}>
 <div class="post-wrap">
 <article class="post">
 <nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href={`/kategori/${d.category}/`}>{cat?.name}</a></nav>
