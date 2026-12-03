@@ -8,10 +8,13 @@ import authorData from '../data/yazar.json';
 const posts = await getPosts();
 const hero = posts.find((p) => p.data.featured) ?? posts[0];
 const rest = posts.filter((p) => p !== hero);
-let popular = posts.filter((p) => p.data.popular);
-if (popular.length < 5) popular = [...popular, ...rest.filter((p) => !popular.includes(p))].slice(0, 5);
-// Son yazılar, 'En çok okunanlar'da zaten görünenleri tekrar etmesin (yeterli yazı varsa)
-const fresh = rest.filter((p) => !popular.includes(p));
+// Sol sütun: en yeni 5 yazı (öne çıkan hariç)
+const newest = rest.slice(0, 5);
+const left = rest.filter((p) => !newest.includes(p));
+// Sağ sütun: popüler işaretliler, yoksa soldakileri tekrar etmeyen yazılar
+let popular = left.filter((p) => p.data.popular);
+if (popular.length < 5) popular = [...popular, ...left.filter((p) => !popular.includes(p))].slice(0, 5);
+const fresh = left.filter((p) => !popular.includes(p));
 const latest = (fresh.length >= 6 ? fresh : rest).slice(0, 9);
 const cats = await activeCategories();
 const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url + '/',
@@ -20,6 +23,15 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
 <Base title={SITE.name} schema={schema}>
 {hero ? (
 <section class="hero">
+<aside class="side side-new">
+<h2>Son yazılar</h2>
+{newest.map((p) => (
+<a href={postUrl(p)} class="mini">
+<div class="ph">{p.data.image && <img src={p.data.image} alt={p.data.imageAlt || p.data.title} loading="lazy">}</div>
+<span><strong>{p.data.title}</strong><small class="meta"><time datetime={p.data.date.toISOString()}>{trDate(p.data.date)}</time></small></span>
+</a>
+))}
+</aside>
 <a href={postUrl(hero)} class="hero-main">
 <div class="ph">{hero.data.image && <img src={hero.data.image} alt={hero.data.imageAlt || hero.data.title} fetchpriority="high">}</div>
 <span class="kicker">{catBySlug(hero.data.category)?.name} · Öne çıkan</span>
@@ -27,7 +39,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
 <p>{hero.data.description}</p>
 <span class="meta"><time datetime={hero.data.date.toISOString()}>{trDate(hero.data.date)}</time> · {authorData.name} · {readMin(hero)} dk okuma</span>
 </a>
-<aside class="side">
+<aside class="side side-pop">
 <h2>En çok okunanlar</h2>
 {popular.length ? popular.map((p, n) => (
 <a href={postUrl(p)} class="pop"><b>{n + 1}</b><span><strong>{p.data.title}</strong><small class="meta">{catBySlug(p.data.category)?.name}</small></span></a>
@@ -47,7 +59,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
 
 {latest.length > 0 && (
 <section class="sec">
-<div class="sec-h"><h2>Son yazılar</h2><a href="/yazilar/" style="font-weight:600">Tümünü gör →</a></div>
+<div class="sec-h"><h2>Diğer yazılar</h2><a href="/yazilar/" style="font-weight:600">Tümünü gör →</a></div>
 <div class="grid">{latest.map((p, i) => <Card post={p} i={i} />)}</div>
 </section>
 )}
