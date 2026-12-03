@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://cozumevde.com/sitemap-index.xml
