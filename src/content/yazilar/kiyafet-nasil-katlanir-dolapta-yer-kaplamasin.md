@@ -1,14 +1,15 @@
 ---
-title: Kıyafetler dolapta yer kaplamadan nasıl katlanır?
+title: Kıyafet nasıl katlanır? Dolapta yer kazandıran dikey katlama
 slug: kiyafet-nasil-katlanir-dolapta-yer-kaplamasin
 description: >-
-  Tişört, kazak, pantolon, çorap ve havluyu dikey ve rulo katlama yöntemleriyle
-  katlayarak dolapta yer kazanma rehberi.
+  Kıyafet nasıl katlanır ki dolapta az yer kaplasın? Dikey katlama ile tişört,
+  pantolon ve kazak katlama adımları; çekmeceye iki kat kıyafet sığdırın.
 category: duzen-depolama
 date: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-04
 draft: false
 image: /images/pexels-pixabay-325876.jpg
+imageAlt: Gardırop askılığında siyah askılara asılmış gri ve lacivert ceketler
 imageType: stok
 shortAnswer: >-
   Kıyafetleri, kendi kendine dik durabilecek küçük dikdörtgenler hâlinde
@@ -27,12 +28,17 @@ faq:
     a: >-
       Pamuklu tişört ve örgü kumaşlarda genellikle belirgin kırışıklık yapmaz.
       Keten ve kolay kırışan kumaşlar için uygun değildir.
+  - q: Dikey katlama rafta da kullanılır mı?
+    a: >-
+      Açık raflarda katlanmış kıyafetler dik durmakta zorlanır. Rafa bir kutu ya
+      da sepet koyup kıyafetleri içine dik dizerseniz aynı düzeni rafta da
+      kurabilirsiniz.
 ---
-Aynı çekmeceye, katlama şeklini değiştirerek neredeyse iki kat kıyafet sığdırabilirsiniz. Üst üste yığılan kıyafetler hem yer kaplar hem de alttakileri görmeyi zorlaştırır. Dikey katlamada ise her parça yan yana durur ve bir bakışta görünür. Böylece hem alandan tasarruf etmenizi sağlar hem de doğru saklama tekniği sayesinde kıyafetlerin ömrü uzar.
+Aynı çekmeceye, katlama şeklini değiştirerek neredeyse iki kat kıyafet sığdırabilirsiniz. Bunun yolu dikey katlamadır: kıyafetleri üst üste yığmak yerine dik duran küçük paketler hâlinde katlayıp yan yana dizmek. Üst üste yığılan kıyafetler hem yer kaplar hem de alttakileri görmeyi zorlaştırır; dikey katlamada ise her parça bir bakışta görünür ve çekip alırken diğerleri dağılmaz.
 
 ## Temel prensip: Dik duran dikdörtgenler
 
-Amaç her kıyafeti, çekmecenin yüksekliğine uygun, kendi başına dik durabilen küçük bir dikdörtgene dönüştürmektir. Ardından bu dikdörtgenler çekmeceye kitap gibi yan yana dizilir.
+Amaç her kıyafeti, çekmecenin yüksekliğine uygun, kendi başına dik durabilen küçük bir dikdörtgene dönüştürmektir. Ardından bu dikdörtgenler çekmeceye kitap gibi yan yana dizilir. Katlanan parça devriliyorsa bir kat daha katlayın; çekmeceden taşıyorsa bir kat az katlayın.
 
 ## Tişört nasıl katlanır?
 
@@ -44,7 +50,7 @@ Amaç her kıyafeti, çekmecenin yüksekliğine uygun, kendi başına dik durabi
 
 ## Kazak nasıl katlanır?
 
-Kazakları tişört gibi katlayın, ancak kalın oldukları için son adımda bir kat az katlayın. Örgü kazakları askıya asmayın; omuzlarında askı izi oluşur ve uzayabilirler.
+Kazakları tişört gibi katlayın, ancak kalın oldukları için son adımda bir kat az katlayın. Örgü kazakları askıya asmayın; omuzlarında askı izi oluşur ve uzayabilirler. Yıkamada çeken bir kazağınız varsa [çeken kazak eski hâline getirilebilir mi](/ceken-kazak-eski-haline-getirilebilir-mi/) yazımıza göz atın.
 
 ## Pantolon nasıl katlanır?
 
@@ -52,6 +58,12 @@ Kazakları tişört gibi katlayın, ancak kalın oldukları için son adımda bi
 2. Arka kısmında taşan üçgeni içeri katlayın.
 3. Paçalardan bele doğru üç ya da dört kat katlayın.
 4. Dik olarak yerleştirin.
+
+Kumaş pantolonları ise ütü çizgisi bozulmasın diye katlamak yerine askıda saklamak daha iyidir.
+
+## Gömlek nasıl katlanır?
+
+Gömlekler en iyi askıda durur. Yer yoksa düğmelerini kapatıp sırtı yukarı gelecek şekilde serin, kolları sırta doğru katlayın ve iki ya da üç kat katlayıp yakası üstte kalacak şekilde dik yerleştirin. Bavulda taşıyacaksanız da aynı yöntemi kullanabilirsiniz.
 
 ## Çorap ve iç çamaşırı
 
@@ -62,5 +74,11 @@ Kazakları tişört gibi katlayın, ancak kalın oldukları için son adımda bi
 
 - **Havlu:** Uzunlamasına üçe katlayıp rulo yapın. Banyo rafında da şık görünür.
 - **Nevresim takımı:** Çarşafı ve nevresimi katlayıp aynı takımın yastık kılıfının içine koyun. Takımın tamamı tek parça hâlinde durur ve aramak gerekmez.
+
+## Çekmece ve dolap için ipuçları
+
+- Geniş çekmecelerde karton kutu ya da çekmece bölücü kullanın; dik duran kıyafetler devrilmez.
+- Mevsimi geçen kalın kıyafetleri vakumlu torbalarda dolabın üst bölmesine kaldırın.
+- Ayakkabıları da aynı mantıkla düzenlemek isterseniz [ayakkabılık düzeni ve ayakkabı kokusunu önleme](/ayakkabilik-duzeni-ve-ayakkabi-kokusunu-onleme/) yazımıza bakabilirsiniz.
 
 > **İpucu:** Kıyafetleri renk sırasına göre dizmek hem düzenli görünür hem de aradığınızı bulmayı hızlandırır.

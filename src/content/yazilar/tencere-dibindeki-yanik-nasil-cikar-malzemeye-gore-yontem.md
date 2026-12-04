@@ -1,7 +1,8 @@
 ---
 title: "Tencere Dibindeki Yanık Nasıl Çıkar? Malzemeye Göre Yöntem"
 slug: tencere-dibindeki-yanik-nasil-cikar-malzemeye-gore-yontem
-description: "Paslanmaz çelik, emaye ve alüminyum tencerelerde dibi tutmuş yemeği ve yanık lekesini çıkarmanın güvenli yolları."
+description: "Tencere dibindeki yanık nasıl çıkar? Çelik, emaye, alüminyum, teflon ve döküm tencerede güvenli yöntemler; hangi malzemede neyi kullanmamalı."
+updated: 2026-12-04
 category: mutfak
 date: 2026-11-30
 draft: false
@@ -9,6 +10,7 @@ image: /images/tencere-dibindeki-yanik-nasil-cikar-malzemeye-gore-yontem.webp
 imageAlt: "İndüksiyon ocağın üzerinde duran içi su dolu paslanmaz çelik tencere ve yanında kapağı"
 imageType: stok
 imageCredit: "Kampus Production / Pexels"
+shortAnswer: "Tencereyi önce sıcak su ve bulaşık deterjanıyla 30-60 dakika bekletip yanığı yumuşatın. Paslanmaz çelik ve emayede dibe karbonatlı su koyup 5-10 dakika kaynatın, tahta spatulayla kazıyın. Alüminyumda karbonat yerine sirkeli ya da limonlu su kaynatın; teflonda yalnızca yumuşak sünger kullanın."
 featured: false
 popular: false
 faq:
@@ -18,7 +20,17 @@ faq:
     a: "Sıcak suda çözünmüş bir tablet bazı yanıkları yumuşatabilir; ancak alüminyum ve teflonda kullanmayın, eldiven takın."
 ---
 
-Yemek dibini tuttuğunda ilk refleks tencereyi tel süngerle ovmaktır. Bu, bazı tencerelerde kalıcı çiziklere neden olur. Doğru yöntem tencerenin malzemesine bağlıdır.
+Tencere dibindeki yanığı çıkarmanın en güvenli yolu önce yanığı sıcak suyla yumuşatmak, sonra tencerenin malzemesine uygun yöntemi seçmektir. Yemek dibini tuttuğunda ilk refleks tencereyi tel süngerle ovmaktır; bu, bazı tencerelerde kalıcı çiziklere ve kaplama hasarına neden olur.
+
+## Malzemeye göre hızlı karşılaştırma
+
+| Tencere | Uygun yöntem | Kullanmayın |
+|---|---|---|
+| Paslanmaz çelik | Karbonatlı su kaynatma, sirke | Çamaşır suyu |
+| Emaye | Karbonatlı su kaynatma, yumuşak sünger | Tel sünger, metal kaşık, aşındırıcı toz |
+| Alüminyum | Sirkeli ya da limonlu su kaynatma | Karbonat, bulaşık makinesi tableti |
+| Teflon (yapışmaz) | Deterjanlı suda bekletme, yumuşak sünger | Tel sünger, metal araç, aşındırıcı ürün |
+| Döküm | Kaba tuzla ovma, hemen kurulama | Suda uzun bekletme |
 
 ## Önce: Yanığı yumuşatın
 
@@ -37,7 +49,7 @@ Emaye cam benzeri bir kaplamadır; metal araçlar ve aşındırıcı tozlar çiz
 
 ## Alüminyum tencere
 
-Karbonatlı su formülü alüminyum tencerede işe yaramayabilir. Çünkü Alüminyum, karbonat gibi bazik türlü ürünlerle karıştığında kararma yapabilir. Bunun yerine daha basit bir yöntem olan limon dilimli su veya sirke ile kaynatarak yanığı yumuşatabilirsiniz. Sonrasında süngerle kalan tortuları temizleyebilirsiniz.
+Karbonatlı su formülü alüminyum tencerede işe yaramayabilir. Çünkü alüminyum, karbonat gibi bazik ürünlerle temas ettiğinde kararma yapabilir. Bunun yerine daha basit bir yöntem olan limon dilimli su veya sirke ile kaynatarak yanığı yumuşatabilirsiniz. Sonrasında süngerle kalan tortuları temizleyebilirsiniz.
 
 ## Teflon (yapışmaz kaplama) tencere
 
@@ -45,4 +57,18 @@ Teflonda tel sünger, metal kaşık ve aşındırıcı ürün kullanmayın. Sıc
 
 ## Döküm tencere
 
-Döküm tencerenin suda uzun süre beklemesi pasa neden olabilir. Bundan dolayı hızlı bir şekilde sıcak suyla duruladıktan sonra spatula ve kaba tuzlu ovun sonrasında kurulayın.
+Döküm tencerenin suda uzun süre beklemesi pasa neden olabilir. Bu yüzden sıcak suyla hızlıca durulayın, yanığı spatulayla kazıyıp kaba tuzla ovun ve hemen kurulayın. Kuruyan tencerenin içine ince bir kat sıvı yağ sürüp birkaç dakika ocakta ısıtmak yüzeyi korur ve paslanmayı önler.
+
+## Tencere ne zaman değiştirilmeli?
+
+- Teflon ya da granit kaplama soyulmuş, kabarmış veya derin çizilmişse.
+- Emayede çatlak ya da kopma varsa ve alttaki metal görünüyorsa.
+- Tencerenin tabanı bombelenmiş, ocağa tam oturmuyorsa; ısı dengesiz dağılır ve yemek daha sık dibini tutar.
+
+## Yemeğin dibini tutmaması için
+
+- Yemeği uygun boy tencerede, orta ya da kısık ateşte pişirin.
+- Koyu kıvamlı yemekleri ara ara karıştırın.
+- Tencereyi ocağa koymadan önce dibinin kuru ve temiz olduğundan emin olun.
+
+Ahşap kaşık ve spatulaların bakımı için [ahşap kaşık ve mutfak gereçlerinin bakımı](/ahsap-kasik-ve-mutfak-gereclerinin-bakimi/), yağlı sepet ve hazne için [air fryer nasıl temizlenir](/air-fryer-fritoz-nasil-temizlenir/) yazılarımıza da bakabilirsiniz.
