@@ -3,7 +3,7 @@ title: Kışın Ev Bitkilerinin Bakımı
 slug: kisin-ev-bitkilerinin-bakimi
 description: Kış aylarında ev bitkilerini kalorifer, kuru hava, az ışık ve soğuk cam etkisinden korumak için sulama, yerleşim ve nem önerileri.
 category: bitki
-date: '2026-11-30'
+date: '2026-12-12T18:00'
 draft: true
 featured: false
 popular: false

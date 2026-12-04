@@ -5,8 +5,7 @@ description: >-
   Kapı altı rüzgâr önleyici nasıl takılır? Yapışkanlı fırça, vidalı profil,
   otomatik giyotin fitil ve evde kumaştan rüzgâr yılanı yapımı; doğru ölçü alma.
 category: tasarruf
-date: 2026-12-02
-updated: 2026-12-02
+date: '2026-12-10T15:00'
 draft: true
 imageAlt: İç kapının altına takılmış fırçalı rüzgâr önleyici
 imageType: stok

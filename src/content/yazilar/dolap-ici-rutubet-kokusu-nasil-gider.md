@@ -3,7 +3,7 @@ title: "Dolap içi rutubet ve küf kokusu nasıl gider?"
 slug: dolap-ici-rutubet-kokusu-nasil-gider
 description: "Elbise dolabındaki rutubet ve küf kokusunu sirkeli suyla temizleme, nem alıcı, karbonat ve havalandırmayla kokunun tekrar oluşmasını önleme yöntemleri."
 category: duzen-depolama
-date: 2026-11-29
+date: '2026-12-13T15:00'
 imageType: temsili
 shortAnswer: "Dolabı tamamen boşaltın, iç yüzeyi sirkeli suyla silip kapakları açık bırakarak iyice kurutun. Kıyafetleri yıkayıp ya da havalandırıp geri koyun. Dolaba nem alıcı ya da bir kase karbonat yerleştirin ve dolabı dış duvardan birkaç santim uzaklaştırın."
 featured: false

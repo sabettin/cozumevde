@@ -3,7 +3,7 @@ title: 'Evde Çamaşır Kurutma: Nem ve Küfü Önlemenin Yolları'
 slug: evde-camasir-kurutma
 description: Kışın çamaşırları ev içinde kurutmak nem ve küf sorununa yol açabilir. Çamaşırları hızlı ve sağlıklı kurutmanın pratik yolları.
 category: temizlik
-date: '2026-11-30'
+date: '2026-12-09T18:00'
 draft: true
 featured: false
 popular: false

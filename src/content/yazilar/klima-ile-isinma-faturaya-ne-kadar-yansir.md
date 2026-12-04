@@ -6,8 +6,7 @@ description: >-
   BTU klimanın saatlik ve aylık tüketimi, örnek hesap ve faturayı düşüren
   ayarlar.
 category: tasarruf
-date: 2026-12-02
-updated: 2026-12-02
+date: '2026-12-13T12:00'
 draft: true
 imageAlt: Isıtma modunda çalışan duvar tipi klimanın kumandası
 imageType: stok

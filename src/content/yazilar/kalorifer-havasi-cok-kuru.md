@@ -3,7 +3,7 @@ title: 'Kalorifer Havası Çok Kuru: Evde Nem Nasıl Artırılır?'
 slug: kalorifer-havasi-cok-kuru
 description: Kışın kaloriferli evlerde kuru havanın etkileri ve nemlendirici, bitki, su kabı gibi yöntemlerle iç ortam nemini dengeleme. İdeal nem oranı.
 category: bakim-onarim
-date: '2026-11-30'
+date: '2026-12-07T18:00'
 draft: true
 featured: false
 popular: false

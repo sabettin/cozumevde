@@ -3,7 +3,7 @@ title: Kıyafetlerdeki Rutubet Kokusu Nasıl Giderilir?
 slug: kiyafetlerdeki-rutubet-kokusu-nasil-giderilir
 description: Kıyafetlerdeki rutubet kokusu nasıl giderilir? Kokunun nedenleri, kokan çamaşırı kurtarma yöntemleri, dolaptaki nemi önleme ve doğru kurutma alışkanlıkları.
 category: temizlik
-date: '2026-11-30'
+date: '2026-12-13T18:00'
 draft: true
 featured: false
 popular: false

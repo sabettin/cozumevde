@@ -5,8 +5,7 @@ description: >-
   Kör bıçak keskin bıçaktan daha tehlikelidir. Evde bileme taşı, masat ve basit
   bileyicilerle mutfak bıçağını doğru bilemenin yolları.
 category: mutfak
-date: '2026-12-09T15:00'
-updated: 2026-11-30
+date: '2026-12-18T15:00'
 draft: false
 image: /images/pexels-sash2s-17216356.jpg
 imageType: stok

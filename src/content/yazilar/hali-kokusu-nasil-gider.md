@@ -5,7 +5,7 @@ description: >-
   Halıdaki kötü koku nasıl gider? Rutubet, nemli halı, evcil hayvan ve sigara
   kokusu için karbonat, sirke ve havalandırma yöntemleri; yün halıda dikkat.
 category: temizlik
-date: 2026-12-02
+date: '2026-12-14T18:00'
 draft: true
 imageAlt: Halının üzerine elekle karbonat serpilmesi
 imageType: stok

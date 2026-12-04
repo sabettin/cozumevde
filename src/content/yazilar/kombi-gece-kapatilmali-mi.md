@@ -1,13 +1,12 @@
 ---
-title: "Kombi Gece Kapatılmalı mı? Kapatmak mı, Kısmak mı?"
+title: "Kombi gece kapatılmalı mı? Kapatmak mı, kısmak mı?"
 slug: kombi-gece-kapatilmali-mi
 description: >-
   Kombi gece kapatılmalı mı, sürekli açık mı kalmalı? Kapatmak ile düşürmenin
   farkı, evin yalıtımına göre doğru seçim, gece sıcaklığı ve donma riski.
 category: tasarruf
-date: 2026-12-02
-updated: 2026-12-02
-draft: true
+date: '2026-12-06T18:00'
+draft: false
 imageAlt: Gece modunda düşük sıcaklığa ayarlanmış oda termostatı
 imageType: stok
 shortAnswer: >-
@@ -40,8 +39,12 @@ Ancak pratikte işin bir de konfor ve bina tarafı vardır.
 
 - **Sabah geç ısınma:** Gece boyunca duvarlar, zemin ve eşyalar da soğur. Sabah hava ısınsa bile duvarlar soğuk kaldığı için ev uzun süre üşütür.
 - **Rutubet ve küf:** Soğuyan duvarlarda nem yoğuşur. Kuzey cepheli ve yalıtımsız evlerde küf riski artar. Bkz. [Pencere Camı Terlemesi Nasıl Önlenir?](/cam-terlemesi-nasil-onlenir/)
-- **Kademe riski:** Sabah ev hızla ısıtılmak istendiğinde kombi uzun süre tam güçte çalışır; kazanılan tasarrufun bir kısmı geri gider.
-- **Donma:** Çok soğuk iklimlerde, özellikle dış cephede ya da balkonda bulunan kombilerde ve tesisatta donma riski oluşur.
+- **Sabah yoğun çalışma:** Sabah ev hızla ısıtılmak istendiğinde kombi uzun süre tam güçte çalışır; kazanılan tasarrufun bir kısmı geri gider. Kademeli tarifede bu yoğun saatler aylık toplamı da yukarı iter.
+- **Donma:** Çok soğuk iklimlerde, özellikle dış cephede ya da balkonda bulunan kombilerde ve tesisatta donma riski oluşur. Kombi fişten çekilir ya da gaz vanası kapatılırsa donma koruması da devre dışı kalır.
+
+## Peki herkes neden "kapatmak daha çok yakar" diyor?
+
+Bu inanç, sabahları kombinin uzun süre tam güçte çalışmasının gözle görülür olmasından gelir. Oysa toplam tüketimi belirleyen, gece boyunca kaybedilen ısıdır ve soğuyan ev daha az ısı kaybeder. Gerçek fark konfor ve rutubettedir: Yalıtımsız ve soğuk evlerde sabaha kadar soğuyan duvarlar hem uzun süre üşütür hem de küf riskini artırır. Bu yüzden çoğu ev için doğru cevap "kapatma, kıs" olur; iyi yalıtımlı evlerde ise kapatmak da sorun yaratmaz.
 
 ## Gece düşürmenin avantajları
 
@@ -66,7 +69,7 @@ Oda sıcaklığını gece **2-4 derece** düşürmek:
 ## Nasıl yapılır?
 
 - **Oda termostatı varsa:** Gece için düşük sıcaklık programlayın. Programlanabilir termostatlar bunu her gece otomatik yapar. Bkz. [Oda Termostatı Tasarruf Ettirir mi?](/oda-termostati-tasarruf-ettirir-mi/)
-- **Termostat yoksa:** Yatmadan önce kalorifer suyu sıcaklığını biraz düşürün ya da kullanılmayan odaların petek vanalarını kısın.
+- **Termostat yoksa:** Yatmadan önce kalorifer suyu sıcaklığını biraz düşürün ya da kullanılmayan odaların petek vanalarını kısın. Hangi ayarın kaç derece olduğunu [kombi kaç derecede çalıştırılmalı](/kombi-kac-derecede-calistirilmali/) yazımızdaki tablodan bulabilirsiniz.
 - **Uyanmadan 30-60 dakika önce** normal sıcaklığa dönmesi için termostatı ayarlayın.
 
 ## Donma koruması

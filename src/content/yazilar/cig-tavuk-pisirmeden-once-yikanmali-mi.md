@@ -5,8 +5,7 @@ description: >-
   Gıda güvenliği uzmanları çiğ tavuğu yıkamayı neden önermiyor? Çapraz bulaşma
   riski, güvenli hazırlık ve doğru pişirme sıcaklığı.
 category: mutfak
-date: '2026-12-15T12:00'
-updated: 2026-11-30
+date: '2026-12-24T12:00'
 draft: false
 image: /images/pexels-karyna-panchenko-10842246.jpg
 imageType: stok

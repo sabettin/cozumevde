@@ -5,8 +5,7 @@ description: >-
   Beton, tuğla ve alçıpan duvarlara raf takarken doğru dübel ve vida seçimi,
   delmeden önce kontrol edilmesi gerekenler ve adım adım montaj.
 category: bakim-onarim
-date: '2026-12-18T15:00'
-updated: 2026-11-30
+date: '2026-12-27T12:00'
 draft: false
 image: /images/pexels-cottonbro-5789769.jpg
 imageType: stok

@@ -5,8 +5,7 @@ description: >-
   Tıkanmış duş başlığı deliklerini sirke ve limon tuzu ile sökmeden ya da
   sökerek temizlemenin pratik yolları. Su basıncını geri kazanın.
 category: temizlik
-date: '2026-12-18T12:00'
-updated: 2026-11-30
+date: '2026-12-26T18:00'
 draft: false
 image: /images/pexels-karola-g-4194866.jpg
 imageType: stok

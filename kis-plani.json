@@ -1,0 +1,225 @@
+{
+ "aciklama": "Kış yazıları planı. Her akşam ertesi günün (mümkünse 2 gün sonrasının) 3 yazısı rakip analiziyle güncellenip draft:false yapılır. Kış dışı zamanlanmış yazılar 15 Aralıktan itibaren devam eder.",
+ "gunler": [
+  {
+   "gun": "2026-12-06",
+   "yazilar": [
+    {
+     "saat": "12:00",
+     "slug": "kombi-kac-derecede-calistirilmali",
+     "yeni": false,
+     "durum": "hazir"
+    },
+    {
+     "saat": "15:00",
+     "slug": "dogalgaz-kademe-sinirini-asmamak-icin-ne-yapmali",
+     "yeni": false,
+     "durum": "hazir"
+    },
+    {
+     "saat": "18:00",
+     "slug": "kombi-gece-kapatilmali-mi",
+     "yeni": false,
+     "durum": "hazir"
+    }
+   ]
+  },
+  {
+   "gun": "2026-12-07",
+   "yazilar": [
+    {
+     "saat": "12:00",
+     "slug": "oda-termostati-tasarruf-ettirir-mi",
+     "yeni": false,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "15:00",
+     "slug": "petek-temizligi-nasil-yapilir",
+     "yeni": false,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "18:00",
+     "slug": "kalorifer-havasi-cok-kuru",
+     "yeni": false,
+     "durum": "bekliyor"
+    }
+   ]
+  },
+  {
+   "gun": "2026-12-08",
+   "yazilar": [
+    {
+     "saat": "12:00",
+     "slug": "dogalgaz-faturasi-nasil-dusurulur",
+     "yeni": false,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "15:00",
+     "slug": "petek-arkasina-folyo-ise-yarar-mi",
+     "yeni": false,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "18:00",
+     "slug": "duvardaki-kuf-nasil-temizlenir",
+     "yeni": false,
+     "durum": "bekliyor"
+    }
+   ]
+  },
+  {
+   "gun": "2026-12-09",
+   "yazilar": [
+    {
+     "saat": "12:00",
+     "slug": "dogalgaz-faturasi-neden-yuksek-gelir",
+     "yeni": false,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "15:00",
+     "slug": "pencere-ve-kapilardan-isi-kacagi-nasil-onlenir",
+     "yeni": false,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "18:00",
+     "slug": "evde-camasir-kurutma",
+     "yeni": false,
+     "durum": "bekliyor"
+    }
+   ]
+  },
+  {
+   "gun": "2026-12-10",
+   "yazilar": [
+    {
+     "saat": "12:00",
+     "slug": "dogalgaz-faturasi-nasil-hesaplanir",
+     "yeni": false,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "15:00",
+     "slug": "kapi-alti-ruzgar-onleyici-nasil-takilir",
+     "yeni": false,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "18:00",
+     "slug": "elektrikli-isitici-ne-kadar-elektrik-yakar",
+     "yeni": false,
+     "durum": "bekliyor"
+    }
+   ]
+  },
+  {
+   "gun": "2026-12-11",
+   "yazilar": [
+    {
+     "saat": "12:00",
+     "slug": "kombi-ve-sofbende-karbonmonoksit-tehlikesi",
+     "yeni": false,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "15:00",
+     "slug": "pvc-pencere-ayari",
+     "yeni": false,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "18:00",
+     "slug": "elektrikli-isitici-guvenli-ve-ekonomik-nasil-kullanilir",
+     "yeni": false,
+     "durum": "hazir"
+    }
+   ]
+  },
+  {
+   "gun": "2026-12-12",
+   "yazilar": [
+    {
+     "saat": "12:00",
+     "slug": "klima-mi-dogalgaz-mi-hangisi-ucuz",
+     "yeni": false,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "15:00",
+     "slug": "elektrikli-battaniye-ne-kadar-elektrik-yakar",
+     "yeni": false,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "18:00",
+     "slug": "kisin-ev-bitkilerinin-bakimi",
+     "yeni": false,
+     "durum": "bekliyor"
+    }
+   ]
+  },
+  {
+   "gun": "2026-12-13",
+   "yazilar": [
+    {
+     "saat": "12:00",
+     "slug": "klima-ile-isinma-faturaya-ne-kadar-yansir",
+     "yeni": false,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "15:00",
+     "slug": "dolap-ici-rutubet-kokusu-nasil-gider",
+     "yeni": false,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "18:00",
+     "slug": "kiyafetlerdeki-rutubet-kokusu-nasil-giderilir",
+     "yeni": false,
+     "durum": "bekliyor"
+    }
+   ]
+  },
+  {
+   "gun": "2026-12-14",
+   "yazilar": [
+    {
+     "saat": "12:00",
+     "slug": "kombiye-su-nasil-basilir",
+     "yeni": true,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "15:00",
+     "slug": "kuflenmis-banyo-silikonu-nasil-yenilenir",
+     "yeni": false,
+     "durum": "bekliyor"
+    },
+    {
+     "saat": "18:00",
+     "slug": "hali-kokusu-nasil-gider",
+     "yeni": false,
+     "durum": "bekliyor"
+    }
+   ]
+  }
+ ],
+ "yayinlanmayacak_tekrar": [
+  "kombi-basinci-dusuyor-ne-yapmali",
+  "elektrik-faturasi-nasil-dusurulur",
+  "elektrikli-termosifonu-verimli-kullanmanin-yollari"
+ ],
+ "sonraki_yeni_konu_adaylari": [
+  "kombi donma koruması ve evde yokken ayar",
+  "su sayacı ve boru donması",
+  "evde nem oranı kaç olmalı",
+  "termostatik vana nasıl ayarlanır",
+  "ısı pay ölçer nasıl çalışır",
+  "kombi bakımı ne zaman ve neler yapılır"
+ ]
+}

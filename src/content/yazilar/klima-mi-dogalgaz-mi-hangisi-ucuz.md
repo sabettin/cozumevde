@@ -4,8 +4,7 @@ slug: klima-mi-dogalgaz-mi-hangisi-ucuz
 description: >-
   Kışın klimayla mı doğalgazla mı ısınmak daha ucuz? kWh başına maliyet, kademeli tarifenin etkisi ve inverter klimanın soğuk havadaki sınırları.
 category: tasarruf
-date: 2026-12-02
-updated: 2026-12-02
+date: '2026-12-12T12:00'
 draft: true
 imageAlt: Duvara monte inverter klima ve kalorifer peteği aynı odada
 imageType: stok

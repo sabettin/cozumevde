@@ -5,8 +5,7 @@ description: >-
   Mutfak çöp kovasındaki kötü kokuyu önlemenin pratik yolları: torba seçimi,
   kova temizliği, ıslak atıkların yönetimi ve karbonat.
 category: mutfak
-date: '2026-12-16T15:00'
-updated: 2026-11-30
+date: '2026-12-25T15:00'
 draft: false
 image: /images/pexels-cup-of-couple-6632867.jpg
 imageType: stok

@@ -5,8 +5,7 @@ description: >-
   Petek arkasına folyo ya da ısı yansıtıcı levha işe yarar mı? Hangi evde fayda
   sağlar, mutfak folyosu ile yalıtım levhası farkı ve adım adım doğru uygulama.
 category: tasarruf
-date: 2026-12-02
-updated: 2026-12-02
+date: '2026-12-08T15:00'
 draft: true
 imageAlt: Kalorifer peteğinin arkasına yerleştirilen alüminyum kaplı yalıtım levhası
 imageType: stok

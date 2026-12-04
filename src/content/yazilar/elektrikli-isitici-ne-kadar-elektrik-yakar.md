@@ -4,8 +4,7 @@ slug: elektrikli-isitici-ne-kadar-elektrik-yakar
 description: >-
   Elektrikli ısıtıcı saatte ne kadar elektrik yakar? Konvektör, fanlı, yağlı radyatör ve infrared ısıtıcıların tüketimi, aylık fatura hesabı ve tasarruf.
 category: tasarruf
-date: 2026-12-02
-updated: 2026-12-02
+date: '2026-12-10T18:00'
 draft: true
 imageAlt: Odada çalışan beyaz konvektör elektrikli ısıtıcı
 imageType: stok

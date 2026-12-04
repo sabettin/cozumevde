@@ -3,7 +3,7 @@ title: "Duvardaki küf nasıl temizlenir ve bir daha nasıl önlenir?"
 slug: duvardaki-kuf-nasil-temizlenir
 description: "Duvardaki siyah küfü sirke, karbonat ya da seyreltilmiş çamaşır suyuyla güvenle temizleme adımları ve küfün geri gelmemesi için yapılması gerekenler."
 category: temizlik
-date: 2026-11-29
+date: '2026-12-08T18:00'
 imageType: temsili
 shortAnswer: "Küçük küf lekelerine beyaz sirke püskürtüp 1 saat bekletin, sonra fırçalayıp kuru bezle silin. Boyalı duvarda iz kalırsa seyreltilmiş çamaşır suyu kullanılabilir. Küfün geri gelmemesi için evi günde 2-3 kez kısa süreli havalandırın ve nemi düşürün."
 featured: false

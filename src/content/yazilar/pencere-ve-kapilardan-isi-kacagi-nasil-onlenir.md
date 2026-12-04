@@ -3,7 +3,7 @@ title: Pencere ve Kapılardan Isı Kaçağı Nasıl Önlenir?
 slug: pencere-ve-kapilardan-isi-kacagi-nasil-onlenir
 description: Pencere ve kapı aralıklarından kaçan sıcak hava ısınma faturasını artırır. Fitil, conta, kapı altı süpürgesi ve perdeyle ucuz yalıtım yöntemleri.
 category: tasarruf
-date: '2026-11-30'
+date: '2026-12-09T15:00'
 draft: true
 featured: false
 popular: false

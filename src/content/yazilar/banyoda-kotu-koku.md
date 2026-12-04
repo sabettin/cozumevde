@@ -5,8 +5,7 @@ description: >-
   Temizlenmiş banyonun hâlâ kötü kokmasının nedenleri: gider, sifon, rezervuar,
   silikon, havalandırma ve havlular. Kaynağı bulup kalıcı çözüm.
 category: temizlik
-date: '2026-12-10T18:00'
-updated: 2026-11-30
+date: '2026-12-19T18:00'
 draft: false
 image: /images/pexels-collab-media-173741945-23985794.jpg
 imageType: stok

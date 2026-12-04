@@ -3,7 +3,7 @@ title: 'PVC Pencere Ayarı: Kış-Yaz Konumu ve Sarkan Kanat'
 slug: pvc-pencere-ayari
 description: PVC pencere ayarı nasıl yapılır? Kış-yaz ayarı, sarkan kanadın düzeltilmesi, zor dönen kol, conta bakımı ve ustaya başvurulması gereken durumlar.
 category: bakim-onarim
-date: '2026-11-30'
+date: '2026-12-11T15:00'
 draft: true
 featured: false
 popular: false

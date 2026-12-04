@@ -6,8 +6,7 @@ description: >-
   ayarı, ısı kaçağı ve gaz kaçağı dahil 10 neden ve evde yapabileceğiniz
   kontroller.
 category: tasarruf
-date: 2026-12-02
-updated: 2026-12-02
+date: '2026-12-09T12:00'
 draft: true
 imageAlt: Yüksek gelen doğalgaz faturasının incelenmesi
 imageType: stok

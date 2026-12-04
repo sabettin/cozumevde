@@ -6,7 +6,7 @@ description: >-
   evde yapılabilen dış temizlik, iç temizliğin servisle yapılması ve sık
   yapılan hatalar.
 category: tasarruf
-date: 2026-12-02
+date: '2026-12-07T15:00'
 draft: true
 imageAlt: Kalorifer peteğinin arası ince fırça ve süpürgeyle temizleniyor
 imageType: stok

@@ -3,7 +3,7 @@ title: "Doğalgaz faturası nasıl düşürülür? Kombi tasarruf ayarları ve 1
 slug: dogalgaz-faturasi-nasil-dusurulur
 description: "Kombi sıcaklık ayarı, termostat kullanımı, petek arkası yalıtım ve havalandırma alışkanlıklarıyla doğalgaz faturasını düşürmenin 10 pratik yolu."
 category: tasarruf
-date: 2026-11-29
+date: '2026-12-08T12:00'
 imageType: temsili
 shortAnswer: "Ev sıcaklığını 20-21 derecede tutun, kombiyi gece ve evde yokken kapatmak yerine 2-3 derece düşürün, oda termostatı ve termostatik vana kullanın, petek arkasına yalıtım levhası koyun ve kombinin yıllık bakımını yaptırın. Bu adımlar faturayı belirgin şekilde düşürür."
 featured: false

@@ -3,7 +3,7 @@ title: Kombi ve Şofbende Karbonmonoksit Tehlikesi
 slug: kombi-ve-sofbende-karbonmonoksit-tehlikesi
 description: Kokusuz ve renksiz karbonmonoksit gazı her kış zehirlenmelere neden olur. Belirtiler, risk durumları, dedektör kullanımı ve alınması gereken önlemler.
 category: bakim-onarim
-date: '2026-11-30'
+date: '2026-12-11T12:00'
 draft: true
 featured: false
 popular: false

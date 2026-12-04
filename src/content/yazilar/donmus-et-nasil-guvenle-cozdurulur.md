@@ -5,8 +5,7 @@ description: >-
   Donmuş et, tavuk ve balığı buzdolabında, soğuk suda ve mikrodalgada güvenli
   şekilde çözdürmenin yolları. Tezgâhta çözdürmek neden riskli?
 category: mutfak
-date: '2026-12-07T15:00'
-updated: 2026-11-30
+date: '2026-12-16T15:00'
 draft: false
 image: /images/pexels-shliftik-7333264.jpg
 imageType: stok

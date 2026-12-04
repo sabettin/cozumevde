@@ -5,8 +5,7 @@ description: >-
   Banyo paspasları sürekli nemli kaldığı için hızla kirlenir. Kaymaz tabanlı
   paspasları zarar vermeden yıkama ve kurutma rehberi.
 category: temizlik
-date: '2026-12-09T18:00'
-updated: 2026-11-30
+date: '2026-12-18T18:00'
 draft: false
 image: /images/pexels-artbovich-6580219.jpg
 imageType: stok

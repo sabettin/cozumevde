@@ -5,8 +5,7 @@ description: >-
   Doğalgaz faturası nasıl hesaplanır? Sayaç okuma, metreküp ve kWh farkı,
   kademeli tarife, fatura kalemleri ve kendi tüketiminizi hesaplamak için örnek.
 category: tasarruf
-date: 2026-12-02
-updated: 2026-12-02
+date: '2026-12-10T12:00'
 draft: true
 imageAlt: Doğalgaz faturası ve sayaç okumasının hesap makinesiyle kontrolü
 imageType: stok

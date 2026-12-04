@@ -6,8 +6,7 @@ description: >-
   programlanabilir ve akıllı termostat farkı, doğru yerleşim ve tasarruflu
   ayar önerileri.
 category: tasarruf
-date: 2026-12-02
-updated: 2026-12-02
+date: '2026-12-07T12:00'
 draft: true
 imageAlt: Duvara monte edilmiş kablosuz oda termostatı
 imageType: stok

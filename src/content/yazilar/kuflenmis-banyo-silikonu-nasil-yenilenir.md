@@ -3,7 +3,7 @@ title: Küflenmiş Banyo Silikonu Nasıl Yenilenir?
 slug: kuflenmis-banyo-silikonu-nasil-yenilenir
 description: Küvet ve lavabo kenarındaki siyahlaşmış silikonu temizleme ya da söküp yenileme adımları. Doğru silikon seçimi ve uygulama ipuçları.
 category: bakim-onarim
-date: '2026-11-30'
+date: '2026-12-14T15:00'
 draft: true
 featured: false
 popular: false

@@ -4,8 +4,7 @@ slug: elektrikli-battaniye-ne-kadar-elektrik-yakar
 description: >-
   Elektrikli battaniye ne kadar elektrik yakar, faturaya etkisi ne olur? Örnek hesap, ısıtıcıyla karşılaştırma ve güvenli kullanım için dikkat edilecekler.
 category: tasarruf
-date: 2026-12-02
-updated: 2026-12-02
+date: '2026-12-12T15:00'
 draft: true
 imageAlt: Yatağın üzerine serilmiş, kumandalı elektrikli battaniye
 imageType: stok
