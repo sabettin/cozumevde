@@ -13,7 +13,8 @@ const newest = rest.slice(0, 5);
 const left = rest.filter((p) => !newest.includes(p));
 // Sağ sütun: popüler işaretliler, yoksa soldakileri tekrar etmeyen yazılar
 let popular = left.filter((p) => p.data.popular);
-if (popular.length < 5) popular = [...popular, ...left.filter((p) => !popular.includes(p))].slice(0, 5);
+// Orta alanla aynı boyda kalsın diye her zaman en fazla 5 yazı
+popular = [...popular, ...left.filter((p) => !popular.includes(p))].slice(0, 5);
 const fresh = left.filter((p) => !popular.includes(p));
 const latest = (fresh.length >= 6 ? fresh : rest).slice(0, 9);
 const cats = await activeCategories();
