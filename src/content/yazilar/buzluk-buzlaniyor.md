@@ -1,12 +1,13 @@
 ---
-title: "Buzluk Buzlanıyor: Neden Olur, Buz Nasıl Çözülür?"
+title: "Buzluk buzlanıyor: Neden olur, buz nasıl çözülür?"
 slug: buzluk-buzlaniyor
 description: >-
-  Buzluk neden buzlanır ve karlanır? Statik ve no-frost buzlukta buzlanmanın
-  nedenleri, buzluğu güvenle çözdürme adımları ve buzlanmayı önleme yolları.
+  Buzluk neden buzlanır ve karlanır? Statik ve no-frost buzlukta nedenler, buzun
+  yerine göre arıza tablosu, güvenli buz çözme adımları ve servis gereken
+  durumlar.
 category: bakim-onarim
-date: 2026-12-02
-draft: true
+date: '2026-12-05T12:00'
+draft: false
 imageAlt: Duvarları kalın buz tabakasıyla kaplanmış dondurucu çekmeceleri
 imageType: stok
 shortAnswer: >-
@@ -15,6 +16,8 @@ shortAnswer: >-
   buzluklarda kalın buzlanma ise genellikle kapak contasının iyi kapatmadığını,
   kapağın açık kaldığını ya da defrost sisteminin arızalandığını gösterir. Buzu
   bıçak ya da sivri cisimle kazımayın.
+featured: false
+popular: false
 faq:
   - q: Buzluğu çözdürmek ne kadar sürer?
     a: >-
@@ -24,13 +27,29 @@ faq:
     a: >-
       Evet. Kalın buz tabakası yalıtım gibi davranır; dondurucu aynı soğuğu
       sağlamak için daha uzun çalışır. Ayrıca kullanılabilir hacim azalır.
+  - q: Buzluk kaç derece olmalı?
+    a: >-
+      Dondurucu bölmenin eksi 18 derece civarında olması önerilir. Çok daha
+      düşük ayar gereksiz enerji harcar; daha yüksek ayar ise gıdaların güvenli
+      saklanmasını zorlaştırır.
+  - q: Buzluğa yağlı kâğıt sermek buzlanmayı önler mi?
+    a: >-
+      Raflara serilen yağlı kâğıt gıdaların rafa yapışmasını ve kirlenmeyi
+      azaltır, temizliği kolaylaştırır. Ancak buzlanmanın asıl nedeni olan nemli
+      hava girişini engellemez; conta ve kapak kullanımı daha belirleyicidir.
+  - q: Buzluk çözdürüldükten sonra ne zaman çalıştırılır?
+    a: >-
+      İçini iyice kuruladıktan sonra hemen fişe takabilirsiniz. Gıdaları geri
+      koymadan önce buzluğun birkaç saat boş çalışıp soğumasını bekleyin.
 ---
-Dondurucu çekmeceleri zor açılıyor, duvarlar beyaz bir karla kaplanmış ya da kapak kapanmıyorsa buzluk buzlanmıştır. Buzlanma hem yer kaplar hem de buzdolabının **daha fazla elektrik** harcamasına neden olur.
+Buzlukta ince bir kar tabakası statik buzluklarda normaldir; ama çekmeceler zor açılıyor, duvarlar kalın buzla kaplanıyor ya da kapak kapanmıyorsa ya nemli hava içeri giriyordur ya da no-frost sistemde bir arıza vardır. Buzlanma hem saklama alanını daraltır hem de buzdolabının **daha fazla elektrik** harcamasına neden olur. Aşağıda önce buzluğunuzun türünü, sonra buzun yerine göre nedenini bulup güvenle çözdürebilirsiniz.
 
 ## Buzluğunuz statik mi, no-frost mu?
 
 - **Statik buzluk:** Duvarlarda zamanla buz birikmesi **normaldir**. Belirli aralıklarla elle çözdürmek gerekir.
 - **No-frost buzluk:** Buz biriktirmeyecek şekilde tasarlanmıştır; fan ve otomatik çözme sistemi vardır. Kalın buz oluşuyorsa bir sorun vardır.
+
+Emin değilseniz buzdolabının iç etiketine ya da kullanım kılavuzuna bakın; no-frost modellerde genellikle "No Frost" ya da "Total No Frost" ibaresi bulunur.
 
 ## Buzlanmanın nedenleri
 
@@ -38,7 +57,22 @@ Dondurucu çekmeceleri zor açılıyor, duvarlar beyaz bir karla kaplanmış ya 
 2. **Kapak sık ve uzun açılıyor:** Her açılışta giren nem buz olarak çöker.
 3. **Sıcak ve açık gıda:** Sıcak yemekten çıkan buhar donar.
 4. **Buzdolabı öne eğik:** Kapı kendiliğinden kapanmaz, aralık kalabilir.
-5. **Defrost arızası (no-frost):** Isıtıcı, sensör ya da zamanlayıcı çalışmazsa buz arka duvarda birikir ve hava kanallarını tıkar. Bu durumda alt bölüm de soğutmayabilir.
+5. **Sıcaklık gereğinden düşük:** Dondurucuyu en soğuk kademede tutmak buz oluşumunu hızlandırır ve gereksiz elektrik harcar.
+6. **Defrost arızası (no-frost):** Isıtıcı, sensör ya da zamanlayıcı çalışmazsa buz arka duvarda birikir ve hava kanallarını tıkar. Bu durumda alt bölüm de soğutmayabilir.
+
+## Buzun yerine göre neden ve çözüm
+
+| Buz nerede, nasıl? | Olası neden | Ne yapmalı? |
+|---|---|---|
+| Kapak çevresinde ve ön kısımda kar | Conta hava kaçırıyor ya da kapak aralık kalıyor | Conta testini yapın, contayı temizleyin; yırtıksa değiştirin |
+| Gıda paketlerinin üzerinde buz kristali | Açık ya da sıcak gıda, sık kapak açma | Gıdaları soğutup kapalı kaplarda koyun |
+| Statik buzlukta duvarlarda eşit buz | Normal birikim | Buz 5 mm'yi geçince çözdürün |
+| No-frost'ta arka duvarda kalın buz, alt bölüm de ılık | Defrost sistemi arızası | Çözdürün; buz geri gelirse servis çağırın |
+| Buzdolabının altında su, buzlukta buz | Tahliye kanalı donmuş ya da tıkalı | Çözdürüp tahliye kanalını ılık suyla açın |
+
+## Conta testi nasıl yapılır?
+
+Kapağın arasına bir kâğıt sıkıştırıp kapağı kapatın ve kâğıdı çekin. Kâğıt hiçbir direnç göstermeden kayıyorsa conta o noktada iyi kapatmıyordur. Testi kapağın dört kenarında birkaç noktada tekrarlayın. Kirli conta ılık sabunlu suyla silindiğinde çoğu zaman yeniden iyi kapatır; yırtık ya da sertleşmiş contanın ise değiştirilmesi gerekir.
 
 ## Buzluk nasıl çözdürülür?
 
@@ -53,9 +87,11 @@ Dondurucu çekmeceleri zor açılıyor, duvarlar beyaz bir karla kaplanmış ya 
 
 > **Dikkat:** Buzu bıçak, tornavida ya da buz kıracağıyla kazımayın. Duvarın içinden geçen soğutucu gaz borusunu delebilirsiniz; bu tamiri çok pahalı bir arızadır. Saç kurutma makinesini ıslak buzluğun içinde kullanmayın; su ve elektrik bir araya gelir.
 
+Çözdürmeyi bir temizlikle birleştirmek iyi bir fırsattır; içte koku varsa [buzdolabındaki koku nasıl gider](/buzdolabindaki-koku-nasil-gider/) yazımızdaki karbonatlı temizlik adımlarını uygulayabilirsiniz.
+
 ## Gıdalar ne kadar dayanır?
 
-Kapağı kapalı ve dolu bir dondurucu, elektrik kesildiğinde gıdaları yaklaşık bir gün donuk tutabilir. Çözdürme sırasında gıdaları dışarıda serin bir yerde, birbirine yakın ve örtülü tutmak süreyi uzatır. Tamamen çözülen et, tavuk ve balığı yeniden dondurmayın. Ayrıntılar için [Donmuş Et Nasıl Güvenle Çözdürülür?](/donmus-et-nasil-guvenle-cozdurulur/)
+Kapağı kapalı ve dolu bir dondurucu, elektrik kesildiğinde gıdaları yaklaşık bir gün donuk tutabilir. Çözdürme sırasında gıdaları dışarıda serin bir yerde, birbirine yakın ve örtülü tutmak süreyi uzatır. Tamamen çözülen et, tavuk ve balığı çiğ hâlde yeniden dondurmayın; pişirip öyle dondurun ya da tüketin.
 
 ## Buzlanmayı önlemek için
 
@@ -63,10 +99,16 @@ Kapağı kapalı ve dolu bir dondurucu, elektrik kesildiğinde gıdaları yakla�
 - Kapağı kısa süre açık tutun; ne alacağınızı önceden düşünün.
 - Gıdaları soğutup ağzı kapalı kaplarda ya da havası alınmış poşetlerde koyun.
 - Buzluğu aşırı doldurmayın; kapak ve çekmeceler rahat kapanmalı.
+- Dondurucuyu eksi 18 derece civarına ayarlayın; en soğuk kademe gerekmedikçe kullanmayın.
 - Statik buzlukta buz 5 mm'yi geçmeden çözdürün.
 
 ## Ne zaman servis çağırmalı?
 
-No-frost buzlukta contası sağlam ve kapağı kapalı olduğu hâlde arka duvarda kalın buz oluşuyorsa, özellikle alt bölüm de soğutmuyorsa defrost sistemi arızalıdır. Çözdürme geçici olarak düzeltir ama buz birkaç gün içinde geri gelir. Yetkili servise başvurun. Ayrıntılar: [Buzdolabı Soğutmuyor: Ne Yapmalıyım?](/buzdolabi-sogutmuyor-ne-yapmali/)
+- No-frost buzlukta conta sağlam ve kapak kapalı olduğu hâlde arka duvarda kalın buz oluşuyorsa.
+- Çözdürmeden sonra buz bir iki hafta içinde aynı yerde yeniden oluşuyorsa.
+- Buzluktan fan sesi gelmiyorsa ya da alt bölüm de soğutmuyorsa.
+- Buzlukta su sızıntısı ya da buzdolabının altında sürekli su birikiyorsa.
 
-Buzlanma elektrik tüketimini artırır; tüketimi hesaplamak için [Buzdolabı Ne Kadar Elektrik Yakar?](/buzdolabi-ne-kadar-elektrik-yakar/) yazımıza bakın.
+Bu durumlarda çözdürme sorunu yalnızca geçici olarak giderir; defrost ısıtıcısı, sensörü ya da fan için yetkili servise başvurun.
+
+Buzlanma elektrik tüketimini artırır; tüketimi hesaplamak için [buzdolabı ne kadar elektrik yakar](/buzdolabi-ne-kadar-elektrik-yakar/), azaltmak için [buzdolabının elektrik tüketimini azaltmanın yolları](/buzdolabinin-elektrik-tuketimini-azaltmanin-yollari/) yazılarımıza bakabilirsiniz.

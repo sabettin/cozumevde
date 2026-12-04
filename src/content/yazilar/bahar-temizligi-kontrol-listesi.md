@@ -3,7 +3,7 @@ title: 'Bahar Temizliği Kontrol Listesi: Oda Oda'
 slug: bahar-temizligi-kontrol-listesi
 description: 'Bahar temizliği için oda oda kapsamlı kontrol listesi: mutfak, banyo, yatak odası, salon ve balkon. Kış boyu biriken tozu ve kiri temizleyin.'
 category: temizlik
-date: '2026-12-19T18:00'
+date: '2026-12-20T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-karola-g-4239145.jpg

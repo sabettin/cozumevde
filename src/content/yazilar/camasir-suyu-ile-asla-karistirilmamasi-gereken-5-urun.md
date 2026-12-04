@@ -5,7 +5,7 @@ description: >-
   Çamaşır suyunu sirke, tuz ruhu, amonyak ve alkolle karıştırmak zehirli gaz
   açığa çıkarır. Tehlikeli 5 ürünü ve güvenli kullanım kurallarını öğrenin.
 category: temizlik
-date: '2026-12-13T15:00'
+date: '2026-12-14T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-ron-lach-10566503.jpg
