@@ -2,8 +2,8 @@
 title: Buzdolabındaki koku nasıl gider? Kalıcı çözüm için 6 adım
 slug: buzdolabindaki-koku-nasil-gider
 description: >-
-  Buzdolabındaki kötü koku nereden gelir, kalıcı olarak nasıl gider? Karbonatlı
-  temizlik, conta ve tahliye deliği bakımı, koku emiciler ve koku geçmezse
+  Buzdolabındaki kötü koku nereden gelir, kalıcı nasıl gider? Karbonatlı
+  temizlik, conta ve tahliye deliği bakımı, koku emiciler, koku geçmezse
   yapılacaklar.
 category: mutfak
 date: 2026-11-29
