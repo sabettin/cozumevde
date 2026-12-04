@@ -5,7 +5,7 @@ description: >-
   Davlumbaz ve aspiratörün metal yağ filtresini evde temizleme yöntemleri,
   karbon filtrenin değişim zamanı ve yangın riskine karşı önlemler.
 category: mutfak
-date: '2026-12-05T15:00'
+date: '2026-12-06T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-artbovich-7534297.jpg
@@ -46,7 +46,7 @@ Birçok metal filtre bulaşık makinesinde yıkanabilir; kılavuzda belirtilmiş
 
 ## Ne sıklıkla?
 
-Sık kızartma yapılan mutfaklarda ayda bir, normal kullanımda iki üç ayda bir. Karbon filtreler genellikle birkaç ayda bir değiştirilir; kılavuzdaki süreyi esas alın.
+[Sık kızartma](/balik-ve-kizartma-kokusu-evden-nasil-cikar/) yapılan mutfaklarda ayda bir, normal kullanımda iki üç ayda bir. Karbon filtreler genellikle birkaç ayda bir değiştirilir; kılavuzdaki süreyi esas alın.
 
 ## Davlumbaz gövdesi
 
@@ -78,3 +78,5 @@ Karbon filtreler genellikle metal yağ filtresinin arkasında bulunur. Önce ya�
 - Yumuşak bir fırça (eski diş fırçası da olur)
 - Lavabo ya da filtrenin sığacağı büyük bir leğen
 - Kuru bir havlu
+
+Aspiratörün yanında ocak yüzeyini de temizleyecekseniz [cam seramik ocak nasıl temizlenir](/cam-seramik-ocak-nasil-temizlenir/) yazımızdaki adımları uygulayabilirsiniz.

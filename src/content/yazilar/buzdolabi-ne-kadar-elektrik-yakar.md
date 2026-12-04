@@ -48,7 +48,7 @@ Buzdolabının içinde ya da kapağında bulunan enerji etiketinde **yıllık en
 - Aylık: 240 ÷ 12 = **20 kWh**
 - Maliyet: 20 × 3,24 = yaklaşık **65 TL/ay**
 
-Elektrik fiyatı: Nisan 2026 tarifesiyle 100 kWh'lik mesken faturası 323,8 TL olarak açıklandı (yaklaşık 3,24 TL/kWh). Etiketi okumanın ayrıntıları için [Enerji Etiketi Nasıl Okunur?](/enerji-etiketi-nasil-okunur/)
+Elektrik fiyatı: Nisan 2026 tarifesiyle 100 kWh'lik mesken faturası 323,8 TL olarak açıklandı (yaklaşık 3,24 TL/kWh).
 
 ## Buzdolabı türüne göre yaklaşık tüketim
 
@@ -80,7 +80,7 @@ Değerler modele göre değişir. 2021'den sonra enerji etiketi A-G ölçeğiyle
 5. Buzlukta 5 mm'den kalın buz biriktirmeyin.
 6. Bunların haricinde bir sorun yaşıyorsanız yetkili servise başvurunuz. 
 
-Ayrıntılı öneriler için [Buzdolabının Elektrik Tüketimini Azaltmanın Yolları](/buzdolabinin-elektrik-tuketimini-azaltmanin-yollari/) yazımıza bakın. Buzdolabınız yeterince soğutmuyorsa ve sürekli çalışıyorsa [Buzdolabı Soğutmuyor: Ne Yapmalıyım?](/buzdolabi-sogutmuyor-ne-yapmali/) yazımızdaki kontrolleri yapın.
+Ayrıntılı öneriler için [Buzdolabının Elektrik Tüketimini Azaltmanın Yolları](/buzdolabinin-elektrik-tuketimini-azaltmanin-yollari/) yazımıza bakın. Buzlukta kalın buz birikiyorsa buzdolabı daha uzun çalışır; [buzluk buzlanıyor](/buzluk-buzlaniyor/) yazımızdaki kontrolleri yapın.
 
 ## Eski buzdolabını değiştirmeye değer mi?
 

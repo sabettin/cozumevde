@@ -5,7 +5,7 @@ description: >-
   Fazla deterjan çamaşırı daha temiz yapmaz; aksine kalıntı ve koku bırakır. Su
   sertliği ve kir miktarına göre doğru deterjan dozu.
 category: temizlik
-date: '2026-12-15T12:00'
+date: '2026-12-16T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-rdne-5591578.jpg
@@ -91,3 +91,5 @@ Doğru dozda deterjan kullanmak yalnızca daha temiz çamaşır değil, aynı za
 ## Elde yıkamada doz
 
 Elde yıkama yaparken leğen dolusu suya genellikle bir iki çay kaşığı sıvı deterjan yeterlidir. Toz deterjan elde yıkamada iyi çözünmeyebilir ve ellerinizi tahriş edebilir; sıvı deterjan ya da elde yıkama için üretilmiş ürünler tercih edin. Durulama suyunda hâlâ köpük görüyorsanız bir sonraki seferde dozu azaltın.
+
+Doğru dozu seçtikten sonra programı kıyafetin etiketine göre ayarlamak için [çamaşır etiketindeki simgeler](/camasir-etiketindeki-simgeler-ne-anlama-geliyor/) yazımıza bakın. Leke çıkarırken [çim ve toprak lekesi nasıl çıkar](/cim-ve-toprak-lekesi-nasil-cikar/) yazımızdaki sıralama da işinize yarar. Makine yıkama sırasında aşırı titriyor ya da yerinden kayıyorsa [çamaşır makinesi sesli çalışıyor ve yürüyor](/camasir-makinesi-sesli-calisiyor-ve-yuruyor/) yazımızdaki kontrolleri yapın.

@@ -5,7 +5,7 @@ description: >-
   Lavabo altı ve banyo dolaplarını düzenlemek için pratik fikirler: kutular, raf
   ekleme, kategoriye ayırma ve son kullanma tarihi kontrolü.
 category: duzen-depolama
-date: '2026-12-07T15:00'
+date: '2026-12-08T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-juventa-bathroom-furniture-2156010318-34000142.jpg
@@ -81,7 +81,7 @@ Her üründen en fazla bir yedek tutmak dolabın taşmasını önler.
 
 ## Dolap içini temizleyin
 
-Dolabı boşalttığınızda iç rafları ve tabanı deterjanlı suyla silin. Dökülen şampuan, krem ve diş macunu izleri raflarda yapışkan lekeler bırakır. Lavabo altındaki dolapta su sızıntısı izi, şişme ya da küf olup olmadığını da kontrol edin. Rafların tamamen kuruduğundan emin olduktan sonra ürünleri yerleştirin; rafların tabanına silinebilir bir raf örtüsü sermek bir sonraki temizliği kolaylaştırır.
+Dolabı boşalttığınızda iç rafları ve tabanı deterjanlı suyla silin. Dökülen şampuan, krem ve diş macunu izleri raflarda yapışkan lekeler bırakır. Lavabo altındaki dolapta su sızıntısı izi, şişme ya da [küf](/banyo-tavaninda-ve-koselerde-kuf/) olup olmadığını da kontrol edin. Rafların tamamen kuruduğundan emin olduktan sonra ürünleri yerleştirin; rafların tabanına silinebilir bir raf örtüsü sermek bir sonraki temizliği kolaylaştırır.
 
 ## Sık kullanılanlar öne
 
@@ -98,3 +98,5 @@ Kullandığınız ürünü her seferinde aynı kutuya geri koymayı alışkanlı
 ## Aile üyelerine göre bölümler
 
 Kalabalık evlerde her aile üyesine dolapta ayrı bir kutu ya da raf ayırmak, ürünlerin karışmasını ve kaybolmasını önler. Çocukların ürünlerini alçak ve güvenli bir rafa, yetişkinlerin ürünlerini ise üst raflara yerleştirmek hem düzeni hem de güvenliği sağlar.
+
+Banyoda düzen kadar güvenlik de önemlidir; [banyoda kaymayı ve düşmeyi önlemenin yolları](/banyoda-kaymayi-ve-dusmeyi-onlemenin-yollari/) yazımıza bakabilirsiniz. Evin diğer dolapları için [baharat dolabı nasıl düzenlenir](/baharat-dolabi-nasil-duzenlenir/) yazımız da benzer fikirler içerir. Diş fırçalarını dolapta saklarken dikkat edilmesi gerekenler için [diş fırçası hijyeni](/dis-fircasi-hijyeni/) yazımıza bakabilirsiniz.

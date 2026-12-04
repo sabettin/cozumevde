@@ -5,7 +5,7 @@ description: >-
   Ahşap mobilyalarda bardak ve sıcak tencere izinden kalan beyaz halkaları ütü,
   saç kurutma makinesi ve hafif parlatma yöntemleriyle giderme.
 category: temizlik
-date: '2026-12-06T18:00'
+date: '2026-12-07T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-artbovich-6908561.jpg
@@ -63,7 +63,7 @@ Değerli ya da antika mobilyalarda kendi başınıza müdahale etmek yerine bir 
 
 ## Neden beyaz halka oluşur?
 
-Ahşap mobilyaların çoğu, ahşabı korumak için vernik, cila ya da lake gibi şeffaf bir katmanla kaplanır. Soğuk bardağın dibinde yoğuşan su ya da sıcak bir tencerenin bıraktığı buhar bu katmanın içine işleyerek ışığı farklı şekilde kırar ve beyaz, bulanık bir görüntü oluşturur. Bu nem ahşaba ulaşmadan yüzeyde kaldığı için, ısıyla buharlaştırılması çoğu zaman halkanın kaybolmasını sağlar.
+[Ahşap mobilyaların](/ahsap-mobilyadaki-cizikler-nasil-giderilir/) çoğu, ahşabı korumak için vernik, cila ya da lake gibi şeffaf bir katmanla kaplanır. Soğuk bardağın dibinde yoğuşan su ya da sıcak bir tencerenin bıraktığı buhar bu katmanın içine işleyerek ışığı farklı şekilde kırar ve beyaz, bulanık bir görüntü oluşturur. Bu nem ahşaba ulaşmadan yüzeyde kaldığı için, ısıyla buharlaştırılması çoğu zaman halkanın kaybolmasını sağlar.
 
 ## Sıcak tencere izleri
 
@@ -81,3 +81,5 @@ Mutfak ve yemek masalarında günlük kullanım için yıkanabilir masa örtüs�
 
 - **Halkayı sert bir bezle ovmak:** Cila aşınır ve iz genişler.
 - **Ütüyü buharlı ve yüksek ısıda kullanmak:** Yüzeye daha fazla nem verir ve cilayı bozabilir.
+
+Ahşap gereçlerin bakımı için [ahşap kaşık ve mutfak gereçlerinin bakımı](/ahsap-kasik-ve-mutfak-gereclerinin-bakimi/) yazımıza da bakabilirsiniz.

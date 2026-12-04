@@ -2,14 +2,15 @@
 title: Buzdolabındaki koku nasıl gider? Kalıcı çözüm için 6 adım
 slug: buzdolabindaki-koku-nasil-gider
 description: >-
-  Buzdolabındaki kötü kokunun sebepleri ve kalıcı olarak gidermenin yolları:
-  karbonatlı su temizliği, conta ve tahliye deliği bakımı, koku emici doğal
-  malzemeler.
+  Buzdolabındaki kötü koku nereden gelir, kalıcı nasıl gider? Karbonatlı
+  temizlik, conta ve tahliye deliği bakımı, koku emiciler, koku geçmezse
+  yapılacaklar.
 category: mutfak
 date: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-04
 draft: false
 image: /images/pexels-polina-tankilevitch-4443442.jpg
+imageAlt: Temiz cam raflarında sebze, meyve ve meyve suyu şişeleri duran buzdolabının içi
 imageType: stok
 shortAnswer: >-
   Buzdolabını boşaltın, bozulmuş gıdaları atın ve iç yüzeyi 1 litre ılık suya 2
@@ -27,12 +28,34 @@ faq:
     a: >-
       Kurutulmuş kahve telvesi açık bir kapta kokuları bir süre emer. Karbonat
       ve aktif kömür de iyi alternatiflerdir.
+  - q: Yeni buzdolabındaki plastik kokusu nasıl geçer?
+    a: >-
+      Yeni buzdolaplarındaki plastik kokusu normaldir ve genellikle birkaç gün
+      içinde azalır. Çalıştırmadan önce içini karbonatlı ılık suyla silip
+      kapağını birkaç saat açık bırakmak kokunun daha çabuk geçmesine yardımcı
+      olur.
+  - q: Elektrik kesintisinden sonra buzdolabı neden kokar?
+    a: >-
+      Uzun kesintide iç sıcaklık yükselir, gıdalar bozulmaya başlar ve
+      dondurucudaki buzlar erirken sıvılar raflara akabilir. Kesintiden sonra
+      şüpheli gıdaları atın, dökülen sıvıları temizleyin ve içini karbonatlı
+      suyla silin.
 ---
 Buzdolabının kapağını açınca gelen kötü koku genellikle unutulmuş bir yiyecekten, dökülen sıvılardan ya da tıkanmış tahliye deliğinden kaynaklanır. Koku gidericiler sorunu çözmekten ziyade kokunun üzerini örter, bundan dolayı kokunun kaynağının tespit edilmesi ve gerekli temizliğin yapılması oldukça önemlidir.
 
+## Koku nereden geliyor?
+
+Temizliğe başlamadan önce kokunun kaynağını bulmak işinizi kısaltır:
+
+- **Tek bir raftan geliyorsa:** Büyük ihtimalle bozulmuş bir yiyecek ya da dökülmüş bir sıvı vardır.
+- **Sebzeliğin altından geliyorsa:** Çürüyen sebze suyu çekmecenin dibinde birikmiş olabilir.
+- **Arka duvarın altından geliyorsa:** Tahliye deliği tıkanmış ve su birikmiş olabilir.
+- **Kapak açılınca kenarlardan geliyorsa:** Contanın kıvrımlarında kir ve küf olabilir.
+- **Elektrik kesintisinden sonra başladıysa:** Gıdalar ısınmış, dondurucudan eriyen su raflara akmış olabilir.
+
 ## 1. Buzdolabını boşaltın
 
-Dolabın içindeki tüm yiyecekleri çıkarın. Bozulmuş, tazeliğinden emin olamadığınız ve varsa tarihi geçmiş ürünleri kesinlikle çöpe atın. Sağlam olan gıdaları temizliğin sonuna kadar serin bir yerde tutun.
+Dolabın içindeki tüm yiyecekleri çıkarın. Bozulmuş, tazeliğinden emin olamadığınız ve varsa tarihi geçmiş ürünleri kesinlikle çöpe atın. Sağlam olan gıdaları temizliğin sonuna kadar serin bir yerde tutun. Temizlik uzun sürecekse buzdolabının fişini çekmek hem güvenli hem de tasarrufludur.
 
 ## 2. Rafları ve çekmeceleri yıkayın
 
@@ -42,24 +65,35 @@ Dolabın içindeki tüm yiyecekleri çıkarın. Bozulmuş, tazeliğinden emin ol
 
 1 litre ılık suya 2 yemek kaşığı karbonat ekleyin. Bu karışımla buzdolabının duvarlarını, tabanını ve kapak raflarını silin. Karbonat hem temizler hem de mevcut kötü kokuyu ortadan kaldırır. Ardından kuru bezle kurulayın.
 
+Karbonat yoksa 1 litre suya yarım su bardağı beyaz sirke de kullanabilirsiniz. Sirke kokusu kapak açık kaldığında kısa sürede uçar.
+
+> **Dikkat:** Buzdolabının içinde [çamaşır suyu](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) ya da güçlü kimyasal temizleyiciler kullanmayın. Kalıntıları gıdalara geçebilir, kokuları da plastik yüzeylere sinebilir.
+
 ## 4. Contaları temizleyin
 
-Kapak contasının kıvrımlarında yemek artığı ve küf birikebilir. Karbonatlı suya batırılmış bir diş fırçasıyla contaları temizleyin ve kurulayın. 
+Kapak contasının kıvrımlarında yemek artığı ve küf birikebilir. Karbonatlı suya batırılmış bir diş fırçasıyla contaları temizleyin ve kurulayın.
 
 ## 5. Tahliye deliğini açın
 
-Birçok buzdolabının arka duvarının alt kısmında suyun aktığı küçük bir oluk ve delik vardır. Bu delik tıkanırsa su birikir ve zamanla kötü koku yapar. Bir pipet ya da kulak temizleme çubuğuyla deliği açın, ardından içine biraz ılık su dökün ve suyun akışını kontrol edin. 
+Birçok buzdolabının arka duvarının alt kısmında suyun aktığı küçük bir oluk ve delik vardır. Bu delik tıkanırsa su birikir ve zamanla kötü koku yapar. Bir pipet ya da kulak temizleme çubuğuyla deliği açın, ardından içine biraz ılık su dökün ve suyun akışını kontrol edin.
 
 ## 6. Koku emici koyun
 
 - Rafa üstü açık bir kasede karbonat koyun ve ayda bir yenileyin.
 - Alternatif olarak kurutulmuş kahve telvesi ya da aktif kömür kullanabilirsiniz.
 
+## Temizledim ama koku geçmedi
+
+- **Dondurucuyu da kontrol edin:** Kokunun kaynağı bazen dondurucuda unutulmuş, ambalajı açılmış bir et ya da balıktır.
+- **Kapağı aralık bırakın:** Temizlikten sonra buzdolabını fişten çekili ve kapağı aralık olarak birkaç saat havalandırmak sinen kokuyu azaltır.
+- **Koku emiciye zaman tanıyın:** Karbonat ya da aktif kömürün sinmiş kokuyu tamamen alması 1-2 gün sürebilir.
+- **Servisi arayın:** Tahliye deliği açılmasına rağmen dipte sürekli su birikiyorsa ya da koku arka panelin içinden geliyor gibiyse, özellikle no-frost modellerde iç aksamın kontrol edilmesi gerekebilir.
+
 ## Koku tekrar oluşmasın
 
 - Pişmiş yemekleri kapaklı saklama kaplarında koruyun.
 - Kokusu yayılan peynir, balık gibi gıdaları iyi kapatın.
-- Haftada bir rafları gözden geçirip eski yiyecekleri ayıklayın.
-- Buzdolabının sıcaklığını 4 derece ve altında tutun.
+- Haftada bir rafları gözden geçirip eski yiyecekleri ayıklayın; birkaç ayda bir de [buzdolabı temizliği](/buzdolabi-temizligi/) rehberimizdeki kapsamlı temizliği yapın.
+- Buzdolabının sıcaklığını 4 derece ve altında tutun. Doğru ayar aynı zamanda elektrik tüketimini de etkiler; ayrıntılar için [buzdolabının elektrik tüketimini azaltmanın yolları](/buzdolabinin-elektrik-tuketimini-azaltmanin-yollari/) yazımıza bakabilirsiniz.
 
-> **İpucu:** Buzdolabını aşırı doldurmayın. Hava sirkülasyonu zayıflayınca hem soğutma bozulur hem de kokular birbirine geçer.
+> **İpucu:** Buzdolabını aşırı doldurmayın. Hava sirkülasyonu zayıflayınca hem soğutma bozulur hem de kokular birbirine geçer. Dolu ve sık açılan bir buzdolabının ne kadar enerji harcadığını merak ediyorsanız [buzdolabı ne kadar elektrik yakar](/buzdolabi-ne-kadar-elektrik-yakar/) yazımızı okuyabilirsiniz.

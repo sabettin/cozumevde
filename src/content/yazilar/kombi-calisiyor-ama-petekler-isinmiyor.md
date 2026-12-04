@@ -77,4 +77,4 @@ Kombinin kapağını açmayın. Gaz kokusu alırsanız kombiyi kapatın, ortamı
 - [Kombi sıcak su vermiyor: nedenleri ve evde çözümü](/kombi-sicak-su-vermiyor/)
 - [Kombiden ses gelmesi normal mi?](/kombiden-ses-gelmesi/)
 - [Kombi sürekli kapanıp açılıyor: nedenleri ve çözümü](/kombi-surekli-kapanip-aciliyor/)
-- [Kombi kaç derecede çalıştırılmalı?](/kombi-kac-derecede-calistirilmali/)
+- [Petek havası nasıl alınır?](/petek-havasi-nasil-alinir/)

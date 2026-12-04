@@ -5,7 +5,7 @@ description: >-
   Banyo paspasları sürekli nemli kaldığı için hızla kirlenir. Kaymaz tabanlı
   paspasları zarar vermeden yıkama ve kurutma rehberi.
 category: temizlik
-date: '2026-12-08T18:00'
+date: '2026-12-09T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-artbovich-6580219.jpg
@@ -33,7 +33,7 @@ faq:
       ise tabanı yıpratma riski olduğu için oksijenli ağartıcı daha güvenli bir
       seçenektir.
 ---
-Banyo paspası ıslak ayaklar, su sıçramaları ve sürekli nem nedeniyle evdeki en hızlı kirlenen tekstillerden biridir. Düzenli yıkanmadığında kötü koku ve küf oluşabilir.
+Banyo paspası ıslak ayaklar, su sıçramaları ve sürekli nem nedeniyle evdeki en hızlı kirlenen tekstillerden biridir. Düzenli yıkanmadığında kötü koku ve [küf](/banyo-tavaninda-ve-koselerde-kuf/) oluşabilir.
 
 ## Ne sıklıkla?
 
@@ -68,18 +68,18 @@ Bu sert paspaslar suyu hızla emer ve yıkanmaz. Yüzeyi zamanla emiciliğini ka
 
 ## Gerekli malzemeler
 
-- Sıvı çamaşır deterjanı
+- Sıvı [çamaşır deterjanı](/deterjan-dozu-nasil-ayarlanir/)
 - Çamaşır filesi (küçük paspaslar için)
 - Beyaz sirke (koku için)
 - Askı ya da kurutmalık
 
 ## Kötü kokan paspas
 
-Yıkamaya rağmen ekşi ya da rutubet kokusu geçmeyen paspaslar genellikle uzun süre nemli kalmıştır. Böyle bir paspası yıkamadan önce bir leğende ılık suya yarım bardak beyaz sirke ekleyerek bir saat bekletin. Ardından normal şekilde yıkayın ve mümkünse açık havada, güneş alan bir yerde kurutun. Kaymaz tabanlı paspaslarda güneşte uzun süre bırakmak tabanı yıpratabileceği için birkaç saat yeterlidir.
+Yıkamaya rağmen ekşi ya da rutubet kokusu geçmeyen paspaslar genellikle uzun süre nemli kalmıştır. Böyle bir paspası yıkamadan önce bir leğende ılık suya yarım bardak beyaz sirke ekleyerek bir saat bekletin. Ardından normal şekilde yıkayın ve mümkünse açık havada, güneş alan bir yerde kurutun. [Kaymaz tabanlı](/banyoda-kaymayi-ve-dusmeyi-onlemenin-yollari/) paspaslarda güneşte uzun süre bırakmak tabanı yıpratabileceği için birkaç saat yeterlidir.
 
 ## Paspasın altındaki zemin
 
-Paspasın altında kalan zemin hiç kurumadığı için banyonun en kirli noktalarından biri olabilir. Kaymaz tabanlar zeminde nemi hapsederek derz aralarında küf ve kararmaya yol açabilir. Paspası yıkadığınız gün altındaki zemini de deterjanlı suyla silin ve tamamen kurumasını bekleyin. Paspası her gün kısa bir süre kaldırıp zeminin havalanmasını sağlamak bu sorunu önler.
+Paspasın altında kalan zemin hiç kurumadığı için banyonun en kirli noktalarından biri olabilir. Kaymaz tabanlar zeminde nemi hapsederek [derz aralarında](/banyo-derzleri-nasil-beyazlatilir/) küf ve kararmaya yol açabilir. Paspası yıkadığınız gün altındaki zemini de deterjanlı suyla silin ve tamamen kurumasını bekleyin. Paspası her gün kısa bir süre kaldırıp zeminin havalanmasını sağlamak bu sorunu önler.
 
 ## Doğru paspas seçimi
 

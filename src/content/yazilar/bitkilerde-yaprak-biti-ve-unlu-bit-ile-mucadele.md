@@ -5,7 +5,7 @@ description: >-
   Ev ve balkon bitkilerinde sık görülen yaprak biti ve unlu biti tanıma, sabunlu
   su ve alkolle mücadele, yayılmayı önleme yöntemleri.
 category: bitki
-date: '2026-12-13T18:00'
+date: '2026-12-14T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-maria-r-2151357627-39613000.jpg
@@ -85,7 +85,7 @@ Bir bitkinin üzerinde sürekli karıncaların dolaştığını görüyorsanız,
 
 ## Hangi bitkiler daha çok etkilenir?
 
-Taze ve yumuşak sürgünler veren bitkiler, örneğin gül, hibiskus, sardunya ve aromatik otlar yaprak bitine daha yatkındır. Unlu bitler ise kaktüs, sukulent, orkide ve sıkı yapraklı tropikal bitkilerde sık görülür. Bu bitkileri yetiştiriyorsanız haftalık kontrolleri alışkanlık hâline getirmek, sorunu küçükken yakalamanızı sağlar.
+Taze ve yumuşak sürgünler veren bitkiler, örneğin gül, hibiskus, sardunya ve [aromatik otlar](/balkonda-ve-mutfakta-aromatik-ot-yetistirme/) yaprak bitine daha yatkındır. Unlu bitler ise kaktüs, sukulent, orkide ve sıkı yapraklı tropikal bitkilerde sık görülür. Bu bitkileri yetiştiriyorsanız haftalık kontrolleri alışkanlık hâline getirmek, sorunu küçükken yakalamanızı sağlar.
 
 ## Doğal düşmanlar
 
@@ -100,3 +100,5 @@ Tekrarlanan uygulamalara rağmen zararlılar yayılmaya devam ediyorsa ve bitki 
 - **Tek uygulamayla yetinmek:** Yumurtalar açıldıkça zararlılar geri gelir.
 - **Güçlü deterjan kullanmak:** Yapraklar yanabilir.
 - **Bitkiyi ayırmamak:** Zararlılar diğer bitkilere geçer.
+
+Zararlılar temizlendikten sonra yaprakları düzenli silmek yeni bulaşmayı erken fark etmenizi sağlar; [bitki yaprakları nasıl temizlenir](/bitki-yapraklari-nasil-temizlenir-ve-parlatilir/) yazımıza bakın.

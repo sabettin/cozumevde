@@ -5,7 +5,7 @@ description: >-
   Döküm tava doğru bakımla nesiller boyu kullanılır. Yağlama (seasoning), günlük
   temizlik ve paslanmış döküm tavayı kurtarma adımları.
 category: mutfak
-date: '2026-12-16T18:00'
+date: '2026-12-17T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-szymon-26951394-6798863.jpg
@@ -78,4 +78,6 @@ Yüzey matlaşıp grileştiyse, yemekler eskisinden fazla yapışmaya başladıy
 
 ## Emaye kaplı döküm farklıdır
 
-İç yüzeyi renkli ya da beyaz emaye kaplı döküm tencere ve tavalar yağlama gerektirmez. Bu ürünler normal bulaşık deterjanıyla yıkanabilir, ancak emayeyi çizen metal spatula ve tel süngerlerden uzak durmak gerekir. Emaye kaplamada kalan yanıkları karbonatla kaynatarak çıkarmak çoğu zaman yeterlidir. Ani sıcaklık değişimleri emayede çatlamalara neden olabileceği için sıcak tencereyi soğuk suyla doldurmayın.
+İç yüzeyi renkli ya da beyaz emaye kaplı döküm tencere ve tavalar yağlama gerektirmez. Bu ürünler normal bulaşık deterjanıyla yıkanabilir, ancak emayeyi çizen metal spatula ve tel [süngerlerden](/bulasik-sungeri-ne-zaman-degistirilmeli/) uzak durmak gerekir. Emaye kaplamada kalan yanıkları karbonatla kaynatarak çıkarmak çoğu zaman yeterlidir. Ani sıcaklık değişimleri emayede çatlamalara neden olabileceği için sıcak tencereyi soğuk suyla doldurmayın.
+
+Yemek dibini tuttuysa malzemeye göre yöntemler için [tencere dibindeki yanık nasıl çıkar](/tencere-dibindeki-yanik-nasil-cikar-malzemeye-gore-yontem/) yazımıza bakın.

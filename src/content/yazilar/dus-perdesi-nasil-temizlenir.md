@@ -5,7 +5,7 @@ description: >-
   Plastik ve kumaş duş perdelerindeki pembe-siyah lekeleri ve sabun kalıntısını
   çamaşır makinesinde ya da elde temizlemenin yolları.
 category: temizlik
-date: '2026-12-18T12:00'
+date: '2026-12-19T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-andreaedavis-9139239.jpg
@@ -25,7 +25,7 @@ faq:
       Ancak küf perdenin içine işlemiş ve kalıcı lekeler bırakmışsa perdeyi
       değiştirmek daha hijyenik bir çözümdür.
 ---
-Duş perdesinin alt kısmında oluşan pembe ya da siyah lekeler, nemli ortamda çoğalan bakteri ve küflerdir. Perde sürekli ıslak kaldığında bu lekeler hızla yayılır. Neyse ki çoğu duş perdesi kolayca temizlenebilir.
+Duş perdesinin alt kısmında oluşan pembe ya da siyah lekeler, nemli ortamda çoğalan bakteri ve [küflerdir](/banyo-tavaninda-ve-koselerde-kuf/). Perde sürekli ıslak kaldığında bu lekeler hızla yayılır. Neyse ki çoğu duş perdesi kolayca temizlenebilir.
 
 ## Kumaş (polyester) perdeler
 
@@ -39,7 +39,7 @@ Duş perdesinin alt kısmında oluşan pembe ya da siyah lekeler, nemli ortamda 
 
 - Makinede düşük sıcaklıkta (30 derece) ve kısa programda birkaç havluyla yıkanabilir; sıkma yapmayın.
 - Ya da küvette deterjanlı ve biraz karbonatlı suyla süngerle silin.
-- Küf lekelerinde seyreltilmiş çamaşır suyu ile silip iyice durulayın.
+- Küf lekelerinde seyreltilmiş [çamaşır suyu](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) ile silip iyice durulayın.
 - Kurutma makinesine koymayın; erir ya da deforme olur.
 
 ## Halkalar ve çubuk
@@ -49,7 +49,7 @@ Metal halkalar paslanabilir. Sirkeli suda bekletip silin, kurulayın.
 ## Lekeyi önlemek
 
 - Duştan sonra perdeyi tamamen açın ki kuruyabilsin.
-- Aspiratörü çalıştırın.
+- [Aspiratörü](/aspirator-filtresi-nasil-temizlenir/) çalıştırın.
 - Perdenin alt kenarını ayda bir silin.
 - İki perde kullanmak (iç astar ve dış dekoratif perde) dış perdenin ıslanmasını önler.
 
@@ -59,7 +59,7 @@ Plastik perdeler yıkamaya rağmen leke tutuyor, sertleşmiş ya da yırtılmı�
 
 ## Gerekli malzemeler
 
-- Sıvı çamaşır deterjanı
+- Sıvı [çamaşır deterjanı](/deterjan-dozu-nasil-ayarlanir/)
 - Birkaç eski havlu
 - Karbonat
 - Oksijenli ağartıcı (kumaş perdeler için)

@@ -5,7 +5,7 @@ description: >-
   Oyuncakların her yere yayılmasını önlemek için kutu sistemi, rotasyon yöntemi
   ve çocuğun kendi toplayabileceği düzen önerileri.
 category: duzen-depolama
-date: '2026-12-12T18:00'
+date: '2026-12-13T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-artbovich-7031881.jpg
@@ -94,3 +94,5 @@ Boya kalemleri, oyun hamuru, makas ve yapıştırıcılar karmaşanın en büyü
 ## Hediyeler ve yeni oyuncaklar
 
 Doğum günü ve bayramlardan sonra odada oyuncak sayısı birden artar. Yeni oyuncaklar geldiğinde eski oyuncaklardan bir kısmını rotasyon kutusuna kaldırmak ya da çocukla birlikte bağışlamak düzeni korur.
+
+Çocuk odasındaki raf ve dolapların devrilmemesi için [depreme karşı eşyaları sabitleme rehberi](/depreme-karsi-evdeki-esyalari-sabitleme-rehberi/), yeni raf takacaksanız [duvara raf nasıl takılır](/duvara-raf-nasil-takilir/) yazılarımıza bakın.

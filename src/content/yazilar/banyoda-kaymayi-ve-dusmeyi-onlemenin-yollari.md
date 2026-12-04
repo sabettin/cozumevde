@@ -5,7 +5,7 @@ description: >-
   Banyo kazaları özellikle yaşlılar ve çocuklar için risklidir. Kaymaz paspas,
   tutunma barı, aydınlatma ve düzenle banyoyu güvenli hale getirin.
 category: bakim-onarim
-date: '2026-12-10T15:00'
+date: '2026-12-11T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-hugoteconecta-641939723-37567709.jpg
@@ -44,7 +44,7 @@ Banyo, ev kazalarının en sık yaşandığı yerlerden biridir. Islak ve kaygan
 
 ## Tutunma barları
 
-Küvet ve klozet yanına monte edilen tutunma barları, özellikle yaşlılar için en etkili önlemlerden biridir. Barlar duvara sağlam şekilde, dübel ve vidayla monte edilmelidir. Havlu askıları tutunma barı değildir ve ağırlık taşımaya uygun değildir.
+Küvet ve klozet yanına monte edilen tutunma barları, özellikle yaşlılar için en etkili önlemlerden biridir. Barlar duvara sağlam şekilde, [dübel](/duvardaki-civi-ve-dubel-delikleri-nasil-kapatilir/) ve vidayla monte edilmelidir. Havlu askıları tutunma barı değildir ve ağırlık taşımaya uygun değildir.
 
 ## Aydınlatma
 
@@ -70,7 +70,7 @@ Küvet ve klozet yanına monte edilen tutunma barları, özellikle yaşlılar i�
 
 ## Zemin seçimi
 
-Tadilat düşünüyorsanız banyo zemininde kaymaz yüzeyli seramikler tercih edin. Parlak ve cilalı seramikler göze hoş görünse de ıslandığında çok kaygan olur. Küçük ebatlı fayanslar daha fazla derz çizgisi içerdiği için ayağın tutunmasına yardımcı olur. Mevcut zemininizi değiştirmeden kaymazlık sağlamak için uygulanan şeffaf kaydırmaz kaplama ürünleri de bulunur; bunların uygulamasında üretici talimatlarına uyun.
+Tadilat düşünüyorsanız banyo zemininde kaymaz yüzeyli seramikler tercih edin. Parlak ve cilalı seramikler göze hoş görünse de ıslandığında çok kaygan olur. Küçük ebatlı fayanslar daha fazla [derz çizgisi](/banyo-derzleri-nasil-beyazlatilir/) içerdiği için ayağın tutunmasına yardımcı olur. Mevcut zemininizi değiştirmeden kaymazlık sağlamak için uygulanan şeffaf kaydırmaz kaplama ürünleri de bulunur; bunların uygulamasında üretici talimatlarına uyun.
 
 ## Duş sonrası alışkanlıklar
 
@@ -87,5 +87,5 @@ Evde yalnız yaşayan yaşlı bireyler için banyoda düşme sonrası yardım ç
 ## Sık yapılan hatalar
 
 - **Havlu askısını tutunma barı gibi kullanmak:** Askı kopabilir ve düşmeye yol açar.
-- **Kaymaz paspası hiç kaldırmamak:** Altı küflenir ve zamanla vantuzlar tutmaz.
+- **Kaymaz paspası hiç kaldırmamak:** Altı [küflenir](/banyo-tavaninda-ve-koselerde-kuf/) ve zamanla vantuzlar tutmaz.
 - **Islak zeminde terliksiz yürümek:** Kaymaz tabanlı banyo terlikleri riski azaltır.

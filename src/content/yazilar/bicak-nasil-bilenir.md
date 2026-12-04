@@ -5,7 +5,7 @@ description: >-
   Kör bıçak keskin bıçaktan daha tehlikelidir. Evde bileme taşı, masat ve basit
   bileyicilerle mutfak bıçağını doğru bilemenin yolları.
 category: mutfak
-date: '2026-12-08T15:00'
+date: '2026-12-09T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-sash2s-17216356.jpg
@@ -50,7 +50,7 @@ Hızlı ve pratiktir ama bazıları çok agresif metal kaldırarak bıçağın �
 ## Bıçağı keskin tutmak
 
 - Cam, mermer ya da porselen yüzeyde kesmeyin; ahşap ya da plastik tahta kullanın.
-- Bulaşık makinesi yerine elde yıkayın.
+- Bulaşık makinesi yerine [elde yıkayın](/bulasiklari-elde-yikamanin-dogru-sirasi/).
 - Çekmecede başıboş bırakmak yerine bıçaklık ya da mıknatıslı şerit kullanın.
 
 ## Bileme açısı neden önemli?
@@ -80,3 +80,5 @@ Seramik bıçaklar çok sert ve kırılgan olduğu için standart taş ve masatl
 ## Bıçağı yıkama ve kurulama
 
 Bıçakları kullanımdan hemen sonra elde yıkayın ve kurulayın. Lavaboda diğer bulaşıklarla birlikte bekleyen bıçaklar hem ağzını kaybeder hem de suyun içinde görünmediği için yaralanmaya yol açar. Karbon çeliği bıçaklar nemli bırakıldığında kısa sürede pas lekesi tutar; bunları özellikle hemen kurulamak gerekir.
+
+Mutfak gereçlerinin bakımı için [ahşap kaşık ve mutfak gereçlerinin bakımı](/ahsap-kasik-ve-mutfak-gereclerinin-bakimi/) ve [döküm tava bakımı](/dokum-tava-bakimi/) yazılarımıza da göz atabilirsiniz.

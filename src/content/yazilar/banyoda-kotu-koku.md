@@ -5,7 +5,7 @@ description: >-
   Temizlenmiş banyonun hâlâ kötü kokmasının nedenleri: gider, sifon, rezervuar,
   silikon, havalandırma ve havlular. Kaynağı bulup kalıcı çözüm.
 category: temizlik
-date: '2026-12-09T18:00'
+date: '2026-12-10T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-collab-media-173741945-23985794.jpg
@@ -32,7 +32,7 @@ Banyo yeni temizlendiği halde kötü kokuyorsa sorun genellikle görünmeyen bi
 
 ## 1. Kurumuş sifon
 
-Az kullanılan lavabo, duş ya da yer süzgecinde sifon suyu buharlaşınca kanalizasyon kokusu gelir. Çözüm: Birkaç dakika su akıtın. Yer süzgeçlerine haftada bir su dökün.
+Az kullanılan lavabo, duş ya da yer süzgecinde [sifon suyu](/lavabo-gideri-kotu-kokuyor/) buharlaşınca kanalizasyon kokusu gelir. Çözüm: Birkaç dakika su akıtın. Yer süzgeçlerine haftada bir su dökün.
 
 ## 2. Tıkanık ya da kirli gider
 
@@ -48,7 +48,7 @@ Klozetin iç kenarının altında, sifon suyunun çıktığı deliklerde kir ve 
 
 ## 5. Nem ve küf
 
-Rutubet kokusu genellikle küften kaynaklanır. Silikon kenarlar, tavan köşeleri ve dolap içlerini kontrol edin. Havalandırmayı artırın.
+Rutubet kokusu genellikle [küften](/banyo-tavaninda-ve-koselerde-kuf/) kaynaklanır. Silikon kenarlar, tavan köşeleri ve dolap içlerini kontrol edin. Havalandırmayı artırın.
 
 ## 6. Nemli havlular ve paspaslar
 
@@ -66,14 +66,14 @@ Bir kase karbonat, kurutulmuş lavanta ya da kahve telvesi kokuyu yumuşatabilir
 
 - **Kanalizasyon kokusu:** Kurumuş sifon, gevşek gider bağlantısı ya da bozulmuş klozet contası.
 - **Ekşi ve rutubet kokusu:** Nemli havlu, paspas ve küf.
-- **Keskin amonyak kokusu:** Klozet çevresinde, tabanında ya da zemin derzlerinde biriken idrar.
+- **Keskin amonyak kokusu:** Klozet çevresinde, tabanında ya da zemin [derzlerinde](/banyo-derzleri-nasil-beyazlatilir/) biriken idrar.
 - **Çürük yumurta kokusu:** Kanalizasyon gazı; acil olarak tesisat kontrolü gerektirebilir.
 
 Kokunun hangi saatlerde ve hangi durumda arttığını not etmek, kaynağını bulmayı kolaylaştırır.
 
 ## Klozet çevresi ve zemin derzleri
 
-Klozetin dış gövdesi, arka kısmı ve zemine birleştiği bölge, en çok gözden kaçan koku kaynaklarıdır. Özellikle erkeklerin bulunduğu evlerde idrar sıçramaları klozetin dış yüzeyinde ve çevresindeki zemin derzlerinde birikir. Bu bölgeleri haftada bir deterjanlı suyla ve gerekiyorsa seyreltilmiş çamaşır suyuyla silin. Derzler sararmış ve kokuyorsa derz temizliği yapmak kokuyu belirgin şekilde azaltır.
+Klozetin dış gövdesi, arka kısmı ve zemine birleştiği bölge, en çok gözden kaçan koku kaynaklarıdır. Özellikle erkeklerin bulunduğu evlerde idrar sıçramaları klozetin dış yüzeyinde ve çevresindeki zemin derzlerinde birikir. Bu bölgeleri haftada bir deterjanlı suyla ve gerekiyorsa seyreltilmiş [çamaşır suyuyla](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) silin. Derzler sararmış ve kokuyorsa derz temizliği yapmak kokuyu belirgin şekilde azaltır.
 
 ## Çamaşır sepeti
 

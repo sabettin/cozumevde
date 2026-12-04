@@ -3,7 +3,7 @@ title: Balkonda ve Mutfakta Aromatik Ot Yetiştirme
 slug: balkonda-ve-mutfakta-aromatik-ot-yetistirme
 description: Fesleğen, nane, maydanoz, biberiye ve kekiği saksıda yetiştirmek için ışık, sulama ve hasat önerileri. Hangi otlar birlikte ekilmemeli?
 category: bitki
-date: '2026-12-08T12:00'
+date: '2026-12-09T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-asya-vlasova-228168-2575375.jpg
@@ -86,3 +86,5 @@ Taze otları kullanacağınız zaman kesmek en yoğun aromayı sağlar. Fazla ha
 - **Bütün otları aynı şekilde sulamak:** Akdeniz otları fazla sudan zarar görür.
 - **Fesleğeni soğuk balkonda bırakmak:** Yaprakları kararır.
 - **Hiç hasat etmemek:** Otlar çiçeğe kaçar ve aroma azalır.
+
+Otlarınızda yapışkan yapraklar ya da küçük böcekler görürseniz [yaprak biti ve unlu bit ile mücadele](/bitkilerde-yaprak-biti-ve-unlu-bit-ile-mucadele/) yazımıza bakın. Balkonunuzda yer varsa [balkonda domates yetiştirmeyi](/balkonda-domates-nasil-yetistirilir/) de deneyebilirsiniz.

@@ -5,7 +5,7 @@ description: >-
   Tıkanmış duş başlığı deliklerini sirke ve limon tuzu ile sökmeden ya da
   sökerek temizlemenin pratik yolları. Su basıncını geri kazanın.
 category: temizlik
-date: '2026-12-17T12:00'
+date: '2026-12-18T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-karola-g-4194866.jpg
@@ -100,3 +100,5 @@ El duşları kolayca sökülüp kaseye yatırılabildiği için temizliği daha 
 - **Kireci çözmeden kazımak:** Kaplama çizilir.
 - **Contayı takmayı unutmak:** Başlık bağlantıdan su sızdırır.
 - **Temizlikten sonra suyu çalıştırmamak:** Çözülen kireç parçaları deliklerde kalır.
+
+Banyodaki diğer kireçli yüzeyler için [duşakabin camındaki kireç lekesi](/dusakabin-camindaki-kirec-lekesi-nasil-cikar/) ve [klozetteki sarı leke](/klozetteki-sari-leke-nasil-cikar/) yazılarımıza bakabilirsiniz.

@@ -5,7 +5,7 @@ description: >-
   Donmuş et, tavuk ve balığı buzdolabında, soğuk suda ve mikrodalgada güvenli
   şekilde çözdürmenin yolları. Tezgâhta çözdürmek neden riskli?
 category: mutfak
-date: '2026-12-06T15:00'
+date: '2026-12-07T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-shliftik-7333264.jpg
@@ -84,10 +84,10 @@ Bütün tavuk ve büyük et parçaları buzdolabında bir iki gün sürebilir. B
 
 ## Kıymayı hızlı çözdürmek
 
-Kıymayı dondururken poşet içinde ince ve düz bir tabaka hâlinde yaymak, çözülmesini çok hızlandırır. Bu şekilde dondurulmuş kıyma soğuk suda kısa sürede çözülür ve ihtiyaç duyduğunuz miktarı kırarak ayırmak da kolaylaşır.
+Kıymayı dondururken poşet içinde ince ve düz bir tabaka hâlinde yaymak, çözülmesini çok hızlandırır. Bu şekilde [dondurulmuş](/dondurucuda-hangi-gida-ne-kadar-saklanir/) kıyma soğuk suda kısa sürede çözülür ve ihtiyaç duyduğunuz miktarı kırarak ayırmak da kolaylaşır.
 
 ## Sık yapılan hatalar
 
 - **Eti tezgâhta saatlerce bırakmak:** Bakteri çoğalması için uygun ortam oluşur.
 - **Sıcak suda çözdürmek:** Etin dış kısmı güvensiz sıcaklığa ulaşır.
-- **Çözülen etin suyunu temizlememek:** Çapraz bulaşmaya yol açar.
+- **Çözülen etin suyunu temizlememek:** [Çapraz bulaşmaya](/cig-tavuk-pisirmeden-once-yikanmali-mi/) yol açar.

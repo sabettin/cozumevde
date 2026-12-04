@@ -5,7 +5,7 @@ description: >-
   Et, tavuk, balık, ekmek, sebze ve pişmiş yemeklerin dondurucuda kalite kaybı
   olmadan ne kadar saklanabileceği, doğru paketleme ve etiketleme ipuçları.
 category: mutfak
-date: '2026-12-17T18:00'
+date: '2026-12-18T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-kevin-malik-9031968.jpg
@@ -63,7 +63,7 @@ Her paketin üzerine içeriği ve dondurma tarihini yazın. "Önce giren önce �
 
 ## Çözdürülen gıdayı tekrar dondurmak
 
-Buzdolabında çözdürülmüş çiğ gıdalar genellikle kalite kaybıyla tekrar dondurulabilir; ancak oda sıcaklığında çözdürülmüş ya da uzun süre dışarıda kalmış gıdaları tekrar dondurmayın. Çiğ eti pişirdikten sonra dondurmak güvenli bir seçenektir.
+Buzdolabında çözdürülmüş çiğ gıdalar genellikle kalite kaybıyla tekrar dondurulabilir; ancak oda sıcaklığında çözdürülmüş ya da uzun süre dışarıda kalmış gıdaları tekrar dondurmayın. [Çiğ eti](/cig-tavuk-pisirmeden-once-yikanmali-mi/) pişirdikten sonra dondurmak güvenli bir seçenektir.
 
 ## Dondurucu sıcaklığı
 
@@ -86,3 +86,5 @@ Elektrik kesildiğinde dondurucunun kapağını açmamak en önemli önlemdir. D
 - **Sıcak yemeği doğrudan dondurucuya koymak:** Diğer gıdalar kısmen çözülebilir.
 - **Etiketsiz paketler:** Ne olduğu ve ne zaman dondurulduğu unutulur.
 - **Dondurucuyu ağzına kadar doldurmak:** Hava dolaşımı bozulur.
+
+Dondurduğunuz yiyecekleri güvenle çözdürmek için [donmuş et nasıl güvenle çözdürülür](/donmus-et-nasil-guvenle-cozdurulur/), buzlukta kalın buz oluşuyorsa [buzluk buzlanıyor](/buzluk-buzlaniyor/) yazılarımıza bakın.

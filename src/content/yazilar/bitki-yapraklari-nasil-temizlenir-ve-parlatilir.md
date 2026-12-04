@@ -83,7 +83,7 @@ Toz durumuna göre ayda bir silmek genellikle yeterlidir. Silme sırasında zara
 
 ## Yapışkan yapraklar
 
-Yapraklarda yapışkan bir tabaka hissediyorsanız bu, toz değil, yaprak biti, unlu bit ya da koşnil gibi zararlıların salgısı olabilir. Bu durumda yaprakları silmeden önce yaprak altlarını ve gövdeyi dikkatlice kontrol edin. Salgıyı birkaç damla sıvı sabun içeren ılık suyla silin ve ardından temiz suyla durulayın. Zararlı tespit ederseniz bitkiyi diğerlerinden ayırarak tedaviye başlayın.
+Yapraklarda yapışkan bir tabaka hissediyorsanız bu, toz değil, [yaprak biti](/bitkilerde-yaprak-biti-ve-unlu-bit-ile-mucadele/), unlu bit ya da koşnil gibi zararlıların salgısı olabilir. Bu durumda yaprakları silmeden önce yaprak altlarını ve gövdeyi dikkatlice kontrol edin. Salgıyı birkaç damla sıvı sabun içeren ılık suyla silin ve ardından temiz suyla durulayın. Zararlı tespit ederseniz bitkiyi diğerlerinden ayırarak tedaviye başlayın.
 
 ## Kireç lekeleri
 
@@ -101,3 +101,5 @@ Yaprak temizliği, bitkinizi yakından inceleyebileceğiniz en iyi zamandır. Sa
 
 - **Soğuk suyla silmek:** Tropikal bitkilerde stres yaratabilir.
 - **Mumlu sukulentleri silmek:** Doğal koruma tabakası bozulur.
+
+Yaprak bakımının yanında ışık ihtiyacını da gözden geçirmek isterseniz [az ışıklı evler için dayanıklı bitkiler](/az-isikli-evler-icin-8-dayanikli-ev-bitkisi/) ve [aloe vera bakımı](/aloe-vera-bakimi-ve-cogaltma/) yazılarımıza bakabilirsiniz.

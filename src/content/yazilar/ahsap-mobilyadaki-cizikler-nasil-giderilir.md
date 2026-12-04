@@ -3,7 +3,7 @@ title: Ahşap Mobilyadaki Çizikler Nasıl Giderilir?
 slug: ahsap-mobilyadaki-cizikler-nasil-giderilir
 description: Masa, dolap ve parkelerdeki yüzeysel ve derin çizikleri ceviz, rötuş kalemi, mobilya mumu ve dolgu macunuyla kapatma yöntemleri.
 category: bakim-onarim
-date: '2026-12-05T18:00'
+date: '2026-12-06T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-ohlyesa-1621493101-28855618.jpg
@@ -85,3 +85,5 @@ Antika, değerli ya da kaplaması çok ince olan mobilyalarda derin çizik ve oy
 
 - **Koyu kalemle açık ahşabı boyamak:** Çizik daha belirgin hâle gelir.
 - **Mum fazlasını sıyırmamak:** Yüzey yapışkan ve tozlu görünür.
+
+Ahşap yüzeylerde bardak ve sıcak tencere izi gibi beyaz lekeler için [ahşap masadaki beyaz su halkası nasıl çıkar](/ahsap-masadaki-beyaz-su-halkasi-nasil-cikar/), mobilyayı taşırken duvarda kalan delikler için [çivi ve dübel delikleri nasıl kapatılır](/duvardaki-civi-ve-dubel-delikleri-nasil-kapatilir/) yazılarımıza bakabilirsiniz.

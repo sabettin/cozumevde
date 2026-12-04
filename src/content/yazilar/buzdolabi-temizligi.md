@@ -5,7 +5,7 @@ description: >-
   Buzdolabı temizliği nasıl yapılır? Raflar, çekmeceler, kapı contası ve tahliye
   deliği için adım adım rehber; kötü kokuyu önleme ve doğru saklama önerileri.
 category: mutfak
-date: '2026-12-12T12:00'
+date: '2026-12-13T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-introspectivedsgn-9395976.jpg
@@ -80,8 +80,10 @@ Sebzelik, buzdolabının en çabuk kirlenen bölümüdür. Çürüyen bir sebze 
 
 ## Temizlik sonrası doğru yerleşim
 
-Kapsamlı temizlik, buzdolabının düzenini yeniden kurmak için de iyi bir fırsattır. Hazır yiyecekleri üst raflara, çiğ et ve tavuğu en alt rafa kapalı bir kapta, sebzeleri sebzeliğe yerleştirin. Bu düzen hem çapraz bulaşmayı önler hem de neyin nerede olduğunu görmenizi kolaylaştırır.
+Kapsamlı temizlik, buzdolabının düzenini yeniden kurmak için de iyi bir fırsattır. Hazır yiyecekleri üst raflara, [çiğ et](/cig-tavuk-pisirmeden-once-yikanmali-mi/) ve tavuğu en alt rafa kapalı bir kapta, sebzeleri sebzeliğe yerleştirin. Bu düzen hem çapraz bulaşmayı önler hem de neyin nerede olduğunu görmenizi kolaylaştırır.
 
 ## Ne sıklıkla temizlemeli?
 
 Döküntüleri hemen silmek, haftada bir raflara göz atıp eskiyen yiyecekleri ayıklamak ve üç ayda bir kapsamlı temizlik yapmak çoğu ev için yeterli bir düzendir. Yaz aylarında ve kalabalık evlerde kapsamlı temizliği daha sık yapmak gerekebilir.
+
+Temizlikten sonra yiyecekleri doğru raflara yerleştirmek için [buzdolabı düzeni](/buzdolabi-duzeni/), inatçı kokular için [buzdolabındaki koku nasıl gider](/buzdolabindaki-koku-nasil-gider/), buzluktaki buz için [buzluk buzlanıyor](/buzluk-buzlaniyor/) yazılarımıza bakın. Buzdolabı temizliğini mevsimlik büyük temizliğin bir parçası yapmak isterseniz [bahar temizliği kontrol listesi](/bahar-temizligi-kontrol-listesi/) işinizi kolaylaştırır.

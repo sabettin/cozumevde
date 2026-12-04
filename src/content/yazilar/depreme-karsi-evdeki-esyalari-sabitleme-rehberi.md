@@ -5,7 +5,7 @@ description: >-
   Deprem sırasında devrilen dolap, raf ve televizyonlar ciddi yaralanmalara
   neden olabilir. Ev eşyalarını sabitlemenin yolları ve deprem çantası.
 category: bakim-onarim
-date: '2026-12-11T18:00'
+date: '2026-12-12T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-artbovich-7546725.jpg
@@ -42,7 +42,7 @@ Deprem sırasında yaralanmaların önemli bir kısmı devrilen mobilya ve düş
 
 ## Sabitleme yöntemleri
 
-- **L demiri ve gergi kayışları:** Gardırop ve kitaplıkların üst kısmını duvara sabitleyin. Duvar malzemesine (beton, tuğla, alçıpan) uygun dübel kullanın.
+- **L demiri ve gergi kayışları:** Gardırop ve kitaplıkların üst kısmını duvara sabitleyin. Duvar malzemesine (beton, tuğla, alçıpan) uygun [dübel](/duvardaki-civi-ve-dubel-delikleri-nasil-kapatilir/) kullanın.
 - **Televizyon:** Duvara monte edin ya da ünitenin arkasına kayışla bağlayın.
 - **Raf ve dolap kapakları:** Çocuk kilidi benzeri mandallar, deprem sırasında kapakların açılıp içindekilerin dökülmesini önler.
 - **Raf kenarları:** Açık raflarda eşyaların kaymasını önlemek için kaydırmaz pedler ya da raf kenarına çıta kullanılabilir.
@@ -78,7 +78,7 @@ Sabitleme malzemelerini yapı marketlerden temin edebilirsiniz. Duvarın beton m
 
 ## Çocuk odası
 
-Çocuk odasında kitaplık, gardırop ve oyuncak rafları mutlaka duvara sabitlenmelidir. Çocuklar rafları tırmanmak için kullanabileceğinden bu sabitleme yalnızca deprem için değil, günlük güvenlik için de gereklidir. Yatağın yakınına ağır eşya ve cam çerçeveler asmayın.
+Çocuk odasında kitaplık, gardırop ve [oyuncak](/cocuk-odasinda-oyuncak-duzeni-nasil-saglanir/) rafları mutlaka duvara sabitlenmelidir. Çocuklar rafları tırmanmak için kullanabileceğinden bu sabitleme yalnızca deprem için değil, günlük güvenlik için de gereklidir. Yatağın yakınına ağır eşya ve cam çerçeveler asmayın.
 
 ## Düzenli kontrol
 

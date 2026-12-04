@@ -61,7 +61,7 @@ Kombiden gelen hafif uğultu, ateşleme anındaki kısa bir "tık" ve fan sesi n
 ## Ses için genel kontrol listesi
 
 1. Basınç göstergesini okuyun (soğukken yaklaşık 1–2 bar).
-2. Peteklerin havasını alın.
+2. [Peteklerin havasını](/petek-havasi-nasil-alinir/) alın.
 3. Sesin kombinin içinden mi, borulardan mı geldiğini dinleyin.
 4. Sesin ne zaman başladığını not edin: ateşlemede mi, sıcak suda mı, ısıtmada mı?
 5. Bu notları servise iletin; teşhis hızlanır.

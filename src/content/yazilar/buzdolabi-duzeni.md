@@ -5,7 +5,7 @@ description: >-
   Buzdolabının bölmeleri farklı sıcaklıklara sahiptir. Yiyecekleri doğru rafa
   yerleştirerek tazeliği uzatın ve çapraz bulaşmayı önleyin.
 category: duzen-depolama
-date: '2026-12-10T12:00'
+date: '2026-12-11T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-artbovich-6508357.jpg
@@ -46,7 +46,7 @@ Sıcaklığı nispeten sabit ve daha az soğuktur. Hazır tüketilecek yiyecekle
 
 ## Alt raf (en soğuk bölge)
 
-- Çiğ et, tavuk ve balık
+- [Çiğ et](/cig-tavuk-pisirmeden-once-yikanmali-mi/), tavuk ve balık
 - Her zaman kapalı bir kapta ya da tabakta saklayın.
 
 Çiğ eti alt rafa koymanın nedeni, sızabilecek suyun diğer yiyeceklere damlamasını önlemektir. Bu, çapraz bulaşmayı önlemenin en basit yoludur.
@@ -90,10 +90,10 @@ Buzdolabının ön tarafına "önce tüketilecekler" için küçük bir alan ay�
 ## Sık yapılan hatalar
 
 - **Buzdolabını ağzına kadar doldurmak:** Soğuk hava dolaşamaz, bazı bölgeler yeterince soğumaz.
-- **Arka duvara yiyecek dayamak:** Yiyecekler donabilir, arka duvarda buzlanma oluşabilir.
+- **Arka duvara yiyecek dayamak:** Yiyecekler donabilir, arka duvarda [buzlanma](/buzluk-buzlaniyor/) oluşabilir.
 - **Açık konserve kutusunu buzdolabında saklamak:** Yiyeceği kapaklı bir kaba aktarın.
 - **Çiğ eti üst raflara koymak:** Sızan su diğer yiyecekleri bulaştırır.
 
 ## Dondurucu düzeni
 
-Dondurucuda da düzen önemlidir. Yiyecekleri düz poşetlerde dondurmak, kitap gibi dik dizmenizi ve yer kazanmanızı sağlar. Her poşetin üzerine içeriği ve dondurma tarihini yazın. Et, sebze, ekmek ve hazır yemekler için ayrı çekmeceler ayırmak, dondurucuda unutulan yiyecek miktarını azaltır.
+[Dondurucuda da](/dondurucuda-hangi-gida-ne-kadar-saklanir/) düzen önemlidir. Yiyecekleri düz poşetlerde dondurmak, kitap gibi dik dizmenizi ve yer kazanmanızı sağlar. Her poşetin üzerine içeriği ve dondurma tarihini yazın. Et, sebze, ekmek ve hazır yemekler için ayrı çekmeceler ayırmak, dondurucuda unutulan yiyecek miktarını azaltır.

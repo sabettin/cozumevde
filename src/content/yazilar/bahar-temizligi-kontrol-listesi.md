@@ -3,7 +3,7 @@ title: 'Bahar Temizliği Kontrol Listesi: Oda Oda'
 slug: bahar-temizligi-kontrol-listesi
 description: 'Bahar temizliği için oda oda kapsamlı kontrol listesi: mutfak, banyo, yatak odası, salon ve balkon. Kış boyu biriken tozu ve kiri temizleyin.'
 category: temizlik
-date: '2026-12-19T18:00'
+date: '2026-12-20T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-karola-g-4239145.jpg
@@ -31,12 +31,12 @@ Kış aylarında kapalı pencereler, kalorifer ve uzun süre evde geçen günler
 - Fırın, mikrodalga ve aspiratör filtrelerini temizleyin.
 - Dolapların içini boşaltıp silin; son kullanma tarihlerini kontrol edin.
 - Dolap kapaklarındaki yağ tabakasını temizleyin.
-- Bulaşık makinesinin filtresini ve kollarını temizleyin.
+- [Bulaşık makinesinin filtresini](/bulasik-makinesi-temizligi/) ve kollarını temizleyin.
 
 ## Banyo
 
-- Derz aralarını ve silikonları temizleyin; küflü silikonları yenileyin.
-- Duş başlığı ve musluklardaki kireci alın.
+- [Derz aralarını](/banyo-derzleri-nasil-beyazlatilir/) ve silikonları temizleyin; [küflü](/banyo-tavaninda-ve-koselerde-kuf/) silikonları yenileyin.
+- [Duş başlığı](/dus-basligi-kireci-nasil-acilir/) ve musluklardaki kireci alın.
 - Duş perdesini yıkayın.
 - Banyo dolabını ayıklayın; tarihi geçmiş ürünleri atın.
 - Aspiratör ızgarasını temizleyin.

@@ -55,7 +55,7 @@ Leke genellikle su hizasında olduğu için temizleyicinin lekeye temas etmesi g
 
 Yıllanmış halkalar asitle yumuşadıktan sonra bile kalabilir. Bu durumda hırdavatçılarda satılan temizlik ponza taşını ıslatın ve lekeyi hafifçe ovun. Taşın ve yüzeyin her zaman ıslak kalmasına dikkat edin.
 
-> **Dikkat:** Limon tuzu, sirke ya da kireç sökücüyle çamaşır suyunu asla aynı anda kullanmayın. Klozette çamaşır suyu varken asit eklemek zehirli gaz açığa çıkarır. Önce sifonu birkaç kez çekin.
+> **Dikkat:** Limon tuzu, sirke ya da kireç sökücüyle [çamaşır suyunu](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) asla aynı anda kullanmayın. Klozette çamaşır suyu varken asit eklemek zehirli gaz açığa çıkarır. Önce sifonu birkaç kez çekin.
 
 ## Lekenin tekrar oluşmaması için
 
@@ -64,3 +64,5 @@ Yıllanmış halkalar asitle yumuşadıktan sonra bile kalabilir. Bu durumda hı
 - Rezervuardan sürekli su sızıyorsa tamir ettirin. Sızıntı, su hizasında sürekli kireç birikmesine yol açar.
 
 Klozet sürekli kullanılan bir nesne olmasından dolayı hızlı bir şekilde kirlenmeye çok açıktır. Klozetin hijyeninin sağlanması insan sağlığı için de büyük önem taşımaktadır. Evinizin haricindeki klozetlerin temizliğinden emin değilseniz kullanmamanız tavsiye edilir.
+
+Banyonun diğer zor noktaları için [banyo derzleri nasıl beyazlatılır](/banyo-derzleri-nasil-beyazlatilir/) ve [duşakabin camındaki kireç lekesi nasıl çıkar](/dusakabin-camindaki-kirec-lekesi-nasil-cikar/) yazılarımıza göz atabilirsiniz.

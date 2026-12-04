@@ -5,7 +5,7 @@ description: >-
   Seyahat için bavul hazırlarken liste yapma, kıyafet kombinleme, rulo katlama
   ve sıvı kuralları gibi yer kazandıran pratik öneriler.
 category: duzen-depolama
-date: '2026-12-18T18:00'
+date: '2026-12-19T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-vlada-karpovich-7365329.jpg
@@ -88,3 +88,5 @@ Kirli kıyafetler için bavulda katlanmış bir çamaşır torbası bulundurun. 
 - **"Belki lazım olur" diye fazla kıyafet almak:** Bavul ağırlaşır, çoğu giyilmez.
 - **İlaçları bavula koymak:** Bagaj kaybolursa ilaçsız kalırsınız.
 - **Son dakikaya bırakmak:** Önemli bir eşyayı unutma ihtimali artar.
+
+Kıyafetleri bavulda az yer kaplayacak şekilde katlamak için [kıyafet nasıl katlanır](/kiyafet-nasil-katlanir-dolapta-yer-kaplamasin/) yazımızdaki dikey katlama yöntemini kullanabilirsiniz.

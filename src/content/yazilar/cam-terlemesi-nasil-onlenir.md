@@ -29,7 +29,7 @@ faq:
       akarsa zamanla küf ve doğrama hasarı yapabilir. Biriken suyu her sabah
       silin.
 ---
-Kış sabahları camların içten buğulanması ve pencere kenarına su birikmesi çok yaygın bir sorundur. Bunun sebebi basittir: Ev içindeki sıcak ve nemli hava soğuk cama değince yoğuşur ve su damlacıklarına dönüşür. Sorun aslında camda değil, gün boyunca evin içinde oluşan nemdedir.
+Kış sabahları camların içten [buğulanması](/banyo-aynasinin-bugulanmasi-nasil-onlenir/) ve pencere kenarına su birikmesi çok yaygın bir sorundur. Bunun sebebi basittir: Ev içindeki sıcak ve nemli hava soğuk cama değince yoğuşur ve su damlacıklarına dönüşür. Sorun aslında camda değil, gün boyunca evin içinde oluşan nemdedir.
 
 ## Cam neden terler?
 
@@ -50,7 +50,7 @@ Gün içinde evin havalandırılması bu noktada oldukça önemlidir. Günde 2-3
 
 ### 3. Mutfakta aspiratör kullanın
 
-Yemek pişirirken aspiratörü çalıştırın ve tencerelerin kapağını kapatın.
+Yemek pişirirken [aspiratörü](/aspirator-filtresi-nasil-temizlenir/) çalıştırın ve tencerelerin kapağını kapatın.
 
 ### 4. Banyoda buharı dışarı atın
 
@@ -68,7 +68,7 @@ Ev içi nemin yüzde 40-60 arasında olması idealdir. Eğer nem değeri sürekl
 
 Kullanılmayan odaları tamamen soğuk bırakmak o odalardaki camların ve duvarların daha çok terlemesine yol açar. Odaları düşük de olsa ısıtın.
 
-> **İpucu:** Sabahları biriken suyu kuru bir bez ya da cam çekçeğiyle silin. Pencere kenarında bekleyen su zamanla küfe ve conta hasarına yol açar.
+> **İpucu:** Sabahları biriken suyu kuru bir bez ya da cam çekçeğiyle silin. Pencere kenarında bekleyen su zamanla [küfe](/banyo-tavaninda-ve-koselerde-kuf/) ve conta hasarına yol açar.
 
 ## Çift camın içi buğulanıyorsa
 

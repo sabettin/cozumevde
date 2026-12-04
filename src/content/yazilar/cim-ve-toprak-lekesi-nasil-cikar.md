@@ -5,7 +5,7 @@ description: >-
   Çocuk kıyafetleri ve spor giysilerindeki yeşil çim ve toprak lekelerini
   çıkarmanın pratik yöntemleri. Kurumadan önce ve kuruduktan sonra müdahale.
 category: temizlik
-date: '2026-12-14T15:00'
+date: '2026-12-15T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-ann-hannes-45017-6589323.jpg
@@ -43,7 +43,7 @@ Parkta oynayan çocukların pantolon dizleri ve maç sonrası spor kıyafetleri 
 
 ## Çim lekesi
 
-- Lekeye doğrudan sıvı çamaşır deterjanı ya da enzimli leke çıkarıcı sürün. Enzimler çim pigmentini parçalamaya yardımcı olur.
+- Lekeye doğrudan sıvı [çamaşır deterjanı](/deterjan-dozu-nasil-ayarlanir/) ya da enzimli leke çıkarıcı sürün. Enzimler çim pigmentini parçalamaya yardımcı olur.
 - Yumuşak bir fırçayla nazikçe ovun ve 15–30 dakika bekletin.
 - Leke inatçıysa, renkli kumaşlarda önce test ederek alkol ile tamponlayın.
 - Beyaz kumaşlarda oksijenli ağartıcıyla bekletme yapılabilir.
@@ -89,3 +89,5 @@ Futbol forması, şort ve spor çoraplarında çim ve toprak lekesi bir arada bu
 6. Kurutmadan önce lekenin tamamen çıktığını kontrol edin.
 
 Bu sıralamaya uyduğunuzda çim ve toprak lekelerinin büyük çoğunluğu tek yıkamada çıkar. Çıkmayan lekelerde işlemi kurutmadan tekrarlamak, lekeyi sabitlemeden ikinci bir şans tanır.
+
+Yıkamadan önce kıyafetin hangi sıcaklıkta yıkanabileceğini [çamaşır etiketindeki simgeler](/camasir-etiketindeki-simgeler-ne-anlama-geliyor/) yazımızdan kontrol edebilirsiniz.

@@ -5,7 +5,7 @@ description: >-
   Baharatları aroma kaybetmeden saklamak, dolapta kolay bulmak ve ne zaman
   yenilemek gerektiğini bilmek için pratik öneriler.
 category: duzen-depolama
-date: '2026-12-16T15:00'
+date: '2026-12-17T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-polina-tankilevitch-3735147.jpg
@@ -97,3 +97,5 @@ Sık kullandığınız baharat karışımlarını, örneğin köfte baharatı ya
 ## Küçük mutfaklarda baharat
 
 Dolabı küçük olan mutfaklarda baharatları çekmece içinde yatay dizmek ya da dolap kapağının iç yüzüne ince bir baharat rafı monte etmek ek yer sağlar. Manyetik kapaklı baharat kutuları buzdolabının yan yüzüne ya da metal bir panele tutturularak tezgâh ve dolap alanından tasarruf ettirir; ancak bu kutuları ocak ve buhar kaynaklarından uzak tutmayı unutmayın.
+
+Mutfağın geri kalanını düzenlemek için [buzdolabı düzeni](/buzdolabi-duzeni/) yazımıza, banyodaki dolaplar için [banyo dolabı düzenleme](/banyo-dolabi-duzenleme/) yazımıza bakabilirsiniz.
