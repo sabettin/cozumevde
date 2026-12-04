@@ -34,7 +34,7 @@ faq:
       görüntüyü hızlıca toparlar. Kalıcı çözüm değildir, zamanla yenilenmesi
       gerekir.
 ---
-Kararmış banyo derzlerini çoğu zaman karbonat macunu ve eski bir diş fırçasıyla beyazlatabilirsiniz; inatçı lekede oksijenli ağartıcı, siyah küfte ise seyreltilmiş çamaşır suyu gerekir. Derzler gözenekli olduğu için kireç, nem ve sabun artığını emer, zamanla grileşir ve küflenebilir. Aşağıdaki yöntemleri en hafifinden başlayarak deneyin.
+Kararmış banyo derzlerini çoğu zaman karbonat macunu ve eski bir diş fırçasıyla beyazlatabilirsiniz; inatçı lekede oksijenli ağartıcı, siyah küfte ise seyreltilmiş [çamaşır suyu](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) gerekir. Derzler gözenekli olduğu için kireç, nem ve sabun artığını emer, zamanla grileşir ve küflenebilir. Aşağıdaki yöntemleri en hafifinden başlayarak deneyin.
 
 ## Gerekli malzemeler
 

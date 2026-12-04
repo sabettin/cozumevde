@@ -51,7 +51,7 @@ Ekmeği buzdolabında saklamak küflenmeyi geciktirebilir ama bayatlamayı hızl
 - Hava almayacak şekilde dondurucu poşetine koyun, poşetin havasını alın.
 - İhtiyacınız kadar dilimi doğrudan tost makinesinde ya da fırında ısıtabilir veya oda sıcaklığında çözdürebilirsiniz.
 
-Dondurulmuş ekmek uzun süre lezzetini korur. Poşete tarih yazmayı unutmayın.
+[Dondurulmuş](/dondurucuda-hangi-gida-ne-kadar-saklanir/) ekmek uzun süre lezzetini korur. Poşete tarih yazmayı unutmayın.
 
 ## Bayatlamış ekmeği canlandırmak
 
@@ -90,3 +90,5 @@ Ekmek kutusunda zamanla kırıntılar birikir ve bu kırıntılar küfün yayıl
 - **Sıcak ekmeği hemen poşetlemek:** Nem birikir, küflenme hızlanır.
 - **Ekmeği buzdolabında saklamak:** Bayatlama hızlanır.
 - **Küflü kısmı kesip kalanını yemek:** Küf görünmeyen kısımlara da yayılmış olabilir.
+
+Diğer yiyecekleri doğru saklamak için [buzdolabı düzeni](/buzdolabi-duzeni/) ve [bal neden kristalleşir](/bal-neden-kristallesir/) yazılarımıza bakabilirsiniz.

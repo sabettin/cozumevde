@@ -77,3 +77,5 @@ Balı mümkün olduğunca güvenilir arıcılardan ya da etiketinde üretici bil
 - **Balı buzdolabında saklamak:** Kristalleşme hızlanır.
 - **Islak kaşık kullanmak:** Nem fermantasyona neden olabilir.
 - **Kristalleşmeyi sahtelik sanmak:** Kristalleşme doğal bir süreçtir.
+
+Diğer gıdaları doğru saklamak için [ekmek bayatlamadan nasıl saklanır](/ekmek-bayatlamadan-nasil-saklanir/) ve [dondurucuda hangi gıda ne kadar saklanır](/dondurucuda-hangi-gida-ne-kadar-saklanir/) yazılarımıza göz atabilirsiniz.

@@ -92,3 +92,5 @@ Penceresiz banyo, koridor ve ofis gibi doğal ışığın çok az olduğu alanla
 - Bitki uzun süre yeni yaprak çıkarmıyor.
 
 Bu belirtiler görüldüğünde bitkiyi daha aydınlık bir noktaya taşımak gerekir.
+
+Bu bitkilerin yapraklarında biriken toz ışıktan yararlanmalarını daha da azaltır; [bitki yaprakları nasıl temizlenir](/bitki-yapraklari-nasil-temizlenir-ve-parlatilir/) yazımızdaki yöntemlerle düzenli silin. Eviniz bol güneş alıyorsa [aloe vera](/aloe-vera-bakimi-ve-cogaltma/) iyi bir seçenektir.

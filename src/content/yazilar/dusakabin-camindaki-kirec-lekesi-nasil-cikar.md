@@ -70,7 +70,7 @@ Sirkeyle yumuşattıktan sonra nemli süngere biraz karbonat alıp camı nazikç
 
 ## Profil ve rayların temizliği
 
-Duşakabinin alt rayları ve köşe profilleri, kirecin ve sabun kalıntısının en kalın biriktiği yerlerdir. Bu bölgelerde sıkışan su zamanla siyah küf lekelerine de dönüşür. Rayları önce eski bir diş fırçasıyla kuru olarak fırçalayıp kaba kiri alın. Ardından sirkeli suyu püskürtüp birkaç dakika bekletin ve diş fırçasıyla ovun. Köşelerdeki siyah lekeler küf kaynaklıysa sirke yerine seyreltilmiş çamaşır suyuyla silebilirsiniz; ancak iki ürünü aynı gün kullanmayın, araya bol suyla durulama koyun. Raylardaki tahliye deliklerinin açık olduğundan emin olun; tıkalı delikler suyun birikmesine neden olur.
+Duşakabinin alt rayları ve köşe profilleri, kirecin ve sabun kalıntısının en kalın biriktiği yerlerdir. Bu bölgelerde sıkışan su zamanla siyah küf lekelerine de dönüşür. Rayları önce eski bir diş fırçasıyla kuru olarak fırçalayıp kaba kiri alın. Ardından sirkeli suyu püskürtüp birkaç dakika bekletin ve diş fırçasıyla ovun. Köşelerdeki siyah lekeler küf kaynaklıysa sirke yerine seyreltilmiş [çamaşır suyuyla](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) silebilirsiniz; ancak iki ürünü aynı gün kullanmayın, araya bol suyla durulama koyun. Raylardaki tahliye deliklerinin açık olduğundan emin olun; tıkalı delikler suyun birikmesine neden olur.
 
 ## Duşakabin contaları
 
@@ -85,3 +85,5 @@ Her duştan sonra çekçek kullanmak kireci büyük ölçüde engeller, ancak bu
 - **Kuru camı ovmak:** Kireç tanecikleri camı çizebilir. Camı önce ıslatın.
 - **Sert sünger kullanmak:** Camda kalıcı çizikler oluşur.
 - **Asidi doğal taş zemine damlatmak:** Mermer ve travertende mat izler bırakır; zemini önceden suyla ıslatın ya da bir havluyla örtün.
+
+Kireç tutan diğer banyo yüzeyleri için [duş başlığı kireci nasıl açılır](/dus-basligi-kireci-nasil-acilir/), perdeli duşlar için [duş perdesi nasıl temizlenir](/dus-perdesi-nasil-temizlenir/) yazılarımıza bakabilirsiniz.

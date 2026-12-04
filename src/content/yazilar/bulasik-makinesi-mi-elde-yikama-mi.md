@@ -60,7 +60,7 @@ Bulaşıkları üst üste bindirmeden, püskürtme kollarının dönmesini engel
 
 ## Su ve enerji karşılaştırması
 
-Elde bulaşık yıkarken suyun büyük kısmı musluğun açık kaldığı sürede boşa akar. Bir bulaşık makinesi ise tam yükte, aynı miktarda bulaşığı genellikle çok daha az suyla yıkar. Enerji tarafında ise makinenin suyu ısıtmak için harcadığı elektrik, elde yıkamada kombi ya da termosifonun suyu ısıtmak için harcadığı enerjiyle karşılaştırılmalıdır. Çoğu durumda tam dolu bir makine ve eko program, akan sıcak suyla elde yıkamaya göre daha avantajlıdır.
+[Elde bulaşık](/bulasiklari-elde-yikamanin-dogru-sirasi/) yıkarken suyun büyük kısmı musluğun açık kaldığı sürede boşa akar. Bir bulaşık makinesi ise tam yükte, aynı miktarda bulaşığı genellikle çok daha az suyla yıkar. Enerji tarafında ise makinenin suyu ısıtmak için harcadığı elektrik, elde yıkamada kombi ya da [termosifonun](/elektrikli-termosifon-tasarrufu-nasil-yapilir/) suyu ısıtmak için harcadığı enerjiyle karşılaştırılmalıdır. Çoğu durumda tam dolu bir makine ve eko program, akan sıcak suyla elde yıkamaya göre daha avantajlıdır.
 
 ## Makine almak mantıklı mı?
 
@@ -75,3 +75,5 @@ Elde yıkamayı tercih ediyorsanız bulaşıkları biriktirip bir kerede yıkay�
 - **Makineyi yarım yükle sık sık çalıştırmak:** Tasarruf avantajı ortadan kalkar.
 - **Her yıkamada yoğun program seçmek:** Hafif kirli bulaşık için gereksiz enerji harcanır.
 - **Deterjanı fazla kullanmak:** Bulaşıklarda kalıntı kalır ve tekrar yıkamak gerekebilir.
+
+Makineyi seçtiyseniz verimli çalışması için filtresini düzenli temizleyin; adımlar [bulaşık makinesi temizliği](/bulasik-makinesi-temizligi/) yazımızda.

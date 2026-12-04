@@ -73,3 +73,5 @@ Tüketimi hesaplamak için cihazın gücünü (etiketinde yazar) günlük ısıt
 Tasarruf yaparken güvenliği ihmal etmeyin. Emniyet ventiline müdahale etmeyin ve tahliye borusunu kapatmayın. Termosifon topraklı ve kaçak akım rölesi bulunan bir hatta bağlı olmalıdır. Rezistans ve anot değişimini yetkili servise bırakın.
 
 Termosifonun yanı sıra evdeki diğer cihazlarda da tasarruf etmek isterseniz [evde elektrik faturasını düşürmenin 15 pratik yolu](/evde-elektrik-faturasini-dusurmenin-15-pratik-yolu/) yazımıza göz atabilirsiniz.
+
+Termosifonun faturaya etkisini kendiniz hesaplamak isterseniz [elektrik faturası nasıl hesaplanır](/elektrik-faturasi-nasil-hesaplanir/) yazımızdaki formülü kullanabilirsiniz.

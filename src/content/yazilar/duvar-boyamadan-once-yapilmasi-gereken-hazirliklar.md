@@ -92,3 +92,5 @@ Su bazlı boyalarda kullandığınız fırça ve ruloları iş bitince bol suyla
 
 - **Zımpara tozunu almadan boyamak:** Yüzey pürüzlü kalır.
 - **Astarı atlamak:** Boya eşit tutmaz, lekeler görünür.
+
+Boyadan önce duvardaki delikleri kapatmak için [çivi ve dübel delikleri nasıl kapatılır](/duvardaki-civi-ve-dubel-delikleri-nasil-kapatilir/), küf varsa [banyo tavanında ve köşelerde küf](/banyo-tavaninda-ve-koselerde-kuf/) yazılarımıza bakın. Boyanın uzun ömürlü olması için [boyalı duvar nasıl silinir](/boyali-duvar-nasil-silinir/) yazımız da işinize yarar.

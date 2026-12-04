@@ -34,7 +34,7 @@ Kollardaki küçük deliklerde kireç ya da yemek parçası birikebilir. Kollar�
 
 ## 3. Kapı contası ve kenarlar
 
-Kapı contası ve kapının alt kenarı yıkama sırasında tam olarak temizlenmez. Sıcak deterjanlı nemli bezle silin. Küf görürseniz seyreltilmiş çamaşır suyuyla silebilirsiniz; sonrasında iyice durulayın.
+Kapı contası ve kapının alt kenarı yıkama sırasında tam olarak temizlenmez. Sıcak deterjanlı nemli bezle silin. Küf görürseniz seyreltilmiş [çamaşır suyuyla](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) silebilirsiniz; sonrasında iyice durulayın.
 
 ## 4. Boş makinede bakım yıkaması
 
@@ -69,7 +69,7 @@ Makinenin dış kapağı parmak izi ve yemek lekesi toplar. Paslanmaz çelik kap
 
 ## Makinenin ömrünü uzatan alışkanlıklar
 
-Bulaşıkları makineye koymadan önce büyük yemek artıklarını çöpe sıyırın. Yalnızca bulaşık makinesine uygun deterjan kullanın; elde yıkama deterjanı aşırı köpük yaparak makineden su taşmasına neden olabilir. Makineyi tam dolu ama sıkışık olmayacak şekilde çalıştırmak hem temizlik kalitesini hem de enerji verimini artırır.
+Bulaşıkları makineye koymadan önce büyük yemek artıklarını çöpe sıyırın. Yalnızca bulaşık makinesine uygun deterjan kullanın; [elde yıkama](/bulasiklari-elde-yikamanin-dogru-sirasi/) deterjanı aşırı köpük yaparak makineden su taşmasına neden olabilir. Makineyi tam dolu ama sıkışık olmayacak şekilde çalıştırmak hem temizlik kalitesini hem de enerji verimini artırır.
 
 ## Bulaşıklarda beyaz leke kalıyorsa
 

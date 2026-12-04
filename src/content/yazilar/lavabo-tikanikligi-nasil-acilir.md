@@ -91,13 +91,13 @@ Sorun daha derindeyse hırdavatçılarda satılan esnek spirali gidere sokup çe
 
 ## Sık yapılan hatalar
 
-- **Farklı kimyasalları peş peşe dökmek:** İki farklı gider açıcıyı ya da gider açıcıyla çamaşır suyunu karıştırmak tehlikeli gazlar açığa çıkarabilir. Bu hem sağlığınıza hem de tesisata zarar verebilir.
+- **Farklı kimyasalları peş peşe dökmek:** İki farklı gider açıcıyı ya da gider açıcıyla [çamaşır suyunu](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) karıştırmak tehlikeli gazlar açığa çıkarabilir. Bu hem sağlığınıza hem de tesisata zarar verebilir.
 - **Kimyasal döktükten sonra vantuz kullanmak:** Vantuz, kimyasallı suyu yüzünüze ve gözünüze sıçratabilir. Kimyasal kullandıysanız önce bol suyla durulayın.
 - **Kızgın yağı gidere dökmek:** Soğuyunca borunun içinde katılaşır. Yağı bir kavanozda biriktirip atık yağ toplama noktasına verin.
 
 ## Tıkanıklığı önlemek için
 
-- Banyo lavabosuna saç tutucu süzgeç takın.
+- Banyo lavabosuna saç tutucu süzgeç takın. Duş gideri saçla tıkandıysa [banyo gideri saçla tıkandığında kimyasalsız çözüm](/banyo-gideri-sacla-tikandiginda-kimyasalsiz-cozum/) yazımıza bakın.
 - Yağlı atıkları lavaboya dökmeyin; hem giderler tıkanır hem de atık sular kirlenir.
 - Ayda bir sıcak su ve karbonat-sirke uygulaması yaparak giderde tortu birikmesini önleyin.
 - Banyo temizliğini yaparken lavabo çevresindeki derzleri de ihmal etmeyin; [banyo derzleri nasıl beyazlatılır](/banyo-derzleri-nasil-beyazlatilir/) yazımızda adımları bulabilirsiniz.

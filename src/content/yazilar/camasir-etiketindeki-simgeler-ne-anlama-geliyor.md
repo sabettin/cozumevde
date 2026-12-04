@@ -82,7 +82,7 @@ Beş temel şekli bir çamaşırın evdeki yolculuğu gibi düşünebilirsiniz: 
 
 ## Etiket ile uygulamayı eşleştirin
 
-Etiketteki bilgiyi makinenizdeki programlarla eşleştirmek pratiği kolaylaştırır. Altında tek çizgi olan leğen simgesi genellikle makinenizdeki "Sentetik" ya da "Karışık" programına, iki çizgili simge "Yünlü" ya da "Narin" programına karşılık gelir. Elde yıkama simgesi olan kıyafetler için birçok makinede bulunan "Elde yıkama" programı kullanılabilir; ancak değerli ve hassas parçalar için yine de gerçekten elde yıkamak en güvenlisidir.
+Etiketteki bilgiyi makinenizdeki programlarla eşleştirmek pratiği kolaylaştırır. Altında tek çizgi olan leğen simgesi genellikle makinenizdeki "Sentetik" ya da "Karışık" programına, iki çizgili simge "[Yünlü](/ceken-kazak-eski-haline-getirilebilir-mi/)" ya da "Narin" programına karşılık gelir. Elde yıkama simgesi olan kıyafetler için birçok makinede bulunan "Elde yıkama" programı kullanılabilir; ancak değerli ve hassas parçalar için yine de gerçekten elde yıkamak en güvenlisidir.
 
 ## Çamaşırları etikete göre ayırın
 
@@ -91,3 +91,5 @@ Yıkamadan önce çamaşırları yalnızca renge göre değil, etiketteki sıcak
 ## Kurutma makinesi noktaları
 
 Kurutma makinesi simgesinin içindeki daire de ısıyı noktalarla gösterir. Tek nokta düşük ısıda, iki nokta normal ısıda kurutma anlamına gelir. İçi tamamen dolu siyah daire ise ısısız, yalnızca havayla kurutmayı ifade eder. Elastan içeren tayt, spor giyim ve mayolarda tek nokta ya da çarpılı simgeye özellikle dikkat edin.
+
+Doğru programı seçtikten sonra doğru deterjan miktarı için [deterjan dozu nasıl ayarlanır](/deterjan-dozu-nasil-ayarlanir/), beyazlatıcı kullanacaksanız [çamaşır suyuyla asla karıştırılmaması gereken ürünler](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) yazılarımıza bakın.

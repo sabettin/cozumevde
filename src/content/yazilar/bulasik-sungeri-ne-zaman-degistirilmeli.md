@@ -29,7 +29,7 @@ Kesin bir kural olmamakla birlikte yaygın öneri, yoğun kullanılan bir sünge
 
 - Süngerde kötü koku varsa
 - Renk değiştirmiş, kararmış veya parçalanmaya başlamışsa
-- Çiğ et suyu silmekte kullanıldıysa
+- [Çiğ et](/cig-tavuk-pisirmeden-once-yikanmali-mi/) suyu silmekte kullanıldıysa
 
 ## Süngeri temiz tutmanın yolları
 
@@ -50,7 +50,7 @@ Mikrodalga ve kaynatma gibi yöntemler bakteri sayısını azaltabilir ama tamam
 
 ## Süngerleri amaca göre ayırın
 
-Tek bir süngerle hem bulaşık yıkayıp hem tezgâh silmek, mutfaktaki mikropları bir yüzeyden diğerine taşımanın en kolay yoludur. Basit bir ayrım yapın: bir sünger yalnızca bulaşık için, ayrı bir bez ya da sünger tezgâh ve ocak için, bir başkası da lavabo ve çöp kovası gibi kirli yüzeyler için. Farklı renkte süngerler seçmek bu ayrımı hatırlamayı kolaylaştırır. Lavabo ve çöp kovası için kullanılan süngeri asla bulaşığa geri götürmeyin.
+Tek bir süngerle hem bulaşık yıkayıp hem tezgâh silmek, mutfaktaki mikropları bir yüzeyden diğerine taşımanın en kolay yoludur. Basit bir ayrım yapın: bir sünger yalnızca bulaşık için, ayrı bir bez ya da sünger tezgâh ve ocak için, bir başkası da lavabo ve [çöp kovası](/cop-kovasi-kokusu-nasil-onlenir/) gibi kirli yüzeyler için. Farklı renkte süngerler seçmek bu ayrımı hatırlamayı kolaylaştırır. Lavabo ve çöp kovası için kullanılan süngeri asla bulaşığa geri götürmeyin.
 
 ## Eski süngeri hemen atmayın
 
@@ -58,7 +58,7 @@ Bulaşık için ömrünü dolduran bir süngeri doğrudan çöpe atmak yerine so
 
 ## Doğru sünger nasıl seçilir?
 
-- **Çift yüzlü süngerler:** Sarı yüzü günlük bulaşık, yeşil yüzü yapışmış artıklar içindir. Yeşil yüz teflon, cam seramik ve paslanmaz çelik yüzeyleri çizebilir.
+- **Çift yüzlü süngerler:** Sarı yüzü günlük bulaşık, yeşil yüzü yapışmış artıklar içindir. Yeşil yüz teflon, [cam seramik](/cam-seramik-ocak-nasil-temizlenir/) ve paslanmaz çelik yüzeyleri çizebilir.
 - **Çizmez süngerler:** Yapışmaz tava ve hassas yüzeyler için üzerinde "çizmez" ibaresi olan modelleri tercih edin.
 - **Selüloz süngerler:** Daha hızlı kurur ve daha az koku yapar.
 

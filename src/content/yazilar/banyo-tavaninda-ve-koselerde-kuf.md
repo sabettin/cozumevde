@@ -34,7 +34,7 @@ Sıcak duş sonrası oluşan buhar soğuk yüzeylerde yoğunlaşır. Bu nem hava
 ## Küçük alanlarda temizlik
 
 - Eldiven ve mümkünse maske takın; pencereyi açın.
-- Boyalı yüzeylerde seyreltilmiş çamaşır suyu (bir kısım çamaşır suyu, dört beş kısım su) ile süngerle silin.
+- Boyalı yüzeylerde seyreltilmiş [çamaşır suyu](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) (bir kısım çamaşır suyu, dört beş kısım su) ile süngerle silin.
 - Birkaç dakika bekletip temiz suyla silin ve kurulayın.
 - Gözenekli yüzeylerde küf derine işlemiş olabilir; tekrar ederse yüzey işlemi gerekir.
 
@@ -50,7 +50,7 @@ Sıcak duş sonrası oluşan buhar soğuk yüzeylerde yoğunlaşır. Bu nem hava
 
 ## Küf önleyici boya
 
-Banyo tavanı ve duvarları için küf önleyici katkılı, su bazlı banyo boyaları mevcuttur. Boyamadan önce mevcut küf tamamen temizlenmeli ve yüzey kurumalıdır.
+Banyo tavanı ve duvarları için küf önleyici katkılı, su bazlı banyo boyaları mevcuttur. [Boyamadan önce](/duvar-boyamadan-once-yapilmasi-gereken-hazirliklar/) mevcut küf tamamen temizlenmeli ve yüzey kurumalıdır.
 
 ## Ne zaman uzmana başvurmalı?
 
@@ -74,7 +74,7 @@ Penceresiz banyolarda küfle mücadelenin anahtarı aspiratördür. Aspiratörü
 
 ## Banyo nem dengesi
 
-Duş sonrasında banyodaki nem çok kısa sürede yüzde 80-90'a çıkabilir. Bu nemin bir saat içinde normal seviyeye inmesi küfü önlemek için önemlidir. Banyoda küçük bir nem ölçer bulundurmak, havalandırmanın yeterli olup olmadığını anlamanızı kolaylaştırır. Kışın banyonun soğuk kalması da yoğuşmayı artırır; banyonun ısıtılması küfle mücadelede havalandırma kadar etkilidir.
+Duş sonrasında banyodaki nem çok kısa sürede yüzde 80-90'a çıkabilir. Bu nemin bir saat içinde normal seviyeye inmesi küfü önlemek için önemlidir. Banyoda küçük bir nem ölçer bulundurmak, havalandırmanın yeterli olup olmadığını anlamanızı kolaylaştırır. Kışın banyonun soğuk kalması da [yoğuşmayı](/cam-terlemesi-nasil-onlenir/) artırır; banyonun ısıtılması küfle mücadelede havalandırma kadar etkilidir.
 
 ## Sık yapılan hatalar
 

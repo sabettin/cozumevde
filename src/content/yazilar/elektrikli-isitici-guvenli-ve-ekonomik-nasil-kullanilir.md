@@ -57,7 +57,7 @@ Hepsinde tüketim, cihazın gücüne (watt) ve çalışma süresine bağlıdır.
 
 ## Tüketim nasıl hesaplanır?
 
-Bir elektrikli ısıtıcının ne kadar elektrik harcadığını bulmak için cihazın gücünü (kilowatt) çalıştığı saat sayısıyla çarpın. Örneğin 2000 watt yani 2 kilowatt gücündeki bir ısıtıcı tam güçte bir saat çalıştığında 2 kWh elektrik tüketir. Bu değeri faturanızdaki birim fiyatla çarparak saatlik maliyeti bulabilirsiniz. Termostatlı modellerde cihaz oda ısındıkça devreye girip çıktığı için gerçek tüketim tam güçteki hesaplamadan daha düşük olur.
+Bir elektrikli ısıtıcının ne kadar elektrik harcadığını bulmak için cihazın gücünü (kilowatt) çalıştığı saat sayısıyla çarpın. Örneğin 2000 watt yani 2 kilowatt gücündeki bir ısıtıcı tam güçte bir saat çalıştığında 2 kWh elektrik tüketir. Bu değeri faturanızdaki [birim fiyatla](/elektrik-faturasi-nasil-hesaplanir/) çarparak saatlik maliyeti bulabilirsiniz. Termostatlı modellerde cihaz oda ısındıkça devreye girip çıktığı için gerçek tüketim tam güçteki hesaplamadan daha düşük olur.
 
 ## Doğru konumlandırma
 
@@ -80,3 +80,5 @@ Fanlı ısıtıcıların hava girişlerinde toz birikir. Biriken toz hem kötü 
 - **Isıtıcıyı tüm gün çalıştırmak:** Fatura hızla yükselir.
 - **Çoklu prize takmak:** Kablo ısınır ve yangın riski oluşur.
 - **Islak çamaşır kurutmak için kullanmak:** Hem yangın hem de elektrik çarpması riski taşır.
+
+Isıtıcıyı daha az çalıştırmak için ısı kaybını azaltmak ve kombiyi verimli kullanmak önemlidir; [petek havası nasıl alınır](/petek-havasi-nasil-alinir/) ve [elektrik faturasını düşürmenin 15 pratik yolu](/evde-elektrik-faturasini-dusurmenin-15-pratik-yolu/) yazılarımıza bakın.

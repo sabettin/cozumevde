@@ -26,7 +26,7 @@ Mutfakta kötü koku varsa ilk bakılacak yer çöp kovasıdır. Koku genellikle
 
 ## Kovayı düzenli yıkayın
 
-Ayda bir kovayı balkonda ya da küvette sıcak su ve deterjanla fırçalayın. Kapağın iç yüzeyini ve pedal mekanizmasının çevresini unutmayın. Gerekirse seyreltilmiş çamaşır suyu ile dezenfekte edip iyice durulayın. Kovayı tamamen kurutmadan yeni torba takmayın.
+Ayda bir kovayı balkonda ya da küvette sıcak su ve deterjanla fırçalayın. Kapağın iç yüzeyini ve pedal mekanizmasının çevresini unutmayın. Gerekirse seyreltilmiş [çamaşır suyu](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) ile dezenfekte edip iyice durulayın. Kovayı tamamen kurutmadan yeni torba takmayın.
 
 ## Dibe karbonat ya da gazete
 
@@ -81,3 +81,5 @@ Mutfak dışındaki küçük çöp kovaları da ihmal edildiğinde koku yapabili
 ## Çöpü dışarı çıkarırken
 
 Torbanın ağzını sıkıca bağlayın ve apartman koridorunda ya da kapının önünde bekletmeyin. Hem koku apartmana yayılır hem de haşerelerin ilgisini çeker. Çöpü doğrudan çöp konteynerine atmak, kokunun eve geri dönmesini de önler.
+
+Mutfaktaki diğer koku kaynakları için [lavabo gideri kötü kokuyor](/lavabo-gideri-kotu-kokuyor/) ve [buzdolabındaki koku nasıl gider](/buzdolabindaki-koku-nasil-gider/) yazılarımıza bakabilirsiniz.

@@ -50,11 +50,11 @@ Makine yeni alındıysa ya da taşındıysa ilk kontrol budur. Arka yüzde tambu
 3. Ayağı çevirerek uzatın ya da kısaltın; makine dört ayağı üzerinde **tam oturmalı**. Çapraz köşelerden bastırdığınızda sallanmamalı.
 4. Ayarı bitirince kontra somunlarını gövdeye doğru sıkın; aksi hâlde ayaklar titreşimle yeniden gevşer.
 
-Fayans ve laminat gibi kaygan zeminlerde kaymaz ayak pedi kullanabilirsiniz. Makineyi ahşap platform, karton ya da halı üzerine koymayın; titreşimi artırır.
+Fayans ve laminat gibi [kaygan zeminlerde](/banyoda-kaymayi-ve-dusmeyi-onlemenin-yollari/) kaymaz ayak pedi kullanabilirsiniz. Makineyi ahşap platform, karton ya da halı üzerine koymayın; titreşimi artırır.
 
 ## 3. Yükü dengeleyin
 
-Tek ağır parça (bornoz, paspas, kot) ya da çok az çamaşır, sıkmada tamburu tek tarafa yükler. Çamaşırları karışık yükleyin. Makine dengesizlik algıladığında sıkmayı iptal de edebilir; bkz. [Çamaşır Makinesi Sıkma Yapmıyor](/camasir-makinesi-sikma-yapmiyor/).
+Tek ağır parça (bornoz, paspas, kot) ya da çok az çamaşır, sıkmada tamburu tek tarafa yükler. Çamaşırları karışık yükleyin. Makine dengesizlik algıladığında sıkmayı iptal de edebilir.
 
 ## 4. Ses türüne göre olası neden
 
@@ -62,7 +62,7 @@ Tek ağır parça (bornoz, paspas, kot) ya da çok az çamaşır, sıkmada tambu
 | ------------------------------------ | ------------------------------------------ | ---------------------------------------------------------------- |
 | Sıkmada gürleme, sarsılma | Ayak ayarı, nakliye cıvatası, dengesiz yük | Yukarıdaki adımlar |
 | Tamburda tıkırtı, metal sürtme | Bozuk para, anahtar, sütyen balenı | Tamburu ve filtreyi kontrol edin |
-| Boşaltmada uğultu, hırıltı | Pompa filtresinde takılan cisim | [Pompa filtresini temizleyin](/camasir-makinesi-su-bosaltmiyor/) |
+| Boşaltmada uğultu, hırıltı | Pompa filtresinde takılan cisim | Pompa filtresini temizleyin |
 | Sürekli artan uğultu, "uçak sesi" | Rulman (yatak) aşınması | Servis |
 | Tamburun yukarı-aşağı fazla oynaması | Amortisör ya da yay sorunu | Servis |
 
@@ -84,4 +84,4 @@ Ayaklar ayarlı, yük dengeli, tambur boş olduğu hâlde ses ve titreşim sür�
 
 Lakin bazı durumlarda makinenin parçaları dahi değişse eski düzeni ve randımanı almak mümkün olmayabiliyor. Servisinizle görüşün, eğer parça maliyeti yeni makine tutarına ulaşıyorsa 0 bir makine almayı düşünebilirsiniz. 
 
-Makinenin genel bakımı için [Çamaşır Makinesi Nasıl Temizlenir?](/camasir-makinesi-nasil-temizlenir/) yazımıza bakabilirsiniz.
+Yıkamada doğru deterjan miktarı için [deterjan dozu nasıl ayarlanır](/deterjan-dozu-nasil-ayarlanir/), kıyafetlerin hangi programda yıkanacağı için [çamaşır etiketindeki simgeler](/camasir-etiketindeki-simgeler-ne-anlama-geliyor/) yazılarımıza bakabilirsiniz.

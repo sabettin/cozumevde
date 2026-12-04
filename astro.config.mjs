@@ -68,6 +68,30 @@ const optimizeImages = () => ({
   },
 });
 
+// Yazılardaki iç bağlantı henüz yayınlanmamış (taslak ya da zamanı gelmemiş) bir sayfaya
+// gidiyorsa bağlantıyı kaldırıp yalnızca metni bırakır. Hedef yazı yayınlandığında site
+// yeniden derlenir ve bağlantı kendiliğinden görünür; ziyaretçi ve Google 404 sayfası görmez.
+const unlinkMissing = () => ({
+  name: 'olu-baglanti',
+  hooks: {
+    'astro:build:done': async ({ dir, logger }) => {
+      const root = fileURLToPath(dir);
+      const exists = new Set(readdirSync(root, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name));
+      const walk = async (d) => (await Promise.all((await readdir(d, { withFileTypes: true }))
+        .map((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]))).flat();
+      const htmls = (await walk(root)).filter((f) => f.endsWith('.html'));
+      const re = /<a href="\/([a-z0-9-]+)\/"[^>]*>([\s\S]*?)<\/a>/g;
+      let n = 0;
+      for (const h of htmls) {
+        const html = await readFile(h, 'utf8');
+        const out = html.replace(re, (m, slug, text) => (exists.has(slug) ? m : (n++, text)));
+        if (out !== html) await writeFile(h, out);
+      }
+      logger.info(`${n} yayınlanmamış sayfa bağlantısı düz metne çevrildi`);
+    },
+  },
+});
+
 // Site haritası için yazıların son değişiklik tarihleri (Türkiye saati)
 const lastmods = (() => {
   const map = {}, dir = 'src/content/yazilar', TR = 3 * 3600 * 1000;
@@ -97,5 +121,5 @@ export default defineConfig({
   integrations: [sitemap({
     filter: (p) => !p.includes('/ara/'),
     serialize: (item) => { const d = lastmods[item.url]; if (d && !isNaN(d)) item.lastmod = d.toISOString(); return item; },
-  }), optimizeImages()],
+  }), unlinkMissing(), optimizeImages()],
 });

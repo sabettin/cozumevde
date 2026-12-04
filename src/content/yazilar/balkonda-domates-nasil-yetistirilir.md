@@ -90,3 +90,5 @@ Domatesler renklerini tamamen aldığında ve hafifçe bastırıldığında hafi
 - **Küçük saksı kullanmak:** Toprak sürekli kurur, verim düşer.
 - **Desteksiz bırakmak:** Meyve yüküyle dallar kırılır.
 - **Fideyi soğuk havada dikmek:** Gelişme durur.
+
+Domatesin yanına fesleğen gibi otlar da ekmek isterseniz [balkonda ve mutfakta aromatik ot yetiştirme](/balkonda-ve-mutfakta-aromatik-ot-yetistirme/), yapraklarda böcek görürseniz [yaprak biti ve unlu bit ile mücadele](/bitkilerde-yaprak-biti-ve-unlu-bit-ile-mucadele/) yazılarımıza bakın.

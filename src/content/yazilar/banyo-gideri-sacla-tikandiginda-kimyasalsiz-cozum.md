@@ -38,7 +38,7 @@ Banyo giderlerini tıkayan en yaygın neden saçtır. Saç, sabun kalıntısıyl
 
 ## 1. Süzgeci çıkarıp temizleyin
 
-Duş giderlerinin çoğunda üstteki süzgeç vidayla ya da çevrilerek çıkar. Altındaki saç kümelerini eldivenle ya da bir maşayla çekip alın. Birçok tıkanıklık bu kadar yakın bir noktadadır.
+Duş giderlerinin çoğunda üstteki süzgeç vidayla ya da çevrilerek çıkar. Altındaki saç kümelerini eldivenle ya da bir maşayla çekip alın. Birçok [tıkanıklık](/lavabo-tikanikligi-nasil-acilir/) bu kadar yakın bir noktadadır.
 
 ## 2. Plastik gider teli
 
@@ -94,3 +94,5 @@ Küvetlerde gider tıpası genellikle bir mekanizmaya bağlıdır ve saç bu mek
 ## Tesisatçı ne zaman gerekli?
 
 Mekanik yöntemlerle açılmayan, sık sık tekrarlayan ya da birden fazla gideri etkileyen tıkanıklıklar ana hatta sorun olduğuna işaret eder. Giderden kötü koku gelmesi ve suyun geri yükselmesi de profesyonel destek gerektiren durumlardır. Tesisatçılar uzun ve güçlü spiral makineleriyle bu tıkanıklıkları kalıcı olarak açabilir.
+
+Gider açıldığı hâlde koku sürüyorsa [lavabo gideri kötü kokuyor](/lavabo-gideri-kotu-kokuyor/) yazımızdaki adımları uygulayın.

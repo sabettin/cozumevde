@@ -100,3 +100,5 @@ El duşları kolayca sökülüp kaseye yatırılabildiği için temizliği daha 
 - **Kireci çözmeden kazımak:** Kaplama çizilir.
 - **Contayı takmayı unutmak:** Başlık bağlantıdan su sızdırır.
 - **Temizlikten sonra suyu çalıştırmamak:** Çözülen kireç parçaları deliklerde kalır.
+
+Banyodaki diğer kireçli yüzeyler için [duşakabin camındaki kireç lekesi](/dusakabin-camindaki-kirec-lekesi-nasil-cikar/) ve [klozetteki sarı leke](/klozetteki-sari-leke-nasil-cikar/) yazılarımıza bakabilirsiniz.

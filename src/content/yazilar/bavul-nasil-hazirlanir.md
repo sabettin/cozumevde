@@ -88,3 +88,5 @@ Kirli kıyafetler için bavulda katlanmış bir çamaşır torbası bulundurun. 
 - **"Belki lazım olur" diye fazla kıyafet almak:** Bavul ağırlaşır, çoğu giyilmez.
 - **İlaçları bavula koymak:** Bagaj kaybolursa ilaçsız kalırsınız.
 - **Son dakikaya bırakmak:** Önemli bir eşyayı unutma ihtimali artar.
+
+Kıyafetleri bavulda az yer kaplayacak şekilde katlamak için [kıyafet nasıl katlanır](/kiyafet-nasil-katlanir-dolapta-yer-kaplamasin/) yazımızdaki dikey katlama yöntemini kullanabilirsiniz.

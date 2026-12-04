@@ -67,7 +67,7 @@ Dolabın içindeki tüm yiyecekleri çıkarın. Bozulmuş, tazeliğinden emin ol
 
 Karbonat yoksa 1 litre suya yarım su bardağı beyaz sirke de kullanabilirsiniz. Sirke kokusu kapak açık kaldığında kısa sürede uçar.
 
-> **Dikkat:** Buzdolabının içinde çamaşır suyu ya da güçlü kimyasal temizleyiciler kullanmayın. Kalıntıları gıdalara geçebilir, kokuları da plastik yüzeylere sinebilir.
+> **Dikkat:** Buzdolabının içinde [çamaşır suyu](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) ya da güçlü kimyasal temizleyiciler kullanmayın. Kalıntıları gıdalara geçebilir, kokuları da plastik yüzeylere sinebilir.
 
 ## 4. Contaları temizleyin
 
@@ -93,7 +93,7 @@ Birçok buzdolabının arka duvarının alt kısmında suyun aktığı küçük 
 
 - Pişmiş yemekleri kapaklı saklama kaplarında koruyun.
 - Kokusu yayılan peynir, balık gibi gıdaları iyi kapatın.
-- Haftada bir rafları gözden geçirip eski yiyecekleri ayıklayın.
+- Haftada bir rafları gözden geçirip eski yiyecekleri ayıklayın; birkaç ayda bir de [buzdolabı temizliği](/buzdolabi-temizligi/) rehberimizdeki kapsamlı temizliği yapın.
 - Buzdolabının sıcaklığını 4 derece ve altında tutun. Doğru ayar aynı zamanda elektrik tüketimini de etkiler; ayrıntılar için [buzdolabının elektrik tüketimini azaltmanın yolları](/buzdolabinin-elektrik-tuketimini-azaltmanin-yollari/) yazımıza bakabilirsiniz.
 
 > **İpucu:** Buzdolabını aşırı doldurmayın. Hava sirkülasyonu zayıflayınca hem soğutma bozulur hem de kokular birbirine geçer. Dolu ve sık açılan bir buzdolabının ne kadar enerji harcadığını merak ediyorsanız [buzdolabı ne kadar elektrik yakar](/buzdolabi-ne-kadar-elektrik-yakar/) yazımızı okuyabilirsiniz.

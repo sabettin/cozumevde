@@ -26,7 +26,7 @@ Tencere dibindeki yanığı çıkarmanın en güvenli yolu önce yanığı sıca
 
 | Tencere | Uygun yöntem | Kullanmayın |
 |---|---|---|
-| Paslanmaz çelik | Karbonatlı su kaynatma, sirke | Çamaşır suyu |
+| Paslanmaz çelik | Karbonatlı su kaynatma, sirke | [Çamaşır suyu](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) |
 | Emaye | Karbonatlı su kaynatma, yumuşak sünger | Tel sünger, metal kaşık, aşındırıcı toz |
 | Alüminyum | Sirkeli ya da limonlu su kaynatma | Karbonat, bulaşık makinesi tableti |
 | Teflon (yapışmaz) | Deterjanlı suda bekletme, yumuşak sünger | Tel sünger, metal araç, aşındırıcı ürün |
@@ -40,7 +40,7 @@ Tencerenin türü ne olursa olsun ilk etapta mutlaka yanığın yumuşatılması
 
 - Dibe bir iki yemek kaşığı karbonat ve bir bardak su koyun.
 - Kaynamaya bırakın, 5-10 dakika kadar kaynasın.
-- Soğuyunca tahta spatulayla kazıyın, ardından yeşil bulaşık süngeriyle ovun.
+- Soğuyunca tahta spatulayla kazıyın, ardından yeşil [bulaşık süngeriyle](/bulasik-sungeri-ne-zaman-degistirilmeli/) ovun.
 - Kalan gökkuşağı renginde lekeler için az miktarda sirkeyle silin, durulayın.
 
 ## Emaye tencere
@@ -57,7 +57,7 @@ Teflonda tel sünger, metal kaşık ve aşındırıcı ürün kullanmayın. Sıc
 
 ## Döküm tencere
 
-Döküm tencerenin suda uzun süre beklemesi pasa neden olabilir. Bu yüzden sıcak suyla hızlıca durulayın, yanığı spatulayla kazıyıp kaba tuzla ovun ve hemen kurulayın. Kuruyan tencerenin içine ince bir kat sıvı yağ sürüp birkaç dakika ocakta ısıtmak yüzeyi korur ve paslanmayı önler.
+[Döküm tencerenin](/dokum-tava-bakimi/) suda uzun süre beklemesi pasa neden olabilir. Bu yüzden sıcak suyla hızlıca durulayın, yanığı spatulayla kazıyıp kaba tuzla ovun ve hemen kurulayın. Kuruyan tencerenin içine ince bir kat sıvı yağ sürüp birkaç dakika ocakta ısıtmak yüzeyi korur ve paslanmayı önler.
 
 ## Tencere ne zaman değiştirilmeli?
 

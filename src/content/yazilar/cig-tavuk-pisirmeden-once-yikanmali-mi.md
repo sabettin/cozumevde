@@ -67,7 +67,7 @@ Gıda güvenliği markette başlar. Tavuğu alışverişin sonuna bırakın, amb
 
 ## Mutfakta çapraz bulaşmayı önlemek
 
-Çiğ tavukla temas eden bıçak, kesme tahtası ve tabakları pişmiş yiyecekler ya da çiğ tüketilecek salatalar için kullanmadan önce sıcak su ve deterjanla iyice yıkayın. Tavuğu hazırlarken buzdolabı kapağı, musluk ve baharat kavanozları gibi yüzeylere dokunmamaya dikkat edin; dokunduysanız bu yüzeyleri de silin. Mutfak bezlerini ve süngerleri sık sık değiştirmek de bakterilerin yayılmasını engeller.
+Çiğ tavukla temas eden bıçak, kesme tahtası ve tabakları pişmiş yiyecekler ya da çiğ tüketilecek salatalar için kullanmadan önce sıcak su ve deterjanla iyice yıkayın. Tavuğu hazırlarken buzdolabı kapağı, musluk ve baharat kavanozları gibi yüzeylere dokunmamaya dikkat edin; dokunduysanız bu yüzeyleri de silin. Mutfak bezlerini ve [süngerleri](/bulasik-sungeri-ne-zaman-degistirilmeli/) sık sık değiştirmek de bakterilerin yayılmasını engeller.
 
 ## Pişmiş tavuğu saklamak
 
@@ -78,3 +78,5 @@ Pişmiş tavuğu oda sıcaklığında uzun süre bırakmayın. Soğuduktan sonra
 - **Tavuğu lavaboda yıkamak:** Bakteriler mutfağa yayılır.
 - **Aynı tahtada salata doğramak:** Çapraz bulaşma olur.
 - **Pembe kalan tavuğu yemek:** Yeterince pişmemiş tavuk risklidir.
+
+Donmuş tavuğu güvenle çözdürmek için [donmuş et nasıl güvenle çözdürülür](/donmus-et-nasil-guvenle-cozdurulur/), ne kadar dondurulabileceği için [dondurucuda hangi gıda ne kadar saklanır](/dondurucuda-hangi-gida-ne-kadar-saklanir/) yazılarımıza bakın.

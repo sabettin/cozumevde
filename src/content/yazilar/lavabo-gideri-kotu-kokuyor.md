@@ -31,7 +31,7 @@ Lavabo giderinden gelen kötü koku çoğu zaman iki şeyden kaynaklanır: sifon
 | Lavabo kullanılınca koku geliyor | Sifonda ya da tıpa altında birikinti | Tıpayı ve sifonu temizleyin |
 | Az kullanılan lavabodan koku geliyor | Sifondaki su kurumuş | Birkaç dakika su akıtın |
 | Çürük yumurta ya da lağım kokusu | Kanalizasyon gazı sızıyor | Sifon suyunu, bağlantıları ve contaları kontrol edin |
-| Küf kokusu | Taşma deliği ya da lavabo dolabında nem | Taşma deliğini temizleyin, dolapta sızıntı arayın |
+| Küf kokusu | Taşma deliği ya da [lavabo dolabında](/banyo-dolabi-duzenleme/) nem | Taşma deliğini temizleyin, dolapta sızıntı arayın |
 | Birden fazla giderde koku | Ana hat ya da havalandırma borusu | Tesisatçı çağırın |
 
 ## Sifon nasıl çalışır?
@@ -81,7 +81,7 @@ Lavabonun altındaki dolapta biriken nem de koku yapabilir. Dolabı boşaltıp s
 ## Mutfak ve banyo lavabosunda fark
 
 - **Mutfak lavabosu:** Koku çoğunlukla yağ ve yemek artığından gelir. Kızartma yağını gidere dökmeyin; soğuyunca katılaşır ve hem koku hem tıkanma yapar. Atık yağı bir şişede biriktirip atık yağ toplama noktalarına verin.
-- **Banyo lavabosu:** Saç ve sabun birikintisi daha yaygındır. Saç tutucu süzgeç kokuyu ve tıkanmayı büyük ölçüde önler.
+- **Banyo lavabosu:** Saç ve sabun birikintisi daha yaygındır. Saç tutucu süzgeç kokuyu ve tıkanmayı büyük ölçüde önler. Koku lavabodan değil banyonun genelinden geliyorsa [banyoda kötü koku](/banyoda-kotu-koku/) yazımıza bakın.
 
 Su da yavaş akıyorsa sorun tıkanıklığa dönüşmüş olabilir; [lavabo tıkanıklığı nasıl açılır](/lavabo-tikanikligi-nasil-acilir/) yazımızdaki yöntemleri sırayla deneyin.
 

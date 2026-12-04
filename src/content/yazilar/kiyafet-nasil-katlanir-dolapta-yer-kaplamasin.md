@@ -63,7 +63,7 @@ Kumaş pantolonları ise ütü çizgisi bozulmasın diye katlamak yerine askıda
 
 ## Gömlek nasıl katlanır?
 
-Gömlekler en iyi askıda durur. Yer yoksa düğmelerini kapatıp sırtı yukarı gelecek şekilde serin, kolları sırta doğru katlayın ve iki ya da üç kat katlayıp yakası üstte kalacak şekilde dik yerleştirin. Bavulda taşıyacaksanız da aynı yöntemi kullanabilirsiniz.
+Gömlekler en iyi askıda durur. Yer yoksa düğmelerini kapatıp sırtı yukarı gelecek şekilde serin, kolları sırta doğru katlayın ve iki ya da üç kat katlayıp yakası üstte kalacak şekilde dik yerleştirin. [Bavulda](/bavul-nasil-hazirlanir/) taşıyacaksanız da aynı yöntemi kullanabilirsiniz.
 
 ## Çorap ve iç çamaşırı
 

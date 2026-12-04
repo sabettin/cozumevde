@@ -68,7 +68,7 @@ Zeytin, akçaağaç, kayın ve ceviz gibi sık dokulu sert ağaçlardan yapılm�
 
 ## Bambu gereçler farklı mı?
 
-Bambu hafif ve sert bir malzemedir, ancak çoğu bambu ürünü ince şeritlerin yapıştırılmasıyla üretilir. Bu yüzden suda bekletme ve bulaşık makinesi bambu gereçlerde daha hızlı ayrılmaya ve çatlamaya yol açabilir. Bakımı ahşapla aynıdır: elde yıkama, hızlı kurutma ve ara sıra yağlama.
+Bambu hafif ve sert bir malzemedir, ancak çoğu bambu ürünü ince şeritlerin yapıştırılmasıyla üretilir. Bu yüzden suda bekletme ve bulaşık makinesi bambu gereçlerde daha hızlı ayrılmaya ve çatlamaya yol açabilir. Bakımı ahşapla aynıdır: [elde yıkama](/bulasiklari-elde-yikamanin-dogru-sirasi/), hızlı kurutma ve ara sıra yağlama.
 
 ## Isıdan koruyun
 
@@ -87,3 +87,5 @@ Kapalı bir çekmecede, özellikle tam kurumadan saklanan ahşap gereçler küfl
 ## Ahşap gereçlerin avantajları
 
 Ahşap, metalden farklı olarak ısıyı iletmez; uzun süre karıştırma yaparken sapı ısınmaz. Yapışmaz ve emaye kaplamalı tencerelerde çizik bırakmaz, asitli yemeklerle tepkimeye girmez ve tencereye vurduğunda ses yapmaz. Doğru bakım yapıldığında bir ahşap kaşık, plastik muadillerinden çok daha uzun yıllar kullanılabilir. Bu da hem bütçe hem de çevre açısından avantaj sağlar.
+
+Ahşap gereçlerin yanında bıçaklarınızın da bakımını yapmak isterseniz [bıçak nasıl bilenir](/bicak-nasil-bilenir/), tencerelerde yemek dibini tuttuysa [tencere dibindeki yanık nasıl çıkar](/tencere-dibindeki-yanik-nasil-cikar-malzemeye-gore-yontem/) yazılarımıza göz atabilirsiniz.

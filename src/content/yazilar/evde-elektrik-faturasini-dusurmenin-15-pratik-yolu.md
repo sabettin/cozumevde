@@ -65,7 +65,7 @@ Hem enerji tasarrufu hem de israfın önlenmesi açısından kullanılmayan yerl
 
 ### 10. Bekleme modunu kapatın
 
-Televizyon, oyun konsolu, bilgisayar ve modem gibi cihazlar kapalıyken bile az miktarda elektrik çeker. Anahtarlı çoklu priz ile hepsini tek seferde kapatabilirsiniz. Bilgisayarda güç tasarrufu ayarını da açın. Ancak ısıtıcı, su ısıtıcısı ve ütü gibi yüksek güç çeken cihazları çoklu prize takmayın.
+Televizyon, oyun konsolu, bilgisayar ve modem gibi cihazlar [kapalıyken bile](/bekleme-modundaki-cihazlar-ne-kadar-elektrik-harcar/) az miktarda elektrik çeker. Anahtarlı çoklu priz ile hepsini tek seferde kapatabilirsiniz. Bilgisayarda güç tasarrufu ayarını da açın. Ancak ısıtıcı, [su ısıtıcısı](/cay-demlemede-enerji-tasarrufu/) ve ütü gibi yüksek güç çeken cihazları çoklu prize takmayın.
 
 ### 11. Şarj cihazını prizde bırakmayın
 
@@ -79,7 +79,7 @@ Yaz aylarında 24-26 derece hem oda sıcaklığı hem de enerji tüketimi açıs
 
 ### 13. Elektrikli ısıtıcıları sınırlayın
 
-Elektrikli ısıtıcılar yüksek güç çeker ve uzun süreli kullanımda faturayı ciddi şekilde artırabilir. Isıtıcıyı doğrudan duvar prizine takın, uzatma kablosu kullanmayın. Gözetimsiz bırakmayın, perde ve mobilyadan uzak tutun.
+[Elektrikli ısıtıcılar](/elektrikli-isitici-guvenli-ve-ekonomik-nasil-kullanilir/) yüksek güç çeker ve uzun süreli kullanımda faturayı ciddi şekilde artırabilir. Isıtıcıyı doğrudan duvar prizine takın, uzatma kablosu kullanmayın. Gözetimsiz bırakmayın, perde ve mobilyadan uzak tutun.
 
 ### 14. Elektrikli termosifonda tasarruf yapın
 

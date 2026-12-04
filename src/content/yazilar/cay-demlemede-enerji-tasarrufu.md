@@ -79,3 +79,5 @@ Pratik bir yöntem, suyu kettle'da hızlıca kaynatıp ardından çaydanlığın
 - **Kettle'ı her seferinde ağzına kadar doldurmak:** Fazla su boşuna ısıtılır.
 - **Çayı saatlerce ocakta tutmak:** Enerji israfı ve acı çay.
 - **Kaynayan suyu tekrar tekrar kaynatmak:** Hem enerji harcanır hem de suyun tadı değişir.
+
+Mutfaktaki diğer tasarruf fırsatları için [bulaşık makinesi mi, elde yıkama mı](/bulasik-makinesi-mi-elde-yikama-mi/) ve [bekleme modundaki cihazlar ne kadar elektrik harcar](/bekleme-modundaki-cihazlar-ne-kadar-elektrik-harcar/) yazılarımıza göz atabilirsiniz.

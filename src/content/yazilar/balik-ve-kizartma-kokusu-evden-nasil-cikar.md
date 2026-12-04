@@ -25,7 +25,7 @@ Balık ve kızartma yemeklerinin kokusu, yemek bittikten saatler hatta günler s
 ## Pişirmeden önce
 
 - Mutfak kapısını kapatın; koku diğer odalara yayılmasın.
-- Aspiratörü pişirmeye başlamadan birkaç dakika önce çalıştırın.
+- [Aspiratörü](/aspirator-filtresi-nasil-temizlenir/) pişirmeye başlamadan birkaç dakika önce çalıştırın.
 - Mutfak penceresini aralayın.
 - Kumaş havluları ve önlükleri mutfaktan çıkarın.
 
@@ -69,7 +69,7 @@ Kızartmadan sonra kalan yağın kokusu da mutfakta uzun süre kalabilir. Yağı
 
 ## Ertesi gün kalan koku
 
-Koku ertesi güne kaldıysa kaynağı genellikle mutfak tekstilleri, çöp kovası ya da yağlı yüzeylerdir. Balık atıklarını ayrı bir poşete koyup ağzını sıkıca bağlayarak hemen dışarı çıkarın. Çöp kovasını yıkayın ve mutfak havlularını, bezlerini değiştirin. Aspiratör filtresi kirliyse koku da filtrede kalır; filtreyi temizlemek kokunun tekrar yayılmasını önler.
+Koku ertesi güne kaldıysa kaynağı genellikle mutfak tekstilleri, [çöp kovası](/cop-kovasi-kokusu-nasil-onlenir/) ya da yağlı yüzeylerdir. Balık atıklarını ayrı bir poşete koyup ağzını sıkıca bağlayarak hemen dışarı çıkarın. Çöp kovasını yıkayın ve mutfak havlularını, bezlerini değiştirin. Aspiratör filtresi kirliyse koku da filtrede kalır; filtreyi temizlemek kokunun tekrar yayılmasını önler.
 
 ## Sık yapılan hatalar
 

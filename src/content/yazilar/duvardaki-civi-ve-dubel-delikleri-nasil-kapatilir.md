@@ -38,7 +38,7 @@ Tablo, ayna ya da raf söktükten sonra duvarda kalan delikler göze batar. Kira
 - Küçük bir spatula
 - İnce zımpara kâğıdı (yüksek numaralı)
 - Nemli bez
-- Duvar boyası (aynı renk) ve küçük fırça veya rulo
+- [Duvar boyası](/duvar-boyamadan-once-yapilmasi-gereken-hazirliklar/) (aynı renk) ve küçük fırça veya rulo
 
 ## Küçük çivi delikleri
 
@@ -71,11 +71,11 @@ Hazır duvar macunları genellikle küçük tüplerde ya da kutularda satılır 
 
 ## Seramik ve fayanstaki delikler
 
-Banyo ve mutfaktaki fayanslarda açılan dübel deliklerini kapatmak için duvar macunu uygun değildir. Bu delikler için beyaz ya da fayans rengine yakın silikon veya derz dolgu malzemesi kullanılabilir. Daha estetik bir sonuç için fayans rötuş kalemleri ve özel tamir kitleri de bulunur. Islak alanlardaki deliklerin kapatılması, suyun duvarın içine sızmasını da önler.
+Banyo ve mutfaktaki fayanslarda açılan dübel deliklerini kapatmak için duvar macunu uygun değildir. Bu delikler için beyaz ya da fayans rengine yakın silikon veya [derz dolgu](/banyo-derzleri-nasil-beyazlatilir/) malzemesi kullanılabilir. Daha estetik bir sonuç için fayans rötuş kalemleri ve özel tamir kitleri de bulunur. Islak alanlardaki deliklerin kapatılması, suyun duvarın içine sızmasını da önler.
 
 ## Ahşap yüzeylerdeki delikler
 
-Kapı, dolap ve ahşap mobilyalardaki vida ve çivi delikleri için ahşap macunu kullanılır. Ahşap macunları farklı ahşap tonlarında satılır; yüzeyin rengine en yakın olanı seçin. Kuruduktan sonra hafifçe zımparalayıp gerekiyorsa vernik ya da cila ile kapatın.
+Kapı, dolap ve [ahşap mobilyalardaki](/ahsap-mobilyadaki-cizikler-nasil-giderilir/) vida ve çivi delikleri için ahşap macunu kullanılır. Ahşap macunları farklı ahşap tonlarında satılır; yüzeyin rengine en yakın olanı seçin. Kuruduktan sonra hafifçe zımparalayıp gerekiyorsa vernik ya da cila ile kapatın.
 
 ## Kiralık evden çıkarken
 

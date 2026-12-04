@@ -70,5 +70,4 @@ Kombinin kapağını açmayın. Gaz kokusu alırsanız kombiyi kapatın, pencere
 - [Kombi çalışıyor ama petekler ısınmıyor: 7 sebep](/kombi-calisiyor-ama-petekler-isinmiyor/)
 - [Kombi sıcak su vermiyor: nedenleri ve evde çözümü](/kombi-sicak-su-vermiyor/)
 - [Kombiden ses gelmesi normal mi?](/kombiden-ses-gelmesi/)
-- [Kombi kaç derecede çalıştırılmalı?](/kombi-kac-derecede-calistirilmali/)
-- [Kombi gece kapatılmalı mı?](/kombi-gece-kapatilmali-mi/)
+- [Petek havası nasıl alınır?](/petek-havasi-nasil-alinir/)

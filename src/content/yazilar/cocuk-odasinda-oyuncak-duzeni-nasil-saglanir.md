@@ -94,3 +94,5 @@ Boya kalemleri, oyun hamuru, makas ve yapıştırıcılar karmaşanın en büyü
 ## Hediyeler ve yeni oyuncaklar
 
 Doğum günü ve bayramlardan sonra odada oyuncak sayısı birden artar. Yeni oyuncaklar geldiğinde eski oyuncaklardan bir kısmını rotasyon kutusuna kaldırmak ya da çocukla birlikte bağışlamak düzeni korur.
+
+Çocuk odasındaki raf ve dolapların devrilmemesi için [depreme karşı eşyaları sabitleme rehberi](/depreme-karsi-evdeki-esyalari-sabitleme-rehberi/), yeni raf takacaksanız [duvara raf nasıl takılır](/duvara-raf-nasil-takilir/) yazılarımıza bakın.

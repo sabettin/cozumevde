@@ -79,3 +79,5 @@ Diş macunu tüpünün ağzı da fırça kadar önemlidir. Fırçayı tüpün a�
 ## Fırça başlığının şekli
 
 Küçük başlıklı fırçalar azı dişlerinin arkasına daha kolay ulaşır. Kılların uçları yuvarlatılmış ve yumuşak olan fırçalar diş etlerini tahriş etmez. Hangi fırçayı kullanırsanız kullanın, düzenli değiştirmek ve iyi kurutmak hijyenin temelidir.
+
+Banyodaki diğer hijyen noktaları için [banyo paspası nasıl yıkanır](/banyo-paspasi-nasil-yikanir/) ve [banyoda kötü koku](/banyoda-kotu-koku/) yazılarımıza bakabilirsiniz.

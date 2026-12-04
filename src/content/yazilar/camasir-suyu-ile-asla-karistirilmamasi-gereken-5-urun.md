@@ -79,3 +79,5 @@ Doğru ürünle karıştırılmasa bile çamaşır suyu her yüzeye uygun değil
 ## Etiketteki uyarıları okuyun
 
 Temizlik ürünlerinin arka yüzünde "Diğer ürünlerle birlikte kullanmayın, tehlikeli gaz açığa çıkabilir" gibi bir uyarı varsa o ürün tek başına kullanılmalıdır. Aşındırıcı ve tahriş edici olduğunu gösteren uyarı simgeleri de eldiven ve havalandırma gerektiğinin işaretidir. Alışverişte iki ürün arasında kararsız kaldığınızda, evde zaten bulunan ürünlerle karıştırılma riski en düşük olanı seçin.
+
+Çamaşır suyunun en sık kullanıldığı yerlerde güvenli adımlar için [banyo tavanında ve köşelerde küf](/banyo-tavaninda-ve-koselerde-kuf/), [banyo derzleri nasıl beyazlatılır](/banyo-derzleri-nasil-beyazlatilir/) ve [klozetteki sarı leke nasıl çıkar](/klozetteki-sari-leke-nasil-cikar/) yazılarımıza bakabilirsiniz.

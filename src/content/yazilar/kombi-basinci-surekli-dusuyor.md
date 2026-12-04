@@ -52,7 +52,7 @@ Isınan su genleşir; genleşme tankı bu fazlalığı karşılar. Tankın havas
 
 ### 4. Yeni hava alınmış petekler
 
-Peteklerin havasını aldıktan sonra basıncın biraz düşmesi normaldir. Hava çıktığı için sistemdeki su azalır; bir kez su basmak yeterli olur. Kısa süre içerisinde basınç normal seviyelere gelecektir.
+[Peteklerin havasını](/petek-havasi-nasil-alinir/) aldıktan sonra basıncın biraz düşmesi normaldir. Hava çıktığı için sistemdeki su azalır; bir kez su basmak yeterli olur. Kısa süre içerisinde basınç normal seviyelere gelecektir.
 
 ### 5. Su doldurma vanasının tam kapanmaması veya sıkışması
 

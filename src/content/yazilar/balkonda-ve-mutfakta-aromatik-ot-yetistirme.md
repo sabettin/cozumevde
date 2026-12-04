@@ -86,3 +86,5 @@ Taze otları kullanacağınız zaman kesmek en yoğun aromayı sağlar. Fazla ha
 - **Bütün otları aynı şekilde sulamak:** Akdeniz otları fazla sudan zarar görür.
 - **Fesleğeni soğuk balkonda bırakmak:** Yaprakları kararır.
 - **Hiç hasat etmemek:** Otlar çiçeğe kaçar ve aroma azalır.
+
+Otlarınızda yapışkan yapraklar ya da küçük böcekler görürseniz [yaprak biti ve unlu bit ile mücadele](/bitkilerde-yaprak-biti-ve-unlu-bit-ile-mucadele/) yazımıza bakın. Balkonunuzda yer varsa [balkonda domates yetiştirmeyi](/balkonda-domates-nasil-yetistirilir/) de deneyebilirsiniz.

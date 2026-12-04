@@ -27,7 +27,7 @@ faq:
       Matkabı hırdavatçılardan ya da bazı yapı marketlerinden kiralayabilir veya
       hafif eşyalar için yapışkanlı raf ve askıları tercih edebilirsiniz.
 ---
-Duvara raf takmak basit bir iş gibi görünse de yanlış dübel ya da yanlış yer seçimi, rafın düşmesine ya da duvar içindeki bir kablo veya boruya zarar verilmesine neden olabilir.
+Duvara raf takmak basit bir iş gibi görünse de yanlış [dübel](/duvardaki-civi-ve-dubel-delikleri-nasil-kapatilir/) ya da yanlış yer seçimi, rafın düşmesine ya da duvar içindeki bir kablo veya boruya zarar verilmesine neden olabilir.
 
 ## Delmeden önce: Kablo ve boru kontrolü
 
@@ -94,3 +94,5 @@ Kiralık evlerde duvara delik açmadan önce ev sahibinden izin almak sorun yaş
 - **Prizin hemen üstünü delmek:** Kablo hasarı ve elektrik çarpması riski oluşur.
 - **Su terazisi kullanmamak:** Raf eğri durur, eşyalar kayar.
 - **Deliği çok geniş açmak:** Dübel boşta döner.
+
+Ağır raf ve dolapları depreme karşı güvenceye almak için [depreme karşı eşyaları sabitleme rehberi](/depreme-karsi-evdeki-esyalari-sabitleme-rehberi/) yazımıza bakın.

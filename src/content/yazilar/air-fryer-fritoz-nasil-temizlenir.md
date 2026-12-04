@@ -56,7 +56,7 @@ Dış gövdeyi nemli bezle silin. Cihazın iç duvarlarını hafif deterjanlı n
 
 ## Bulaşık makinesi
 
-Bazı modellerin sepetleri bulaşık makinesine uygundur; kılavuzu kontrol edin. Uygun olsa bile elde yıkamak kaplamanın ömrünü uzatabilir.
+Bazı modellerin sepetleri bulaşık makinesine uygundur; kılavuzu kontrol edin. Uygun olsa bile [elde yıkamak](/bulasiklari-elde-yikamanin-dogru-sirasi/) kaplamanın ömrünü uzatabilir.
 
 ## Temizliği kolaylaştıran ipuçları
 
@@ -97,3 +97,5 @@ Air fryer'dan gelen yanık kokusu çoğu zaman hazne dibinde ya da rezistansın 
 ## Ne sıklıkla?
 
 Her kullanımdan sonra sepet ve hazneyi yıkamak, haftada bir de rezistans çevresiyle birlikte derin temizlik yapmak cihazın verimli çalışmasını sağlar.
+
+Mutfakta yağ ve koku biriken diğer noktalar için [aspiratör filtresi nasıl temizlenir](/aspirator-filtresi-nasil-temizlenir/) ve [balık ve kızartma kokusu evden nasıl çıkar](/balik-ve-kizartma-kokusu-evden-nasil-cikar/) yazılarımız işinize yarayabilir.

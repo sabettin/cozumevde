@@ -91,7 +91,7 @@ Kapağın arasına bir kâğıt sıkıştırıp kapağı kapatın ve kâğıdı 
 
 ## Gıdalar ne kadar dayanır?
 
-Kapağı kapalı ve dolu bir dondurucu, elektrik kesildiğinde gıdaları yaklaşık bir gün donuk tutabilir. Çözdürme sırasında gıdaları dışarıda serin bir yerde, birbirine yakın ve örtülü tutmak süreyi uzatır. Tamamen çözülen et, tavuk ve balığı çiğ hâlde yeniden dondurmayın; pişirip öyle dondurun ya da tüketin.
+Kapağı kapalı ve dolu bir dondurucu, elektrik kesildiğinde gıdaları yaklaşık bir gün donuk tutabilir. Çözdürme sırasında gıdaları dışarıda serin bir yerde, birbirine yakın ve örtülü tutmak süreyi uzatır. Tamamen [çözülen et](/donmus-et-nasil-guvenle-cozdurulur/), tavuk ve balığı çiğ hâlde yeniden dondurmayın; pişirip öyle dondurun ya da tüketin.
 
 ## Buzlanmayı önlemek için
 

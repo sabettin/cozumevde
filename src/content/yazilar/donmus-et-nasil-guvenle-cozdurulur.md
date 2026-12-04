@@ -84,10 +84,10 @@ Bütün tavuk ve büyük et parçaları buzdolabında bir iki gün sürebilir. B
 
 ## Kıymayı hızlı çözdürmek
 
-Kıymayı dondururken poşet içinde ince ve düz bir tabaka hâlinde yaymak, çözülmesini çok hızlandırır. Bu şekilde dondurulmuş kıyma soğuk suda kısa sürede çözülür ve ihtiyaç duyduğunuz miktarı kırarak ayırmak da kolaylaşır.
+Kıymayı dondururken poşet içinde ince ve düz bir tabaka hâlinde yaymak, çözülmesini çok hızlandırır. Bu şekilde [dondurulmuş](/dondurucuda-hangi-gida-ne-kadar-saklanir/) kıyma soğuk suda kısa sürede çözülür ve ihtiyaç duyduğunuz miktarı kırarak ayırmak da kolaylaşır.
 
 ## Sık yapılan hatalar
 
 - **Eti tezgâhta saatlerce bırakmak:** Bakteri çoğalması için uygun ortam oluşur.
 - **Sıcak suda çözdürmek:** Etin dış kısmı güvensiz sıcaklığa ulaşır.
-- **Çözülen etin suyunu temizlememek:** Çapraz bulaşmaya yol açar.
+- **Çözülen etin suyunu temizlememek:** [Çapraz bulaşmaya](/cig-tavuk-pisirmeden-once-yikanmali-mi/) yol açar.

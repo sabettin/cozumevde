@@ -73,7 +73,7 @@ Sıcak su ve deterjan cildi kurutur. Bulaşık eldiveni kullanın.
 
 ## Yapışık tencere ve tavalar
 
-Dibi tutmuş tencereleri hemen ovmaya çalışmak hem yorucudur hem de tencereyi çizebilir. Tencereye bir miktar sıcak su ve bir damla deterjan koyup yıkamanın başında bekletmeye bırakın; sıra ona gelene kadar kir yumuşar. Çok yapışmış artıklarda tencereye su ve bir yemek kaşığı karbonat koyup birkaç dakika kaynatmak da etkilidir. Teflon ve kaplamalı tavalarda sert sünger değil, yumuşak sünger ya da fırça kullanın.
+[Dibi tutmuş](/tencere-dibindeki-yanik-nasil-cikar-malzemeye-gore-yontem/) tencereleri hemen ovmaya çalışmak hem yorucudur hem de tencereyi çizebilir. Tencereye bir miktar sıcak su ve bir damla deterjan koyup yıkamanın başında bekletmeye bırakın; sıra ona gelene kadar kir yumuşar. Çok yapışmış artıklarda tencereye su ve bir yemek kaşığı karbonat koyup birkaç dakika kaynatmak da etkilidir. Teflon ve kaplamalı tavalarda sert sünger değil, yumuşak sünger ya da fırça kullanın.
 
 ## Elde yıkamada su tasarrufu
 
@@ -81,7 +81,7 @@ Akan su altında bulaşık yıkamak dakikada birkaç litre suyun boşa gitmesine
 
 ## Hijyen için dikkat edilecekler
 
-- Çiğ et ve tavuk temas etmiş kapları ve bıçakları en sona bırakın ya da ayrı suda yıkayın.
+- [Çiğ et](/cig-tavuk-pisirmeden-once-yikanmali-mi/) ve tavuk temas etmiş kapları ve bıçakları en sona bırakın ya da ayrı suda yıkayın.
 - Süngeri her yıkamadan sonra iyice durulayıp sıkın ve havadar bir yere koyun.
 - Kurulama bezi kullanıyorsanız her gün değiştirin.
 - Bulaşıklığın altında biriken suyu düzenli olarak boşaltın; bekleyen su koku ve küf yapar.

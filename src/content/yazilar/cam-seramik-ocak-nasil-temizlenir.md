@@ -47,7 +47,7 @@ Beyazımsı halkalar genellikle tencerenin dibinden kalan sert su izidir. Sirkel
 ## Kullanmamanız gerekenler
 
 - Tel sünger ve aşındırıcı tozlar
-- Bulaşık süngerinin sert yeşil yüzü (bazı ocaklarda çizik bırakabilir)
+- [Bulaşık süngerinin](/bulasik-sungeri-ne-zaman-degistirilmeli/) sert yeşil yüzü (bazı ocaklarda çizik bırakabilir)
 - Fırın spreyleri
 
 ## Ocağı korumak
@@ -91,3 +91,5 @@ Cam seramik yüzeyde oluşan ince çizikler genellikle kalıcıdır ve ocağın 
 ## Çatlak varsa ocağı kullanmayın
 
 Ocağın camında çatlak ya da kırık fark ederseniz ocağı hemen kapatın ve sigortasını indirin. Çatlak camdan içeri giren sıvı elektrik çarpmasına yol açabilir. Cam yüzey yalnızca yetkili servis tarafından değiştirilmelidir.
+
+Ocağın üstündeki aspiratörü de temizlemek için [aspiratör filtresi nasıl temizlenir](/aspirator-filtresi-nasil-temizlenir/) yazımıza bakabilirsiniz.
