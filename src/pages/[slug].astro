@@ -19,12 +19,13 @@ const { Content, headings } = await render(entry);
 const d = entry.data;
 const url = SITE.url + Astro.url.pathname;
 
-let cat, related: Post[] = [], schema: object[] = [], mins = 0;
+let cat, midPost: Post | null = null, related: Post[] = [], schema: object[] = [], mins = 0;
 if (kind === 'post') {
   cat = catBySlug(d.category);
   mins = readMin(entry);
   related = posts.filter((p: Post) => p !== entry && p.data.category === d.category).slice(0, 4);
   if (related.length < 3) related = [...related, ...posts.filter((p: Post) => p !== entry && !related.includes(p))].slice(0, 4);
+  midPost = posts.find((p: Post) => p !== entry && p.data.category === d.category && !related.includes(p)) || related[3] || null;
   const author = { '@type': 'Person', name: authorData.name, url: `${SITE.url}/yazar/${authorData.slug}/` };
   schema = [
     { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description,
@@ -72,6 +73,9 @@ const h2s = headings.filter((h) => h.depth === 2);
 <ol>{h2s.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav>
 )}
 <div class="prose"><Content /></div>
+{midPost && (
+<aside class="readnext"><span>📌 Şunu da okuyun</span><a href={postUrl(midPost)}>{midPost.data.title}</a></aside>
+)}
 {d.faq?.length > 0 && (
 <section class="faq"><h2 id="sss">Sık sorulan sorular</h2>
 {d.faq.map((f: any) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
@@ -79,9 +83,23 @@ const h2s = headings.filter((h) => h.depth === 2);
 )}
 {related.length > 0 && (
 <section class="also"><h2>Bunlar da işinize yarayabilir</h2>
-<ul>{related.slice(0, 3).map((p) => <li><a href={postUrl(p)}>{p.data.title}</a></li>)}</ul>
+<div class="also-grid">{related.slice(0, 3).map((p) => (
+<a href={postUrl(p)} class="also-card">
+<div class="ph">{p.data.image && <img src={p.data.image} alt={p.data.imageAlt || p.data.title} loading="lazy" decoding="async">}</div>
+<span class="kicker">{catBySlug(p.data.category)?.name}</span>
+<strong>{p.data.title}</strong>
+</a>
+))}</div>
 </section>
 )}
+<div class="share" aria-label="Paylaş">
+<span>Faydalı olduysa paylaşın:</span>
+<a class="sh-wa" href={`https://wa.me/?text=${encodeURIComponent(d.title + ' ' + url)}`} target="_blank" rel="noopener">WhatsApp</a>
+<a class="sh-fb" href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`} target="_blank" rel="noopener">Facebook</a>
+<a class="sh-pin" href={`https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(url)}${d.image ? '&media=' + encodeURIComponent(new URL(d.image, SITE.url).href) : ''}&description=${encodeURIComponent(d.title)}`} target="_blank" rel="noopener">Pinterest</a>
+<button type="button" class="sh-copy" data-url={url}>Bağlantıyı kopyala</button>
+</div>
+<script is:inline>document.querySelectorAll('.sh-copy').forEach(function(b){b.addEventListener('click',function(){var u=b.getAttribute('data-url');(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){b.textContent='Kopyalandı ✓'},function(){b.textContent=u})})});</script>
 <div class="author-box">
 <div class="av">{authorData.avatar ? <img src={authorData.avatar} alt="" /> : authorData.name[0]}</div>
 <div><a href={`/yazar/${authorData.slug}/`}><strong style="font-family:var(--head);font-size:17px;color:var(--ink)">{authorData.name}</strong></a><p>{authorData.short}</p></div>

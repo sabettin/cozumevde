@@ -98,6 +98,36 @@ const fixInternalLinks = () => ({
   },
 });
 
+
+// "Şunu da okuyun" kutusunu yazının ortasına (ikinci ara başlığın önüne) taşır.
+// Sayfa ilk açılışta kaymaz; yazıda ikiden az ara başlık varsa kutu yazının sonunda kalır.
+const midReadNext = () => ({
+  name: 'okuma-onerisi',
+  hooks: {
+    'astro:build:done': async ({ dir, logger }) => {
+      const root = fileURLToPath(dir);
+      const walk = async (d) => (await Promise.all((await readdir(d, { withFileTypes: true }))
+        .map((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]))).flat();
+      const htmls = (await walk(root)).filter((f) => f.endsWith('.html'));
+      let moved = 0;
+      for (const h of htmls) {
+        const html = await readFile(h, 'utf8');
+        const box = html.match(/<aside class="readnext"[\s\S]*?<\/aside>/);
+        const start = html.indexOf('<div class="prose">');
+        if (!box || start < 0) continue;
+        const end = html.indexOf(box[0]);
+        const body = html.slice(start, end);
+        const hs = [...body.matchAll(/<h2[\s>]/g)];
+        if (hs.length < 2) continue;
+        const at = start + hs[1].index;
+        const out = html.slice(0, at) + box[0] + html.slice(at, end) + html.slice(end + box[0].length);
+        await writeFile(h, out); moved++;
+      }
+      logger.info(`${moved} yazıda okuma önerisi ortaya taşındı`);
+    },
+  },
+});
+
 // Site haritası için yazıların son değişiklik tarihleri (Türkiye saati)
 const lastmods = (() => {
   const map = {}, dir = 'src/content/yazilar', TR = 3 * 3600 * 1000;
@@ -127,5 +157,5 @@ export default defineConfig({
   integrations: [sitemap({
     filter: (p) => !p.includes('/ara/'),
     serialize: (item) => { const d = lastmods[item.url]; if (d && !isNaN(d)) item.lastmod = d.toISOString(); return item; },
-  }), fixInternalLinks(), optimizeImages()],
+  }), midReadNext(), fixInternalLinks(), optimizeImages()],
 });
