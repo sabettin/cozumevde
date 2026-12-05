@@ -111,7 +111,14 @@ const midReadNext = () => ({
       const htmls = (await walk(root)).filter((f) => f.endsWith('.html'));
       let moved = 0;
       for (const h of htmls) {
-        const html = await readFile(h, 'utf8');
+        let html = await readFile(h, 'utf8');
+        // "> **Dikkat:**" gibi satırları renkli uyarı / ipucu kutusuna çevirir.
+        const kinds = { 'Dikkat': 'warn', 'Güvenlik': 'warn', 'Uyarı': 'warn', 'İpucu': 'tip', 'Püf noktası': 'tip', 'Püf Noktası': 'tip', 'Önemli': 'info', 'Not': 'info' };
+        const styled = html.replace(/<blockquote>(\s*<p>\s*<strong>([^<:]+):?<\/strong>)/g, (m, rest, k) => {
+          const c = kinds[k.trim().replace(/:$/, '')];
+          return c ? `<blockquote class="callout ${c}">${rest}` : m;
+        });
+        if (styled !== html) { html = styled; await writeFile(h, html); }
         const box = html.match(/<aside class="readnext"[\s\S]*?<\/aside>/);
         const start = html.indexOf('<div class="prose">');
         if (!box || start < 0) continue;

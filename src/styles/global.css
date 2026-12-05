@@ -128,3 +128,16 @@ picture{display:contents}
 .sh-wa{background:#1F8A4C}.sh-fb{background:#2D5BA8}.sh-pin{background:#B3261E}.sh-copy{background:var(--muted)}
 @media(max-width:640px){.also-grid{grid-template-columns:1fr 1fr}.also-grid a:nth-child(3){display:none}}
 @media(max-width:640px){.share span{flex-basis:100%}}
+
+/* Uyarı / ipucu kutuları: "> **Dikkat:** ..." "> **İpucu:** ..." */
+.prose blockquote.callout{position:relative;padding:16px 20px 16px 52px;border-left:4px solid}
+.prose blockquote.callout::before{position:absolute;left:18px;top:15px;font-size:20px;line-height:1}
+.prose blockquote.warn{background:#FDECEA;border-color:#C0392B}.prose blockquote.warn::before{content:"⚠️"}
+.prose blockquote.warn strong:first-child{color:#A93226}
+.prose blockquote.tip{background:#E9F4EC;border-color:#2E7D4F}.prose blockquote.tip::before{content:"💡"}
+.prose blockquote.tip strong:first-child{color:#1F6B40}
+.prose blockquote.info{background:#FFF6E3;border-color:var(--mustard)}.prose blockquote.info::before{content:"📌"}
+/* Metin içi bağlantılar: kalın ve belirgin */
+.prose a{font-weight:700;color:var(--green);text-decoration:underline;text-decoration-color:rgba(201,138,27,.55);text-decoration-thickness:2px;text-underline-offset:3px}
+.prose a:hover{color:var(--green-d);text-decoration-color:var(--mustard)}
+.prose .readnext a{text-decoration:none;color:var(--green)}.prose .readnext a:hover{text-decoration:underline}
