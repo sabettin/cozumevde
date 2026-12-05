@@ -6,7 +6,7 @@ description: >-
   oda oda ideal sıcaklık, sıcak su ayarı, termostatlı ve termostatsız kombi
   ayarı ile faturayı şişiren 6 hata.
 category: tasarruf
-date: '2026-11-30'
+date: '2026-12-06T15:00'
 updated: 2026-12-05
 draft: true
 featured: false

@@ -6,7 +6,7 @@ description: >-
   evinize göre doğru seçim tablosu, gece kaç derece olmalı, evden çıkarken ne
   yapmalı ve kendi evinizde sayaçla nasıl test edersiniz.
 category: tasarruf
-date: 2026-12-02
+date: '2026-12-06T18:00'
 updated: 2026-12-05
 draft: true
 imageAlt: Gece modunda düşük sıcaklığa ayarlanmış oda termostatı
