@@ -1,31 +1,33 @@
 ---
-title: "Doğalgaz Faturası Neden Yüksek Gelir? 12 Neden"
+title: Doğalgaz Faturası Neden Yüksek Gelir? 12 Neden
 slug: dogalgaz-faturasi-neden-yuksek-gelir
 description: >-
-  Doğalgaz faturası neden yüksek geldi? Kademe-2'ye geçiş, iki aya yayılan
-  okuma dönemi, tahmini fatura, kombi ayarı ve ısı kaçağı dahil 12 neden;
-  faturayı 5 dakikada kontrol etme ve itiraz yolu.
+  Doğalgaz faturası neden yüksek geldi? Kademe-2'ye geçiş, iki aya yayılan okuma
+  dönemi, tahmini fatura, kombi ayarı ve ısı kaçağı dahil 12 neden; faturayı 5
+  dakikada kontrol etme ve itiraz yolu.
 category: tasarruf
-date: '2026-12-06T12:00'
+date: 2026-12-06T12:00
 updated: 2026-12-05
-draft: true
+draft: false
+image: /images/doğalgaz fatura.jpg
 imageAlt: Yüksek gelen doğalgaz faturası ve sayaç endeksinin karşılaştırılması
 imageType: stok
 shortAnswer: >-
   Önce faturanızda dört şeye bakın: tüketilen metreküp, okuma dönemindeki gün
   sayısı, faturanın tahmini olup olmadığı ve Kademe-1 mi Kademe-2 mi
-  uygulandığı. Bu kış ilk kez uygulanan kademeli tarifede il limiti
-  aşılırsa, o aya düşen tüketimin tamamı daha pahalı Kademe-2'den
-  faturalanır; limit birkaç metreküp aşılsa bile. Fatura doğruysa sebep çoğunlukla yüksek oda sıcaklığı, ısı
-  kaçağı, verimsiz petek ya da bakımsız kombidir. Gaz kokusu alıyorsanız
+  uygulandığı. Bu kış ilk kez uygulanan kademeli tarifede il limiti aşılırsa, o
+  aya düşen tüketimin tamamı daha pahalı Kademe-2'den faturalanır; limit birkaç
+  metreküp aşılsa bile. Fatura doğruysa sebep çoğunlukla yüksek oda sıcaklığı,
+  ısı kaçağı, verimsiz petek ya da bakımsız kombidir. Gaz kokusu alıyorsanız
   hemen 187'yi arayın.
+featured: true
+popular: true
 faq:
   - q: Kademe sınırı aşılırsa sadece fazla kısım mı pahalı olur?
     a: >-
-      Hayır. Limit aşıldığında yalnızca fazladan kullanılan miktar değil,
-      o aya düşen tüketimin tamamı Kademe-2 fiyatından hesaplanır.
-      Bu yüzden limitin biraz üstüne çıkmak bile faturayı belirgin şekilde
-      büyütür.
+      Hayır. Limit aşıldığında yalnızca fazladan kullanılan miktar değil, o aya
+      düşen tüketimin tamamı Kademe-2 fiyatından hesaplanır. Bu yüzden limitin
+      biraz üstüne çıkmak bile faturayı belirgin şekilde büyütür.
   - q: Okuma dönemi iki aya yayılırsa limit nasıl hesaplanır?
     a: >-
       Aylık limit o ayın gün sayısına bölünerek günlük limit bulunur. Okuma
@@ -34,17 +36,15 @@ faq:
       toplanıp tek limit gibi düşünülmez.
   - q: Merkezi sistemle ısınan sitede kademe nasıl uygulanır?
     a: >-
-      Binanın toplam tüketimi daire sayısına bölünür ve çıkan hane başı değer
-      il limitiyle karşılaştırılır. Yani komşuların tüketimi de sizin
-      kademenizi etkiler; yönetimle birlikte kazan ayarlarını gözden geçirmek
-      önemlidir.
+      Binanın toplam tüketimi daire sayısına bölünür ve çıkan hane başı değer il
+      limitiyle karşılaştırılır. Yani komşuların tüketimi de sizin kademenizi
+      etkiler; yönetimle birlikte kazan ayarlarını gözden geçirmek önemlidir.
   - q: Yüksek faturaya nasıl itiraz edilir?
     a: >-
       Sayacınızın fotoğrafını tarihli olarak çekin ve faturadaki son endeksle
-      karşılaştırın. Fark, tahmini okuma ya da hatalı kademe varsa önce
-      bağlı olduğunuz doğalgaz dağıtım şirketine yazılı başvurun. Çözüm
-      çıkmazsa Enerji Piyasası Düzenleme Kurumu'na (EPDK) şikâyette
-      bulunabilirsiniz.
+      karşılaştırın. Fark, tahmini okuma ya da hatalı kademe varsa önce bağlı
+      olduğunuz doğalgaz dağıtım şirketine yazılı başvurun. Çözüm çıkmazsa
+      Enerji Piyasası Düzenleme Kurumu'na (EPDK) şikâyette bulunabilirsiniz.
   - q: Evde kimse yokken sayaç dönüyorsa ne yapmalı?
     a: >-
       Tüm gaz cihazları kapalıyken sayacın ilerlemesi gaz kaçağı belirtisi
@@ -53,8 +53,8 @@ faq:
   - q: Kombi eskiyince daha çok gaz yakar mı?
     a: >-
       Bakımı yapılmayan ve eski kombilerde verim düşebilir. Yoğuşmalı olmayan
-      eski kombiler, yeni yoğuşmalı modellere göre aynı ısı için daha fazla
-      gaz tüketir.
+      eski kombiler, yeni yoğuşmalı modellere göre aynı ısı için daha fazla gaz
+      tüketir.
 ---
 Fatura beklediğinizden yüksek geldiyse önce sorunun nerede olduğunu ayırın: **faturanın hesaplanmasında** mı, **evdeki tüketimde** mi? İlk beş neden faturanın kendisiyle, sonraki yedisi kullanımla ilgilidir. En sonda faturanızı 5 dakikada kontrol edebileceğiniz bir liste var.
 
