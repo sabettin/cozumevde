@@ -28,6 +28,7 @@ const yazilar = defineCollection({
     imageType: z.enum(['temsili', 'kendi', 'stok']).default('temsili'),
     imageCredit: z.string().optional().nullable(),
     shortAnswer: z.string().optional().nullable(),
+    video: z.string().optional().nullable(),
     featured: z.boolean().default(false),
     popular: z.boolean().default(false),
     draft: z.boolean().default(false),

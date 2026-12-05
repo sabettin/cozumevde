@@ -141,3 +141,11 @@ picture{display:contents}
 .prose a{font-weight:700;color:var(--green);text-decoration:underline;text-decoration-color:rgba(201,138,27,.55);text-decoration-thickness:2px;text-underline-offset:3px}
 .prose a:hover{color:var(--green-d);text-decoration-color:var(--mustard)}
 .prose .readnext a{text-decoration:none;color:var(--green)}.prose .readnext a:hover{text-decoration:underline}
+/* Yazı videosu: yalnızca oynatınca yüklenir */
+.vid{margin:0 auto 28px;max-width:340px}
+.vid video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:16px;background:#E9E5DA;box-shadow:0 6px 20px rgba(0,0,0,.10)}
+.vid figcaption{text-align:center;font-size:14px;color:var(--soft);margin-top:8px}
+.vid{position:relative}
+.vid-play{position:absolute;left:50%;top:calc(50% - 18px);transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;border:0;background:rgba(31,77,58,.92);cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.vid-play::after{content:"";position:absolute;left:34px;top:26px;border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #fff}
+.vid.on .vid-play{display:none}

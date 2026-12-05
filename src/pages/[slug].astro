@@ -37,6 +37,9 @@ if (kind === 'post') {
       { '@type': 'ListItem', position: 2, name: cat?.name, item: `${SITE.url}/kategori/${d.category}/` },
       { '@type': 'ListItem', position: 3, name: d.title, item: url } ] },
   ];
+  if (d.video) schema.push({ '@context': 'https://schema.org', '@type': 'VideoObject', name: d.title, description: d.description,
+    thumbnailUrl: [new URL(d.video.replace(/\.mp4$/, '.webp'), SITE.url).href], uploadDate: (d.updated && d.updated > d.date ? d.updated : d.date).toISOString(),
+    contentUrl: new URL(d.video, SITE.url).href });
   if (d.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
     mainEntity: d.faq.map((f: any) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
 }
@@ -68,6 +71,15 @@ const h2s = headings.filter((h) => h.depth === 2);
 </figure>
 )}
 {d.shortAnswer && <div class="short"><strong>Kısa cevap</strong><p>{d.shortAnswer}</p></div>}
+{d.video && (
+<figure class="vid">
+<video controls playsinline preload="none" poster={d.video.replace(/\.mp4$/, '.webp')} width="1080" height="1920">
+<source src={d.video} type="video/mp4">
+</video>
+<button type="button" class="vid-play" aria-label="Videoyu oynat"></button>
+<figcaption>🎬 Adım adım kısa video</figcaption>
+</figure>
+)}
 {h2s.length >= 3 && (
 <nav class="toc" aria-label="İçindekiler"><strong style="font-family:var(--head)">İçindekiler</strong>
 <ol>{h2s.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav>
@@ -99,7 +111,7 @@ const h2s = headings.filter((h) => h.depth === 2);
 <a class="sh-pin" href={`https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(url)}${d.image ? '&media=' + encodeURIComponent(new URL(d.image, SITE.url).href) : ''}&description=${encodeURIComponent(d.title)}`} target="_blank" rel="noopener">Pinterest</a>
 <button type="button" class="sh-copy" data-url={url}>Bağlantıyı kopyala</button>
 </div>
-<script is:inline>document.querySelectorAll('.sh-copy').forEach(function(b){b.addEventListener('click',function(){var u=b.getAttribute('data-url');(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){b.textContent='Kopyalandı ✓'},function(){b.textContent=u})})});</script>
+<script is:inline>document.querySelectorAll('.vid').forEach(function(f){var v=f.querySelector('video'),b=f.querySelector('.vid-play');b.addEventListener('click',function(){v.play()});v.addEventListener('play',function(){f.classList.add('on')})});document.querySelectorAll('.sh-copy').forEach(function(b){b.addEventListener('click',function(){var u=b.getAttribute('data-url');(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){b.textContent='Kopyalandı ✓'},function(){b.textContent=u})})});</script>
 <div class="author-box">
 <div class="av">{authorData.avatar ? <img src={authorData.avatar} alt="" /> : authorData.name[0]}</div>
 <div><a href={`/yazar/${authorData.slug}/`}><strong style="font-family:var(--head);font-size:17px;color:var(--ink)">{authorData.name}</strong></a><p>{authorData.short}</p></div>

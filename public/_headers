@@ -16,3 +16,6 @@
 
 /arama.json
   X-Robots-Tag: noindex
+
+/videos/*
+  Cache-Control: public, max-age=2592000

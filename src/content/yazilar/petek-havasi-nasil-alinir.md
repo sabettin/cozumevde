@@ -11,6 +11,7 @@ draft: false
 image: /images/4.jpg
 imageAlt: Petek
 imageType: temsili
+video: /videos/petek-havasi-nasil-alinir.mp4
 shortAnswer: >-
   Kombiyi kapatın ve petekler ılıyınca petek üstündeki hava alma vidasını
   tornavida ya da petek anahtarıyla yavaşça açın. Önce tıslama sesiyle hava
