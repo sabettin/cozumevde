@@ -80,7 +80,7 @@ Tablodaki değerler başlangıç noktasıdır. Yalıtımı iyi, güney cepheli v
 
 ## Neden yoğuşmalı kombide düşük derece daha verimli?
 
-Yoğuşmalı kombiler, baca gazındaki su buharını yoğuşturarak normalde dışarı atılacak ısıyı geri kazanır. Bu yoğuşma ancak peteklerden kombiye **dönen su yeterince soğuk** olduğunda gerçekleşir. Petek suyu çok yüksek ayarlanırsa dönüş suyu da sıcak kalır ve kombi bu avantajı kullanamaz. Yani aynı ısı için daha fazla gaz yakar. Kombinizin yoğuşmalı olup olmadığını etiketinden, kılavuzundan ya da plastik (beyaz/gri) baca borusundan anlayabilirsiniz.
+Yoğuşmalı kombiler, baca gazındaki su buharını yoğuşturarak normalde dışarı atılacak ısıyı geri kazanır. Bu yoğuşma ancak peteklerden kombiye **dönen su yeterince soğuk** olduğunda gerçekleşir. Petek suyu çok yüksek ayarlanırsa dönüş suyu da sıcak kalır ve kombi bu avantajı kullanamaz. Yani aynı ısı için daha fazla gaz yakar. Kombinizin yoğuşmalı olup olmadığını üzerindeki etiketten ya da kullanım kılavuzundan öğrenebilirsiniz.
 
 ## Oda oda ideal sıcaklık
 

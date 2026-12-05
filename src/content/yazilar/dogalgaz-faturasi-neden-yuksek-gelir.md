@@ -14,16 +14,16 @@ imageType: stok
 shortAnswer: >-
   Önce faturanızda dört şeye bakın: tüketilen metreküp, okuma dönemindeki gün
   sayısı, faturanın tahmini olup olmadığı ve Kademe-1 mi Kademe-2 mi
-  uygulandığı. Bu kışın en sık nedeni il limitinin aşılmasıdır: limit birkaç
-  metreküp bile geçilse o dönemin tamamı daha pahalı Kademe-2'den
-  faturalanır. Fatura doğruysa sebep çoğunlukla yüksek oda sıcaklığı, ısı
+  uygulandığı. Bu kış ilk kez uygulanan kademeli tarifede il limiti
+  aşılırsa, o aya düşen tüketimin tamamı daha pahalı Kademe-2'den
+  faturalanır; limit birkaç metreküp aşılsa bile. Fatura doğruysa sebep çoğunlukla yüksek oda sıcaklığı, ısı
   kaçağı, verimsiz petek ya da bakımsız kombidir. Gaz kokusu alıyorsanız
   hemen 187'yi arayın.
 faq:
   - q: Kademe sınırı aşılırsa sadece fazla kısım mı pahalı olur?
     a: >-
       Hayır. Limit aşıldığında yalnızca fazladan kullanılan miktar değil,
-      ilgili döneme düşen tüketimin tamamı Kademe-2 fiyatından hesaplanır.
+      o aya düşen tüketimin tamamı Kademe-2 fiyatından hesaplanır.
       Bu yüzden limitin biraz üstüne çıkmak bile faturayı belirgin şekilde
       büyütür.
   - q: Okuma dönemi iki aya yayılırsa limit nasıl hesaplanır?
@@ -66,9 +66,9 @@ Geçen ayla ya da geçen kışla kıyaslarken faturadaki **tutara** değil, **t�
 
 ### 1. Kademe-2'ye geçtiniz
 
-4 Nisan 2026'dan beri konutlarda kademeli tarife uygulanıyor. Her ilin her ay için ayrı bir tüketim limiti var. Limiti aşarsanız o dönemin **tamamı** daha pahalı Kademe-2 fiyatından faturalanır, yalnızca aşan kısım değil.
+4 Nisan 2026'dan beri konutlarda kademeli tarife uygulanıyor. Her ilin her ay için ayrı bir tüketim limiti var. Limiti aşarsanız o aya düşen tüketimin **tamamı** daha pahalı Kademe-2 fiyatından faturalanır, yalnızca aşan kısım değil.
 
-Vergiler dahil metreküp fiyatı Kademe-1'de yaklaşık **17,88 TL**, Kademe-2'de yaklaşık **26,73 TL**. Yani aynı tüketim, Kademe-2'de yaklaşık **%50 daha pahalıya** gelir. Faturanızda hangi kademenin uygulandığı yazar.
+BOTAŞ'ın vergisiz konut fiyatı Kademe-1 için metreküp başına 10,625 TL, Kademe-2 için 18 TL olarak açıklandı; yani Kademe-2 yaklaşık %69 daha pahalı. Vergiler ve dağıtım bedeli eklendiğinde faturaya yansıyan fiyat ile göre değişir; basındaki hesaplamalarda bu fark metreküp başına yaklaşık 17,9 TL'ye karşı 26,7 TL olarak verildi. Fiyatlar dönem dönem güncellenebileceği için kesin değer için faturanıza bakın. Uygulanan kademe genellikle faturada belirtilir.
 
 BOTAŞ, kasım ve aralık 2026 limitlerini yükseltti. Örnek olarak aralık ayı limitleri İstanbul'da 259,35 m³, Ankara'da 420 m³, İzmir'de 196,23 m³. Limitler aydan aya ve ilden ile değiştiği için kendi ilinizin güncel değerini BOTAŞ'ın yayımladığı tablodan ya da dağıtım şirketinizden kontrol edin. Kademede kalmanın yolları için [Doğalgaz Kademe Sınırını Aşmamak İçin Ne Yapmalı?](/dogalgaz-kademe-sinirini-asmamak-icin-ne-yapmali/) yazımıza bakın.
 
@@ -86,7 +86,7 @@ Sayaç okunamadığında geçmiş tüketime göre tahmini fatura düzenlenebilir
 
 ### 5. Merkezi sistemle ısınan sitedesiniz
 
-Merkezi sistemli binalarda toplam tüketim daire sayısına bölünür ve hane başı değer il limitiyle karşılaştırılır. Kazan gereğinden yüksek ayarlıysa ya da bazı dairelerde pencereler sürekli açıksa bütün bina kademeye takılabilir. Bu durumda çözüm bireysel değil, yönetimle birliktedir: kazan suyu sıcaklığı, gece programı ve pay ölçer ayarları gözden geçirilmelidir.
+Merkezi sistemli binalarda toplam tüketim daire sayısına bölünür ve hane başı değer il limitiyle karşılaştırılır. Kazan gereğinden yüksek ayarlıysa ya da bazı dairelerde pencereler sürekli açıksa bütün bina kademeye takılabilir. Bu durumda çözüm bireysel değil, yönetimle birliktedir: kazan suyu sıcaklığı ve gece programı gözden geçirilmelidir.
 
 ## Tüketimden kaynaklanan nedenler
 
@@ -145,6 +145,6 @@ Evdeki tüm gaz cihazlarını (kombi, ocak, şofben) kapatın ve sayaca bakın. 
 | Kaçak | Kapı ve pencere kenarlarından hava geliyor mu? |
 | Bakım | Kombinin son bakımı ne zaman yapıldı? |
 
-**Bir sonraki faturayı sürpriz olmaktan çıkarmak için:** Her hafta aynı gün sayacın fotoğrafını çekin. Haftalık tüketimi, ilinizin aylık limitinin dörtte biriyle karşılaştırın. Aşacak gibi görünüyorsanız oda sıcaklığını bir derece düşürmek çoğu zaman yeterlidir.
+**Bir sonraki faturayı sürpriz olmaktan çıkarmak için:** Her hafta aynı gün sayacın fotoğrafını çekin. Haftalık tüketimi, ilinizin o ayki günlük limitinin 7 katıyla (aylık limit ÷ ayın gün sayısı × 7) karşılaştırın. Aşacak gibi görünüyorsanız oda sıcaklığını bir derece düşürmek çoğu zaman yeterlidir.
 
 Tasarruf adımlarının tamamı için [Doğalgaz Faturası Nasıl Düşürülür?](/dogalgaz-faturasi-nasil-dusurulur/) yazımıza göz atın.
