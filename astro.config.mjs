@@ -68,6 +68,36 @@ const optimizeImages = () => ({
   },
 });
 
+// Yayında olmayan (taslak ya da ileri tarihli) sayfalara giden iç bağlantıları düz metne çevirir.
+// Böylece kırık (404) bağlantı oluşmaz; hedef yazı yayına girince sonraki derlemede bağlantı geri gelir.
+const fixInternalLinks = () => ({
+  name: 'kirik-ic-baglanti',
+  hooks: {
+    'astro:build:done': async ({ dir, logger }) => {
+      const root = fileURLToPath(dir);
+      const { existsSync } = await import('node:fs');
+      const walk = async (d) => (await Promise.all((await readdir(d, { withFileTypes: true }))
+        .map((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]))).flat();
+      const htmls = (await walk(root)).filter((f) => f.endsWith('.html'));
+      const exists = (href) => {
+        let p = href.split('#')[0].split('?')[0];
+        if (!p || p === '/') return true;
+        try { p = decodeURI(p); } catch {}
+        const f = path.join(root, p);
+        return existsSync(f) && (!p.endsWith('/') || existsSync(path.join(f, 'index.html')));
+      };
+      const re = /<a\s[^>]*?href="(\/(?!\/)[^"]*)"[^>]*>([\s\S]*?)<\/a>/g;
+      let fixed = 0;
+      for (const h of htmls) {
+        const html = await readFile(h, 'utf8');
+        const out = html.replace(re, (m, href, text) => (exists(href) ? m : (fixed++, text)));
+        if (out !== html) await writeFile(h, out);
+      }
+      logger.info(`${fixed} yayında olmayan iç bağlantı düz metne çevrildi`);
+    },
+  },
+});
+
 // Site haritası için yazıların son değişiklik tarihleri (Türkiye saati)
 const lastmods = (() => {
   const map = {}, dir = 'src/content/yazilar', TR = 3 * 3600 * 1000;
@@ -97,5 +127,5 @@ export default defineConfig({
   integrations: [sitemap({
     filter: (p) => !p.includes('/ara/'),
     serialize: (item) => { const d = lastmods[item.url]; if (d && !isNaN(d)) item.lastmod = d.toISOString(); return item; },
-  }), optimizeImages()],
+  }), fixInternalLinks(), optimizeImages()],
 });
