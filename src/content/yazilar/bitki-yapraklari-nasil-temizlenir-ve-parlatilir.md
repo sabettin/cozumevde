@@ -32,6 +32,7 @@ faq:
       Evinizdeki toz miktarına bağlı olarak ayda bir silmek çoğu bitki için
       yeterlidir. Pencere kenarında ya da yoğun trafikli bir caddeye bakan
       evlerde daha sık temizlik gerekebilir.
+imageCredit: "Karoriproduction / Pexels"
 ---
 Ev bitkilerinin yaprakları zamanla toz tutar. Toz yalnızca görüntüyü bozmaz; ışığın yaprağa ulaşmasını engelleyerek fotosentezi azaltabilir ve zararlıların fark edilmesini zorlaştırır.
 

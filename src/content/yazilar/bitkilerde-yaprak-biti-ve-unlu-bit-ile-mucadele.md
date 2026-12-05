@@ -31,6 +31,7 @@ faq:
       Hayır, unlu bitler kendiliğinden kaybolmaz ve zamanla çoğalarak bitkiyi
       zayıflatır. Erken fark edildiğinde alkol ve sabunlu su uygulamalarıyla
       kontrol altına alınabilir.
+imageCredit: "Maria R / Pexels"
 ---
 Yaprak biti ve unlu bit, bitki özsuyunu emerek beslenen küçük zararlılardır. Bitkiyi zayıflatır, yaprakları kıvırır ve yapışkan bir salgı bırakırlar. Erken fark edildiklerinde evde basit yöntemlerle kontrol altına alınabilirler.
 

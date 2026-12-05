@@ -26,6 +26,7 @@ faq:
       -18 derecede sürekli donmuş kalan et güvenlik açısından genellikle sorun
       oluşturmaz, ancak uzun sürede tadı ve dokusu bozulabilir. Paket
       yırtılmışsa ya da belirgin dondurucu yanığı varsa kalite düşük olacaktır.
+imageCredit: "Kevin Malik / Pexels"
 ---
 Dondurucu, gıda israfını azaltmanın en etkili araçlarından biridir. -18 derecede gıdalardaki mikroorganizmaların gelişimi durur. Ancak zaman geçtikçe lezzet, renk ve doku bozulabilir. Bu yüzden saklama süreleri genellikle güvenlik değil kalite açısından önerilir.
 

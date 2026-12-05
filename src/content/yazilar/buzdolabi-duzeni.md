@@ -27,6 +27,7 @@ faq:
       Kapak buzdolabının en sıcak ve sıcaklığı en çok değişen bölümüdür. Süt bu
       nedenle iç raflarda daha uzun süre taze kalır. Kapakta su, meyve suyu ve
       dayanıklı soslar saklamak daha uygundur.
+imageCredit: "Artbovich / Pexels"
 ---
 Buzdolabının her yeri aynı soğuklukta değildir. Kapak bölmesi en sıcak, alt raflar genellikle en soğuk bölgelerdir. Yiyecekleri doğru yere yerleştirmek hem tazeliği uzatır hem de gıda güvenliğini artırır.
 

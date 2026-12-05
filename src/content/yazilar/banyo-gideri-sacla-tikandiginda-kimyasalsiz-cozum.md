@@ -33,6 +33,7 @@ faq:
       tıkanıklığını tek başına açmaz. Ayrıca plastik borularda ve contalarda
       hasara yol açabilir. Musluktan gelen en sıcak suyu kullanmak daha
       güvenlidir.
+imageCredit: "Artbovich / Pexels"
 ---
 Banyo giderlerini tıkayan en yaygın neden saçtır. Saç, sabun kalıntısıyla birleşerek borunun içinde yoğun bir tıkaç oluşturur. Kimyasal gider açıcılara başvurmadan önce mekanik yöntemleri denemek hem daha güvenli hem de genellikle daha etkilidir.
 

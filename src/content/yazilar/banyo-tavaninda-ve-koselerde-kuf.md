@@ -24,6 +24,7 @@ faq:
       Küf görüldüğü anda temizlenmelidir; küçük lekeler birkaç günde
       yayılabilir. Küfe yatkın banyolarda ayda bir tavan köşelerini ve silikon
       kenarlarını kontrol etmek, sorunu büyümeden yakalamanızı sağlar.
+imageCredit: "Polina Kovaleva / Pexels"
 ---
 Banyo tavanları, sürekli nemi barındırmasından dolayı en sık küflenen noktaların başında gelmektedir. Küf; nem, karanlık ve durgun hava bulduğu her yerde çoğalır. Yalnızca görüntü sorunu değildir; özellikle alerjisi ve astımı olan kişilerde solunum yollarını etkileyebilir.
 

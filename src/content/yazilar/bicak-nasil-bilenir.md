@@ -19,6 +19,7 @@ faq:
       duyarlar.
   - q: Bıçağımın keskin olduğunu nasıl anlarım?
     a: Bir domatesin kabuğunu bastırmadan kolayca kesiyorsa bıçak keskindir.
+imageCredit: "Sash2s / Pexels"
 ---
 Kör bir bıçak, kesmek için daha fazla güç uygulamanızı gerektirir ve bu da kaymaya, dolayısıyla kazalara yol açar. Keskin bir bıçak daha güvenlidir ve sebzeleri ezmeden keser.
 

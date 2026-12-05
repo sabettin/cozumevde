@@ -25,6 +25,7 @@ faq:
     a: >-
       Kombi aynı sıcaklığa ulaşmak için daha uzun çalışacağı için tüketim
       artabilir. Hava ve çamur sorununu gidermek verimi iyileştirir.
+imageCredit: "Patrycja Grobelny / Pexels"
 ---
 Kombi çalışıyor ama petekler ısınmıyorsa ilk bakılacak yerler kombinin yaz konumunda kalıp kalmadığı, petek sıcaklık ayarı, basınç ve peteklerdeki havadır. Bu dört kontrol sorunların önemli bir kısmını birkaç dakikada çözer. Hiçbiri işe yaramazsa sebep pompa, üç yollu vana ya da tesisat kirliliği olabilir; bunlar servis gerektirir.
 

@@ -9,7 +9,7 @@ date: '2026-12-04T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-107014568-9550951.jpg
-imageType: temsili
+imageType: stok
 featured: false
 popular: false
 faq:
@@ -26,6 +26,7 @@ faq:
       Az ışıkta bitkiler suyu daha yavaş kullanır. Takvime göre değil, toprağın
       üst birkaç santimetresi kuruduğunda sulamak en güvenli yöntemdir; bu
       genellikle parlak bir odaya göre daha uzun aralıklar demektir.
+imageCredit: "Pexels"
 ---
 Her ev bol güneş almaz. Kuzey cepheli daireler, alt katlar ve iç koridorlar için doğru bitki seçimi önemlidir. Unutmayın: "Az ışığa dayanıklı" ifadesi, bitkinin karanlıkta yaşayabileceği anlamına gelmez. Bu bitkiler, dolaylı ve sınırlı ışıkta yaşamını sürdürebilir ama daha yavaş büyür.
 

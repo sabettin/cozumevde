@@ -21,6 +21,7 @@ faq:
     a: >-
       Evet, demir manyetik olduğu için indüksiyonla uyumludur. Cam yüzeyi
       çizmemek için kaydırmadan kaldırın.
+imageCredit: "Szymon / Pexels"
 ---
 Döküm tava ağır, yavaş ısınan ama ısıyı mükemmel tutan bir gereçtir. Doğru bakımla yüzeyinde doğal bir yapışmaz tabaka oluşur. Bu tabakaya yağlama ya da İngilizce adıyla "seasoning" denir.
 

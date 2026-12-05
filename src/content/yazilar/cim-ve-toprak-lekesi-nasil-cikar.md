@@ -31,6 +31,7 @@ faq:
       Beyaz ve jel olmayan diş macunu hafif aşındırıcı olduğu için küçük
       lekelerde bir miktar etkili olabilir. Ancak enzimli leke çıkarıcı ve sıvı
       deterjan çok daha güvenilir sonuç verir ve kumaşı aşındırmaz.
+imageCredit: "Ann Hannes / Pexels"
 ---
 Parkta oynayan çocukların pantolon dizleri ve maç sonrası spor kıyafetleri çim ve toprak lekeleriyle eve gelir. Çim lekesi, bitkinin klorofil ve diğer pigmentlerinden oluşur ve kumaşa sıkı tutunur.
 

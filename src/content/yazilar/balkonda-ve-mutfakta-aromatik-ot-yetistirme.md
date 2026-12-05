@@ -19,6 +19,7 @@ faq:
   a: Biberiye, kekik ve adaçayı gibi Akdeniz otları toprak kuruyunca sulanır. Nane, maydanoz ve fesleğen ise toprağın hafif nemli kalmasını sever. Sıcak yaz günlerinde balkondaki saksılar daha sık su isteyebilir.
 - q: Nane neden çabuk yayılır?
   a: Nane, toprak altında hızla yayılan kök sürgünleri oluşturur. Bu yüzden ayrı bir saksıda yetiştirilmesi, diğer bitkileri bastırmasını önler.
+imageCredit: "Asya Vlasova / Pexels"
 ---
 Saksıda yetiştirilen aromatik otlar hem mutfağa taze lezzet katar hem de balkonu güzel kokutur. Çoğu ot az yer kaplar ve bakımı kolaydır; ancak her birinin farklı ihtiyaçları vardır.
 

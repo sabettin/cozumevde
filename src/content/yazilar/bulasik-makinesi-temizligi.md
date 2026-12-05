@@ -21,6 +21,7 @@ faq:
     a: >-
       Yıkama bittikten sonra kapağı aralık bırakmak içerideki nemin çıkmasını ve
       koku oluşmamasını sağlar.
+imageCredit: "Wendelinjacober / Pexels"
 ---
 Bulaşık makinesi kendini yıkıyor gibi görünse de içinde yemek artıkları, yağ ve kireç birikir. Sonuç: kötü koku, bulaşıkların üzerinde kalıntı ve zamanla verim kaybı. Ayda bir yapılan kısa bir bakım bu sorunların çoğunu önler.
 

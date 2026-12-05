@@ -26,6 +26,7 @@ faq:
       Uyurken ısıtıcıyı açık bırakmak önerilmez. Gece ısınma ihtiyacı varsa
       yatmadan önce odayı ısıtıp ısıtıcıyı kapatmak ya da zamanlayıcıyla belirli
       bir süre sonra kapanmasını sağlamak daha güvenlidir.
+imageCredit: "Drmkhawarnazir / Pexels"
 ---
 Elektrikli ısıtıcılar ani ısınma ihtiyacında pratik bir çözümdür. Ancak yüksek güç çektikleri için hem faturayı hızla artırabilir hem de yanlış kullanıldığında yangın riski oluşturabilirler.
 

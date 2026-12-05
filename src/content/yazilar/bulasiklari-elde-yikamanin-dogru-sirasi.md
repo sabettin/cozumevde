@@ -32,6 +32,7 @@ faq:
       Temiz bir bulaşıklıkta kendi kendine kuruyan bulaşık genellikle daha
       hijyeniktir. Kurulama bezi kullanacaksanız bezin temiz ve kuru olmasına
       dikkat edin ve her gün değiştirin.
+imageCredit: "Kampus / Pexels"
 ---
 Bulaşık makinesi olmayan ya da az bulaşık için makine çalıştırmak istemeyen evlerde elde yıkama hâlâ yaygındır. Doğru sıralama, hem daha az su ve deterjan harcamanızı hem de daha temiz bir sonuç almanızı sağlar.
 

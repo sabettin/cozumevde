@@ -26,6 +26,7 @@ faq:
       Hafif is ve sigara lekeleri deterjanlı suyla açılabilir. Ancak uzun süre
       biriken sararmalar genellikle boyanın içine işler; bu durumda leke
       önleyici astar sürüp yeniden boyamak gerekir.
+imageCredit: "Polina Tankilevitch / Pexels"
 ---
 Duvarlar özellikle kapı çevresi, ışık anahtarları ve çocuk odalarında hızla kirlenir. Doğru yöntemle silindiğinde boyayı bozmadan çoğu lekeyi çıkarabilirsiniz. Önemli olan, duvarınızdaki boyanın silinebilir olup olmadığını bilmektir.
 

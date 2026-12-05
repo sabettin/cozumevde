@@ -32,6 +32,7 @@ faq:
       yapmaz. Paspaslar ise daha geniş bir alanı kaplar ama düzenli olarak
       kaldırılıp kurutulması gerekir. Temizlik kolaylığı isteyenler için bant
       daha pratiktir.
+imageCredit: "Hugoteconecta / Pexels"
 ---
 Banyo, ev kazalarının en sık yaşandığı yerlerden biridir. Islak ve kaygan zemin, sert yüzeyler ve dar alan düşme riskini artırır. Özellikle evde yaşlı ya da küçük çocuk varsa birkaç önlem büyük fark yaratır.
 

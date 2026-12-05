@@ -7,7 +7,7 @@ date: '2026-12-19T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-karola-g-4239145.jpg
-imageType: temsili
+imageType: stok
 featured: false
 popular: false
 faq:
@@ -17,6 +17,7 @@ faq:
   a: En çok rahatsız olduğunuz ya da en hızlı sonuç alacağınız odadan başlamak motivasyonu artırır.
 - q: Bahar temizliği için en uygun zaman ne zaman?
   a: Havaların ısındığı, pencerelerin rahatça açılabildiği ve kaloriferlerin kapandığı ilkbahar ayları idealdir. Bu dönemde yapılan havalandırma ve tekstil yıkamaları kış boyunca biriken toz ve nemi gidermeye yardımcı olur.
+imageCredit: "Karola G / Pexels"
 ---
 Kış aylarında kapalı pencereler, kalorifer ve uzun süre evde geçen günler nedeniyle evde toz, nem ve kir birikir. Bahar temizliği, rutin temizlikte ulaşılmayan yerleri ele almak için iyi bir fırsattır. İşi tek günde bitirmeye çalışmak yerine birkaç güne yaymak daha sürdürülebilirdir.
 

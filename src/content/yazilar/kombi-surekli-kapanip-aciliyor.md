@@ -26,6 +26,7 @@ faq:
     a: >-
       Kesin bir sayı modele göre değişir. Birkaç dakikada bir açılıp kapanıyorsa
       ayarların ya da tesisatın kontrol edilmesi gerekir.
+imageCredit: "Boom / Pexels"
 ---
 Kombi sürekli kapanıp açılıyorsa genellikle petek sıcaklığı yüksek ayarlanmıştır, oda termostatı yanlış yere takılmıştır ya da su tesisatta rahat dolaşamıyordur. Kombi istenen sıcaklığa çok çabuk ulaşır, kapanır ve kısa süre sonra yeniden yanar. Bu durum hem doğalgaz tüketimini artırır hem de ateşleme parçalarını yıpratır.
 

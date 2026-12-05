@@ -27,6 +27,7 @@ faq:
       Deprem çantası çıkış kapısına yakın, kolay ulaşılabilir ve üzerine eşya
       düşmeyecek bir yerde saklanmalıdır. Evdeki herkes çantanın yerini
       bilmelidir.
+imageCredit: "Artbovich / Pexels"
 ---
 Deprem sırasında yaralanmaların önemli bir kısmı devrilen mobilya ve düşen eşyalardan kaynaklanır. Türkiye gibi deprem riski yüksek bir ülkede evdeki eşyaları sabitlemek, alınabilecek en etkili ve ucuz önlemlerden biridir.
 

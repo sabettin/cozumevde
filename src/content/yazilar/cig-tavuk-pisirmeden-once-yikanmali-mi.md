@@ -30,6 +30,7 @@ faq:
       Yeterince pişmiş tavuk derisi güvenle yenebilir. Ancak deri yağ oranı
       yüksek olduğu için tüketim miktarını beslenme tercihlerinize göre
       ayarlayabilirsiniz.
+imageCredit: "Karyna Panchenko / Pexels"
 ---
 Birçok mutfakta çiğ tavuğu pişirmeden önce musluk altında yıkamak alışkanlıktır. Ancak gıda güvenliği kuruluşları bu uygulamayı önermemektedir. Bunun nedeni, yıkamanın faydadan çok risk getirmesidir.
 

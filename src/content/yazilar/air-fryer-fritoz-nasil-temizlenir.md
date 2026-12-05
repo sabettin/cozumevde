@@ -32,6 +32,7 @@ faq:
       yapışkan bir tabaka bırakabilir. Yiyeceği sepete koymadan önce bir fırça
       ya da kâğıt havluyla az miktarda sıvı yağ sürmek daha güvenli bir
       yöntemdir.
+imageCredit: "Fox / Pexels"
 ---
 Air fryer'lar az yağla pişirse de sepette ve haznede yağ birikir. Temizlenmeyen yağ hem kötü koku hem de duman oluşturur. Düzenli ve doğru temizlik cihazın ömrünü uzatır. Biz temizliği zor olduğu için bu ürünü tercih etmemiştik. Ancak evinizde bulunuyorsa aşağıdaki yöntemlerle temizliğini yapabilirsiniz. 
 

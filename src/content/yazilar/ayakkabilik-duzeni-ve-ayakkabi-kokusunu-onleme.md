@@ -30,6 +30,7 @@ faq:
       havadaki nemi azaltarak koku ve küf oluşumunu yavaşlatır. Ancak
       ayakkabıları kurutmadan yerleştirmek ve havalandırmayı ihmal etmek nem
       alıcının etkisini azaltır.
+imageCredit: "Anastasia Shuraeva / Pexels"
 ---
 Ayakkabılıklar gün içinde en yoğun şekilde kullanılan alanların başında gelmektedir. Özellikle kalabalık olan ailelerde ayakkabıların birisi yerine konmadan diğeri dışarı çıkarılıyor. Evin içinde olan ayakkabılıkların en büyük sorunlarından bir tanesi tüm ayakkabıların bir arada olmasından dolayı koku problemi yapması. 
 

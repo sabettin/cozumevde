@@ -20,6 +20,7 @@ faq:
       değildir.
   - q: Tel süngerde de aynı kurallar geçerli mi?
     a: Evet; paslanmaya başlayan ya da parçalanan tel süngerleri değiştirin.
+imageCredit: "Rdne / Pexels"
 ---
 Bulaşık süngeri sürekli nemli, gözenekli ve yemek artığıyla temas eden bir eşyadır. Bu üç özellik onu mikroorganizmalar için ideal bir ortam yapar. Araştırmalar mutfak süngerlerinin evdeki en yoğun bakteri barındıran eşyalar arasında olduğunu göstermektedir.
 

@@ -38,6 +38,7 @@ faq:
       Duş başlığının küçük deliklerinden geçen su, her duştan sonra delik
       ağızlarında kuruyarak mineral bırakır. Sert su bölgelerinde bu birikim
       birkaç hafta içinde akışı etkileyecek seviyeye ulaşabilir.
+imageCredit: "Karola G / Pexels"
 ---
 Duş başlığından gelen su incelmiş, yana fışkırıyor ya da bazı deliklerden hiç gelmiyorsa delikler kireçle tıkanmıştır. Bu sorun birkaç saatlik bekletmeyle kolayca çözülür.
 

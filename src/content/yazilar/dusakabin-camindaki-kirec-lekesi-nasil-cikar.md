@@ -27,6 +27,7 @@ faq:
       ürünler suyun camdan kayarak akmasını sağlar ve kireç birikmesini
       yavaşlatır. Uygulamadan önce camın tamamen temiz ve kuru olması gerekir;
       etkisi zamanla azaldığı için birkaç ayda bir tekrarlanmalıdır.
+imageCredit: "Curtis Adams / Pexels"
 ---
 Duşakabin camındaki beyaz, buğulu görüntü sert sudaki mineraller ile sabun kalıntısının birleşmesinden oluşur. Her duştan sonra biraz daha birikir ve zamanla camı mat gösterir.
 

@@ -27,6 +27,7 @@ faq:
     a: >-
       Kurutulmuş kahve telvesi açık bir kapta kokuları bir süre emer. Karbonat
       ve aktif kömür de iyi alternatiflerdir.
+imageCredit: "Polina Tankilevitch / Pexels"
 ---
 Buzdolabının kapağını açınca gelen kötü koku genellikle unutulmuş bir yiyecekten, dökülen sıvılardan ya da tıkanmış tahliye deliğinden kaynaklanır. Koku gidericiler sorunu çözmekten ziyade kokunun üzerini örter, bundan dolayı kokunun kaynağının tespit edilmesi ve gerekli temizliğin yapılması oldukça önemlidir.
 

@@ -32,6 +32,7 @@ faq:
       Toz ve sıvı deterjanlar genellikle çekmecenin ana yıkama bölmesine konur.
       Kapsüller ise her zaman tamburun dibine, çamaşırlardan önce yerleştirilir.
       Kullandığınız ürünün ambalajındaki talimata uyun.
+imageCredit: "Rdne / Pexels"
 ---
 "Biraz fazla koyayım da iyice temizlensin" düşüncesi çamaşırda en yaygın hatalardan biridir. Fazla deterjan durulanamaz, kumaşta kalır ve hem kir tutar hem de cilt hassasiyetine yol açabilir. Az deterjan ise kiri tam çıkaramaz.
 

@@ -32,6 +32,7 @@ faq:
       kullanılabilir. Renkli paspaslarda renk açma, kaymaz tabanlı paspaslarda
       ise tabanı yıpratma riski olduğu için oksijenli ağartıcı daha güvenli bir
       seçenektir.
+imageCredit: "Artbovich / Pexels"
 ---
 Banyo paspası ıslak ayaklar, su sıçramaları ve sürekli nem nedeniyle evdeki en hızlı kirlenen tekstillerden biridir. Düzenli yıkanmadığında kötü koku ve küf oluşabilir.
 

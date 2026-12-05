@@ -7,7 +7,7 @@ date: '2026-12-05T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-ohlyesa-1621493101-28855618.jpg
-imageType: temsili
+imageType: stok
 featured: false
 popular: false
 faq:
@@ -17,6 +17,7 @@ faq:
   a: Kısa süreli parlaklık verebilir; ancak zamanla yapışkanlaşıp toz toplayabilir. Mobilya bakım ürünleri daha uygundur.
 - q: Çizik giderme işlemi ne kadar kalıcıdır?
   a: Ceviz ve rötuş kalemi yöntemleri genellikle geçici bir çözümdür ve zamanla tekrar gerekebilir. Mobilya mumu ve dolgu macunu ise daha kalıcı sonuç verir.
+imageCredit: "Ohlyesa / Pexels"
 ---
 Ahşap mobilyalar günlük kullanımda kolayca çizilir. Yüzeysel çizikler çoğu zaman evde basit yöntemlerle gizlenebilir; derin çizikler ise biraz daha emek ister.
 

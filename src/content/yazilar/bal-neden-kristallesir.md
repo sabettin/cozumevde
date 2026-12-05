@@ -19,6 +19,7 @@ faq:
   a: Evet, petek bal da zamanla kristalleşebilir. Bu durum balın kalitesini düşürmez; petek balı oda sıcaklığında ve kapalı bir kapta saklamak yeterlidir.
 - q: Bal kaç derecede eritilmeli?
   a: Balı eritirken suyun ılık olması yeterlidir; kaynar su kullanmayın. Yüksek ısı balın aromasını ve doğal özelliklerini bozabilir.
+imageCredit: "Pixabay / Pexels"
 ---
 Kavanozdaki balın zamanla katılaşıp şekerlenmesi, birçok kişiyi balın sahte ya da bozuk olduğu yönünde endişelendirir. Oysa kristalleşme, balın doğal yapısından kaynaklanan yaygın bir süreçtir.
 

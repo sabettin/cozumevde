@@ -21,6 +21,7 @@ faq:
     a: >-
       Torbaları sık değiştirin, kovayı yıkayın ve meyve kabuklarını uzun süre
       bekletmeyin.
+imageCredit: "Cup Of Couple / Pexels"
 ---
 Mutfakta kötü koku varsa ilk bakılacak yer çöp kovasıdır. Koku genellikle torbadan sızan sıvıların kovanın dibinde birikmesinden ve uzun süre bekleyen ıslak atıklardan kaynaklanır.
 

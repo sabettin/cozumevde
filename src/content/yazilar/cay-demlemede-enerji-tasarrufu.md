@@ -33,6 +33,7 @@ faq:
       Demlik altı ısıtıcılar genellikle düşük güçte çalışır, ancak saatlerce
       açık bırakıldığında toplam tüketim artar. Çay içilmeyeceği zamanlarda
       kapatmak hem tasarruf sağlar hem de çayın acılaşmasını önler.
+imageCredit: "Anna Pou / Pexels"
 ---
 Sabah kahvaltılarının bir numaralı ortağı olan çayı kaynatırken hangi yöntemlere başvurursak daha karlı çıkarız? Doğru yöntemle beraber yıl boyunca faturalarda ciddi farklar oluşması mümkün olabilir. 
 

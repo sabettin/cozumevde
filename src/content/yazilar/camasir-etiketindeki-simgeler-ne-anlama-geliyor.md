@@ -26,6 +26,7 @@ faq:
       Etiketi olmayan bir kıyafeti en güvenli seçenekle, yani 30 derecede,
       hassas programda ve düşük sıkma devriyle yıkayın. Kurutma makinesi yerine
       asarak kurutun. Bu ayarlar çoğu kumaş için risksizdir.
+imageCredit: "Cristian Rojas / Pexels"
 ---
 Bir kazağın tek yıkamada çekmesi ya da beyaz gömleğin lekelenmesi çoğu zaman etiketteki küçük simgelerin göz ardı edilmesinden kaynaklanır. Uluslararası bakım simgeleri beş temel şekle dayanır. Bu şekilleri öğrendiğinizde tüm etiketleri okuyabilirsiniz.
 

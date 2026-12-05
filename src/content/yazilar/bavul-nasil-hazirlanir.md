@@ -31,6 +31,7 @@ faq:
       zamanında tamamlamanızı sağlar. Bavulu ise bir iki gün önce hazırlayıp son
       gün yalnızca diş fırçası ve şarj aleti gibi günlük eşyaları eklemek en
       rahat yöntemdir.
+imageCredit: "Vlada Karpovich / Pexels"
 ---
 Bavul hazırlamak, son akşama kalınca hem stresli hem de eksik bir sürece dönüşür. Basit bir sistemle daha az eşyayla, ihtiyacınız olan her şeyi götürebilirsiniz.
 

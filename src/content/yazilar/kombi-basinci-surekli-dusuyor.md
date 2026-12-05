@@ -25,6 +25,7 @@ faq:
     a: >-
       Basınç 3 bara yaklaşınca emniyet ventili su atar. Peteklerden birinin
       pürjörünü açıp biraz su boşaltarak basıncı düşürebilirsiniz.
+imageCredit: "Heiko Ruth / Pexels"
 ---
 Kombi basıncı sürekli düşüyorsa sistemde bir yerden su kaybı vardır ya da basıncı dengeleyen parçalardan biri görevini yapmıyordur. En sık sebepler peteklerde veya borularda küçük bir kaçak, genleşme tankının havasının bitmesi ve emniyet ventilinin su atmasıdır. Haftada bir su basmak geçici çözümdür; asıl sebep bulunmazsa kombi kış ortasında arıza verip kapanabilir.
 

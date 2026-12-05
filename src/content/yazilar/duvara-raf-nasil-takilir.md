@@ -26,6 +26,7 @@ faq:
       Beton ve tuğla duvarlarda matkapsız raf takmak pek mümkün değildir.
       Matkabı hırdavatçılardan ya da bazı yapı marketlerinden kiralayabilir veya
       hafif eşyalar için yapışkanlı raf ve askıları tercih edebilirsiniz.
+imageCredit: "Cottonbro / Pexels"
 ---
 Duvara raf takmak basit bir iş gibi görünse de yanlış dübel ya da yanlış yer seçimi, rafın düşmesine ya da duvar içindeki bir kablo veya boruya zarar verilmesine neden olabilir.
 

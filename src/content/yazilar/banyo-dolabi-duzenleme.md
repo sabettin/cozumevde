@@ -30,6 +30,7 @@ faq:
       değişen sıcaklığı ve nemi parfümün kokusunu zamanla bozabilir. Parfümleri
       serin, karanlık bir dolapta, örneğin yatak odasında saklamak daha
       uygundur.
+imageCredit: "Juventa Bathroom Furniture / Pexels"
 ---
 Banyo dolabı, kullanılmayan şampuan şişeleri, unutulmuş krem tüpleri ve yarım kalmış temizlik ürünleriyle kolayca karmaşaya döner. Küçük bir düzenleme hem yer açar hem de sabah hazırlığını hızlandırır.
 

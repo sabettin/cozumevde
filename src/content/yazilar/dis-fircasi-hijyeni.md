@@ -25,6 +25,7 @@ faq:
       Fırçalarken fazla bastırmak kılların kısa sürede yana yatmasına neden
       olur. Yumuşak kıllı bir fırçayla ve hafif baskıyla fırçalamak hem diş
       etlerini korur hem de fırçanın daha uzun süre kullanılmasını sağlar.
+imageCredit: "Nic Scrollstoppingphotos / Pexels"
 ---
 Diş fırçası her gün ağzımıza giren ama banyoda nemli ortamda bekleyen bir eşyadır. Birkaç basit kurala dikkat etmek fırçanın temiz kalmasına yardımcı olur.
 

@@ -9,7 +9,7 @@ date: '2026-12-16T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-polina-tankilevitch-3735147.jpg
-imageType: temsili
+imageType: stok
 featured: false
 popular: false
 faq:
@@ -28,6 +28,7 @@ faq:
       kaplarda dondurucuya konabilir. Ancak her kullanımda kabı dışarı çıkarmak
       nem yoğuşmasına yol açtığı için günlük kullanılan baharatları oda
       sıcaklığında saklamak daha pratiktir.
+imageCredit: "Polina Tankilevitch / Pexels"
 ---
 Baharat dolabı genellikle aynı baharattan üç paket, adı silinmiş kavanozlar ve ne zaman alındığı bilinmeyen poşetlerle dolar. Düzenli bir baharat alanı hem yemek yapmayı kolaylaştırır hem de baharatların tazeliğini korur.
 

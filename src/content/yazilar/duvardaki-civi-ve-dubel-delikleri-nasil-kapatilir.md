@@ -29,6 +29,7 @@ faq:
       Küçük delikler normal duvar macunuyla kapatılabilir. Daha büyük deliklerde
       file yama ya da alçıpan tamir parçası kullanılarak üzeri macunlanır ve
       zımparalandıktan sonra boyanır.
+imageCredit: "Polina Tankilevitch / Pexels"
 ---
 Tablo, ayna ya da raf söktükten sonra duvarda kalan delikler göze batar. Kiralık evden çıkarken de bu deliklerin kapatılması beklenebilir. Küçük delikleri kapatmak, doğru malzemeyle oldukça kolaydır.
 

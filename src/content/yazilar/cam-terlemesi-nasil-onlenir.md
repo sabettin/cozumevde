@@ -10,7 +10,7 @@ date: '2026-12-01T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-iebarts-38893932.jpg
-imageType: temsili
+imageType: stok
 shortAnswer: >-
   Cam terlemesi, ev içindeki nemli havanın soğuk camda yoğuşmasıdır. Evi günde
   birkaç kez kısa süreli havalandırmak, çamaşırı içeride kurutmamak, banyo ve
@@ -28,6 +28,7 @@ faq:
       Cam terlemesi tek başına tehlikeli değildir. Ancak su pencere kenarlarına
       akarsa zamanla küf ve doğrama hasarı yapabilir. Biriken suyu her sabah
       silin.
+imageCredit: "Iebarts / Pexels"
 ---
 Kış sabahları camların içten buğulanması ve pencere kenarına su birikmesi çok yaygın bir sorundur. Bunun sebebi basittir: Ev içindeki sıcak ve nemli hava soğuk cama değince yoğuşur ve su damlacıklarına dönüşür. Sorun aslında camda değil, gün boyunca evin içinde oluşan nemdedir.
 

@@ -31,6 +31,7 @@ faq:
       Küçük ve ince parçalar ile kıyma doğrudan donmuş hâlde pişirilebilir;
       pişme süresi uzar. Büyük parçalarda dış kısım pişerken iç kısım çiğ
       kalabileceği için önce çözdürmek daha iyi sonuç verir.
+imageCredit: "Shliftik / Pexels"
 ---
 Donmuş eti tezgâhın üzerinde bırakıp çözdürmek yaygın ama riskli bir alışkanlıktır. Etin dış yüzeyi oda sıcaklığına ulaştığında, iç kısım hâlâ donmuşken bile bakteriler çoğalmaya başlayabilir. Güvenli çözdürmenin üç yolu vardır.
 

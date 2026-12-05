@@ -27,6 +27,7 @@ faq:
       Kısa süreli ve somut hedefler koymak (örneğin önce tüm arabalar), birlikte
       toplamak ve çabasını takdir etmek çocuğun bu alışkanlığı kazanmasını
       kolaylaştırır.
+imageCredit: "Artbovich / Pexels"
 ---
 Çocuk odasında düzen, çocuğun kendisinin de sürdürebileceği kadar basit olmalıdır. Karmaşık sistemler kısa sürede bozulur. Amaç her şeyin bir "evi" olması ve çocuğun bu evi tanımasıdır.
 

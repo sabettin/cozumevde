@@ -24,6 +24,7 @@ faq:
       Karbonat bazik olduğu için tehlikeli gaz oluşturmaz; fakat karışım
       temizlik gücünü belirgin şekilde artırmaz. Ayrı ayrı kullanmak daha
       mantıklıdır.
+imageCredit: "Ron Lach / Pexels"
 ---
 Temizlikte "daha güçlü olsun" diye iki ürünü aynı kovaya dökmek, evlerde en sık yapılan ve en tehlikeli hatalardan biridir. Çamaşır suyu (sodyum hipoklorit) etkili bir dezenfektandır; ancak yanlış ürünle buluştuğunda göz, boğaz ve akciğerleri tahriş eden gazlar oluşturur. Aşağıdaki listeyi mutfak dolabınızın kapağına asmaya değer.
 

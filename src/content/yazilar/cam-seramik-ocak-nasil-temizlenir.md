@@ -21,6 +21,7 @@ faq:
     a: >-
       Derin çizikler kalıcıdır. Çatlak varsa ocağı kullanmayı bırakın ve servis
       çağırın.
+imageCredit: "Artbovich / Pexels"
 ---
 Cam seramik ocaklar şık görünür ama her taşma ve yanık lekesi hemen göze çarpar. Yanlış malzemeyle temizlik ise yüzeyi çizer. Doğru araçlarla temizlemek oldukça kolaydır.
 

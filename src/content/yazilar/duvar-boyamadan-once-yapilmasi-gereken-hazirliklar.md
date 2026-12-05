@@ -21,6 +21,7 @@ faq:
     a: >-
       Su bazlı boyalarda koku genellikle kısa sürede azalır; iyi havalandırma
       önemlidir.
+imageCredit: "Polina Tankilevitch / Pexels"
 ---
 Duvar boyamada sonucun kalitesini belirleyen şey, boyanın kendisinden çok hazırlık aşamasıdır. İyi hazırlanmamış bir duvara sürülen pahalı boya bile kısa sürede kabarabilir, lekeli görünebilir ya da dökülebilir.
 

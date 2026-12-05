@@ -31,6 +31,7 @@ faq:
     a: >-
       En yaygın sebep yağ birikimidir. Yağlı suyu ve kızartma yağını lavaboya
       dökmeyin; kâğıt havluyla silip çöpe atın.
+imageCredit: "Karola G / Pexels"
 ---
 Su lavabodan yavaş akmaya başladıysa ya da hiç akmıyorsa tıkanıklık büyük ihtimalle gidere yakın bir yerdedir. Saç ve sabun artıkları genelde banyo giderlerinin tıkanmasına neden olurken, yağ ve yemek artıkları da mutfak giderlerinin tıkanmasına neden olmaktadır. Tıkanan giderin açılması için aşağı yer alan yöntemleri en basitinden başlayarak deneyebilirsiniz. n.
 

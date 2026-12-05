@@ -27,6 +27,7 @@ faq:
     a: >-
       Islak ponza taşı porseleni genellikle çizmez, ancak kuru kullanılırsa ya
       da sert bastırılırsa iz bırakabilir. Önce görünmeyen bir noktada deneyin.
+imageCredit: "Jonast / Pexels"
 ---
 Hemen hemen hepimiz klozetin içinde oluşan kireç ve sarı lekeleri görüyoruz. Bu lekelerin oluşmasında kullandığımız suların kireçli olması ve idrar kalıntıları etkili oluyor. Her ne kadar sifonu kullanarak tuvaletin temizliğini yapsak dahi bu lekelerin çıkarılması için ciddi bir temizlik gerekiyor.  Asidik bir temizleyiciyle yumuşatıp fırçalamak ilk etapta en etkili yoldur.
 

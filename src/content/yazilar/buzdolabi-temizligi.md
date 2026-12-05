@@ -9,7 +9,7 @@ date: '2026-12-12T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-introspectivedsgn-9395976.jpg
-imageType: temsili
+imageType: stok
 featured: false
 popular: false
 faq:
@@ -21,6 +21,7 @@ faq:
     a: >-
       Genellikle soğutucu bölmenin 4 derece ya da altında, dondurucunun -18
       derece civarında tutulması önerilir.
+imageCredit: "Introspectivedsgn / Pexels"
 ---
 Buzdolabı her gün açıp kapattığımız ama nadiren içini düşündüğümüz bir cihazdır. Dökülen sıvılar, unutulan yiyecekler ve nem; kötü koku ve bakteri üremesi için uygun ortam hazırlar. Üç ayda bir yapılan kapsamlı bir temizlik hem hijyen hem de cihazın verimi için yeterlidir.
 

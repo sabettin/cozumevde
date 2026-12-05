@@ -30,6 +30,7 @@ faq:
       2026 yılında yıllık tüketimi 4.000 kWh'i aşan mesken aboneleri destekli
       son kaynak tarifesinden çıkarak yüksek tüketimli tarifeye geçer. Bu limit
       2027 için 3.000 kWh olarak belirlendi.
+imageCredit: "Kelly Sikkema / Unsplash"
 ---
 Elektrik günlük hayatımızın vazgeçilmezlerinden birisi. Zira elektrik olmadan günlük hayatımızda gerçekleştirdiğimiz işlerin neredeyse hiçbirini gerçekleştiremeyiz. Ancak bir noktada elektrik faturasını oluşturan cihazların neler olduğunu ve hangisinin tüketimde başrolü çektiğini görmek iyi olacaktır. Tek bilmeniz gereken **watt (W)** ile **kilovatsaat (kWh)** arasındaki farktır.
 
