@@ -6,7 +6,9 @@ export const SITE = {
   email: 'iletisim@cozumevde.com',
   adsenseClient: 'ca-pub-8414106650708348', // ör. 'ca-pub-1234567890123456'
   // Arama motoru doğrulama kodları (yalnızca content="..." içindeki değer)
-  verify: { google: '', bing: '', yandex: '' },
+  verify: { google: '', bing: '', yandex: 'b1c8a5d6ad067e3f' },
+  // Cloudflare Web Analytics site token'ı (botları saymaz). Kendi ziyaretlerinizi saydırmamak için siteyi bir kez ?ben=1 ile açın; geri almak için ?ben=0.
+  cfBeacon: '794d20f5303042c0ab7b5b3060553a63',
   // Sitenin doğrulanmış sosyal profilleri (ör. 'https://www.pinterest.com/kullaniciadi/'). Yalnızca gerçekten size ait profilleri yazın.
   sameAs: [] as string[],
 };

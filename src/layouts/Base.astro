@@ -65,6 +65,10 @@ const cats = await activeCategories();
 <script type="speculationrules" is:inline>{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
 {schema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
 {SITE.adsenseClient && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}`} crossorigin="anonymous"></script>}
+{SITE.cfBeacon && <script is:inline define:vars={{ cfTok: SITE.cfBeacon }}>
+(function(){try{var q=location.search;if(/[?&]ben=1/.test(q))localStorage.setItem('ce_ben','1');if(/[?&]ben=0/.test(q))localStorage.removeItem('ce_ben');if(localStorage.getItem('ce_ben')==='1')return;}catch(e){}
+var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon',JSON.stringify({token:cfTok}));document.head.appendChild(s);})();
+</script>}
 </head>
 <body>
 <header class="site-head">
