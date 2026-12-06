@@ -1,23 +1,28 @@
 ---
-title: 'Su Borusu Donmasın Diye Ne Yapılır? Kışın 9 Etkili Önlem'
+title: Su Borusu Donmasın Diye Ne Yapılır? Kışın 9 Etkili Önlem
 slug: su-borusu-donmasin-diye-ne-yapilir
 description: >-
   Su borularının donmaması için ne yapılmalı? Dış cephe, balkon ve bodrumdaki
   borular için yalıtım, damlatma ve vana önlemleri adım adım.
 category: bakim-onarim
-date: '2026-12-07T09:00'
-updated: '2026-12-06'
+date: 2026-12-07T09:00
+updated: 2026-12-06
 draft: false
+image: /images/pexels-mariia-stepanova-2152382414-36983669.jpg
+imageType: temsili
 shortAnswer: >-
   Su borusunun donmaması için açıkta kalan boruları kauçuk veya köpük yalıtımla
-  sarın, soğuk gecelerde musluğu ince bir çizgi hâlinde akıtın, dolap kapaklarını
-  açık bırakın ve kullanılmayan dış hatların suyunu vanadan kesip boşaltın.
+  sarın, soğuk gecelerde musluğu ince bir çizgi hâlinde akıtın, dolap
+  kapaklarını açık bırakın ve kullanılmayan dış hatların suyunu vanadan kesip
+  boşaltın.
+featured: true
+popular: true
 faq:
   - q: Su borusu kaç derecede donar?
     a: >-
       Su 0 derecede donar ama borudaki su hemen donmaz. Açıkta kalan borular
-      genellikle hava birkaç saat eksi 5 derecenin altında kaldığında risk altına
-      girer. Rüzgâr alan ve yalıtımsız borularda bu sınır daha yüksektir.
+      genellikle hava birkaç saat eksi 5 derecenin altında kaldığında risk
+      altına girer. Rüzgâr alan ve yalıtımsız borularda bu sınır daha yüksektir.
   - q: Musluğu açık bırakmak donmayı önler mi?
     a: >-
       İnce bir çizgi hâlinde akan su borudaki basıncı düşürür ve suyun durgun
@@ -26,12 +31,12 @@ faq:
   - q: Boru donarsa patlar mı?
     a: >-
       Donan su genleşir ve borunun içindeki basıncı artırır. Özellikle metal ve
-      eski borularda çatlak ya da patlama görülebilir. Bu yüzden donmayı önlemek,
-      donduktan sonra uğraşmaktan çok daha ucuzdur.
+      eski borularda çatlak ya da patlama görülebilir. Bu yüzden donmayı
+      önlemek, donduktan sonra uğraşmaktan çok daha ucuzdur.
 ---
 Su borusunun donmaması için yapılacak en etkili iş, açıkta kalan boruları yalıtmak ve en soğuk gecelerde suyun boruda durgun kalmasını engellemektir. Donma en çok dış cephedeki, balkondaki, bodrumdaki ve çatı arasındaki borularda görülür. Ev içindeki borular ise genellikle ısıtılmayan dolapların arkasında ya da dış duvara yakın noktalarda sorun çıkarır.
 
-> ✍️ **[SENİN NOTUN]** Kendi evinde ya da çevrende boru donması yaşandı mı? Hangi soğukta, hangi boruda oldu? 2-3 cümleyle buraya yaz. Gerçek bir deneyim bu yazıyı rakiplerden ayırır.
+Apartman dairelerinde bu durum sık yaşanmasa da özellikle köy evlerinde su boruları dışarıda olduğundan dolayı soğuk kış günlerinde bu durum sık sık yaşanabilmektedir.
 
 ## Hangi borular donmaya daha yatkın?
 
@@ -79,7 +84,7 @@ Makinenin su giriş hortumu ve içindeki su da donabilir. Soğuk gecelerden önc
 
 Tatile ya da birkaç günlüğüne evden çıkacaksanız ana su vanasını kapatıp muslukları açarak hattaki suyu boşaltın. Kombiyi ise kapatmayın; donma koruması için elektrik ve gazının açık kalması gerekir.
 
-> ✍️ **[SENİN NOTUN]** Yaşadığın şehirde kışlar nasıl geçiyor? Yerel bir ipucu (ör. "bizim burada sayaç kutularına talaş doldurulur") ya da kendi kullandığın bir yöntemi ekleyebilirsin.
+Su vanasını kapatmak siz evde değilken meydana gelebilecek su basmalarının önüne geçecektir. Eve geldikten sonra mümkün olduğunca tesisatı kontrol etmeye ve bir yerde kaçak olmadığına emin olmaya çalışın.
 
 ## Boru dondu mu, nasıl anlaşılır?
 
@@ -91,8 +96,6 @@ Musluğu açtığınızda su hiç gelmiyor ya da sadece birkaç damla geliyorsa 
 - Plastik borulara kaynar su dökmek
 - Evi boşaltırken kombiyi tamamen kapatmak
 - Yalıtımı sadece düz kısımlara yapıp dirsek ve vanaları açıkta bırakmak
-
-> 📷 **[GÖRSEL]** Mümkünse kendi çektiğin bir fotoğraf ekle: yalıtılmış bir boru ya da sayaç kutusu. Kendi fotoğrafın stok görselden daha değerli.
 
 ## İlgili yazılar
 
