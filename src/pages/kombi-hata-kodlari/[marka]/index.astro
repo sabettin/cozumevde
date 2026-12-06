@@ -1,6 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import { MARKALAR, HATA_GUNCELLEME, type Marka } from '../../../data/kombi-hata';
+import { MARKALAR, HATA_GUNCELLEME, sayfaVar, type Marka } from '../../../data/kombi-hata';
 import { SITE } from '../../../data/site';
 import { trDate } from '../../../data/posts';
 
@@ -39,7 +39,7 @@ const schema = [
 <table>
 <thead><tr><th>Kod</th><th>Anlamı</th><th>Evde çözülebilir mi?</th></tr></thead>
 <tbody>
-{m.kodlar.map((k) => <tr><td><b>{k.detay ? <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{k.kod}</a> : k.kod}</b>{k.seri && <small style="display:block;color:var(--soft);font-weight:400;white-space:normal;max-width:180px">{k.seri}</small>}</td><td style="white-space:normal">{k.anlam}</td><td style="white-space:normal;min-width:90px">{k.detay ? <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{k.evde} → çözüm</a> : k.cozum ? <a href={`#${k.slug}`}>{k.evde} → çözüm</a> : <>Hayır, servis gerekir</>}</td></tr>)}
+{m.kodlar.map((k) => <tr><td><b>{sayfaVar(m.slug, k) ? <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{k.kod}</a> : k.kod}</b>{k.seri && <small style="display:block;color:var(--soft);font-weight:400;white-space:normal;max-width:180px">{k.seri}</small>}</td><td style="white-space:normal">{k.anlam}</td><td style="white-space:normal;min-width:90px">{sayfaVar(m.slug, k) ? <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{k.evde} → çözüm</a> : k.cozum ? <a href={`#${k.slug}`}>{k.evde} → çözüm</a> : <>Hayır, servis gerekir</>}</td></tr>)}
 </tbody>
 </table>
 </div>
@@ -53,7 +53,7 @@ const schema = [
 <h3 id={k.slug}>{m.marka} kombi {k.kod.replace('.', '')} hatası nasıl giderilir?</h3>
 <p><strong>Anlamı:</strong> {k.anlam}.{k.seri && <> <em>({k.seri})</em></>}</p>
 {k.cozum ? <ol>{k.cozum.map((c) => <li>{c}</li>)}</ol> : null}
-{k.detay && <p><a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{m.marka} {k.kod.replace('.', '')} için adım adım çözüm rehberi →</a></p>}
+{sayfaVar(m.slug, k) && <p><a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{m.marka} {k.kod.replace('.', '')} hatası için ayrıntılı rehber →</a></p>}
 </>)}
 
 <h2>{m.marka} kombi reset nasıl yapılır?</h2>
@@ -80,6 +80,10 @@ const schema = [
 <ul>{m.kaynaklar.map((k) => <li><a href={k.url} target="_blank" rel="noopener">{k.ad}</a></li>)}</ul>
 <p>Çözüm Evde, {m.marka} ile bağlantılı değildir ve yetkili servis değildir. Marka adı yalnızca cihazı tanımlamak için kullanılmıştır.</p>
 </aside>
+<section class="sec">
+<h2>Diğer markaların kombi hata kodları</h2>
+<div class="dg-iller">{MARKALAR.filter((x) => x.slug !== m.slug).map((x) => <a href={`/kombi-hata-kodlari/${x.slug}/`}>{x.marka} hata kodları</a>)}</div>
 <p><a href="/kombi-hata-kodlari/">← Tüm markaların hata kodları</a></p>
+</section>
 </div>
 </Base>

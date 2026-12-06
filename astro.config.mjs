@@ -160,11 +160,22 @@ const lastmods = (() => {
   return map;
 })();
 
+// Veri dosyasından üretilen sayfaların (hata kodları, doğalgaz limitleri) güncelleme tarihleri
+const dataDate = (file, key) => { try { const m = readFileSync(file, 'utf8').match(new RegExp(key + "\\s*=\\s*'([\\d-]{10})'")); return m ? new Date(m[1] + 'T12:00:00Z') : null; } catch { return null; } };
+const hataTarih = dataDate('src/data/kombi-hata.ts', 'HATA_GUNCELLEME');
+const limitTarih = dataDate('src/data/dogalgaz-limit.ts', 'LIMIT_GUNCELLEME');
+
 export default defineConfig({
   site: 'https://cozumevde.com',
   trailingSlash: 'always',
   integrations: [sitemap({
     filter: (p) => !p.includes('/ara/'),
-    serialize: (item) => { const d = lastmods[item.url]; if (d && !isNaN(d)) item.lastmod = d.toISOString(); return item; },
+    serialize: (item) => {
+      let d = lastmods[item.url];
+      if (!d && item.url.includes('/kombi-hata-kodlari/')) d = hataTarih;
+      if (!d && item.url.includes('/dogalgaz-limitleri/')) d = limitTarih;
+      if (d && !isNaN(d)) item.lastmod = d.toISOString();
+      return item;
+    },
   }), midReadNext(), fixInternalLinks(), optimizeImages()],
 });

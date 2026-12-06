@@ -1,0 +1,112 @@
+---
+// En çok aranan kodlar için tek kodluk sayfa (veri: SAYFALAR + marka tablosu)
+import Base from '../layouts/Base.astro';
+import { MARKALAR, HATA_GUNCELLEME, SAYFALAR, sayfaAnahtar, sayfaVar, kodAdi, type Marka, type Kod } from '../data/kombi-hata';
+import { SITE } from '../data/site';
+import { trDate } from '../data/posts';
+
+const { m, k } = Astro.props as { m: Marka; k: Kod };
+const s = SAYFALAR[sayfaAnahtar(m.slug, k.slug)];
+const ad = kodAdi(m.slug, k);
+const url = `${SITE.url}/kombi-hata-kodlari/${m.slug}/${k.slug}/`;
+const guncel = new Date(HATA_GUNCELLEME + 'T12:00:00Z');
+const adimlar = s.cozum ?? k.cozum ?? [];
+const anlam = k.anlam.charAt(0).toLocaleLowerCase('tr') + k.anlam.slice(1);
+
+const title = `${m.marka} Kombi ${ad} Hatası Nedir, Nasıl Giderilir?`;
+const seoTitle = title.length <= 60 ? title : `${m.marka} ${ad} Hatası Nedir, Nasıl Giderilir?`;
+const descRaw = `${m.marka} kombi ${ad} hatası ne demek? ${k.anlam}. Evde yapabileceğiniz kontroller, reset ve servis gereken durumlar.`;
+const description = descRaw.length <= 160 ? descRaw : descRaw.slice(0, 157).replace(/\s+\S*$/, '') + '…';
+
+const evdeMetin = k.evde === 'Evet' ? 'Evet, çoğu zaman' : k.evde === 'Kısmen' ? 'Kısmen' : 'Hayır, servis gerekir';
+const kisa = k.evde === 'Hayır'
+  ? `${m.marka} kombide ${ad} kodu, ${anlam} anlamına gelir. Bu arıza kombinin içindeki bir parçayla ilgili olduğu için evde giderilemez; reset ve elektrik kontrolünden sonra hata sürüyorsa yetkili servisi arayın.`
+  : `${m.marka} kombide ${ad} kodu, ${anlam} anlamına gelir. ${adimlar[0] ?? ''} Aşağıdaki adımları uyguladıktan sonra hata geri geliyorsa yetkili servisi arayın.`;
+
+// Aynı türden hata, diğer markalarda (markalar arası bağlantı)
+const benzer = MARKALAR.filter((x) => x.slug !== m.slug).flatMap((x) => x.kodlar
+  .filter((y) => sayfaVar(x.slug, y) && SAYFALAR[sayfaAnahtar(x.slug, y.slug)]?.tur === s.tur)
+  .map((y) => ({ href: `/kombi-hata-kodlari/${x.slug}/${y.slug}/`, ad: `${x.marka} ${kodAdi(x.slug, y)}` })));
+const ayniMarka = m.kodlar.filter((y) => y.slug !== k.slug && sayfaVar(m.slug, y))
+  .map((y) => ({ href: `/kombi-hata-kodlari/${m.slug}/${y.slug}/`, ad: `${m.marka} ${kodAdi(m.slug, y)}` }));
+const turAd: Record<string, string> = { atesleme: 'ateşleme / alev', basinc: 'düşük su basıncı', isinma: 'aşırı ısınma', baca: 'baca / hava akışı', fan: 'fan' };
+
+const sss = [
+  { q: `${m.marka} kombi ${ad} hatası ne demek?`, a: `${k.anlam}.${k.seri ? ` Bu anlam ${k.seri} için geçerlidir.` : ''}` },
+  { q: `${m.marka} ${ad} hatası nasıl resetlenir?`, a: m.reset },
+  ...(s.tur === 'basinc' ? [{ q: `${m.marka} kombi basıncı kaç bar olmalı?`, a: m.basinc }] : []),
+  ...(s.tur === 'atesleme' ? [{ q: `${ad} hatası tehlikeli mi?`, a: 'Hayır, kombi alev oluşmadığında gazı keserek kendini korur. Ancak ortamda gaz kokusu varsa elektrik düğmelerine dokunmayın, ana gaz vanasını kapatın, pencereleri açın ve 187 Doğalgaz Acil hattını arayın.' }] : []),
+  { q: `${m.marka} ${ad} hatası geçmiyorsa ne yapmalıyım?`, a: 'Adımları uyguladığınız ve reset attığınız hâlde hata geri geliyorsa denemeyi bırakın. Kombinin kapağını açmadan yetkili servisi arayın; ekrandaki kodu, kombi modelini ve yaptığınız kontrolleri söyleyin.' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, url, mainEntityOfPage: url, dateModified: guncel.toISOString(), datePublished: guncel.toISOString(), inLanguage: 'tr-TR', author: { '@type': 'Organization', name: SITE.name, url: SITE.url }, publisher: { '@id': `${SITE.url}/#organization` }, isPartOf: { '@id': `${SITE.url}/#website` } },
+  ...(adimlar.length ? [{ '@context': 'https://schema.org', '@type': 'HowTo', name: `${m.marka} ${ad} hatası nasıl giderilir?`, step: adimlar.map((a, n) => ({ '@type': 'HowToStep', position: n + 1, text: a })) }] : []),
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Kombi hata kodları', item: `${SITE.url}/kombi-hata-kodlari/` },
+    { '@type': 'ListItem', position: 3, name: `${m.marka} hata kodları`, item: `${SITE.url}/kombi-hata-kodlari/${m.slug}/` },
+    { '@type': 'ListItem', position: 4, name: `${m.marka} ${ad} hatası`, item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: sss.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={title} seoTitle={seoTitle} description={description} schema={schema} type="article" modified={guncel}>
+<div class="dg">
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href="/kombi-hata-kodlari/">Kombi hata kodları</a><span>›</span><a href={`/kombi-hata-kodlari/${m.slug}/`}>{m.marka}</a><span>›</span><span>{ad}</span></nav>
+<h1>{title}</h1>
+<p class="meta">Son güncelleme: <time datetime={guncel.toISOString()}>{trDate(guncel)}</time> · Kaynak: {m.marka} kullanma kılavuzları</p>
+
+<div class="short"><strong>Kısa cevap</strong><p>{kisa}</p></div>
+
+<div class="dg-kartlar">
+<div class="dg-kart vurgu"><span>Ne demek?</span><b style="font-size:20px;line-height:1.3">{k.anlam}</b>{k.seri && <small>{k.seri}</small>}</div>
+<div class="dg-kart"><span>Evde çözülebilir mi?</span><b>{evdeMetin}</b></div>
+</div>
+
+<div class="prose">
+<h2>{m.marka} {ad} hatası nedir, ne demek?</h2>
+<p>{s.not}</p>
+
+{adimlar.length > 0 && <>
+<h2>{m.marka} {ad} hatası nasıl giderilir?</h2>
+<ol>{adimlar.map((a) => <li>{a}</li>)}</ol>
+</>}
+
+<blockquote class="callout warn"><p><strong>Güvenlik:</strong> Ortamda gaz kokusu varsa hiçbir kontrol yapmayın; elektrik düğmelerine dokunmadan ana gaz vanasını kapatın, pencereleri açın ve 187 Doğalgaz Acil hattını arayın. Kombinin kapağını açmak, gaz valfine ya da bacaya müdahale etmek yalnızca yetkili servisin işidir.</p></blockquote>
+
+<h2>{m.marka} {ad} hatası nasıl resetlenir?</h2>
+<p>{m.reset}</p>
+
+{s.tur === 'basinc' && <>
+<h2>{m.marka} kombi basıncı kaç bar olmalı?</h2>
+<p>{m.basinc} Basınç sık sık düşüyorsa: <a href="/kombi-basinci-surekli-dusuyor/">Kombi basıncı sürekli düşüyor, ne yapmalı?</a></p>
+</>}
+
+<h2>{m.marka} {ad} hatası geçmiyorsa ne yapmalı?</h2>
+<ul>
+<li>Adımları uyguladığınız ve reset attığınız hâlde hata her seferinde geri geliyorsa.</li>
+<li>Kombiden yanık kokusu, alışılmadık ses ya da su sızıntısı geliyorsa.</li>
+<li>Hata birkaç günde bir kendiliğinden tekrar ediyorsa.</li>
+</ul>
+<p>Bu durumlarda kombinin kapağını açmadan yetkili servisi arayın. Ekrandaki kodu, kombinin modelini (kombinin altındaki etikette yazar) ve yaptığınız kontrolleri söylemeniz arızanın daha hızlı bulunmasını sağlar.</p>
+</div>
+
+<section class="faq"><h2 id="sss">Sık sorulan sorular</h2>
+{sss.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+</section>
+
+{benzer.length > 0 && <section class="sec">
+<h2>Diğer markalarda {turAd[s.tur]} hatası</h2>
+<div class="dg-iller">{benzer.map((b) => <a href={b.href}>{b.ad}</a>)}</div>
+</section>}
+
+<section class="sec">
+<h2>{m.marka} kombinin diğer hata kodları</h2>
+<div class="dg-iller">{ayniMarka.map((b) => <a href={b.href}>{b.ad}</a>)}<a href={`/kombi-hata-kodlari/${m.slug}/#tablo`}>Tüm {m.marka} hata kodları listesi</a></div>
+</section>
+
+<aside class="tariff"><strong>Kaynaklar</strong>
+<ul>{m.kaynaklar.map((x) => <li><a href={x.url} target="_blank" rel="noopener">{x.ad}</a></li>)}</ul>
+<p>Çözüm Evde, {m.marka} ile bağlantılı değildir ve yetkili servis değildir. Marka adı yalnızca cihazı tanımlamak için kullanılmıştır. Bilgiler genel amaçlıdır; modeller arasında farklılık olabilir.</p>
+</aside>
+</div>
+</Base>
