@@ -1,5 +1,5 @@
 ---
-title: Buzdolabı Ne Kadar Elektrik Yakar? Aylık Hesap
+title: 'Buzdolabı Ne Kadar Elektrik Harcar? Aylık ve Günlük Hesaplama'
 slug: buzdolabi-ne-kadar-elektrik-yakar
 description: >-
   Buzdolabı ayda ne kadar elektrik yakar? Enerji etiketinden aylık tüketim ve

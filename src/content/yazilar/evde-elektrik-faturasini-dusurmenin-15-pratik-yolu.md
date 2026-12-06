@@ -1,5 +1,5 @@
 ---
-title: "Evde Elektrik Faturasını Düşürmenin 15 Pratik Yolu"
+title: 'Elektrik Faturası Nasıl Düşürülür? Evde 15 Pratik Yol'
 slug: evde-elektrik-faturasini-dusurmenin-15-pratik-yolu
 description: "Beyaz eşya, aydınlatma, bekleme modu, klima, ısıtıcı ve termosifon kullanımında küçük değişikliklerle evde elektrik faturasını düşürmenin 15 pratik yolu."
 category: tasarruf

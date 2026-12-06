@@ -1,5 +1,6 @@
 ---
-title: Elektrik Faturası Nasıl Hesaplanır? kWh ve Kademe
+title: 'Elektrik Faturası Nasıl Hesaplanır? kWh, Kademe ve Sayaçtan Hesap'
+seoTitle: 'Elektrik Faturası Nasıl Hesaplanır? kWh ve Kademe Hesabı'
 slug: elektrik-faturasi-nasil-hesaplanir
 description: >-
   Elektrik faturası nasıl hesaplanır? Watt ve kWh farkı, cihazların tüketimini

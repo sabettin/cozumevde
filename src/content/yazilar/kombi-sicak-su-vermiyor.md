@@ -1,5 +1,5 @@
 ---
-title: "Kombi Sıcak Su Vermiyor: Nedenleri ve Evde Çözümü"
+title: 'Kombi Sıcak Su Vermiyor: Neden Olur, Ne Yapmalı?'
 slug: kombi-sicak-su-vermiyor
 description: >-
   Kombi sıcak su vermiyorsa ayar, basınç, filtre ve akış kontrollerini sırayla

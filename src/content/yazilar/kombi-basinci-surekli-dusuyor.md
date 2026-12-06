@@ -1,5 +1,5 @@
 ---
-title: "Kombi Basıncı Sürekli Düşüyor: Nedenleri ve Çözümü"
+title: 'Kombi Basıncı Sürekli Düşüyor: Neden Olur, Ne Yapmalı?'
 slug: kombi-basinci-surekli-dusuyor
 description: >-
   Kombi basıncı sürekli düşüyorsa sebep çoğu zaman gizli kaçak, genleşme tankı

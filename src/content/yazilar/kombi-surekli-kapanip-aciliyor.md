@@ -1,5 +1,5 @@
 ---
-title: "Kombi Sürekli Kapanıp Açılıyor: Nedenleri ve Çözümü"
+title: 'Kombi Sürekli Kapanıp Açılıyor: Neden Olur, Nasıl Çözülür?'
 slug: kombi-surekli-kapanip-aciliyor
 description: >-
   Kombi sürekli kapanıp açılıyorsa sebep yüksek petek ayarı, termostat yeri,

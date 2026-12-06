@@ -1,5 +1,5 @@
 ---
-title: Kombiden Ses Gelmesi Normal mi? Ses Türüne Göre Çözüm
+title: 'Kombiden Ses Gelmesi Normal mi? Neden Olur, Tehlikeli mi?'
 slug: kombiden-ses-gelmesi
 description: >-
   Kombiden ses gelmesi her zaman arıza değildir. Fokurdama, uğultu, tıkırtı ve

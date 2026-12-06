@@ -1,5 +1,5 @@
 ---
-title: Air Fryer (Fritöz) Nasıl Temizlenir?
+title: 'Air Fryer Temizliği Nasıl Yapılır? Rezistans Dahil Adım Adım'
 slug: air-fryer-fritoz-nasil-temizlenir
 description: >-
   Yağsız fritöz sepetinde biriken yağ ve kabuk tutmuş artıkları kaplamaya zarar

@@ -1,5 +1,6 @@
 ---
-title: Banyo Aynasının Buğulanması Nasıl Önlenir?
+title: 'Ayna Buğulanması Nasıl Önlenir? Banyo Aynası İçin Kolay Çözümler'
+seoTitle: 'Banyo Aynası Buğulanması Nasıl Önlenir?'
 slug: banyo-aynasinin-bugulanmasi-nasil-onlenir
 description: >-
   Duştan sonra buğulanan aynayı açık tutmanın pratik yolları: tıraş köpüğü,

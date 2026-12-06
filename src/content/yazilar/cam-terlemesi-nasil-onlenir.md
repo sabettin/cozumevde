@@ -1,5 +1,5 @@
 ---
-title: Pencere camı terlemesi nasıl önlenir? Buğulanmanın 7 çözümü
+title: 'Cam Terlemesi Neden Olur, Nasıl Önlenir? Kışın Evde 7 Çözüm'
 slug: cam-terlemesi-nasil-onlenir
 description: >-
   Kışın pencere camlarının terlemesinin sebebi ev içindeki nemdir. Cam

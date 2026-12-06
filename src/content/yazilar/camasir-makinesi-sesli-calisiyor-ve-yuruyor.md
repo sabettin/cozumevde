@@ -1,5 +1,5 @@
 ---
-title: "Çamaşır Makinesi Sesli Çalışıyor ve Yürüyor: Çözümü"
+title: 'Çamaşır Makinesi Yürüyor ve Sesli Çalışıyorsa Ne Yapmalı?'
 slug: camasir-makinesi-sesli-calisiyor-ve-yuruyor
 description: >-
   Çamaşır makinesi sıkmada titriyor, zıplıyor ya da yürüyorsa ne yapmalı?

@@ -1,5 +1,6 @@
 ---
-title: Ahşap Kaşık ve Mutfak Gereçlerinin Bakımı
+title: 'Tahta Kaşık Nasıl Temizlenir? Ahşap Mutfak Gereçlerinin Bakımı'
+seoTitle: 'Tahta Kaşık Nasıl Temizlenir? Ahşap Gereç Bakımı'
 slug: ahsap-kasik-ve-mutfak-gereclerinin-bakimi
 description: >-
   Ahşap kaşık, spatula ve servis gereçlerinin çatlamasını ve koku tutmasını

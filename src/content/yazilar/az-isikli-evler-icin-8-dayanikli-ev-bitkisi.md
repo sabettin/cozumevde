@@ -1,5 +1,6 @@
 ---
-title: Az Işıklı Evler İçin 8 Dayanıklı Ev Bitkisi
+title: 'Az Işık İsteyen Ev Bitkileri: Karanlık Evler İçin 8 Dayanıklı Bitki'
+seoTitle: 'Az Işık İsteyen Ev Bitkileri: 8 Dayanıklı Bitki'
 slug: az-isikli-evler-icin-8-dayanikli-ev-bitkisi
 description: >-
   Az ışıklı evler için 8 dayanıklı ev bitkisi: paşa kılıcı, ZZ, salon sarmaşığı,

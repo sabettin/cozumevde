@@ -1,5 +1,5 @@
 ---
-title: "Lavabo Gideri Kötü Kokuyor: Nedenleri ve Çözümü"
+title: 'Lavabo Gideri Kokuyor: Ne Yapmalı? Mutfak ve Banyo İçin Çözüm'
 slug: lavabo-gideri-kotu-kokuyor
 description: >-
   Mutfak ve banyo lavabosundan gelen kötü kokunun en sık nedenleri sifondaki

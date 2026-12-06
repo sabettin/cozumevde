@@ -1,5 +1,5 @@
 ---
-title: Lavabo tıkanıklığı nasıl açılır? Usta çağırmadan 5 yöntem
+title: 'Lavabo Tıkanıklığı Nasıl Açılır? Evde Usta Çağırmadan 5 Yöntem'
 slug: lavabo-tikanikligi-nasil-acilir
 description: >-
   Banyo ve mutfak lavabosu tıkanınca evde deneyebileceğiniz 5 yöntem: sıcak su,

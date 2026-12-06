@@ -1,5 +1,6 @@
 ---
-title: "Banyo Tavanında ve Köşelerde Küf: Neden Olur, Nasıl Önlenir?"
+title: 'Banyo Tavanında Küf Nasıl Temizlenir? Neden Olur, Nasıl Önlenir?'
+seoTitle: 'Banyo Tavanında Küf Nasıl Temizlenir, Nasıl Önlenir?'
 slug: banyo-tavaninda-ve-koselerde-kuf
 description: >-
   Banyo tavanında ve köşelerde küf neden olur, nasıl temizlenir? Küçük alanlarda

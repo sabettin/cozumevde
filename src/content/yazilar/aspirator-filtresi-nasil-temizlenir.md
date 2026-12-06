@@ -1,5 +1,5 @@
 ---
-title: Aspiratör Filtresi Nasıl Temizlenir?
+title: 'Aspiratör Filtresi Nasıl Temizlenir? Yağı Kolayca Çözen Yöntem'
 slug: aspirator-filtresi-nasil-temizlenir
 description: >-
   Davlumbaz ve aspiratörün metal yağ filtresini evde temizleme yöntemleri,

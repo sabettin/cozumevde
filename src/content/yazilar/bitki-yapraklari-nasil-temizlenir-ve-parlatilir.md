@@ -1,5 +1,6 @@
 ---
-title: Bitki Yaprakları Nasıl Temizlenir ve Parlatılır?
+title: 'Bitki Yaprakları Nasıl Temizlenir? Neyle Silinir, Nasıl Parlatılır?'
+seoTitle: 'Bitki Yaprakları Nasıl Temizlenir ve Parlatılır?'
 slug: bitki-yapraklari-nasil-temizlenir-ve-parlatilir
 description: >-
   Ev bitkilerinin yapraklarındaki toz ışık alımını azaltır. Yaprakları güvenle

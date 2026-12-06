@@ -1,5 +1,5 @@
 ---
-title: Buzdolabındaki koku nasıl gider? Kalıcı çözüm için 6 adım
+title: 'Buzdolabı Kokusu Nasıl Giderilir? Neden Olur, Kalıcı Çözüm'
 slug: buzdolabindaki-koku-nasil-gider
 description: >-
   Buzdolabındaki kötü kokunun sebepleri ve kalıcı olarak gidermenin yolları:

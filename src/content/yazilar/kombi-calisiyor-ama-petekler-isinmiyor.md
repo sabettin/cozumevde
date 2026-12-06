@@ -1,5 +1,5 @@
 ---
-title: "Kombi Çalışıyor Ama Petekler Isınmıyor: 7 Sebep"
+title: 'Kombi Çalışıyor Petekler Isınmıyor: Neden Olur, Ne Yapmalı?'
 slug: kombi-calisiyor-ama-petekler-isinmiyor
 description: >-
   Kombi çalışıyor ama petekler ısınmıyor mu? Hava, vana, basınç ve ayar

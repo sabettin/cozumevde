@@ -1,5 +1,5 @@
 ---
-title: Petek havası nasıl alınır? Adım adım, su taşırmadan
+title: 'Petek Havası Nasıl Alınır? Kombi Açık mı Olmalı, Adım Adım'
 slug: petek-havasi-nasil-alinir
 description: >-
   Petek üstü soğuk, altı sıcaksa içinde hava vardır. Petek havasını alma

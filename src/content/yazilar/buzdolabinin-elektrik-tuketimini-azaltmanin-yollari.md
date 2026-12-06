@@ -1,5 +1,6 @@
 ---
-title: Buzdolabının Elektrik Tüketimini Azaltmanın Yolları
+title: 'Buzdolabı Elektrik Tüketimi Nasıl Azaltılır? Faturayı Düşüren Ayarlar'
+seoTitle: 'Buzdolabı Elektrik Tüketimi Nasıl Azaltılır?'
 slug: buzdolabinin-elektrik-tuketimini-azaltmanin-yollari
 description: >-
   7/24 çalışan buzdolabının enerji tüketimini düşürmek için doğru yerleşim,

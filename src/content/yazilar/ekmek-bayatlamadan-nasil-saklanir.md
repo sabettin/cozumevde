@@ -1,5 +1,6 @@
 ---
-title: Ekmek Bayatlamadan Nasıl Saklanır?
+title: 'Ekmek Nasıl Saklanır? Bayatlamaması İçin Buzdolabı mı, Dondurucu mu?'
+seoTitle: 'Ekmek Nasıl Saklanır? Bayatlamaması İçin Yöntemler'
 slug: ekmek-bayatlamadan-nasil-saklanir
 description: >-
   Ekmeği daha uzun süre taze tutmak için oda sıcaklığında saklama, dondurma ve

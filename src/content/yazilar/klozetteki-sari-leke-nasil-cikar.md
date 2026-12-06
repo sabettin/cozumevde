@@ -1,5 +1,5 @@
 ---
-title: Klozetteki sarı leke ve kireç nasıl çıkar?
+title: 'Klozetteki Sarı Lekeler Nasıl Çıkar? Sarı Leke ve Kireç Çözümü'
 slug: klozetteki-sari-leke-nasil-cikar
 description: >-
   Klozetin içindeki sarı leke, kireç halkası ve idrar taşı limon tuzu, sirke ve

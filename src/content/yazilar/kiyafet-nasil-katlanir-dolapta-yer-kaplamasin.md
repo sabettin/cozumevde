@@ -1,5 +1,6 @@
 ---
-title: Kıyafetler dolapta yer kaplamadan nasıl katlanır?
+title: 'Kıyafet Nasıl Katlanır? Dolapta Yer Kaplamayan Katlama Teknikleri'
+seoTitle: 'Kıyafet Nasıl Katlanır? Yer Kaplamayan Teknikler'
 slug: kiyafet-nasil-katlanir-dolapta-yer-kaplamasin
 description: >-
   Tişört, kazak, pantolon, çorap ve havluyu dikey ve rulo katlama yöntemleriyle

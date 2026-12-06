@@ -1,5 +1,5 @@
 ---
-title: Çeken Kazak Eski Haline Getirilebilir mi?
+title: 'Çeken Kazak Nasıl Açılır? Eski Haline Döner mi?'
 slug: ceken-kazak-eski-haline-getirilebilir-mi
 description: >-
   Yıkamada çeken yün kazağı saç kremi ya da bebek şampuanı yöntemiyle kısmen

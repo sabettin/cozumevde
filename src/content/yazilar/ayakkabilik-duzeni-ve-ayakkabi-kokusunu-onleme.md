@@ -1,5 +1,6 @@
 ---
-title: Ayakkabılık Düzeni ve Ayakkabı Kokusunu Önleme
+title: 'Ayakkabılık Kokusu Nasıl Giderilir? Ayakkabılık Düzeni Nasıl Olmalı'
+seoTitle: 'Ayakkabılık Kokusu Nasıl Giderilir? Düzen ve Çözüm'
 slug: ayakkabilik-duzeni-ve-ayakkabi-kokusunu-onleme
 description: >-
   Taşan ayakkabılıkları düzenlemek, mevsimlik ayakkabıları saklamak ve

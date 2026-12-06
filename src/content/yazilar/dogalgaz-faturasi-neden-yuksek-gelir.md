@@ -1,5 +1,6 @@
 ---
-title: Doğalgaz Faturası Neden Yüksek Gelir? 12 Neden
+title: 'Doğalgaz Faturası Neden Yüksek Gelir? Yüksek Geldiyse Ne Yapmalı'
+seoTitle: 'Doğalgaz Faturası Neden Yüksek Gelir? 12 Neden'
 slug: dogalgaz-faturasi-neden-yuksek-gelir
 description: >-
   Doğalgaz faturası neden yüksek geldi? Kademe-2'ye geçiş, iki aya yayılan okuma

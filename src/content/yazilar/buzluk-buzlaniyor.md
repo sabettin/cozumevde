@@ -1,5 +1,5 @@
 ---
-title: "Buzluk Buzlanıyor: Neden Olur, Buz Nasıl Çözülür?"
+title: 'Buzluk Neden Buz Tutuyor? Buzlanma Nasıl Çözülür ve Önlenir'
 slug: buzluk-buzlaniyor
 description: >-
   Buzluk neden buzlanır ve karlanır? Statik ve no-frost buzlukta buzlanmanın
