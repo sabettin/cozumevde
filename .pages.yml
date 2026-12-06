@@ -35,6 +35,12 @@ content:
     label: Açıklama (Google'da görünen özet, 140–160 karakter)
     type: text
     required: true
+  - name: seoTitle
+    label: SEO başlığı (isteğe bağlı, en fazla 60 karakter — boşsa Başlık kullanılır)
+    type: string
+  - name: seoDescription
+    label: SEO açıklaması (isteğe bağlı, en fazla 160 karakter — boşsa Açıklama kullanılır)
+    type: text
   - name: category
     label: Kategori
     type: select
@@ -150,6 +156,12 @@ content:
     label: Açıklama (Google'da görünen özet, 140–160 karakter)
     type: text
     required: true
+  - name: seoTitle
+    label: SEO başlığı (isteğe bağlı, en fazla 60 karakter — boşsa Başlık kullanılır)
+    type: string
+  - name: seoDescription
+    label: SEO açıklaması (isteğe bağlı, en fazla 160 karakter — boşsa Açıklama kullanılır)
+    type: text
   - name: category
     label: Kategori
     type: select
@@ -266,6 +278,12 @@ content:
     label: Açıklama (Google'da görünen özet, 140–160 karakter)
     type: text
     required: true
+  - name: seoTitle
+    label: SEO başlığı (isteğe bağlı, en fazla 60 karakter — boşsa Başlık kullanılır)
+    type: string
+  - name: seoDescription
+    label: SEO açıklaması (isteğe bağlı, en fazla 160 karakter — boşsa Açıklama kullanılır)
+    type: text
   - name: category
     label: Kategori
     type: select
@@ -382,6 +400,12 @@ content:
     label: Açıklama (Google'da görünen özet, 140–160 karakter)
     type: text
     required: true
+  - name: seoTitle
+    label: SEO başlığı (isteğe bağlı, en fazla 60 karakter — boşsa Başlık kullanılır)
+    type: string
+  - name: seoDescription
+    label: SEO açıklaması (isteğe bağlı, en fazla 160 karakter — boşsa Açıklama kullanılır)
+    type: text
   - name: category
     label: Kategori
     type: select
@@ -498,6 +522,12 @@ content:
     label: Açıklama (Google'da görünen özet, 140–160 karakter)
     type: text
     required: true
+  - name: seoTitle
+    label: SEO başlığı (isteğe bağlı, en fazla 60 karakter — boşsa Başlık kullanılır)
+    type: string
+  - name: seoDescription
+    label: SEO açıklaması (isteğe bağlı, en fazla 160 karakter — boşsa Açıklama kullanılır)
+    type: text
   - name: category
     label: Kategori
     type: select
@@ -614,6 +644,12 @@ content:
     label: Açıklama (Google'da görünen özet, 140–160 karakter)
     type: text
     required: true
+  - name: seoTitle
+    label: SEO başlığı (isteğe bağlı, en fazla 60 karakter — boşsa Başlık kullanılır)
+    type: string
+  - name: seoDescription
+    label: SEO açıklaması (isteğe bağlı, en fazla 160 karakter — boşsa Açıklama kullanılır)
+    type: text
   - name: category
     label: Kategori
     type: select
@@ -730,6 +766,12 @@ content:
     label: Açıklama (Google'da görünen özet, 140–160 karakter)
     type: text
     required: true
+  - name: seoTitle
+    label: SEO başlığı (isteğe bağlı, en fazla 60 karakter — boşsa Başlık kullanılır)
+    type: string
+  - name: seoDescription
+    label: SEO açıklaması (isteğe bağlı, en fazla 160 karakter — boşsa Açıklama kullanılır)
+    type: text
   - name: category
     label: Kategori
     type: select
