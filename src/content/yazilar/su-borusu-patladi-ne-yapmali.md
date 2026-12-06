@@ -1,17 +1,21 @@
 ---
-title: 'Evde Su Borusu Patladı, Ne Yapmalıyım? Lavabo, Kombi ve Duvar İçi'
+title: Evde Su Borusu Patladı, Ne Yapmalıyım? Lavabo, Kombi ve Duvar İçi
 slug: su-borusu-patladi-ne-yapmali
 description: >-
   Evde su borusu patladı mı? Lavabo altı, kombi altı, duvar içi, kalorifer ve
   sayaç borusu için ilk yapılacaklar, kimi aramalı ve sigorta öder mi?
 category: bakim-onarim
-date: '2026-12-07T19:00'
-updated: '2026-12-06'
+date: 2026-12-07T19:00
+updated: 2026-12-06
 draft: false
+image: /images/1www.jpg
+imageType: stok
 shortAnswer: >-
   Boru patladığında önce ana su vanasını kapatın, su elektrik prizlerine ya da
   cihazlara ulaştıysa sigortayı indirin, musluklardan kalan suyu boşaltın ve
   tesisatçı çağırın. Hasarı fotoğraflayıp konut sigortanızı arayın.
+featured: true
+popular: true
 faq:
   - q: Ana su vanası nerede olur?
     a: >-
@@ -26,12 +30,12 @@ faq:
   - q: Alt kattaki komşuya su aktıysa ne olur?
     a: >-
       Hemen komşunuza haber verin ve hasarı birlikte fotoğraflayın. Konut
-      sigortanızda üçüncü kişilere karşı sorumluluk teminatı varsa komşunun hasarı
-      da karşılanabilir.
+      sigortanızda üçüncü kişilere karşı sorumluluk teminatı varsa komşunun
+      hasarı da karşılanabilir.
 ---
 Evde su borusu patladığında yapılacak ilk iş **ana su vanasını kapatmaktır**. Su elektrik prizlerine, uzatma kablolarına ya da cihazlara ulaştıysa hemen ardından sigortayı indirin. Su durduktan sonra hasarı azaltmaya, fotoğraflamaya ve tesisatçı çağırmaya geçebilirsiniz. Kışın patlamaların çoğu donan boruların çözülmesiyle ortaya çıkar.
 
-> ✍️ **[SENİN NOTUN]** Sen ya da bir tanıdığın evde su patlaması yaşadınız mı? Ne oldu, ilk ne yaptınız, ne öğrendiniz? Kısa bir deneyim buraya çok değer katar.
+Özellikle kış aylarında evde uzun süre kalmayacaksanız eğer su vanasını tamamen kapatarak evden ayrılmayı düşünebilirsiniz. Zira vana açık olduğunda borularda her zaman su olacağından dolayı olası bir patlamada su hemen dağılacaktır. 
 
 ## İlk 10 dakikada yapılacaklar
 
@@ -59,7 +63,7 @@ Kova, havlu ve paspasla suyu toplayın. Halı, elektronik cihaz ve belgeleri ıs
 
 Sigorta başvurusu için patlayan boruyu, ıslanan zemini, eşyaları ve tavan-duvar lekelerini temizlemeden önce fotoğraflayın ya da videoya alın.
 
-> ✍️ **[SENİN NOTUN]** Buraya kendi pratik bir ipucunu ekleyebilirsin (ör. ana vananın yerini öğrenmek için evde yaptığın bir işaretleme).
+Böyle durumlarda hasarı minimuma indirmek için vananın yerini unutmayacağınız ve kolay ulaşabileceğiniz bir noktada olmasına dikkat edin. Vanaya ulaşım süresi uzadıkça evin göreceği hasar miktarı da artacaktır. 
 
 ## Hangi boru patladı? Yerine göre ne yapılır?
 
@@ -112,8 +116,6 @@ Konut sigortasında "dahili su" ya da "su basması" teminatı varsa ani boru pat
 ## Bir daha yaşamamak için
 
 Kışın açıktaki boruları yalıtın, en soğuk gecelerde riskli musluğu ince akıtın ve evi uzun süre boş bırakacaksanız ana vanayı kapatıp tesisatı boşaltın.
-
-> 📷 **[GÖRSEL]** Ana vananın ya da tesisat dolabının kendi çektiğin bir fotoğrafını eklersen okur için çok faydalı olur.
 
 ## İlgili yazılar
 
