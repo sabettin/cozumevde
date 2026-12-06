@@ -39,7 +39,7 @@ const schema = [
 <table>
 <thead><tr><th>Kod</th><th>Anlamı</th><th>Evde çözülebilir mi?</th></tr></thead>
 <tbody>
-{m.kodlar.map((k) => <tr><td><b>{k.detay ? <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{k.kod}</a> : k.kod}</b></td><td style="white-space:normal">{k.anlam}</td><td>{k.evde}</td></tr>)}
+{m.kodlar.map((k) => <tr><td><b>{k.detay ? <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{k.kod}</a> : k.kod}</b></td><td style="white-space:normal">{k.anlam}</td><td>{k.detay ? <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{k.evde} → çözüm</a> : k.cozum ? <a href={`#${k.slug}`}>{k.evde} → çözüm</a> : <>Hayır, servis gerekir</>}</td></tr>)}
 </tbody>
 </table>
 </div>
@@ -47,6 +47,15 @@ const schema = [
 </section>
 
 <div class="prose">
+<h2>Evde çözülebilen {m.marka} hata kodları nasıl giderilir?</h2>
+<p>Aşağıdaki adımlar yalnızca kullanıcının güvenle yapabileceği kontrolleri kapsar. Adımları uyguladığınız hâlde hata geri geliyorsa denemeyi bırakıp servisi arayın.</p>
+{m.kodlar.filter((k) => k.cozum || k.detay).map((k) => <>
+<h3 id={k.slug}>{m.marka} {k.kod.replace('.', '')} hatası nasıl giderilir?</h3>
+<p><strong>Anlamı:</strong> {k.anlam}.</p>
+{k.cozum ? <ol>{k.cozum.map((c) => <li>{c}</li>)}</ol> : null}
+{k.detay && <p><a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{m.marka} {k.kod.replace('.', '')} için adım adım çözüm rehberi →</a></p>}
+</>)}
+
 <h2>{m.marka} kombi reset nasıl yapılır?</h2>
 <p>{m.reset}</p>
 <p>Reset, arızanın nedenini ortadan kaldırmaz; yalnızca kombiye yeniden deneme şansı verir. Bu yüzden önce gaz vanasını, basıncı ve (yoğuşmalı modellerde) yoğuşma hortumunu kontrol edip sonra reset atın.</p>

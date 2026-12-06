@@ -30,6 +30,7 @@ export type Kod = {
   slug: string;
   anlam: string; // tabloda kısa açıklama
   evde: 'Evet' | 'Kısmen' | 'Hayır';
+  cozum?: string[]; // evde yapılabilecek adımlar (Evet/Kısmen kodlarda)
   detay?: KodDetay;
 };
 
@@ -59,9 +60,9 @@ export const MARKALAR: Marka[] = [
     modeller: 'ecoTEC intro, ecoTEC pro, ecoTEC plus ve ecoTEC exclusive gibi yoğuşmalı modeller',
     kaynaklar: VAILLANT_KAYNAK,
     kodlar: [
-      { kod: 'F.22', slug: 'f22', anlam: 'Tesisattaki su basıncı çok düşük', evde: 'Evet' },
-      { kod: 'F.23', slug: 'f23', anlam: 'Gidiş ve dönüş suyu arasındaki sıcaklık farkı çok büyük (pompa, hava)', evde: 'Kısmen' },
-      { kod: 'F.24', slug: 'f24', anlam: 'Su sıcaklığı çok hızlı yükseliyor (pompa, hava, düşük basınç)', evde: 'Kısmen' },
+      { kod: 'F.22', slug: 'f22', cozum: ["Kombinin basınç göstergesine bakın; 1 barın altındaysa basınç düşmüştür.", "Kombinin altındaki su doldurma musluğunu yavaşça açın, göstergeyi izleyin ve 1,0–1,4 bar arasına gelince musluğu kapatın.", "Reset tuşuna 3 saniyeden uzun basın.", "Basınç birkaç gün içinde yine düşüyorsa peteklerde, vanalarda ya da kombide kaçak olabilir; servise haber verin."], anlam: 'Tesisattaki su basıncı çok düşük', evde: 'Evet' },
+      { kod: 'F.23', slug: 'f23', cozum: ["Önce basıncın 1,0–1,4 bar arasında olduğunu kontrol edin, düşükse tamamlayın.", "Peteklerin havasını alın; havası alınan peteklerden sonra basıncı tekrar kontrol edin.", "Petek vanalarının açık olduğundan emin olun.", "Reset atın. Hata geçmiyorsa pompa sıkışmış olabilir; servis gerekir."], anlam: 'Gidiş ve dönüş suyu arasındaki sıcaklık farkı çok büyük (pompa, hava)', evde: 'Kısmen' },
+      { kod: 'F.24', slug: 'f24', cozum: ["Basıncı kontrol edin ve gerekiyorsa 1,0–1,4 bara tamamlayın.", "Peteklerin havasını alın.", "Kapalı petek vanası varsa açın; tüm peteklerin kapalı olması da bu hataya yol açabilir.", "Reset atın. Tekrar ediyorsa pompa ya da çek valf arızası için servisi arayın."], anlam: 'Su sıcaklığı çok hızlı yükseliyor (pompa, hava, düşük basınç)', evde: 'Kısmen' },
       { kod: 'F.25', slug: 'f25', anlam: 'Atık gaz sıcaklığı çok yüksek', evde: 'Hayır' },
       { kod: 'F.27', slug: 'f27', anlam: 'Brülör yanmıyorken alev algılanıyor (sahte alev)', evde: 'Hayır' },
       {
@@ -127,11 +128,11 @@ export const MARKALAR: Marka[] = [
           ],
         },
       },
-      { kod: 'F.29', slug: 'f29', anlam: 'Çalışma sırasında alev söndü, yeniden yakılamadı', evde: 'Kısmen' },
+      { kod: 'F.29', slug: 'f29', cozum: ["Ocağı yakarak gaz gelip gelmediğine bakın; kartlı sayaçta kontörü kontrol edin.", "Kombinin altındaki gaz vanasının açık olduğundan emin olun.", "Dışarıdan geçen yoğuşma hortumunun donmadığını ya da tıkanmadığını kontrol edin.", "Baca ucunun önünün kar, buz ya da başka bir şeyle kapanmadığına bakın.", "Reset atın. Hata tekrar ediyorsa topraklama ya da ateşleme sisteminde sorun olabilir; servis gerekir."], anlam: 'Çalışma sırasında alev söndü, yeniden yakılamadı', evde: 'Kısmen' },
       { kod: 'F.32', slug: 'f32', anlam: 'Fan arızası', evde: 'Hayır' },
-      { kod: 'F.33', slug: 'f33', anlam: 'Baca ya da hava girişinde fazla direnç (tıkanıklık)', evde: 'Kısmen' },
+      { kod: 'F.33', slug: 'f33', cozum: ["Dışarıdaki baca ucunun önünü kontrol edin; kar, buz, yaprak ya da kuş yuvası varsa ve elinizle güvenle ulaşabiliyorsanız temizleyin.", "Rüzgârlı havalarda geçici olarak görülebilir; reset atıp kombinin çalışmasını izleyin.", "Hata geçmiyorsa baca ya da fanla ilgili bir sorun olabilir; bacayı sökmeyin, servisi arayın."], anlam: 'Baca ya da hava girişinde fazla direnç (tıkanıklık)', evde: 'Kısmen' },
       { kod: 'F.49', slug: 'f49', anlam: 'Oda termostatı ya da kumanda bağlantısında (eBUS) sorun', evde: 'Hayır' },
-      { kod: 'F.75', slug: 'f75', anlam: 'Pompa çalışırken basınç artışı algılanmıyor (düşük basınç, hava, pompa)', evde: 'Kısmen' },
+      { kod: 'F.75', slug: 'f75', cozum: ["Basıncı kontrol edin; düşükse 1,0–1,4 bara tamamlayın.", "Peteklerin havasını alın, ardından basıncı yeniden kontrol edin.", "Reset atın. Basınç normal ve hava alınmış olduğu hâlde hata sürüyorsa pompa ya da basınç sensörü arızalı olabilir; servis gerekir."], anlam: 'Pompa çalışırken basınç artışı algılanmıyor (düşük basınç, hava, pompa)', evde: 'Kısmen' },
       { kod: 'F.85', slug: 'f85', anlam: 'Gidiş ve dönüş sıcaklık sensörleri yanlış borulara takılmış', evde: 'Hayır' },
     ],
   },
