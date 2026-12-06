@@ -74,6 +74,7 @@ const cats = await activeCategories();
 <span style="color:#1F4D3A">çözüm<span>evde</span></span></a>
 <nav class="cats-nav" aria-label="Kategoriler">
 {cats.map((c) => <a href={`/kategori/${c.slug}/`}>{c.name}</a>)}
+<a href="/dogalgaz-limitleri/" class="nav-hot">🔥 Doğalgaz Limitleri</a>
 </nav>
 <form class="search" role="search" action="/ara/" method="get">
 <label for="ara" class="sr">Sitede ara</label>
@@ -82,6 +83,9 @@ const cats = await activeCategories();
 </form>
 </div>
 </header>
+{!Astro.url.pathname.startsWith('/dogalgaz-limitleri') && (
+<div class="wrap"><a href="/dogalgaz-limitleri/" class="dg-serit"><span class="dg-serit-ic"><b>Aralık 2026 doğalgaz limitleri açıklandı</b><span>İlinizin kademe sınırını öğrenin, faturanızı hesaplayın</span></span><span class="dg-serit-btn">Limitimi öğren →</span></a></div>
+)}
 <main class="wrap"><slot /></main>
 <footer class="site-foot">
 <div class="wrap">
