@@ -9,7 +9,7 @@ description: >-
 seoDescription: "Kararmış banyo derzlerini karbonat macunu, oksijenli ağartıcı ve seyreltilmiş çamaşır suyuyla beyazlatma adımları; tekrar kararmayı önleme."
 category: temizlik
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-04
 draft: false
 image: /images/pexels-karola-g-4239007.jpg
 imageAlt: >-
@@ -36,7 +36,7 @@ faq:
       görüntüyü hızlıca toparlar. Kalıcı çözüm değildir, zamanla yenilenmesi
       gerekir.
 ---
-Banyoda bulunan derzler gözenekli yapıda olduğundan dolayı kireç, nem ve sabun artığını kolayca emebilmektedir. Derzler, bu birikintiler nedeniyle zaman içinde grileşmeye hatta küflenmeye başlayabilir. Doğru yöntemler sayesinde derzleri ilk günkü haline döndürmek mümkün olabilir.
+Kararmış banyo derzlerini çoğu zaman karbonat macunu ve eski bir diş fırçasıyla beyazlatabilirsiniz; inatçı lekede oksijenli ağartıcı, siyah küfte ise seyreltilmiş [çamaşır suyu](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) gerekir. Derzler gözenekli olduğu için kireç, nem ve sabun artığını emer, zamanla grileşir ve küflenebilir. Aşağıdaki yöntemleri en hafifinden başlayarak deneyin.
 
 ## Gerekli malzemeler
 
@@ -44,6 +44,7 @@ Banyoda bulunan derzler gözenekli yapıda olduğundan dolayı kireç, nem ve sa
 - Oksijenli ağartıcı (toz, çamaşır için satılan)
 - Eski bir diş fırçası ya da derz fırçası
 - Eldiven ve sünger
+- Siyah küf varsa çamaşır suyu
 
 ## 1. Karbonat macunu
 
@@ -66,11 +67,20 @@ Siyah küf noktaları için seyreltilmiş çamaşır suyu (1 ölçü çamaşır 
 
 Renkli derzlerde çamaşır suyu ve oksijenli ağartıcı rengi açabilir. Önce görünmeyen bir köşede deneyin.
 
+Küf derzle sınırlı kalmayıp tavana ve köşelere de yayıldıysa [banyo tavanında ve köşelerde küf](/banyo-tavaninda-ve-koselerde-kuf/) yazımızdaki adımları uygulayın.
+
 > **Dikkat:** Çamaşır suyunu sirke, kireç sökücü, amonyaklı ürünler ya da oksijenli ağartıcıyla asla karıştırmayın. Aynı gün farklı ürün kullanacaksanız aralarında yüzeyi bolca durulayın.
+
+## Temizlik işe yaramazsa: Derz kalemi ya da yenileme
+
+Bütün yöntemlere rağmen rengi açılmayan derzlerde iki seçenek vardır:
+
+- **Derz kalemi:** Temiz ve kuru derzin üzerinden geçirilen beyaz kalem görüntüyü hızlıca toparlar. Ucuz ve kolaydır ama aşındıkça yenilenmesi gerekir.
+- **Derzi yenilemek:** Derz çatlamış, dökülüyor ya da küf derinin içine işlemişse eski dolguyu derz kazıma aparatıyla temizleyip yeni derz dolgusu çekmek kalıcı çözümdür. Banyolar için küf önleyici derz dolgularını tercih edin.
 
 ## Derzlerin yeniden kararmaması için yapılacaklar
 
 - Duş sonrasında fayansların ıslak kalmamasına dikkat edin, çekçekle fayansları silin ve banyoyu havalandırın.
 - İnatçı lekeler oluşmasını engellemek için haftada bir kez derzleri karbonatlı suyla kısaca fırçalayın.
 - Temizledikten ve kuruttuktan sonra derz koruyucu (su itici) sprey uygulayın.
-- Derzler çatlamış ya da dökülüyorsa eski dolguyu kazıyıp yeni derz dolgusu çekin. Banyolar için küf önleyici derz dolgularını tercih edin.
+- Banyo nemini azaltmak aynanın buğulanmasını da önler; [banyo aynasının buğulanması nasıl önlenir](/banyo-aynasinin-bugulanmasi-nasil-onlenir/) yazımızda pratik yollar var.

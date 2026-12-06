@@ -8,14 +8,16 @@ description: >-
 seoDescription: "Tıkanan lavaboyu evde açmanın 5 yolu: sıcak su, karbonat ve sirke, vantuz, sifon temizliği ve spiral. Kimyasal kullanırken dikkat edilecekler."
 category: bakim-onarim
 date: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-04
 draft: false
 image: /images/pexels-karola-g-4239112.jpg
+imageAlt: Sarı eldivenli elde köpüklü sünger, akan musluk suyu ve beyaz lavabonun gideri
 imageType: stok
 shortAnswer: >-
-  Önce gidere çok sıcak musluk suyu dökün. Açılmazsa yarım su bardağı karbonat
-  ve bir su bardağı sirke dökün, 15-20 dakika sonra sıcak suyla durulayın. Sonuç
-  alamazsanız vantuz kullanın ya da lavabonun altındaki sifonu söküp temizleyin.
+  Önce gidere musluğun en sıcak suyunu dökün. Açılmazsa yarım su bardağı
+  karbonat ve bir su bardağı sirke dökün, 15-20 dakika sonra sıcak suyla
+  durulayın. Sonuç alamazsanız vantuz kullanın ya da lavabonun altındaki sifonu
+  söküp temizleyin.
 featured: true
 popular: true
 faq:
@@ -32,17 +34,34 @@ faq:
     a: >-
       En yaygın sebep yağ birikimidir. Yağlı suyu ve kızartma yağını lavaboya
       dökmeyin; kâğıt havluyla silip çöpe atın.
+  - q: Lavabo açıldı ama kötü koku geliyor, neden?
+    a: >-
+      Tıkanıklık açıldıktan sonra sifonun içinde kalan tortu ya da sifondaki
+      suyun kuruması koku yapabilir. Sifonu söküp temizlemek ve gidere bir süre
+      sıcak su akıtmak çoğu zaman kokuyu giderir.
 imageCredit: "Karola G / Pexels"
 ---
-Su lavabodan yavaş akmaya başladıysa ya da hiç akmıyorsa tıkanıklık büyük ihtimalle gidere yakın bir yerdedir. Saç ve sabun artıkları genelde banyo giderlerinin tıkanmasına neden olurken, yağ ve yemek artıkları da mutfak giderlerinin tıkanmasına neden olmaktadır. Tıkanan giderin açılması için aşağı yer alan yöntemleri en basitinden başlayarak deneyebilirsiniz. n.
+Su lavabodan yavaş akmaya başladıysa ya da hiç akmıyorsa tıkanıklık büyük ihtimalle gidere yakın bir yerdedir ve çoğu zaman evde açılabilir. Banyo lavabolarını genellikle saç ve sabun artıkları, mutfak lavabolarını ise yağ ve yemek artıkları tıkar. Aşağıdaki yöntemleri en basitinden başlayarak sırayla deneyin.
+
+## Hangi yöntemi ne zaman denemeli?
+
+| Durum | Önce deneyin | Sonuç yoksa |
+|---|---|---|
+| Su yavaş akıyor | Sıcak su, ardından karbonat-sirke | Vantuz |
+| Su hiç gitmiyor, lavabo dolu | Vantuz | Sifonu sökün |
+| Banyo lavabosu (saç, sabun) | Sifonu sökün | Gider spirali |
+| Mutfak lavabosu (yağ) | Sıcak su ve bulaşık deterjanı | Vantuz, sifon |
+| Birden fazla gider tıkalı | Tesisatçı çağırın | — |
 
 ## 1. Sıcak su
 
-Yağ birikintilerinin giderilmesinde ve hafif tıkanıklıkların açılmasında etkili yöntem. 
+Yağ birikintilerinin giderilmesinde ve hafif tıkanıklıkların açılmasında etkili yöntemdir.
 
 1. Lavabodaki suyu mümkün olduğunca boşaltın.
-2. Musluktan gelen sıcak suyun yanı sıra kaynattığınız suyu da dökebilirsiniz. 
-3. Birkaç dakika bekledikten sonra bu işlemi tekrarlayabilirsiniz.
+2. Musluktan gelen en sıcak suyu birkaç dakika boyunca gidere akıtın. Mutfak lavabosunda suya biraz bulaşık deterjanı eklemek yağı çözmeyi kolaylaştırır.
+3. Birkaç dakika bekledikten sonra işlemi tekrarlayın.
+
+Borularınız metal ise kaynar su da dökebilirsiniz. PVC borularda sık ve uzun süre kaynar su kullanmak boruyu yumuşatabileceği için musluğun en sıcak suyu daha güvenlidir.
 
 ## 2. Karbonat ve sirke
 
@@ -62,9 +81,9 @@ Yağ birikintilerinin giderilmesinde ve hafif tıkanıklıkların açılmasında
 
 Tıkanıklığın çoğu lavabonun altındaki kıvrımlı borudadır (sifon).
 
-1. Sifonun altına bir kova koyun.
+1. Sifonun altına bir kova koyun; sifonun içi kirli suyla doludur.
 2. Plastik somunları elle saat yönünün tersine çevirip sökün.
-3. İçinde biriken, saç, sabun artığı gibi tortuları temizleyin.
+3. İçinde biriken saç, sabun artığı gibi tortuları temizleyin.
 4. Contaları yerine oturtup sıkıca takın. Suyu açıp sızıntı olup olmadığını kontrol edin.
 
 ## 5. Gider spirali
@@ -73,24 +92,18 @@ Sorun daha derindeyse hırdavatçılarda satılan esnek spirali gidere sokup çe
 
 > **Dikkat:** Hazır lavabo açıcı kullandıktan sonra vantuz ya da karbonat-sirke uygulamayın. Kimyasal sıçrayabilir veya tepkimeye girebilir. Farklı lavabo açıcı ürünleri asla karıştırmayın.
 
-## Tıkanıklığı önlemek için
-
-- Banyo lavabosuna saç tutucu süzgeç takın.
-- Hem yeraltı sularının kirlenmemesi hem de en giderlerin tıkanmaması için yağsal atıkları lavaboya dökmeyin.
-- Ayda bir sıcak su ve karbonat-sirke uygulaması yaparak giderde tortu vb. şeyler oluşmasını engelleyebilrisiniz.
-
-Bu yöntemlerin hiçbiri işe yaramıyorsa ya da evdeki birden fazla gider aynı anda tıkandıysa sorun ana hatta olabilir. Bu durumda bir tesisatçı çağırın.
-
-## Hangi yöntemi ne zaman denemeli?
-
-Su yavaş akıyor ama tamamen durmadıysa sıcak su ile karbonat-sirke yöntemi çoğu zaman yeterlidir. Su hiç gitmiyorsa ve lavabo dolu duruyorsa doğrudan vantuzla başlayın. Banyo lavabosunda tıkanıklığın sebebi çoğunlukla saç ve sabun birikintisidir; burada sifonu sökmek en kesin sonucu verir. Mutfak lavabosunda ise yağ birikintisi daha yaygındır ve sıcak su ile deterjan işe yarar.
-
 ## Sık yapılan hatalar
 
-- **Farklı kimyasalları peş peşe dökmek:** İki farklı gider açıcıyı ya da gider açıcıyla çamaşır suyunu karıştırmak tehlikeli gazlar açığa çıkarabilir. Bu hem sağlığınıza zarar verebilir hem de tesisatın zarar görmesine neden olabilir. Bundan dolayı gider açıcı maddeleri aynı anda kullanmamaya özen gösterilmesi gerekmektedir.
+- **Farklı kimyasalları peş peşe dökmek:** İki farklı gider açıcıyı ya da gider açıcıyla [çamaşır suyunu](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) karıştırmak tehlikeli gazlar açığa çıkarabilir. Bu hem sağlığınıza hem de tesisata zarar verebilir.
 - **Kimyasal döktükten sonra vantuz kullanmak:** Vantuz, kimyasallı suyu yüzünüze ve gözünüze sıçratabilir. Kimyasal kullandıysanız önce bol suyla durulayın.
 - **Kızgın yağı gidere dökmek:** Soğuyunca borunun içinde katılaşır. Yağı bir kavanozda biriktirip atık yağ toplama noktasına verin.
-- **Sifonu sökerken altına kap koymamak:** Sifonun içi kirli suyla doludur.
+
+## Tıkanıklığı önlemek için
+
+- Banyo lavabosuna saç tutucu süzgeç takın. Duş gideri saçla tıkandıysa [banyo gideri saçla tıkandığında kimyasalsız çözüm](/banyo-gideri-sacla-tikandiginda-kimyasalsiz-cozum/) yazımıza bakın.
+- Yağlı atıkları lavaboya dökmeyin; hem giderler tıkanır hem de atık sular kirlenir.
+- Ayda bir sıcak su ve karbonat-sirke uygulaması yaparak giderde tortu birikmesini önleyin.
+- Banyo temizliğini yaparken lavabo çevresindeki derzleri de ihmal etmeyin; [banyo derzleri nasıl beyazlatılır](/banyo-derzleri-nasil-beyazlatilir/) yazımızda adımları bulabilirsiniz.
 
 ## Ne zaman usta çağırmalı?
 

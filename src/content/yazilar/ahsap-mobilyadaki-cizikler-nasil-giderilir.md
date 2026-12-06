@@ -86,3 +86,5 @@ Antika, değerli ya da kaplaması çok ince olan mobilyalarda derin çizik ve oy
 
 - **Koyu kalemle açık ahşabı boyamak:** Çizik daha belirgin hâle gelir.
 - **Mum fazlasını sıyırmamak:** Yüzey yapışkan ve tozlu görünür.
+
+Ahşap yüzeylerde bardak ve sıcak tencere izi gibi beyaz lekeler için [ahşap masadaki beyaz su halkası nasıl çıkar](/ahsap-masadaki-beyaz-su-halkasi-nasil-cikar/), mobilyayı taşırken duvarda kalan delikler için [çivi ve dübel delikleri nasıl kapatılır](/duvardaki-civi-ve-dubel-delikleri-nasil-kapatilir/) yazılarımıza bakabilirsiniz.

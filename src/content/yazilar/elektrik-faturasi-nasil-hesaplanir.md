@@ -42,7 +42,7 @@ Elektrik günlük hayatımızın vazgeçilmezlerinden birisi. Zira elektrik olma
 
 **Formül: kWh = Güç (W) × Çalışma süresi (saat) ÷ 1.000**
 
-Örneğin 2.000 W'lık bir su ısıtıcı 6 dakika (0,1 saat) çalışırsa: 2.000 × 0,1 ÷ 1.000 = 0,2 kWh.
+Örneğin 2.000 W'lık bir [su ısıtıcı](/cay-demlemede-enerji-tasarrufu/) 6 dakika (0,1 saat) çalışırsa: 2.000 × 0,1 ÷ 1.000 = 0,2 kWh.
 
 ## Ev cihazlarının yaklaşık tüketimi
 
@@ -51,7 +51,7 @@ Elektrik günlük hayatımızın vazgeçilmezlerinden birisi. Zira elektrik olma
 | Buzdolabı (yeni) | — | Sürekli | \~20-30 kWh |
 | Çamaşır makinesi (40 °C) | — | Haftada 4 yıkama | \~10-15 kWh |
 | Bulaşık makinesi (eko) | — | Günde 1 | \~25-30 kWh |
-| Elektrikli ısıtıcı | 2.000 W | Günde 3 saat | \~180 kWh |
+| [Elektrikli ısıtıcı](/elektrikli-isitici-guvenli-ve-ekonomik-nasil-kullanilir/) | 2.000 W | Günde 3 saat | \~180 kWh |
 | Su ısıtıcı (kettle) | 2.000 W | Günde 15 dk | \~15 kWh |
 | LED ampul | 9 W | 10 ampul, günde 5 saat | \~13 kWh |
 | Televizyon | 100 W | Günde 4 saat | \~12 kWh |
@@ -86,7 +86,8 @@ Mesken abonelerinde yıllık tüketim belirli bir limiti aşarsa abone destekli 
 
 En çok yakan cihazları belirleyin ve oradan başlayın:
 
-- Isınma için: [Elektrikli Isıtıcı Ne Kadar Elektrik Yakar?](/elektrikli-isitici-ne-kadar-elektrik-yakar/) ve [Klima mı Doğalgaz mı?](/klima-mi-dogalgaz-mi-hangisi-ucuz/)
-- Beyaz eşya için: [Buzdolabı Ne Kadar Elektrik Yakar?](/buzdolabi-ne-kadar-elektrik-yakar/) ve [Eko 40-60 Ne Demek?](/eko-40-60-ne-demek/)
+- Isınma için: [Elektrikli Isıtıcı Ne Kadar Elektrik Yakar?](/elektrikli-isitici-ne-kadar-elektrik-yakar/), [Klima mı Doğalgaz mı?](/klima-mi-dogalgaz-mi-hangisi-ucuz/) ve [Elektrikli ısıtıcı güvenli ve ekonomik nasıl kullanılır?](/elektrikli-isitici-guvenli-ve-ekonomik-nasil-kullanilir/)
+- Sıcak su için: [Elektrikli termosifon tasarrufu nasıl yapılır?](/elektrikli-termosifon-tasarrufu-nasil-yapilir/)
+- Beyaz eşya için: [Buzdolabı Ne Kadar Elektrik Yakar?](/buzdolabi-ne-kadar-elektrik-yakar/), [Eko 40-60 Ne Demek?](/eko-40-60-ne-demek/) ve [Bulaşık makinesi mi, elde yıkama mı?](/bulasik-makinesi-mi-elde-yikama-mi/)
 - Genel öneriler için: [Evde Elektrik Faturasını Düşürmenin 15 Pratik Yolu](/evde-elektrik-faturasini-dusurmenin-15-pratik-yolu/)
 - Görünmeyen tüketim için: [Bekleme Modundaki Cihazlar Ne Kadar Elektrik Harcar?](/bekleme-modundaki-cihazlar-ne-kadar-elektrik-harcar/)

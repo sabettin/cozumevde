@@ -85,3 +85,5 @@ Pamuklu kazaklar yünden farklı olarak keçeleşmez; çekme genellikle liflerin
 Yünlü kazakları her zaman etiketteki en düşük sıcaklıkta yıkayın, yıkama ve durulama suyunun aynı sıcaklıkta olmasına dikkat edin, makinede yalnızca yün programını kullanın ve sıkma devrini düşük tutun. Kazağı asla kurutma makinesine ya da kaloriferin üzerine koymayın. Bu dört kurala uyulduğunda yün kazaklar yıllarca formunu korur.
 
 Değerli ve sevdiğiniz kazaklar için riske girmek istemiyorsanız, yıkamayı kuru temizlemeciye bırakmak da her zaman güvenli bir seçenektir.
+
+Bir dahaki yıkamada aynı sorunu yaşamamak için [çamaşır etiketindeki simgeler](/camasir-etiketindeki-simgeler-ne-anlama-geliyor/) yazımızdan yıkama sıcaklığını kontrol edin; kazakları dolapta uzatmadan saklamak için [kıyafet nasıl katlanır](/kiyafet-nasil-katlanir-dolapta-yer-kaplamasin/) yazımıza bakın.

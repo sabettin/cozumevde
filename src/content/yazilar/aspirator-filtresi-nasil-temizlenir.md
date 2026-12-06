@@ -47,7 +47,7 @@ Birçok metal filtre bulaşık makinesinde yıkanabilir; kılavuzda belirtilmiş
 
 ## Ne sıklıkla?
 
-Sık kızartma yapılan mutfaklarda ayda bir, normal kullanımda iki üç ayda bir. Karbon filtreler genellikle birkaç ayda bir değiştirilir; kılavuzdaki süreyi esas alın.
+[Sık kızartma](/balik-ve-kizartma-kokusu-evden-nasil-cikar/) yapılan mutfaklarda ayda bir, normal kullanımda iki üç ayda bir. Karbon filtreler genellikle birkaç ayda bir değiştirilir; kılavuzdaki süreyi esas alın.
 
 ## Davlumbaz gövdesi
 
@@ -79,3 +79,5 @@ Karbon filtreler genellikle metal yağ filtresinin arkasında bulunur. Önce ya�
 - Yumuşak bir fırça (eski diş fırçası da olur)
 - Lavabo ya da filtrenin sığacağı büyük bir leğen
 - Kuru bir havlu
+
+Aspiratörün yanında ocak yüzeyini de temizleyecekseniz [cam seramik ocak nasıl temizlenir](/cam-seramik-ocak-nasil-temizlenir/) yazımızdaki adımları uygulayabilirsiniz.

@@ -80,7 +80,7 @@ Yazın mutfak sıcaklığı arttığında buzdolabı daha fazla çalışır. Bu 
 
 ## Yiyecekleri doğru saklamak
 
-Sıvıları ve yemekleri buzdolabına kapaklı kaplarda koymak, buzdolabının içindeki nemi azaltır. Nem azaldığında buzlanma ve kompresörün çalışma süresi de azalır. Açık kaplar ayrıca kokuların karışmasına neden olur.
+Sıvıları ve yemekleri buzdolabına kapaklı kaplarda koymak, buzdolabının içindeki nemi azaltır. Nem azaldığında [buzlanma](/buzluk-buzlaniyor/) ve kompresörün çalışma süresi de azalır. Açık kaplar ayrıca kokuların karışmasına neden olur.
 
 ## Ne zaman servis gerekir?
 
@@ -91,3 +91,5 @@ Buzdolabı sürekli çalışıyor ve hiç durmuyorsa, içerisi yeterince soğumu
 - **Buzdolabını kalorifer yanına koymak:** Cihaz sürekli zorlanır.
 - **Contayı hiç kontrol etmemek:** Küçük bir kaçak bile tüketimi artırır.
 - **Sıcak tencereyi doğrudan koymak:** İç sıcaklık yükselir, diğer gıdalar da etkilenir.
+
+Buzdolabınızın şu an ne kadar harcadığını hesaplamak için [buzdolabı ne kadar elektrik yakar](/buzdolabi-ne-kadar-elektrik-yakar/), evdeki diğer cihazlarda tasarruf için [elektrik faturasını düşürmenin 15 pratik yolu](/evde-elektrik-faturasini-dusurmenin-15-pratik-yolu/) yazılarımıza bakabilirsiniz.

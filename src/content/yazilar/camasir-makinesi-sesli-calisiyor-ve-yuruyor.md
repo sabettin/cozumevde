@@ -51,7 +51,7 @@ Makine yeni alındıysa ya da taşındıysa ilk kontrol budur. Arka yüzde tambu
 3. Ayağı çevirerek uzatın ya da kısaltın; makine dört ayağı üzerinde **tam oturmalı**. Çapraz köşelerden bastırdığınızda sallanmamalı.
 4. Ayarı bitirince kontra somunlarını gövdeye doğru sıkın; aksi hâlde ayaklar titreşimle yeniden gevşer.
 
-Fayans ve laminat gibi kaygan zeminlerde kaymaz ayak pedi kullanabilirsiniz. Makineyi ahşap platform, karton ya da halı üzerine koymayın; titreşimi artırır.
+Fayans ve laminat gibi [kaygan zeminlerde](/banyoda-kaymayi-ve-dusmeyi-onlemenin-yollari/) kaymaz ayak pedi kullanabilirsiniz. Makineyi ahşap platform, karton ya da halı üzerine koymayın; titreşimi artırır.
 
 ## 3. Yükü dengeleyin
 
@@ -85,4 +85,4 @@ Ayaklar ayarlı, yük dengeli, tambur boş olduğu hâlde ses ve titreşim sür�
 
 Lakin bazı durumlarda makinenin parçaları dahi değişse eski düzeni ve randımanı almak mümkün olmayabiliyor. Servisinizle görüşün, eğer parça maliyeti yeni makine tutarına ulaşıyorsa 0 bir makine almayı düşünebilirsiniz. 
 
-Makinenin genel bakımı için [Çamaşır Makinesi Nasıl Temizlenir?](/camasir-makinesi-nasil-temizlenir/) yazımıza bakabilirsiniz.
+Makinenin genel bakımı için [Çamaşır Makinesi Nasıl Temizlenir?](/camasir-makinesi-nasil-temizlenir/) yazımıza bakabilirsiniz. Yıkamada doğru deterjan miktarı için [deterjan dozu nasıl ayarlanır](/deterjan-dozu-nasil-ayarlanir/), kıyafetlerin hangi programda yıkanacağı için [çamaşır etiketindeki simgeler](/camasir-etiketindeki-simgeler-ne-anlama-geliyor/) yazılarımıza bakabilirsiniz.
