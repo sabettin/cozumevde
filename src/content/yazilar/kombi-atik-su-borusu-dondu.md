@@ -1,17 +1,21 @@
 ---
-title: 'Kombi Atık Su Borusu Dondu: Ne Yapılır, Nasıl Çözülür?'
+title: "Kombi Atık Su Borusu Dondu: Ne Yapılır, Nasıl Çözülür?"
 slug: kombi-atik-su-borusu-dondu
 description: >-
   Yoğuşmalı kombinin atık su (tahliye) borusu donunca kombi arıza verir. Donan
   borunun nasıl çözüleceği ve bir daha donmaması için yapılacaklar.
 category: bakim-onarim
-date: '2026-12-07T17:00'
-updated: '2026-12-06'
+date: 2026-12-07T17:00
+updated: 2026-12-06
 draft: false
+image: /images/kombi gider borusu.jpg
+imageType: stok
 shortAnswer: >-
-  Kombi atık su borusu donduysa borunun dışarıdaki kısmına ılık-sıcak su dökün ya
-  da sıcak havlu sarın, buz çözülünce kombiyi resetleyin. Kalıcı çözüm borunun
-  yalıtılması ya da iç mekândaki bir gidere bağlanmasıdır.
+  Kombi atık su borusu donduysa borunun dışarıdaki kısmına ılık-sıcak su dökün
+  ya da sıcak havlu sarın, buz çözülünce kombiyi resetleyin. Kalıcı çözüm
+  borunun yalıtılması ya da iç mekândaki bir gidere bağlanmasıdır.
+featured: false
+popular: false
 faq:
   - q: Kombi atık su borusu neden donar?
     a: >-
@@ -24,12 +28,12 @@ faq:
       güvenlik için kendini durdurur ve ekranda arıza kodu gösterir.
   - q: Kombi atık su borusundan su damlaması normal mi?
     a: >-
-      Yoğuşmalı kombide çalışırken atık su borusundan su gelmesi normaldir. Kombi
-      kapalıyken ya da sürekli yoğun akış varsa servise danışın.
+      Yoğuşmalı kombide çalışırken atık su borusundan su gelmesi normaldir.
+      Kombi kapalıyken ya da sürekli yoğun akış varsa servise danışın.
 ---
 Yoğuşmalı kombilerde atık su borusu donduğunda kombi çalışmayı durdurur ve genellikle bir arıza kodu verir. Çözümü çoğu zaman basittir: Borunun dışarıda kalan kısmını ılık suyla ya da sıcak havluyla ısıtıp buzu çözmek ve ardından kombiyi resetlemek. Asıl önemli olan, borunun bir daha donmayacak şekilde düzenlenmesidir.
 
-> ✍️ **[SENİN NOTUN]** Senin kombinin atık su borusu nereye bağlı: lavabo giderine mi, balkona mı, dışarıya mı? Kendi tesisatından kısa bir gözlem ekle.
+Burada kombinin konumu ve borunun gidiş yolu oldukça önem arz ediyor. Eğer atık borusunun büyük bölümü dışarıdaysa aşırı soğuk günlerde donma olayı kaçınılmaz olacaktır. Ancak atık borusunun ucunun daha büyük bir gidere bağlanması ve suyu bu gidere boşaltması donma problemini büyük ölçüde ortadan kaldıracaktır.
 
 ## Atık su borusu nedir?
 
@@ -65,8 +69,6 @@ Buz çözülüp su akmaya başlayınca kombiyi açın ve reset tuşuna basın. K
 
 Kombi birkaç denemeye rağmen arıza veriyorsa ya da kombinin içinden su sızıyorsa yetkili servisi arayın. Kombinin kapağını kendiniz açmayın.
 
-> ✍️ **[SENİN NOTUN]** Kendi kombi markanda bu durumda hangi kod çıkıyor biliyorsan ya da bir tanıdığın yaşadıysa buraya ekleyebilirsin.
-
 ## Bir daha donmaması için
 
 - **İçeriye taşıtın:** En kalıcı çözüm, atık su borusunun yetkili servis ya da tesisatçı tarafından iç mekândaki bir gidere (lavabo sifonu gibi) bağlanmasıdır.
@@ -74,8 +76,6 @@ Kombi birkaç denemeye rağmen arıza veriyorsa ya da kombinin içinden su sız�
 - **Boyu kısa tutun:** Dışarıdaki boru ne kadar kısaysa donma riski o kadar azalır.
 - **Eğimi kontrol edin:** Borunun her noktası aşağı doğru eğimli olmalı; suyun biriktiği çukurlar ilk donan yerlerdir.
 - **Ucunu açıkta ve serbest bırakın:** Borunun ucunu toprağa ya da su birikintisine gömmeyin.
-
-> 📷 **[GÖRSEL]** Kendi kombinin atık su borusunun (veya yalıtılmış hâlinin) fotoğrafını ekleyebilirsin.
 
 ## İlgili kombi yazıları
 
