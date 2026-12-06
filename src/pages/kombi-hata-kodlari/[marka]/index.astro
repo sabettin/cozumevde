@@ -11,7 +11,7 @@ const { m } = Astro.props as { m: Marka };
 const url = `${SITE.url}/kombi-hata-kodlari/${m.slug}/`;
 const guncel = new Date(HATA_GUNCELLEME + 'T12:00:00Z');
 const title = `${m.marka} Kombi Hata Kodları ve Anlamları`;
-const desc = `${m.marka} kombi arıza kodları tablosu: ${m.kodlar.slice(0, 5).map((k) => k.kod.replace('.', '')).join(', ')} ve diğer kodların anlamı, evde yapılabilecek kontroller, reset ve basınç ayarı.`;
+const desc = `${m.marka} kombi hata kodları ve anlamları: ${m.seoKodlar.join(', ')} ve diğer kodlar ne demek, evde nasıl giderilir? Reset ve basınç ayarı adım adım.`;
 const faq = [
   { q: `${m.marka} kombi reset tuşu ne işe yarar, nasıl kullanılır?`, a: m.reset },
   { q: `${m.marka} kombi basıncı kaç bar olmalı?`, a: m.basinc },
@@ -26,7 +26,7 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title={title} seoTitle={`${m.marka} Kombi Hata Kodları ve Anlamları: F28, F22, F29 Ne Demek?`} description={desc} schema={schema}>
+<Base title={title} seoTitle={`${m.marka} Kombi Hata Kodları ve Anlamları: ${m.seoKodlar.join(', ')} Ne Demek?`} description={desc} schema={schema}>
 <div class="dg">
 <nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href="/kombi-hata-kodlari/">Kombi hata kodları</a><span>›</span><span>{m.marka}</span></nav>
 <h1>{title}</h1>
@@ -39,7 +39,7 @@ const schema = [
 <table>
 <thead><tr><th>Kod</th><th>Anlamı</th><th>Evde çözülebilir mi?</th></tr></thead>
 <tbody>
-{m.kodlar.map((k) => <tr><td><b>{k.detay ? <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{k.kod}</a> : k.kod}</b></td><td style="white-space:normal">{k.anlam}</td><td>{k.detay ? <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{k.evde} → çözüm</a> : k.cozum ? <a href={`#${k.slug}`}>{k.evde} → çözüm</a> : <>Hayır, servis gerekir</>}</td></tr>)}
+{m.kodlar.map((k) => <tr><td><b>{k.detay ? <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{k.kod}</a> : k.kod}</b>{k.seri && <small style="display:block;color:var(--soft);font-weight:400;white-space:normal;max-width:180px">{k.seri}</small>}</td><td style="white-space:normal">{k.anlam}</td><td style="white-space:normal;min-width:90px">{k.detay ? <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{k.evde} → çözüm</a> : k.cozum ? <a href={`#${k.slug}`}>{k.evde} → çözüm</a> : <>Hayır, servis gerekir</>}</td></tr>)}
 </tbody>
 </table>
 </div>
@@ -50,8 +50,8 @@ const schema = [
 <h2>Evde çözülebilen {m.marka} hata kodları nasıl giderilir?</h2>
 <p>Aşağıdaki adımlar yalnızca kullanıcının güvenle yapabileceği kontrolleri kapsar. Adımları uyguladığınız hâlde hata geri geliyorsa denemeyi bırakıp servisi arayın.</p>
 {m.kodlar.filter((k) => k.cozum || k.detay).map((k) => <>
-<h3 id={k.slug}>{m.marka} {k.kod.replace('.', '')} hatası nasıl giderilir?</h3>
-<p><strong>Anlamı:</strong> {k.anlam}.</p>
+<h3 id={k.slug}>{m.marka} kombi {k.kod.replace('.', '')} hatası nasıl giderilir?</h3>
+<p><strong>Anlamı:</strong> {k.anlam}.{k.seri && <> <em>({k.seri})</em></>}</p>
 {k.cozum ? <ol>{k.cozum.map((c) => <li>{c}</li>)}</ol> : null}
 {k.detay && <p><a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{m.marka} {k.kod.replace('.', '')} için adım adım çözüm rehberi →</a></p>}
 </>)}
