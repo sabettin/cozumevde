@@ -5,6 +5,7 @@ export async function GET() {
   const posts = await getPosts();
   const lines = [`# ${SITE.name}`, '', `> ${SITE.description}`, '',
     'Türkçe ev ve yaşam rehberleri: temizlik, mutfak, düzen, tasarruf, bakım-onarım ve bitki bakımı.', '',
+    '## Araçlar', `- [Doğalgaz limitleri 2026 – 81 il tablosu ve hesaplama](${SITE.url}/dogalgaz-limitleri/)`, '',
     '## Kurumsal', `- [Hakkımızda](${SITE.url}/hakkimizda/)`, `- [Yayın İlkeleri](${SITE.url}/yayin-ilkeleri/)`, `- [İletişim](${SITE.url}/iletisim/)`, ''];
   for (const c of CATEGORIES) {
     const list = posts.filter((p) => p.data.category === c.slug);

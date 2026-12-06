@@ -1,0 +1,86 @@
+---
+import Base from '../../layouts/Base.astro';
+import DogalgazHesap from '../../components/DogalgazHesap.astro';
+import { ILLER, KAYNAKLAR, KADEME_FIYAT, LIMIT_GUNCELLEME } from '../../data/dogalgaz-limit';
+import { tr, gunluk, ornek, ilBul } from '../../data/dogalgaz-yardim';
+import { SITE } from '../../data/site';
+import { trDate } from '../../data/posts';
+
+const url = `${SITE.url}/dogalgaz-limitleri/`;
+const guncel = new Date(LIMIT_GUNCELLEME + 'T12:00:00Z');
+const sirali = [...ILLER].sort((a, b) => b.aylik[11] - a.aylik[11]);
+const enYuksek = sirali.slice(0, 3), enDusuk = sirali.slice(-3).reverse();
+const ist = ilBul('istanbul'), o = ornek(ist.aylik[11]);
+const faq = [
+  { q: 'Doğalgaz limiti nasıl belirleniyor?', a: 'EPDK, her il için son 5 yılın verilerine göre hane başına aylık ortalama doğal gaz tüketimini belirliyor. Kademe limiti bu ortalamanın %75 fazlası. Bu yüzden her ilin ve her ayın limiti farklı.' },
+  { q: 'Limit 1 metreküp aşılırsa ne olur?', a: 'O ayın tüketiminin tamamı Kademe-2 fiyatından faturalanır; yalnızca aşan kısım değil. BOTAŞ toptan fiyatı Kademe-1 için 10,625 TL/Sm³, Kademe-2 için 18 TL/Sm³.' },
+  { q: 'Fatura iki aya yayılıyorsa limit nasıl hesaplanır?', a: 'Her takvim ayı ayrı hesaplanır. Her ay için limit, o ayın günlük limiti ile okuma dönemindeki o aya ait gün sayısının çarpımıdır.' },
+  { q: 'Merkezi sistemli binalarda limit nasıl uygulanır?', a: 'Binanın toplam tüketimi daire sayısına bölünür ve hane başına düşen tüketim ilin limitiyle karşılaştırılır.' },
+  { q: 'Kimler kademeli tarifeden muaf?', a: 'İbadethaneler, cemevleri, Kur’an kursları ile münferit sayacı olan şehit aileleri ve muharip/malul gazi konutları uygulama dışında tutuluyor.' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Doğalgaz Limitleri 2026: 81 İl Kademe Sınırları', url, dateModified: guncel.toISOString(), inLanguage: 'tr-TR', isPartOf: { '@id': `${SITE.url}/#website` }, publisher: { '@id': `${SITE.url}/#organization` } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Doğalgaz limitleri', item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title="Doğalgaz Limitleri 2026: 81 İl Kasım ve Aralık Kademe Sınırları" seoTitle="Doğalgaz Limitleri 2026: 81 İl Aralık ve Kasım Tablosu" description="81 ilin Aralık ve Kasım 2026 doğalgaz kademe limitleri, günlük limitler, limit hesaplama aracı ve limit aşılırsa faturanın nasıl hesaplandığı. Kaynak: BOTAŞ." schema={schema}>
+<div class="dg">
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><span>Doğalgaz limitleri</span></nav>
+<h1>Doğalgaz Limitleri 2026: 81 İl Kasım ve Aralık Kademe Sınırları</h1>
+<p class="lead">Kademeli tarifede her ilin her ay için ayrı bir tüketim limiti var. Limiti aşarsanız o ayın tüketiminin tamamı daha pahalı Kademe-2 fiyatından faturalanıyor. İlinizin limitini aşağıdaki tablodan bulun ya da faturanızla hesaplayın.</p>
+<p class="meta">Son güncelleme: <time datetime={guncel.toISOString()}>{trDate(guncel)}</time> · Kaynak: BOTAŞ</p>
+
+<div class="short"><strong>Kısa cevap</strong><p>Aralık 2026'da en yüksek limit {enYuksek.map((i, n) => <>{n ? ', ' : ''}{i.il} ({tr(i.aylik[11])} Sm³)</>)}; en düşük limit {enDusuk.map((i, n) => <>{n ? ', ' : ''}{i.il} ({tr(i.aylik[11])} Sm³)</>)}. İstanbul'da Aralık limiti {tr(ist.aylik[11])}, Kasım limiti {tr(ist.aylik[10])} Sm³. BOTAŞ, 30 Ekim 2026'da Kasım limitini 81 ilde, Aralık limitini 79 ilde yükseltti.</p></div>
+
+<DogalgazHesap />
+
+<section class="sec">
+<h2 id="tablo">81 il doğalgaz limitleri tablosu (Kasım–Aralık 2026)</h2>
+<label class="dg-ara"><span class="sr">İl ara</span><input type="search" id="il-ara" placeholder="İl ara (ör. Bursa)" autocomplete="off"></label>
+<div class="dg-tablo">
+<table id="il-tablo">
+<thead><tr><th>İl</th><th>Kasım limiti (Sm³)</th><th>Aralık limiti (Sm³)</th><th>Aralık günlük (Sm³)</th></tr></thead>
+<tbody>
+{ILLER.map((i) => <tr data-il={i.il.toLocaleLowerCase('tr')}><td><a href={`/dogalgaz-limitleri/${i.slug}/`}>{i.il}</a></td><td>{tr(i.aylik[10])}</td><td><b>{tr(i.aylik[11])}</b></td><td>{tr(gunluk(i.aylik[11], 11))}</td></tr>)}
+</tbody>
+</table>
+</div>
+<p class="meta">İl adına tıklayarak o ilin 12 aylık limit tablosuna ve örnek hesaba ulaşabilirsiniz.</p>
+</section>
+
+<div class="prose">
+<h2>Doğalgaz limiti nasıl belirleniyor?</h2>
+<p>Kademeli fiyat uygulaması 4 Nisan 2026'da başladı. EPDK, her il için son beş yılın verilerine göre hane başına aylık ortalama doğalgaz tüketimini hesaplıyor; kademe limiti bu ortalamanın <strong>%75 fazlası</strong> olarak belirleniyor. Bu yüzden Ardahan ile Mersin'in, ya da aynı ilin Ocak ile Temmuz limitinin aynı olması beklenmez.</p>
+<p>Aylık limit, ayın gün sayısına bölünerek <strong>günlük limit</strong> bulunuyor. Okuma döneminiz tam bir takvim ayına denk gelmiyorsa, her ay için limit <em>günlük limit × o aya ait gün sayısı</em> olarak hesaplanıyor.</p>
+
+<h2>Limit aşılırsa fatura nasıl hesaplanır?</h2>
+<p>Bir ayın tüketimi o ayın limitini aşarsa, aşan kısım değil <strong>o ayın tüketiminin tamamı</strong> Kademe-2 fiyatından faturalanıyor. BOTAŞ'ın 4 Nisan 2026 tarifesinde konutlar için toptan fiyat Kademe-1'de {tr(KADEME_FIYAT.k1, 3)} TL/Sm³, Kademe-2'de {tr(KADEME_FIYAT.k2, 0)} TL/Sm³. Faturanızdaki birim fiyat, buna dağıtım bedeli ve vergiler eklendiği için daha yüksektir.</p>
+<p><strong>Örnek (İstanbul, Aralık):</strong> Limit {tr(ist.aylik[11])} Sm³. Ay boyunca {o.alt} Sm³ kullanan bir hanenin BOTAŞ payı yaklaşık {tr(o.altBedel, 0)} TL olur. {o.ust} Sm³ kullanan hane limiti birkaç metreküp aştığı için tüketiminin tamamı Kademe-2'den hesaplanır: yaklaşık {tr(o.ustBedel, 0)} TL. Aynı tüketim Kademe-1'de {tr(o.ustK1, 0)} TL tutardı.</p>
+
+<h2>Merkezi sistem, ön ödemeli sayaç ve muafiyetler</h2>
+<ul>
+<li><strong>Merkezi sistemli binalar:</strong> Binanın toplam tüketimi, sistemdeki daire sayısına bölünerek hane başına tüketim bulunuyor ve ilin limitiyle karşılaştırılıyor. Hesaplayıcıda “Hane sayısı” alanını kullanabilirsiniz.</li>
+<li><strong>Kapsam dışı olanlar:</strong> İbadethaneler, cemevleri, Kur’an kursları ile münferit sayacı olan şehit aileleri ve muharip/malul gazi konutları.</li>
+<li><strong>Faturada gösterim:</strong> Kademe-1 ve Kademe-2 tüketim miktarları ve bedelleri faturada ayrı ayrı gösteriliyor. Faturanızda Kademe-2 satırı varsa o ayın limitini aşmışsınız demektir.</li>
+</ul>
+
+<h2>Limiti aşmamak için ne yapabilirsiniz?</h2>
+<p>Günlük limitinizi bilmek en pratik yol: sayacınızı birkaç gün aynı saatte okuyup günlük tüketiminizi günlük limitle karşılaştırın. Kombi sıcaklığını düşürmek, gece tamamen kapatmak yerine kısmak ve ısı kaçaklarını kapatmak tüketimi belirgin şekilde azaltır. Ayrıntılar için: <a href="/kombi-kac-derecede-calistirilmali/">Kombi kaç derecede çalıştırılmalı?</a>, <a href="/kombi-gece-kapatilmali-mi/">Kombi gece kapatılmalı mı?</a>, <a href="/dogalgaz-faturasi-neden-yuksek-gelir/">Doğalgaz faturası neden yüksek gelir?</a> ve <a href="/dogalgaz-faturasi-nasil-dusurulur/">Doğalgaz faturası nasıl düşürülür?</a></p>
+</div>
+
+<section class="faq"><h2 id="sss">Sık sorulan sorular</h2>
+{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+</section>
+
+<aside class="tariff"><strong>Kaynaklar</strong>
+<p>Limitler BOTAŞ'ın yayımladığı resmi tablolardan alınmıştır. BOTAŞ limitleri güncellediğinde bu sayfa da güncellenir; kesin bilgi için resmi belgelere bakın.</p>
+<ul>{KAYNAKLAR.map((k) => <li><a href={k.url} target="_blank" rel="noopener">{k.ad}</a></li>)}</ul>
+</aside>
+</div>
+<script is:inline>
+(function(){var i=document.getElementById('il-ara');if(!i)return;var rows=document.querySelectorAll('#il-tablo tbody tr');i.addEventListener('input',function(){var q=i.value.toLocaleLowerCase('tr').trim();rows.forEach(function(r){r.hidden=q&&r.getAttribute('data-il').indexOf(q)<0})})})();
+</script>
+</Base>

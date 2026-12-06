@@ -163,3 +163,31 @@ picture{display:contents}
 .tariff{margin:24px 0;padding:16px 18px;border:1px solid #c9dccf;background:#f2f8f4;border-radius:12px;font-size:15px;line-height:1.55}
 .tariff strong:first-child{display:block;margin-bottom:6px;font-family:var(--head)}
 .tariff p{margin:0 0 6px}.tariff ul{margin:0;padding-left:20px}
+/* Doğalgaz limit sayfaları */
+.dg{max-width:900px}
+.dg h1{font-size:38px;line-height:1.15;margin:14px 0 10px;letter-spacing:-.5px}
+.dg-kartlar{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}
+.dg-kart{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fff;display:flex;flex-direction:column;gap:4px}
+.dg-kart span{font-size:13px;color:var(--soft)}.dg-kart b{font-family:var(--head);font-size:26px;color:var(--ink)}.dg-kart small{color:var(--muted)}
+.dg-kart.vurgu{background:#1F4D3A;border-color:#1F4D3A}.dg-kart.vurgu span,.dg-kart.vurgu small{color:#DCE7DF}.dg-kart.vurgu b{color:#fff}
+.dg-tablo{overflow-x:auto;margin:12px 0}
+.dg-tablo table{width:100%;border-collapse:collapse;font-size:15px}
+.dg-tablo th,.dg-tablo td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.dg-tablo th{font-size:13px;color:var(--soft);font-weight:600;background:#f7f7f4}
+.dg-tablo tr.guncel td{background:#f2f8f4}.dg-tablo tfoot td{font-weight:600}
+.dg-bar{width:40%;min-width:80px}.dg-bar span{display:block;height:10px;border-radius:6px;background:#9cc2ab}
+.dg-hesap{margin:28px 0;padding:20px;border:1px solid var(--line);border-radius:16px;background:#fbfaf6}
+.dg-hesap h2{margin:0 0 4px}
+.dg-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:14px 0}
+.dg-form label{display:flex;flex-direction:column;gap:5px;font-size:14px;font-weight:600}
+.dg-form small{font-weight:400;color:var(--soft)}
+.dg-form input,.dg-form select{font:inherit;font-weight:400;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;min-height:44px}
+.dg-ozet{padding:12px 14px;border-radius:10px;margin:8px 0}.dg-ozet.ok{background:#e8f3ec}.dg-ozet.bad{background:#fdecea}
+.dg-uyari{color:#a33}.k1{color:#1F6B45}.k2{color:#b3261e}
+.dg-not{font-size:13px;color:var(--soft);margin:10px 0 0}
+.dg-ara input{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;width:100%;max-width:320px;min-height:44px}
+.dg-iller{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.dg-iller a{padding:8px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:#fff}
+.dg-iller a small{color:var(--soft)}
+.dg-tum{margin:24px 0}.dg-tum summary{cursor:pointer;font-weight:600}
+@media(max-width:600px){.dg h1{font-size:28px}.dg-bar{display:none}.dg-bar-h{display:none}}
