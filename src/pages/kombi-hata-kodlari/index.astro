@@ -7,7 +7,7 @@ import { trDate } from '../../data/posts';
 const url = `${SITE.url}/kombi-hata-kodlari/`;
 const guncel = new Date(HATA_GUNCELLEME + 'T12:00:00Z');
 const detay = detayliKodlar();
-const title = 'Kombi Hata Kodları: Anlamları ve Evde Yapılabilecek Kontroller';
+const title = 'Kombi Hata Kodları ve Anlamları: Marka Marka Arıza Kodları Listesi';
 const desc = 'Kombi ekranındaki hata kodlarının ne anlama geldiğini marka marka anlatıyoruz. Servisi çağırmadan önce evde güvenle yapabileceğiniz kontroller ve reset adımları.';
 const faq = [
   { q: 'Kombi hata kodu verince ilk ne yapmalıyım?', a: 'Önce ekrandaki kodu ve markayı not edin. Ardından evde gaz olup olmadığını (ocağı yakarak), kombinin basınç göstergesini ve kombinin altındaki gaz vanasını kontrol edin. Bu üç kontrol, en sık görülen hataların büyük bölümünü açıklar.' },
@@ -23,7 +23,7 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title={title} seoTitle="Kombi Hata Kodları ve Çözümleri (Marka Marka Rehber)" description={desc} schema={schema}>
+<Base title={title} seoTitle="Kombi Hata Kodları ve Anlamları: Marka Marka Liste ve Çözüm" description={desc} schema={schema}>
 <div class="dg">
 <nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><span>Kombi hata kodları</span></nav>
 <h1>{title}</h1>
@@ -43,7 +43,7 @@ const schema = [
 </section>}
 
 <div class="prose">
-<h2>Hangi kod çıkarsa çıksın, önce bunlara bakın</h2>
+<h2>Kombi hata veriyor: servisi aramadan önce bunlara bakın</h2>
 <p>Kombi hatalarının büyük bölümü birkaç basit nedene dayanır. Servisi aramadan önce aşağıdaki kontrolleri yapmak hem zaman hem servis ücreti kazandırabilir.</p>
 <ol>
 <li><strong>Gaz geliyor mu?</strong> Ocağı yakmayı deneyin. Ocak da yanmıyorsa sorun sayaçta, vanada ya da bölgesel kesintidedir. Kartlı sayaçlarda kontörün bitip bitmediğine bakın.</li>

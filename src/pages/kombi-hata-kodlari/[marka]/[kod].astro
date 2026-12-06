@@ -15,7 +15,7 @@ const kodAd = `${m.marka} ${k.kod.replace('.', '')}`;
 const ilgiliHref = (i: { kod?: string; href?: string }) => i.href ?? `/kombi-hata-kodlari/${m.slug}/${i.kod}/`;
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description, url, mainEntityOfPage: url, dateModified: guncel.toISOString(), datePublished: guncel.toISOString(), inLanguage: 'tr-TR', author: { '@type': 'Organization', name: SITE.name, url: SITE.url }, publisher: { '@id': `${SITE.url}/#organization` }, isPartOf: { '@id': `${SITE.url}/#website` } },
-  { '@context': 'https://schema.org', '@type': 'HowTo', name: `${kodAd} hatası nasıl giderilir?`, step: d.adimlar.map((a, n) => ({ '@type': 'HowToStep', position: n + 1, name: a.baslik, text: a.metin })) },
+  { '@context': 'https://schema.org', '@type': 'HowTo', name: `${kodAd} arızası nasıl giderilir?`, step: d.adimlar.map((a, n) => ({ '@type': 'HowToStep', position: n + 1, name: a.baslik, text: a.metin })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
     { '@type': 'ListItem', position: 2, name: 'Kombi hata kodları', item: `${SITE.url}/kombi-hata-kodlari/` },
@@ -37,10 +37,10 @@ const schema = [
 </div>
 
 <div class="prose">
-<h2>{kodAd} hatası ne anlama gelir?</h2>
+<h2>{kodAd} hatası nedir, ne demek?</h2>
 <p>{d.giris}</p>
 
-<h2>{kodAd} hatasında adım adım yapılacaklar</h2>
+<h2>{kodAd} arızası nasıl giderilir?</h2>
 <ol>
 {d.adimlar.map((a) => <li><strong>{a.baslik}.</strong> {a.metin}</li>)}
 </ol>
@@ -49,7 +49,7 @@ const schema = [
 </div>
 
 <section class="sec">
-<h2>{kodAd} hatasının nedenleri</h2>
+<h2>{kodAd} hatası neden olur?</h2>
 <div class="dg-tablo">
 <table>
 <thead><tr><th>Olası neden</th><th>Nasıl anlaşılır?</th><th>Kim çözer?</th></tr></thead>
@@ -63,7 +63,7 @@ const schema = [
 <div class="prose">
 {d.kis && <><h2>{d.kis.baslik}</h2>{d.kis.metin.map((p) => <p>{p}</p>)}</>}
 
-<h2>Ne zaman servis çağırmalısınız?</h2>
+<h2>{kodAd} hatası geçmiyorsa ne yapmalı?</h2>
 <ul>{d.servis.map((s) => <li>{s}</li>)}</ul>
 <p>Servisi ararken ekrandaki kodu, kombinin modelini (kombinin altındaki ya da yanındaki etikette yazar) ve hangi kontrolleri yaptığınızı söylemeniz, sorunun daha hızlı bulunmasını sağlar.</p>
 

@@ -67,9 +67,9 @@ export const MARKALAR: Marka[] = [
       {
         kod: 'F.28', slug: 'f28', anlam: 'Çalışmaya başlarken ateşleme yapılamadı', evde: 'Kısmen',
         detay: {
-          title: 'Vaillant F28 Hata Kodu: Anlamı ve Adım Adım Çözümü',
-          seoTitle: 'Vaillant F28 Hatası Nedir, Nasıl Çözülür? (Kombi Yanmıyor)',
-          description: 'Vaillant kombide F28 hatası ateşlemenin başarısız olduğunu gösterir. Gaz vanası, kartlı sayaç, donmuş yoğuşma hortumu ve reset adımlarıyla evde neleri kontrol edebileceğinizi anlattık.',
+          title: 'Vaillant Kombi F28 Hatası Nedir? Arıza Nasıl Giderilir, Nasıl Resetlenir?',
+          seoTitle: 'Vaillant Kombi F28 Hatası Nedir, Nasıl Giderilir? (Reset)',
+          description: 'Vaillant kombi F28 hatası ne demek? F28, ateşlemenin başarısız olduğunu gösterir. Gaz vanası, kartlı sayaç, donmuş yoğuşma hortumu ve reset adımlarıyla evde neleri kontrol edebileceğinizi anlattık.',
           kisa: 'F28, kombinin brülörü yakmaya çalıştığı ama alev oluşmadığı anlamına gelir. En sık nedenler kapalı gaz vanası, kartlı sayaçta kontörün bitmesi, doğalgaz kesintisi ve soğuk havalarda donan yoğuşma hortumudur. Bunları kontrol edip reset tuşuna 3 saniyeden uzun basın. Hata tekrar ediyorsa sorun büyük olasılıkla ateşleme sistemindedir ve yetkili servis gerekir.',
           kartlar: [
             { etiket: 'Ne demek?', deger: 'Ateşleme başarısız', not: 'Kombi yanmaya başlayamadı' },
@@ -112,8 +112,8 @@ export const MARKALAR: Marka[] = [
             metin: 'F28 kombinin hiç yanamadığını, F29 ise kombinin yandıktan sonra çalışırken alevi kaybettiğini gösterir. Gaz kesintisi ve tıkalı yoğuşma hattı her ikisine de neden olabilir; F29’da ayrıca hatalı topraklama ve tıkalı baca da aranır. F27 ise tersi bir durumdur: brülör yanmıyorken kombi alev varmış gibi bir sinyal alır ve bu yalnızca servisin bakabileceği bir arızadır.',
           },
           sss: [
-            { q: 'Vaillant F28 hatası tehlikeli mi?', a: 'Hayır, F28 kombinin kendini koruma amaçlı kilitlemesidir; alev oluşmadığı için kombi gazı keser. Ancak ortamda gaz kokusu varsa elektrik düğmelerine dokunmayın, ana gaz vanasını kapatın, pencereleri açın ve 187 Doğalgaz Acil hattını arayın.' },
-            { q: 'F28 hatasında kaç kez reset atabilirim?', a: 'Vaillant kılavuzuna göre art arda en fazla 5 kez. Beşinci başarısız denemeden sonra ekranda “rE” hızlıca yanıp söner. Bu noktada sorunu reset çözmüyordur; servisi aramanız gerekir.' },
+            { q: 'Vaillant F28 ne demek, tehlikeli mi?', a: 'Hayır, F28 kombinin kendini koruma amaçlı kilitlemesidir; alev oluşmadığı için kombi gazı keser. Ancak ortamda gaz kokusu varsa elektrik düğmelerine dokunmayın, ana gaz vanasını kapatın, pencereleri açın ve 187 Doğalgaz Acil hattını arayın.' },
+            { q: 'Vaillant F28 hatası resetleme nasıl yapılır?', a: 'Önce gaz vanasını, sayacı ve yoğuşma hortumunu kontrol edin, sonra kombinin reset (arıza giderme) tuşunu 3 saniyeden uzun basılı tutun. Vaillant kılavuzuna göre art arda en fazla 5 kez denenebilir. Beşinci başarısız denemeden sonra ekranda “rE” hızlıca yanıp söner. Bu noktada sorunu reset çözmüyordur; servisi aramanız gerekir.' },
             { q: 'Kartlı sayaçta kontör bitince kombi F28 verir mi?', a: 'Evet. Yüklü miktar bitince sayaç vanası kapanır, kombiye gaz gitmez ve kombi ateşleme yapamadığı için F28 gösterir. Yükleme yapıp kartı takınca vana açılır, ardından reset tuşuyla kombiyi yeniden başlatabilirsiniz.' },
             { q: 'Ocak yanıyor ama kombi F28 veriyor, neden?', a: 'Gaz eve geliyor demektir. Önce kombinin altındaki gaz vanasının açık olduğundan emin olun, sonra yoğuşma hortumunu ve baca ucunu kontrol edin. Bunlar sorunsuzsa ateşleme elektrodu, sensör ya da gaz valfi arızalı olabilir; bu durumda servis gerekir.' },
             { q: 'Demirdöküm kombilerde de F28 aynı anlama mı geliyor?', a: 'Demirdöküm de Vaillant Group’a ait olduğu için bazı modellerinde benzer F kodları kullanılır. Yine de kodların anlamı modele göre değişebilir; kesin bilgi için kombinizin kullanma kılavuzundaki arıza kodları tablosuna bakın.' },

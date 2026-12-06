@@ -13,7 +13,7 @@ const guncel = new Date(HATA_GUNCELLEME + 'T12:00:00Z');
 const title = `${m.marka} Kombi Hata Kodları ve Anlamları`;
 const desc = `${m.marka} kombi arıza kodları tablosu: ${m.kodlar.slice(0, 5).map((k) => k.kod.replace('.', '')).join(', ')} ve diğer kodların anlamı, evde yapılabilecek kontroller, reset ve basınç ayarı.`;
 const faq = [
-  { q: `${m.marka} kombide reset nasıl atılır?`, a: m.reset },
+  { q: `${m.marka} kombi reset tuşu ne işe yarar, nasıl kullanılır?`, a: m.reset },
   { q: `${m.marka} kombi basıncı kaç bar olmalı?`, a: m.basinc },
   { q: `${m.marka} kombide hangi hataları kendim çözebilirim?`, a: `Düşük basınç, kapalı gaz vanası, kartlı sayaçta biten kontör, donmuş yoğuşma hortumu ve peteklerdeki hava gibi nedenlere bağlı hatalar çoğu zaman kullanıcı tarafından giderilebilir. Tablodaki “Evde çözülebilir mi?” sütunu bunu gösterir. Fan, kart, sensör ve gaz valfi arızaları yalnızca yetkili servisin işidir.` },
 ];
@@ -26,7 +26,7 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title={title} seoTitle={`${m.marka} Kombi Hata Kodları: Tüm Arıza Kodları ve Çözümleri`} description={desc} schema={schema}>
+<Base title={title} seoTitle={`${m.marka} Kombi Hata Kodları ve Anlamları: F28, F22, F29 Ne Demek?`} description={desc} schema={schema}>
 <div class="dg">
 <nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href="/kombi-hata-kodlari/">Kombi hata kodları</a><span>›</span><span>{m.marka}</span></nav>
 <h1>{title}</h1>
@@ -34,7 +34,7 @@ const schema = [
 <p class="meta">Son güncelleme: <time datetime={guncel.toISOString()}>{trDate(guncel)}</time> · Kaynak: {m.marka} Türkçe kullanma kılavuzları</p>
 
 <section class="sec">
-<h2 id="tablo">{m.marka} arıza kodları tablosu</h2>
+<h2 id="tablo">{m.marka} kombi hata kodları listesi</h2>
 <div class="dg-tablo">
 <table>
 <thead><tr><th>Kod</th><th>Anlamı</th><th>Evde çözülebilir mi?</th></tr></thead>
@@ -47,14 +47,14 @@ const schema = [
 </section>
 
 <div class="prose">
-<h2>{m.marka} kombide reset nasıl yapılır?</h2>
+<h2>{m.marka} kombi reset nasıl yapılır?</h2>
 <p>{m.reset}</p>
 <p>Reset, arızanın nedenini ortadan kaldırmaz; yalnızca kombiye yeniden deneme şansı verir. Bu yüzden önce gaz vanasını, basıncı ve (yoğuşmalı modellerde) yoğuşma hortumunu kontrol edip sonra reset atın.</p>
 
 <h2>{m.marka} kombi basıncı kaç bar olmalı?</h2>
 <p>{m.basinc} Basınç düşükse kombinin altındaki doldurma musluğunu yavaşça açıp göstergeyi izleyerek tamamlayın, hedef değere gelince musluğu kapatın. Basınç birkaç günde bir yeniden düşüyorsa tesisatta ya da kombide kaçak olabilir: <a href="/kombi-basinci-surekli-dusuyor/">Kombi basıncı sürekli düşüyor</a>.</p>
 
-<h2>Hangi durumda servis çağırmalısınız?</h2>
+<h2>{m.marka} kombi hata veriyor, ne zaman servis çağırmalı?</h2>
 <ul>
 <li>Tabloda “Hayır” yazan bir kod görüyorsanız.</li>
 <li>Kontrolleri yaptığınız hâlde hata her resetten sonra geri geliyorsa.</li>
