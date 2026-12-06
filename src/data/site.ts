@@ -4,7 +4,7 @@ export const SITE = {
   url: 'https://cozumevde.com',
   description: 'Temizlik, mutfak, düzen, tasarruf, bakım ve bitki bakımı için evde denenmiş, sade ve uygulanabilir çözümler.',
   email: 'iletisim@cozumevde.com',
-  adsenseClient: '', // ör. 'ca-pub-1234567890123456'
+  adsenseClient: 'ca-pub-8414106650708348', // ör. 'ca-pub-1234567890123456'
   // Arama motoru doğrulama kodları (yalnızca content="..." içindeki değer)
   verify: { google: '', bing: '', yandex: '' },
   // Sitenin doğrulanmış sosyal profilleri (ör. 'https://www.pinterest.com/kullaniciadi/'). Yalnızca gerçekten size ait profilleri yazın.
