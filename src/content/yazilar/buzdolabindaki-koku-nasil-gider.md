@@ -1,13 +1,12 @@
 ---
-title: 'Buzdolabı Kokusu Nasıl Giderilir? Neden Olur, Kalıcı Çözüm'
+title: 'Buzdolabındaki Koku Nasıl Gider? 6 Adımda Kalıcı Çözüm'
 slug: buzdolabindaki-koku-nasil-gider
 description: >-
-  Buzdolabındaki kötü koku nereden gelir, kalıcı nasıl gider? Karbonatlı
-  temizlik, conta ve tahliye deliği bakımı, koku emiciler, koku geçmezse
-  yapılacaklar.
+  Buzdolabındaki koku çoğu zaman tıkalı tahliye deliğinden ya da contadan
+  gelir. Karbonatla temizlik ve koku emicilerle 6 adımda kalıcı çözüm.
 category: mutfak
 date: 2026-11-29
-updated: 2026-12-04
+updated: 2026-12-06
 draft: false
 image: /images/pexels-polina-tankilevitch-4443442.jpg
 imageAlt: Temiz cam raflarında sebze, meyve ve meyve suyu şişeleri duran buzdolabının içi
@@ -39,7 +38,9 @@ faq:
       Uzun kesintide iç sıcaklık yükselir, gıdalar bozulmaya başlar ve
       dondurucudaki buzlar erirken sıvılar raflara akabilir. Kesintiden sonra
       şüpheli gıdaları atın, dökülen sıvıları temizleyin ve içini karbonatlı
-      suyla silin.
+      suyla silin. Kapağı açılmayan bir buzdolabı gıdaları yaklaşık 4 saat
+      güvenli tutar; daha uzun kesintilerde et, süt ürünleri ve pişmiş
+      yemekleri atmak en güvenlisidir.
 imageCredit: "Polina Tankilevitch / Pexels"
 ---
 Buzdolabının kapağını açınca gelen kötü koku genellikle unutulmuş bir yiyecekten, dökülen sıvılardan ya da tıkanmış tahliye deliğinden kaynaklanır. Koku gidericiler sorunu çözmekten ziyade kokunun üzerini örter, bundan dolayı kokunun kaynağının tespit edilmesi ve gerekli temizliğin yapılması oldukça önemlidir.

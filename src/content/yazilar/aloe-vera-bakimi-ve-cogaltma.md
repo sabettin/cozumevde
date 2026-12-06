@@ -1,12 +1,12 @@
 ---
-title: 'Aloe Vera Bakımı Nasıl Yapılır? Evde Yetiştirme ve Çoğaltma'
+title: 'Aloe Vera Bakımı: Ne Sıklıkla Sulanır, Nasıl Çoğaltılır?'
 slug: aloe-vera-bakimi-ve-cogaltma
-description: Aloe vera ne sıklıkla sulanır, ne kadar güneş ister, hangi toprağı
-  sever? Yaprak sorunlarının nedenleri, saksı değişimi ve yavrudan çoğaltma
-  adımları.
+description: >-
+  Aloe vera ne sıklıkla sulanır, yaprakları neden yumuşar ya da kahverengileşir?
+  Doğru ışık, toprak ve yavrudan çoğaltma adımlarıyla sağlıklı aloe yetiştirin.
 category: bitki
 date: 2026-11-29
-updated: 2026-12-04
+updated: 2026-12-06
 draft: false
 image: /images/aloe-vera-bakimi-ve-cogaltma.webp
 imageAlt: Pencere önünde toprak saksıda aloe vera ve yanında yavrusundan
