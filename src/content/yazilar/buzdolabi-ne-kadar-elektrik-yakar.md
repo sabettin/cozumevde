@@ -81,7 +81,7 @@ Değerler modele göre değişir. 2021'den sonra enerji etiketi A-G ölçeğiyle
 5. Buzlukta 5 mm'den kalın buz biriktirmeyin.
 6. Bunların haricinde bir sorun yaşıyorsanız yetkili servise başvurunuz. 
 
-Ayrıntılı öneriler için [Buzdolabının Elektrik Tüketimini Azaltmanın Yolları](/buzdolabinin-elektrik-tuketimini-azaltmanin-yollari/) yazımıza bakın. Buzdolabınız yeterince soğutmuyorsa ve sürekli çalışıyorsa [Buzdolabı Soğutmuyor: Ne Yapmalıyım?](/buzdolabi-sogutmuyor-ne-yapmali/) yazımızdaki kontrolleri yapın.
+Ayrıntılı öneriler için [Buzdolabının Elektrik Tüketimini Azaltmanın Yolları](/buzdolabinin-elektrik-tuketimini-azaltmanin-yollari/) yazımıza bakın. Buzlukta kalın buz birikiyorsa buzdolabı daha uzun çalışır; [buzluk buzlanıyor](/buzluk-buzlaniyor/) yazımızdaki kontrolleri yapın. Buzdolabınız yeterince soğutmuyorsa ve sürekli çalışıyorsa [Buzdolabı Soğutmuyor: Ne Yapmalıyım?](/buzdolabi-sogutmuyor-ne-yapmali/) yazımıza bakın.
 
 ## Eski buzdolabını değiştirmeye değer mi?
 

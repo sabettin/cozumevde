@@ -93,3 +93,5 @@ Evden çalışanlar için bilgisayar, monitör, yazıcı ve hoparlörler gün so
 ## Evinizdeki bekleme tüketimini hesaplamak
 
 Bir enerji ölçer ile her cihazın bekleme tüketimini watt olarak ölçtükten sonra bu değerleri toplayın. Toplam watt değerini günde bekleme modunda kaldığı saat sayısıyla ve yıl içindeki gün sayısıyla çarparak yıllık tüketimi yaklaşık olarak bulabilirsiniz. Bu basit hesap, hangi cihazları kapatmanın en çok işe yarayacağını gösterir ve tasarruf önlemlerinin önceliğini belirlemenize yardım eder.
+
+Bulduğunuz kWh değerini TL'ye çevirmek için [elektrik faturası nasıl hesaplanır](/elektrik-faturasi-nasil-hesaplanir/) yazımızdaki hesabı kullanabilirsiniz. Diğer tasarruf yolları için [elektrik faturasını düşürmenin 15 pratik yolu](/evde-elektrik-faturasini-dusurmenin-15-pratik-yolu/) yazımıza bakın.

@@ -72,3 +72,5 @@ Arıza kodunun anlamını kombinizin kullanım kılavuzundan ya da üreticinin d
 - [Kombi çalışıyor ama petekler ısınmıyor: 7 sebep](/kombi-calisiyor-ama-petekler-isinmiyor/)
 - [Kombiden ses gelmesi normal mi?](/kombiden-ses-gelmesi/)
 - [Kombi sürekli kapanıp açılıyor: nedenleri ve çözümü](/kombi-surekli-kapanip-aciliyor/)
+
+Sıcak suyu elektrikli termosifonla sağlıyorsanız [elektrikli termosifon tasarrufu](/elektrikli-termosifon-tasarrufu-nasil-yapilir/) yazımıza bakabilirsiniz.
