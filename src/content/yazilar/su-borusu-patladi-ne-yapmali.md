@@ -1,9 +1,9 @@
 ---
-title: 'Boru Patladı, Ne Yapmalıyım? İlk 10 Dakikada Yapılacaklar'
-slug: boru-patladi-ne-yapmaliyim
+title: 'Evde Su Borusu Patladı, Ne Yapmalıyım? Lavabo, Kombi ve Duvar İçi'
+slug: su-borusu-patladi-ne-yapmali
 description: >-
-  Evde su borusu patladığında ilk ne yapılmalı? Ana vana, elektrik, hasarı
-  azaltma, kimi arayacağınız ve sigortanın masrafı karşılayıp karşılamadığı.
+  Evde su borusu patladı mı? Lavabo altı, kombi altı, duvar içi, kalorifer ve
+  sayaç borusu için ilk yapılacaklar, kimi aramalı ve sigorta öder mi?
 category: bakim-onarim
 date: '2026-12-07T19:00'
 updated: '2026-12-06'
@@ -29,7 +29,7 @@ faq:
       sigortanızda üçüncü kişilere karşı sorumluluk teminatı varsa komşunun hasarı
       da karşılanabilir.
 ---
-Boru patladığında yapılacak ilk iş **ana su vanasını kapatmaktır**. Su elektrik prizlerine, uzatma kablolarına ya da cihazlara ulaştıysa hemen ardından sigortayı indirin. Su durduktan sonra hasarı azaltmaya, fotoğraflamaya ve tesisatçı çağırmaya geçebilirsiniz. Kışın patlamaların çoğu donan boruların çözülmesiyle ortaya çıkar.
+Evde su borusu patladığında yapılacak ilk iş **ana su vanasını kapatmaktır**. Su elektrik prizlerine, uzatma kablolarına ya da cihazlara ulaştıysa hemen ardından sigortayı indirin. Su durduktan sonra hasarı azaltmaya, fotoğraflamaya ve tesisatçı çağırmaya geçebilirsiniz. Kışın patlamaların çoğu donan boruların çözülmesiyle ortaya çıkar.
 
 > ✍️ **[SENİN NOTUN]** Sen ya da bir tanıdığın evde su patlaması yaşadınız mı? Ne oldu, ilk ne yaptınız, ne öğrendiniz? Kısa bir deneyim buraya çok değer katar.
 
@@ -60,6 +60,36 @@ Kova, havlu ve paspasla suyu toplayın. Halı, elektronik cihaz ve belgeleri ıs
 Sigorta başvurusu için patlayan boruyu, ıslanan zemini, eşyaları ve tavan-duvar lekelerini temizlemeden önce fotoğraflayın ya da videoya alın.
 
 > ✍️ **[SENİN NOTUN]** Buraya kendi pratik bir ipucunu ekleyebilirsin (ör. ana vananın yerini öğrenmek için evde yaptığın bir işaretleme).
+
+## Hangi boru patladı? Yerine göre ne yapılır?
+
+### Lavabo ya da evye altındaki boru
+
+Sorun çoğu zaman borunun kendisinde değil, lavaboya su getiren spiral hortumda ya da bağlantı somununda olur. Lavabonun altında, duvardan çıkan küçük ara vanaları (sıcak ve soğuk) kapatmanız yeterlidir; ana vanaya gerek kalmayabilir. Spiral hortum hırdavatçıda ucuza bulunur ve kolayca değiştirilir.
+
+### Kombinin altındaki boru
+
+Kombinin altında gaz, soğuk su, sıcak su, kalorifer gidiş ve dönüş boruları bulunur. Önce kombiyi kapatın ve elektriğini kesin. Su soğuk su hattından geliyorsa kombinin altındaki soğuk su vanasını kapatın; sıcak su ya da kalorifer hattıysa gidiş-dönüş vanalarını kapatıp yetkili servisi çağırın. Sıcak suya dokunmayın. Gaz kokusu alıyorsanız hiçbir elektrik düğmesine dokunmadan dışarı çıkıp 187'yi arayın.
+
+### Duvarın ya da zeminin içindeki boru
+
+Duvarda ıslaklık, kabarma ya da zeminde su birikmesi görüyorsanız patlama sıva içindedir. Ana vanayı kapatın ve kırmaya kendiniz başlamayın; tesisatçı cihazla kaçağın yerini bulur. Su elektrik prizlerine yakınsa sigortayı indirin.
+
+### Kalorifer ya da petek borusu
+
+Kombiyi kapatın, sızan peteğin iki vanasını da kapatın. Bu su sıcak ve kirli olabilir, zemine ve halıya leke yapar. Kalorifer hattı boşaldıysa tamirden sonra kombi basıncını yeniden doldurmanız gerekir.
+
+### Balkondaki ya da dış cephedeki boru
+
+Kışın en sık patlayan borular bunlardır. Ana vanayı kapatın, borunun ara vanası varsa onu da kapatın. Donma kaynaklıysa boru çözüldükçe sızıntı artar; tesisatçı gelene kadar vanayı açmayın.
+
+### Sayaçtaki ya da sayaçtan önceki boru
+
+Patlama sayacın kendisinde ya da sayaçtan önceki şebeke hattındaysa sorumluluk su idaresindedir. Sayaçtan önceki vanayı kapatabiliyorsanız kapatın ve 185 ALO Su Arıza'yı arayın.
+
+### Ortak kolon (bina ana borusu)
+
+Su yukarıdan ya da ortak alandan geliyorsa sorun binanın ana kolonundadır. Bina yöneticisine haber verin; ana kolon vanası genellikle bodrum ya da su deposu yanındadır.
 
 ## Kimi aramalısınız?
 
