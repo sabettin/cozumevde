@@ -26,11 +26,11 @@ if (kind === 'post') {
   related = posts.filter((p: Post) => p !== entry && p.data.category === d.category).slice(0, 4);
   if (related.length < 3) related = [...related, ...posts.filter((p: Post) => p !== entry && !related.includes(p))].slice(0, 4);
   midPost = posts.find((p: Post) => p !== entry && p.data.category === d.category && !related.includes(p)) || related[3] || null;
-  const author = { '@type': 'Person', name: authorData.name, url: `${SITE.url}/yazar/${authorData.slug}/` };
+  const author = { '@type': 'Person', '@id': `${SITE.url}/yazar/${authorData.slug}/#person`, name: authorData.name, url: `${SITE.url}/yazar/${authorData.slug}/` };
   schema = [
     { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description,
       image: d.image ? [new URL(d.image, SITE.url).href] : undefined, datePublished: d.date.toISOString(),
-      dateModified: (d.updated && d.updated > d.date ? d.updated : d.date).toISOString(), author, publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url, logo: { '@type': 'ImageObject', url: `${SITE.url}/logo.png`, width: 512, height: 512 } },
+      dateModified: (d.updated && d.updated > d.date ? d.updated : d.date).toISOString(), author, publisher: { '@type': 'Organization', '@id': `${SITE.url}/#organization`, name: SITE.name, url: SITE.url + '/', logo: { '@type': 'ImageObject', url: `${SITE.url}/logo.png`, width: 512, height: 512 } },
       mainEntityOfPage: url },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
@@ -44,9 +44,15 @@ if (kind === 'post') {
     mainEntity: d.faq.map((f: any) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
 }
 const h2s = headings.filter((h) => h.depth === 2);
+// Kombi / doğalgaz / petek yazılarında standart güvenlik kutusu
+const gasTopic = kind === 'post' && /kombi|doğalgaz|dogalgaz|petek|şofben|sofben/i.test(`${postSlugOf(entry)} ${d.title}`);
+function postSlugOf(e: any) { return e.data?.slug || e.id; }
+const pageType: Record<string, string> = { hakkimizda: 'AboutPage', iletisim: 'ContactPage' };
+const pageSchema = kind === 'page' ? [{ '@context': 'https://schema.org', '@type': pageType[entry.id] || 'WebPage', name: d.title, url, isPartOf: { '@id': `${SITE.url}/#website` }, about: { '@id': `${SITE.url}/#organization` } }] : [];
+const altOf = (p: any) => (p.imageAlt && p.imageAlt.trim().split(/\s+/).length >= 3 ? p.imageAlt : p.title);
 ---
 {kind === 'page' ? (
-<Base title={d.title} description={d.description}>
+<Base title={d.title} description={d.description} schema={pageSchema}>
 <article class="page prose">
 <h1>{d.title}</h1>
 {d.updated && <p class="meta">Son güncelleme: {trDate(d.updated)}</p>}
@@ -54,7 +60,7 @@ const h2s = headings.filter((h) => h.depth === 2);
 </article>
 </Base>
 ) : (
-<Base title={d.title} description={d.description} image={d.image} type="article" schema={schema} published={d.date} modified={d.updated && d.updated > d.date ? d.updated : d.date}>
+<Base title={d.title} seoTitle={d.seoTitle} description={d.seoDescription || d.description} image={d.image} type="article" schema={schema} published={d.date} modified={d.updated && d.updated > d.date ? d.updated : d.date}>
 <div class="post-wrap">
 <article class="post">
 <nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href={`/kategori/${d.category}/`}>{cat?.name}</a></nav>
@@ -66,7 +72,7 @@ const h2s = headings.filter((h) => h.depth === 2);
 </div>
 {d.image && (
 <figure class="cover">
-<div class="ph"><img src={d.image} alt={d.imageAlt || d.title} fetchpriority="high"></div>
+<div class="ph"><img src={d.image} alt={altOf(d)} fetchpriority="high"></div>
 <figcaption>{d.imageType === 'temsili' ? 'Temsili görsel (yapay zekâ ile oluşturulmuştur)' : d.imageType === 'stok' ? `Görsel: ${d.imageCredit || 'Pexels'}` : `Fotoğraf: ${authorData.name}`}</figcaption>
 </figure>
 )}
@@ -84,6 +90,14 @@ const h2s = headings.filter((h) => h.depth === 2);
 <nav class="toc" aria-label="İçindekiler"><strong style="font-family:var(--head)">İçindekiler</strong>
 <ol>{h2s.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav>
 )}
+{gasTopic && (
+<aside class="safety" role="note"><strong>⚠️ Güvenlik notu</strong>
+<ul>
+<li>Gaz kokusu alırsanız elektrik düğmelerine dokunmayın, ateş yakmayın; vanayı kapatıp pencereleri açın, binadan çıkın ve <b>187 Doğalgaz Acil</b> hattını arayın.</li>
+<li>Baş ağrısı, baş dönmesi, mide bulantısı ya da uyku hâli gibi belirtiler <b>karbonmonoksit</b> zehirlenmesine işaret edebilir. Ortamı hemen havalandırıp terk edin ve <b>112</b>'yi arayın. Kombinin bulunduğu yerde bir karbonmonoksit dedektörü bulundurmanız iyi olur.</li>
+<li>Kombinin kasasını açmayın; iç parçalara, gaz ve baca bağlantılarına yalnızca <b>yetkili servis</b> müdahale etmelidir. Bu yazıdaki adımlar kullanıcının güvenle yapabileceği kontrollerle sınırlıdır.</li>
+</ul></aside>
+)}
 <div class="prose"><Content /></div>
 {midPost && (
 <aside class="readnext"><span>📌 Şunu da okuyun</span><a href={postUrl(midPost)}>{midPost.data.title}</a></aside>
@@ -97,7 +111,7 @@ const h2s = headings.filter((h) => h.depth === 2);
 <section class="also"><h2>Bunlar da işinize yarayabilir</h2>
 <div class="also-grid">{related.slice(0, 3).map((p) => (
 <a href={postUrl(p)} class="also-card">
-<div class="ph">{p.data.image && <img src={p.data.image} alt={p.data.imageAlt || p.data.title} loading="lazy" decoding="async">}</div>
+<div class="ph">{p.data.image && <img src={p.data.image} alt={altOf(p.data)} loading="lazy" decoding="async" data-sizes="(max-width: 760px) 100vw, 260px">}</div>
 <span class="kicker">{catBySlug(p.data.category)?.name}</span>
 <strong>{p.data.title}</strong>
 </a>

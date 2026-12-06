@@ -5,11 +5,12 @@ description: >-
   Doğalgaz faturası neden yüksek geldi? Kademe-2'ye geçiş, iki aya yayılan okuma
   dönemi, tahmini fatura, kombi ayarı ve ısı kaçağı dahil 12 neden; faturayı 5
   dakikada kontrol etme ve itiraz yolu.
+seoDescription: "Doğalgaz faturası neden yüksek geldi? Kademe geçişi, uzun okuma dönemi, tahmini fatura ve ısı kaçağı dahil 12 neden; kontrol ve itiraz yolu."
 category: tasarruf
 date: 2026-12-06T12:00
 updated: 2026-12-05
 draft: false
-image: /images/doğalgaz fatura.jpg
+image: /images/dogalgaz-fatura.jpg
 imageAlt: Yüksek gelen doğalgaz faturası ve sayaç endeksinin karşılaştırılması
 imageType: stok
 shortAnswer: >-

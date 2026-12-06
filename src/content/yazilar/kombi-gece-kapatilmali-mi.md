@@ -5,6 +5,7 @@ description: >-
   Kombi gece kapatılmalı mı, kısılmalı mı? Hangisinin daha az gaz yaktığı,
   evinize göre doğru seçim tablosu, gece kaç derece olmalı, evden çıkarken ne
   yapmalı ve kendi evinizde sayaçla nasıl test edersiniz.
+seoDescription: "Kombi gece kapatılmalı mı, kısılmalı mı? Hangisi daha az gaz yakar, gece kaç derece olmalı, evden çıkarken ne yapmalı, sayaçla nasıl test edilir."
 category: tasarruf
 date: 2026-12-06T18:00
 updated: 2026-12-05

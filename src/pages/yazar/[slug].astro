@@ -6,7 +6,8 @@ import { SITE } from '../../data/site';
 import a from '../../data/yazar.json';
 export function getStaticPaths() { return [{ params: { slug: a.slug } }]; }
 const posts = await getPosts();
-const schema = [{ '@context': 'https://schema.org', '@type': 'Person', name: a.name, url: `${SITE.url}/yazar/${a.slug}/`, description: a.short }];
+const schema = [{ '@context': 'https://schema.org', '@type': 'ProfilePage', url: `${SITE.url}/yazar/${a.slug}/`, isPartOf: { '@id': `${SITE.url}/#website` },
+  mainEntity: { '@type': 'Person', '@id': `${SITE.url}/yazar/${a.slug}/#person`, name: a.name, url: `${SITE.url}/yazar/${a.slug}/`, description: a.short, worksFor: { '@id': `${SITE.url}/#organization` } } }];
 ---
 <Base title={`${a.name} — Yazar`} description={a.short} schema={schema}>
 <div class="author-box" style="margin-top:0;max-width:760px">

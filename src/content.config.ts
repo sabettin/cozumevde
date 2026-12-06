@@ -20,6 +20,8 @@ const yazilar = defineCollection({
     title: z.string(),
     slug: z.string().optional(),
     description: z.string(),
+    seoTitle: z.string().optional().nullable(),
+    seoDescription: z.string().optional().nullable(),
     category: z.enum(['temizlik', 'mutfak', 'duzen-depolama', 'tasarruf', 'bakim-onarim', 'bitki']),
     date: trDateField,
     updated: trDateField.optional().nullable(),

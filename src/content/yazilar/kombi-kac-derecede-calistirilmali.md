@@ -5,6 +5,7 @@ description: >-
   Kombi kaç derece olmalı? Dış havaya göre petek suyu sıcaklığı tablosu, oda oda
   ideal sıcaklık, sıcak su ayarı, termostatlı ve termostatsız kombi ayarı ile
   faturayı şişiren 6 hata.
+seoDescription: "Kombi kaç derece olmalı? Dış havaya göre petek suyu tablosu, oda oda ideal sıcaklık, sıcak su ayarı ve faturayı şişiren 6 hata."
 category: tasarruf
 date: 2026-12-06T15:00
 updated: 2026-12-05

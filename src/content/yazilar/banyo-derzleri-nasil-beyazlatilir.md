@@ -5,6 +5,7 @@ description: >-
   Kararmış banyo derzlerini karbonat macunu, oksijenli ağartıcı ve küf için
   seyreltilmiş çamaşır suyuyla beyazlatma adımları. Derzlerin tekrar kararmaması
   için öneriler.
+seoDescription: "Kararmış banyo derzlerini karbonat macunu, oksijenli ağartıcı ve seyreltilmiş çamaşır suyuyla beyazlatma adımları; tekrar kararmayı önleme."
 category: temizlik
 date: 2026-11-30
 updated: 2026-11-30

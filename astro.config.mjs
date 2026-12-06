@@ -55,11 +55,13 @@ const optimizeImages = () => ({
           const i = info[decodeURI(src)] || info[src];
           if (!i) return m;
           let attrs = pre + 'src="' + src + '"' + post;
+          let sizes = '(max-width: 820px) 100vw, 820px';
+          attrs = attrs.replace(/\s*data-sizes="([^"]*)"/, (_, v) => { sizes = v; return ''; });
           if (!/\swidth=/.test(' ' + attrs)) attrs += ` width="${i.w}" height="${i.h}"`;
           if (!/loading=|fetchpriority=/.test(attrs)) attrs += ' loading="lazy" decoding="async"';
           const set = i.small ? `${i.small} 800w, ${i.webp} ${i.w}w` : `${i.webp} ${i.w}w`;
           if (src.toLowerCase().endsWith('.webp') && !i.small) return `<img ${attrs}>`;
-          return `<picture><source type="image/webp" srcset="${set}" sizes="(max-width: 820px) 100vw, 820px"><img ${attrs}></picture>`;
+          return `<picture><source type="image/webp" srcset="${set}" sizes="${sizes}"><img ${attrs}></picture>`;
         });
         if (outHtml !== html) await writeFile(h, outHtml);
       }

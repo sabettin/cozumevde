@@ -4,6 +4,7 @@ slug: aloe-vera-bakimi-ve-cogaltma
 description: Aloe vera ne sıklıkla sulanır, ne kadar güneş ister, hangi toprağı
   sever ve yavrularından nasıl çoğaltılır? Kolay bakım rehberi ve dikkat
   edilmesi gerekenler.
+seoTitle: "Aloe Vera Bakımı ve Çoğaltma Rehberi"
 category: bitki
 date: 2026-11-29
 updated: 2026-11-29

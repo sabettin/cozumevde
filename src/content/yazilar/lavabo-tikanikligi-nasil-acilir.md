@@ -5,6 +5,7 @@ description: >-
   Banyo ve mutfak lavabosu tıkanınca evde deneyebileceğiniz 5 yöntem: sıcak su,
   karbonat ve sirke, vantuz, sifon temizliği ve spiral. Kimyasal kullanırken
   dikkat edilecekler.
+seoDescription: "Tıkanan lavaboyu evde açmanın 5 yolu: sıcak su, karbonat ve sirke, vantuz, sifon temizliği ve spiral. Kimyasal kullanırken dikkat edilecekler."
 category: bakim-onarim
 date: 2026-11-29
 updated: 2026-11-30

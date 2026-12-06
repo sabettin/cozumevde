@@ -18,26 +18,29 @@ popular = [...popular, ...left.filter((p) => !popular.includes(p))].slice(0, 5);
 const fresh = left.filter((p) => !popular.includes(p));
 const latest = (fresh.length >= 6 ? fresh : rest).slice(0, 9);
 const cats = await activeCategories();
-const schema = [{ '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url + '/',
-  logo: { '@type': 'ImageObject', url: SITE.url + '/logo.png', width: 512, height: 512 }, email: SITE.email }, { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url + '/',
+const altOf = (d: any) => (d.imageAlt && d.imageAlt.trim().split(/\s+/).length >= 3 ? d.imageAlt : d.title);
+const schema = [{ '@context': 'https://schema.org', '@type': 'Organization', '@id': SITE.url + '/#organization', name: SITE.name, url: SITE.url + '/',
+  description: SITE.description, logo: { '@type': 'ImageObject', url: SITE.url + '/logo.png', width: 512, height: 512 }, email: SITE.email, sameAs: SITE.sameAs },
+  { '@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE.url + '/#website', name: SITE.name, url: SITE.url + '/', inLanguage: 'tr-TR', publisher: { '@id': SITE.url + '/#organization' },
   potentialAction: { '@type': 'SearchAction', target: SITE.url + '/ara/?q={q}', 'query-input': 'required name=q' } }];
 ---
 <Base title={SITE.name} schema={schema}>
+{hero && <h1 class="home-h1">Ev ve yaşam için pratik çözümler</h1>}
 {hero ? (
 <section class="hero">
 <aside class="side side-new">
 <h2>Son yazılar</h2>
 {newest.map((p) => (
 <a href={postUrl(p)} class="mini">
-<div class="ph">{p.data.image && <img src={p.data.image} alt={p.data.imageAlt || p.data.title} loading="lazy">}</div>
+<div class="ph">{p.data.image && <img src={p.data.image} alt={altOf(p.data)} loading="lazy" decoding="async" data-sizes="120px">}</div>
 <span><strong>{p.data.title}</strong><small class="meta"><time datetime={p.data.date.toISOString()}>{trDate(p.data.date)}</time></small></span>
 </a>
 ))}
 </aside>
 <a href={postUrl(hero)} class="hero-main">
-<div class="ph">{hero.data.image && <img src={hero.data.image} alt={hero.data.imageAlt || hero.data.title} fetchpriority="high">}</div>
+<div class="ph">{hero.data.image && <img src={hero.data.image} alt={altOf(hero.data)} loading="eager" fetchpriority="high" data-sizes="(max-width: 900px) 100vw, 560px">}</div>
 <span class="kicker">{catBySlug(hero.data.category)?.name} · Öne çıkan</span>
-<h1>{hero.data.title}</h1>
+<h2 class="hero-title">{hero.data.title}</h2>
 <p>{hero.data.description}</p>
 <span class="meta"><time datetime={hero.data.date.toISOString()}>{trDate(hero.data.date)}</time> · {authorData.name} · {readMin(hero)} dk okuma</span>
 </a>

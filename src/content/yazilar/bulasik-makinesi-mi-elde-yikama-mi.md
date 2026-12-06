@@ -5,6 +5,7 @@ description: >-
   Bulaşık makinesi mi, elde yıkama mı daha tasarruflu? Su ve enerji
   karşılaştırması, makineyi verimli kullanma ve elde yıkamada tasarruf
   yöntemleri.
+seoTitle: "Bulaşık Makinesi mi, Elde Yıkama mı? Hangisi Tasarruflu?"
 category: tasarruf
 date: '2026-12-05T12:00'
 updated: 2026-11-30

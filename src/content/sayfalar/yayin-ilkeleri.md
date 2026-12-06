@@ -32,7 +32,7 @@ Temizlik ürünlerinin karıştırılması, elektrik, doğalgaz ve kombi gibi ri
 ## Güncelleme ve düzeltme
 
 - Yazılar gerektiğinde güncellenir; güncelleme tarihi yazının başında gösterilir.
-- Bir yazıda hata fark ederseniz [İletişim](/iletisim/) sayfasından ya da iletisim@cozumevde.com adresinden bize yazabilirsiniz. Doğrulanan hatalar en kısa sürede düzeltilir.
+- Bir yazıda hata fark ederseniz [İletişim](/iletisim/) sayfasından ya da <!--email_off-->iletisim@cozumevde.com<!--/email_off--> adresinden bize yazabilirsiniz. Doğrulanan hatalar en kısa sürede düzeltilir.
 
 ## Görseller
 
