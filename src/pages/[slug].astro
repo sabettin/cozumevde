@@ -47,6 +47,10 @@ const h2s = headings.filter((h) => h.depth === 2);
 // Kombi / doğalgaz / petek yazılarında standart güvenlik kutusu
 const gasTopic = kind === 'post' && /kombi|doğalgaz|dogalgaz|petek|şofben|sofben/i.test(`${postSlugOf(entry)} ${d.title}`);
 function postSlugOf(e: any) { return e.data?.slug || e.id; }
+const topicText = kind === 'post' ? `${postSlugOf(entry)} ${d.title}`.toLocaleLowerCase('tr') : '';
+const elecTopic = kind === 'post' && /elektrik|kwh|kademe|termosifon|bekleme modu|tüketim/.test(topicText);
+const gasTopic2 = kind === 'post' && /doğalgaz|dogalgaz|kombi|petek/.test(topicText);
+const tariffBox = (elecTopic || gasTopic2) && (d.category === 'tasarruf' || /fatura|tarife|kademe|elektrik|doğalgaz|dogalgaz/.test(topicText));
 const pageType: Record<string, string> = { hakkimizda: 'AboutPage', iletisim: 'ContactPage' };
 const pageSchema = kind === 'page' ? [{ '@context': 'https://schema.org', '@type': pageType[entry.id] || 'WebPage', name: d.title, url, isPartOf: { '@id': `${SITE.url}/#website` }, about: { '@id': `${SITE.url}/#organization` } }] : [];
 const altOf = (p: any) => (p.imageAlt && p.imageAlt.trim().split(/\s+/).length >= 3 ? p.imageAlt : p.title);
@@ -99,6 +103,15 @@ const altOf = (p: any) => (p.imageAlt && p.imageAlt.trim().split(/\s+/).length >
 </ul></aside>
 )}
 <div class="prose"><Content /></div>
+{tariffBox && (
+<aside class="tariff" role="note"><strong>📌 Güncel tarifeyi resmi kaynaktan kontrol edin</strong>
+<p>Yazıdaki fiyat ve tutarlar yayın tarihindeki tarifeye göre verilmiş yaklaşık değerlerdir; tarifeler dönemsel olarak değişir. Kesin tutar için faturanızdaki birim fiyata ve resmi kaynaklara bakın:</p>
+<ul>
+{elecTopic && <li><a href="https://www.epdk.gov.tr/Detay/Icerik/3-1327/elektrik-faturalarina-esas-tarife-tablolari" target="_blank" rel="noopener">EPDK – Elektrik faturalarına esas tarife tabloları</a></li>}
+{gasTopic2 && <li><a href="https://www.botas.gov.tr/" target="_blank" rel="noopener">BOTAŞ</a> – aylık doğal gaz tarifesi (sitedeki “Tarifeler” bölümü)</li>}
+{gasTopic2 && <li>Bölgenizdeki <strong>doğal gaz dağıtım şirketinin</strong> internet sitesi – evinize uygulanan güncel birim fiyat ve kademe limiti</li>}
+</ul></aside>
+)}
 {midPost && (
 <aside class="readnext"><span>📌 Şunu da okuyun</span><a href={postUrl(midPost)}>{midPost.data.title}</a></aside>
 )}

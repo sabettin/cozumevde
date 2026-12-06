@@ -160,3 +160,6 @@ picture{display:contents}
 .cat-body{max-width:760px;font-size:16px;line-height:1.7;color:var(--muted);margin:0 0 28px}
 .cat-body p{margin:0 0 12px}
 @media(max-width:600px){.cookie{left:8px;right:8px;bottom:8px;padding:10px 12px;font-size:13px;gap:8px}.cookie p{flex:1 1 200px}.cookie button{padding:8px 14px;min-height:40px}}
+.tariff{margin:24px 0;padding:16px 18px;border:1px solid #c9dccf;background:#f2f8f4;border-radius:12px;font-size:15px;line-height:1.55}
+.tariff strong:first-child{display:block;margin-bottom:6px;font-family:var(--head)}
+.tariff p{margin:0 0 6px}.tariff ul{margin:0;padding-left:20px}
