@@ -15,6 +15,10 @@ const left = rest.filter((p) => !newest.includes(p));
 let popular = left.filter((p) => p.data.popular);
 // Orta alanla aynı boyda kalsın diye her zaman en fazla 5 yazı
 popular = [...popular, ...left.filter((p) => !popular.includes(p))].slice(0, 5);
+// "En çok okunanlar" listesinin 1. sırasına sabitlenen sayfa (bitiş tarihine kadar; site her derlemede kontrol eder)
+const PIN = { title: 'Kombi Hata Kodları ve Anlamları', url: '/kombi-hata-kodlari/', label: 'Bakım & Onarım', until: '2027-01-06' };
+const pinActive = new Date() < new Date(PIN.until + 'T00:00:00+03:00');
+if (pinActive) popular = popular.slice(0, 4);
 const fresh = left.filter((p) => !popular.includes(p));
 const latest = (fresh.length >= 6 ? fresh : rest).slice(0, 9);
 const cats = await activeCategories();
@@ -46,8 +50,9 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'Organization', '@i
 </a>
 <aside class="side side-pop">
 <h2>En çok okunanlar</h2>
+{pinActive && <a href={PIN.url} class="pop"><b>1</b><span><strong>{PIN.title}</strong><small class="meta">{PIN.label}</small></span></a>}
 {popular.length ? popular.map((p, n) => (
-<a href={postUrl(p)} class="pop"><b>{n + 1}</b><span><strong>{p.data.title}</strong><small class="meta">{catBySlug(p.data.category)?.name}</small></span></a>
+<a href={postUrl(p)} class="pop"><b>{n + 1 + (pinActive ? 1 : 0)}</b><span><strong>{p.data.title}</strong><small class="meta">{catBySlug(p.data.category)?.name}</small></span></a>
 )) : <p class="meta">Yeni yazılar yolda.</p>}
 </aside>
 </section>

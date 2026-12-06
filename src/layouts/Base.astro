@@ -74,7 +74,6 @@ const cats = await activeCategories();
 <span style="color:#1F4D3A">çözüm<span>evde</span></span></a>
 <nav class="cats-nav" aria-label="Kategoriler">
 {cats.map((c) => <a href={`/kategori/${c.slug}/`}>{c.name}</a>)}
-<a href="/dogalgaz-limitleri/" class="nav-hot">🔥 Doğalgaz Limitleri</a>
 </nav>
 <form class="search" role="search" action="/ara/" method="get">
 <label for="ara" class="sr">Sitede ara</label>
