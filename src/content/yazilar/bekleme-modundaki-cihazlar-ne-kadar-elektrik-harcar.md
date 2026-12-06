@@ -33,6 +33,7 @@ faq:
       oluşturmaz, ancak az da olsa elektrik çeker. Isınan, hasarlı ya da
       kalitesiz adaptörler ise yangın riski taşıyabilir; bunları prizde
       bırakmamak ve değiştirmek gerekir.
+imageCredit: "Fauxels / Pexels"
 ---
 Kumandadan kapattığınız televizyon, aslında tamamen kapanmaz. Kırmızı ışığıyla bekleyen bu cihazlar ve prize takılı bırakılan şarj aletleri sürekli az miktarda elektrik çeker. Buna bekleme modu ya da fantom tüketim denir. Ben, evden ayrılacağım zaman zorunlu olanlar haricinde modemin dahi fişini çekerek çıkıyorum ve sizlere de bunu tavsiye ediyorum. 
 

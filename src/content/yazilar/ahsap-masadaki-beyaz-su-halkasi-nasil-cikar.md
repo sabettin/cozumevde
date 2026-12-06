@@ -5,11 +5,11 @@ description: >-
   Ahşap mobilyalarda bardak ve sıcak tencere izinden kalan beyaz halkaları ütü,
   saç kurutma makinesi ve hafif parlatma yöntemleriyle giderme.
 category: temizlik
-date: '2026-12-06T18:00'
+date: '2026-12-21T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-artbovich-6908561.jpg
-imageType: temsili
+imageType: stok
 featured: false
 popular: false
 faq:
@@ -21,6 +21,7 @@ faq:
     a: >-
       Lake yüzeylerde ısı uygulaması riskli olabilir; dikkatli olun ve önce test
       edin.
+imageCredit: "Artbovich / Pexels"
 ---
 Ahşap bir sehpanın üzerine konan soğuk bardak ya da sıcak tencere, yüzeyde beyazımsı bir halka bırakabilir. Bu beyaz iz genellikle nemin cila (vernik) katmanına hapsolmasından kaynaklanır. Beyaz halkalar çoğu zaman giderilebilir; koyu halkalar ise daha zordur.
 

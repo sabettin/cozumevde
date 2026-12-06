@@ -1,5 +1,6 @@
 ---
-title: Buzdolabının Elektrik Tüketimini Azaltmanın Yolları
+title: 'Buzdolabı Elektrik Tüketimi Nasıl Azaltılır? Faturayı Düşüren Ayarlar'
+seoTitle: 'Buzdolabı Elektrik Tüketimi Nasıl Azaltılır?'
 slug: buzdolabinin-elektrik-tuketimini-azaltmanin-yollari
 description: >-
   7/24 çalışan buzdolabının enerji tüketimini düşürmek için doğru yerleşim,
@@ -31,6 +32,7 @@ faq:
       Tasarruf, eski cihazın yaşına ve verimine bağlıdır. Enerji etiketindeki
       yıllık tüketim değerini eski cihazınızın tahmini tüketimiyle
       karşılaştırarak yaklaşık farkı hesaplayabilirsiniz.
+imageCredit: "Polina Tankilevitch / Pexels"
 ---
 Buzdolabı evde hiç kapanmayan tek büyük cihazdır. Bu yüzden küçük verimlilik kayıpları yıl boyunca birikerek faturaya yansır. Neyse ki buzdolabını daha verimli çalıştırmak için yapılabilecek çok şey var. Bu yöntemler basit gibi görünse de uzun bir zamana yaydığımızda faturaya olumlu anlamda geri dönüş yapmaktadır. 
 

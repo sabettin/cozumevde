@@ -5,7 +5,7 @@ description: >-
   Seyahat için bavul hazırlarken liste yapma, kıyafet kombinleme, rulo katlama
   ve sıvı kuralları gibi yer kazandıran pratik öneriler.
 category: duzen-depolama
-date: '2026-12-18T18:00'
+date: '2026-12-19T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-vlada-karpovich-7365329.jpg
@@ -31,6 +31,7 @@ faq:
       zamanında tamamlamanızı sağlar. Bavulu ise bir iki gün önce hazırlayıp son
       gün yalnızca diş fırçası ve şarj aleti gibi günlük eşyaları eklemek en
       rahat yöntemdir.
+imageCredit: "Vlada Karpovich / Pexels"
 ---
 Bavul hazırlamak, son akşama kalınca hem stresli hem de eksik bir sürece dönüşür. Basit bir sistemle daha az eşyayla, ihtiyacınız olan her şeyi götürebilirsiniz.
 

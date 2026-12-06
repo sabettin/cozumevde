@@ -3,7 +3,7 @@ title: Balkonda ve Mutfakta Aromatik Ot Yetiştirme
 slug: balkonda-ve-mutfakta-aromatik-ot-yetistirme
 description: Fesleğen, nane, maydanoz, biberiye ve kekiği saksıda yetiştirmek için ışık, sulama ve hasat önerileri. Hangi otlar birlikte ekilmemeli?
 category: bitki
-date: '2026-12-08T12:00'
+date: '2026-12-09T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-asya-vlasova-228168-2575375.jpg
@@ -19,6 +19,7 @@ faq:
   a: Biberiye, kekik ve adaçayı gibi Akdeniz otları toprak kuruyunca sulanır. Nane, maydanoz ve fesleğen ise toprağın hafif nemli kalmasını sever. Sıcak yaz günlerinde balkondaki saksılar daha sık su isteyebilir.
 - q: Nane neden çabuk yayılır?
   a: Nane, toprak altında hızla yayılan kök sürgünleri oluşturur. Bu yüzden ayrı bir saksıda yetiştirilmesi, diğer bitkileri bastırmasını önler.
+imageCredit: "Asya Vlasova / Pexels"
 ---
 Saksıda yetiştirilen aromatik otlar hem mutfağa taze lezzet katar hem de balkonu güzel kokutur. Çoğu ot az yer kaplar ve bakımı kolaydır; ancak her birinin farklı ihtiyaçları vardır.
 

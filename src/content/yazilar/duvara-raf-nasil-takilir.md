@@ -5,7 +5,7 @@ description: >-
   Beton, tuğla ve alçıpan duvarlara raf takarken doğru dübel ve vida seçimi,
   delmeden önce kontrol edilmesi gerekenler ve adım adım montaj.
 category: bakim-onarim
-date: '2026-12-17T15:00'
+date: '2026-12-18T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-cottonbro-5789769.jpg
@@ -26,6 +26,7 @@ faq:
       Beton ve tuğla duvarlarda matkapsız raf takmak pek mümkün değildir.
       Matkabı hırdavatçılardan ya da bazı yapı marketlerinden kiralayabilir veya
       hafif eşyalar için yapışkanlı raf ve askıları tercih edebilirsiniz.
+imageCredit: "Cottonbro / Pexels"
 ---
 Duvara raf takmak basit bir iş gibi görünse de yanlış dübel ya da yanlış yer seçimi, rafın düşmesine ya da duvar içindeki bir kablo veya boruya zarar verilmesine neden olabilir.
 

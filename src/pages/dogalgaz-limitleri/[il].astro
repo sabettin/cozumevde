@@ -1,0 +1,103 @@
+---
+import Base from '../../layouts/Base.astro';
+import DogalgazHesap from '../../components/DogalgazHesap.astro';
+import { ILLER, KAYNAKLAR, KADEME_FIYAT, LIMIT_GUNCELLEME, type IlLimit } from '../../data/dogalgaz-limit';
+import { tr, gunluk, ornek, AYLAR, ek } from '../../data/dogalgaz-yardim';
+import { SITE } from '../../data/site';
+import { trDate } from '../../data/posts';
+
+export function getStaticPaths() {
+  return ILLER.map((i) => ({ params: { il: i.slug }, props: { i } }));
+}
+const { i } = Astro.props as { i: IlLimit };
+const url = `${SITE.url}/dogalgaz-limitleri/${i.slug}/`;
+const guncel = new Date(LIMIT_GUNCELLEME + 'T12:00:00Z');
+const [kas, ara] = [i.aylik[10], i.aylik[11]];
+const gKas = gunluk(kas, 10), gAra = gunluk(ara, 11), gOca = gunluk(i.aylik[0], 0);
+const max = Math.max(...i.aylik);
+const sira = [...ILLER].sort((a, b) => b.aylik[11] - a.aylik[11]).findIndex((x) => x.slug === i.slug) + 1;
+const benzer = [...ILLER].filter((x) => x.slug !== i.slug).sort((a, b) => Math.abs(a.aylik[11] - ara) - Math.abs(b.aylik[11] - ara)).slice(0, 5);
+const artis = (yeni: number, eski: number) => Math.round(((yeni - eski) / eski) * 100);
+const o = ornek(ara);
+const ilde = ek(i.il, 'de'), ile = ek(i.il, 'e');
+const yil = i.aylik.reduce((a, b) => a + b, 0);
+const title = `${i.il} Doğalgaz Limiti 2026: Aralık ${tr(ara)} m³`;
+const desc = `${i.il} doğalgaz kademe limiti Aralık 2026'da ${tr(ara)} Sm³ (günlük ${tr(gAra)}), Kasım'da ${tr(kas)} Sm³. 12 aylık tablo, limit hesaplama ve örnek fatura.`;
+const faq = [
+  { q: `${i.il} Aralık ayı doğalgaz limiti kaç metreküp?`, a: `${i.il} için Aralık 2026 doğalgaz kademe limiti ${tr(ara)} Sm³, günlük limit ${tr(gAra)} Sm³. Bu miktarı aşmayan konutların Aralık tüketiminin tamamı Kademe-1 fiyatından faturalanır.` },
+  { q: `${i.il} Kasım ayı doğalgaz limiti ne kadar?`, a: `${i.il} için Kasım 2026 limiti ${tr(kas)} Sm³ (günlük ${tr(gKas)} Sm³). BOTAŞ 30 Ekim 2026'da Kasım limitini ${tr(i.eski[0])} Sm³'ten ${tr(kas)} Sm³'e güncelledi.` },
+  { q: `${ilde} limiti aşarsam ne olur?`, a: `O ayın tüketiminin tamamı Kademe-2 fiyatından faturalanır. Örneğin Aralık'ta ${o.ust} Sm³ kullanan bir hanenin BOTAŞ payı Kademe-1'de yaklaşık ${tr(o.ustK1, 0)} TL iken, limit aşıldığı için yaklaşık ${tr(o.ustBedel, 0)} TL olur.` },
+  { q: `${i.il} Ocak ayı doğalgaz limiti ne kadar olacak?`, a: `BOTAŞ'ın Nisan 2026 tablosunda ${i.il} için Ocak limiti ${tr(i.aylik[0])} Sm³ (günlük ${tr(gOca)} Sm³). BOTAŞ, Kasım ve Aralık için yaptığı gibi Ocak limitini de güncelleyebilir; güncelleme açıklanırsa bu sayfa yenilenir.` },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: title, url, description: desc, dateModified: guncel.toISOString(), inLanguage: 'tr-TR', isPartOf: { '@id': `${SITE.url}/#website` }, publisher: { '@id': `${SITE.url}/#organization` } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Doğalgaz limitleri', item: `${SITE.url}/dogalgaz-limitleri/` },
+    { '@type': 'ListItem', position: 3, name: `${i.il} doğalgaz limiti`, item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={`${i.il} Doğalgaz Limiti 2026: Aralık ve Kasım Kademe Sınırı`} seoTitle={title} description={desc} schema={schema}>
+<div class="dg">
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href="/dogalgaz-limitleri/">Doğalgaz limitleri</a><span>›</span><span>{i.il}</span></nav>
+<h1>{i.il} Doğalgaz Limiti 2026: Aralık ve Kasım Kademe Sınırı</h1>
+<p class="lead">{ilde} konutlar için doğalgaz kademe limiti Aralık 2026'da <strong>{tr(ara)} Sm³</strong>, Kasım 2026'da <strong>{tr(kas)} Sm³</strong>. Aşağıda 12 aylık tabloyu, günlük limitleri ve faturanızla limit hesaplamayı bulabilirsiniz.</p>
+<p class="meta">Son güncelleme: <time datetime={guncel.toISOString()}>{trDate(guncel)}</time> · Kaynak: BOTAŞ</p>
+
+<div class="dg-kartlar">
+<div class="dg-kart vurgu"><span>Aralık 2026 limiti</span><b>{tr(ara)} Sm³</b><small>Günlük {tr(gAra)} Sm³</small></div>
+<div class="dg-kart"><span>Kasım 2026 limiti</span><b>{tr(kas)} Sm³</b><small>Günlük {tr(gKas)} Sm³</small></div>
+<div class="dg-kart"><span>Ocak limiti (BOTAŞ tablosu)</span><b>{tr(i.aylik[0])} Sm³</b><small>Günlük {tr(gOca)} Sm³</small></div>
+</div>
+
+<div class="short"><strong>Kısa cevap</strong><p>{ilde} Aralık ayında {tr(ara)} Sm³'e (günde ortalama {tr(gAra)} Sm³) kadar tüketen konutlar Kademe-1, bu miktarı aşanlar ise ayın tüm tüketimi için Kademe-2 fiyatı öder. Aralık limiti en yüksekten en düşüğe sıralandığında {i.il} 81 il arasında {sira}. sırada. BOTAŞ 30 Ekim 2026'da Kasım limitini {tr(i.eski[0])} Sm³'ten {tr(kas)} Sm³'e yükseltti (%{artis(kas, i.eski[0])} artış). {ara !== i.eski[1] ? <>Aralık limiti de {tr(i.eski[1])} Sm³'ten {tr(ara)} Sm³'e çıktı (%{artis(ara, i.eski[1])} artış).</> : <>Aralık limiti ise değişmedi.</>}</p></div>
+
+<section class="sec">
+<h2>{i.il} aylık doğalgaz limitleri</h2>
+<div class="dg-tablo">
+<table>
+<thead><tr><th>Ay</th><th>Aylık limit (Sm³)</th><th>Günlük limit (Sm³)</th><th class="dg-bar-h" aria-hidden="true"></th></tr></thead>
+<tbody>
+{i.aylik.map((v, m) => <tr class={m >= 10 ? 'guncel' : ''}><td>{AYLAR[m]}{m >= 10 && <small> (güncel)</small>}</td><td><b>{tr(v)}</b></td><td>{tr(gunluk(v, m))}</td><td class="dg-bar" aria-hidden="true"><span style={`width:${Math.max(2, Math.round((v / max) * 100))}%`}></span></td></tr>)}
+</tbody>
+<tfoot><tr><td>Yıllık toplam</td><td colspan="3">{tr(yil)} Sm³</td></tr></tfoot>
+</table>
+</div>
+<p class="meta">Ocak–Ekim değerleri BOTAŞ'ın Nisan 2026 tablosundan, Kasım–Aralık değerleri BOTAŞ'ın 30 Ekim 2026'da güncellediği tablodan alınmıştır. BOTAŞ ilerleyen aylar için de güncelleme yapabilir.</p>
+</section>
+
+<DogalgazHesap secili={i.slug} />
+
+<div class="prose">
+<h2>{i.il} için örnek hesap</h2>
+<p>Aralık limiti {tr(ara)} Sm³. Ay boyunca <strong>{o.alt} Sm³</strong> kullanan bir hane limitin altında kalır; tüketiminin tamamı Kademe-1'den hesaplanır ve BOTAŞ payı yaklaşık <strong>{tr(o.altBedel, 0)} TL</strong> olur.</p>
+<p><strong>{o.ust} Sm³</strong> kullanan hane limiti yalnızca birkaç metreküp aşar, ama o ayın tüketiminin tamamı Kademe-2'den hesaplanır: BOTAŞ payı yaklaşık <strong>{tr(o.ustBedel, 0)} TL</strong>. Aynı tüketim Kademe-1'de {tr(o.ustK1, 0)} TL tutardı; fark yaklaşık {tr(o.ustBedel - o.ustK1, 0)} TL.</p>
+<p>Bu tutarlar yalnızca BOTAŞ toptan fiyatını (Kademe-1: {tr(KADEME_FIYAT.k1, 3)} TL, Kademe-2: {tr(KADEME_FIYAT.k2, 0)} TL / Sm³) gösterir. Faturanıza ayrıca dağıtım bedeli, ÖTV ve KDV eklenir; güncel birim fiyat için bölgenizdeki doğalgaz dağıtım şirketine bakın.</p>
+
+<h2>Fatura dönemi iki aya yayılırsa</h2>
+<p>Sayaç okuma tarihleri genellikle ay başına denk gelmez. Örneğin 15 Kasım – 15 Aralık dönemini kapsayan bir faturada Kasım'ın 15 günü için limit {tr(gKas)} × 15 = {tr(gKas * 15)} Sm³, Aralık'ın 15 günü için {tr(gAra)} × 15 = {tr(gAra * 15)} Sm³ olarak hesaplanır. Her ay kendi limitiyle ayrı ayrı karşılaştırılır; birinde limit aşılırsa yalnızca o ayın tüketimi Kademe-2'den faturalanır.</p>
+
+<h2>{ilde} limiti aşmamak için</h2>
+<p>Aralık için günlük limitiniz {tr(gAra)} Sm³. Sayacınızı birkaç gün aynı saatte okuyarak günlük tüketiminizi bu değerle karşılaştırın. Limite yaklaşıyorsanız kombi sıcaklığını bir iki derece düşürmek ve evi gece tamamen soğutmak yerine kısmak çoğu zaman yeterli olur. Ayrıntılar: <a href="/kombi-kac-derecede-calistirilmali/">Kombi kaç derecede çalıştırılmalı?</a> · <a href="/kombi-gece-kapatilmali-mi/">Kombi gece kapatılmalı mı?</a> · <a href="/dogalgaz-faturasi-neden-yuksek-gelir/">Doğalgaz faturası neden yüksek gelir?</a></p>
+</div>
+
+<section class="sec">
+<h2>Aralık limiti {ile} yakın iller</h2>
+<div class="dg-iller">{benzer.map((b) => <a href={`/dogalgaz-limitleri/${b.slug}/`}>{b.il} <small>{tr(b.aylik[11])} Sm³</small></a>)}</div>
+<p><a href="/dogalgaz-limitleri/#tablo">81 ilin limit tablosuna dön →</a></p>
+</section>
+
+<section class="faq"><h2 id="sss">Sık sorulan sorular</h2>
+{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+</section>
+
+<aside class="tariff"><strong>Kaynaklar</strong>
+<ul>{KAYNAKLAR.map((k) => <li><a href={k.url} target="_blank" rel="noopener">{k.ad}</a></li>)}</ul>
+</aside>
+
+<details class="dg-tum"><summary>Diğer illerin doğalgaz limitleri</summary>
+<div class="dg-iller">{ILLER.filter((x) => x.slug !== i.slug).map((x) => <a href={`/dogalgaz-limitleri/${x.slug}/`}>{x.il}</a>)}</div>
+</details>
+</div>
+</Base>

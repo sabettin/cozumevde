@@ -1,5 +1,6 @@
 ---
-title: "Tencere Dibindeki Yanık Nasıl Çıkar? Malzemeye Göre Yöntem"
+title: 'Yanık Tencere Nasıl Temizlenir? Malzemeye Göre Yanık Dibi Çıkarma'
+seoTitle: 'Yanık Tencere Nasıl Temizlenir? Malzemeye Göre Yöntem'
 slug: tencere-dibindeki-yanik-nasil-cikar-malzemeye-gore-yontem
 description: "Paslanmaz çelik, emaye ve alüminyum tencerelerde dibi tutmuş yemeği ve yanık lekesini çıkarmanın güvenli yolları."
 category: mutfak

@@ -5,7 +5,7 @@ description: >-
   Buzdolabının bölmeleri farklı sıcaklıklara sahiptir. Yiyecekleri doğru rafa
   yerleştirerek tazeliği uzatın ve çapraz bulaşmayı önleyin.
 category: duzen-depolama
-date: '2026-12-10T12:00'
+date: '2026-12-11T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-artbovich-6508357.jpg
@@ -27,6 +27,7 @@ faq:
       Kapak buzdolabının en sıcak ve sıcaklığı en çok değişen bölümüdür. Süt bu
       nedenle iç raflarda daha uzun süre taze kalır. Kapakta su, meyve suyu ve
       dayanıklı soslar saklamak daha uygundur.
+imageCredit: "Artbovich / Pexels"
 ---
 Buzdolabının her yeri aynı soğuklukta değildir. Kapak bölmesi en sıcak, alt raflar genellikle en soğuk bölgelerdir. Yiyecekleri doğru yere yerleştirmek hem tazeliği uzatır hem de gıda güvenliğini artırır.
 

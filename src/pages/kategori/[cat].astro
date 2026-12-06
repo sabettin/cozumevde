@@ -2,17 +2,27 @@
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import { getPosts } from '../../data/posts';
-import { CATEGORIES } from '../../data/site';
+import { CATEGORIES, CATEGORY_BODY, SITE } from '../../data/site';
+import { postUrl } from '../../data/posts';
 
 export async function getStaticPaths() {
   const posts = await getPosts();
   return CATEGORIES.filter((c) => posts.some((p) => p.data.category === c.slug)).map((c) => ({ params: { cat: c.slug }, props: { c, list: posts.filter((p) => p.data.category === c.slug) } }));
 }
 const { c, list } = Astro.props;
+const body = CATEGORY_BODY[c.slug] || [];
+const pageUrl = `${SITE.url}/kategori/${c.slug}/`;
+const schema = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${c.name} ipuçları ve çözümleri`, url: pageUrl, description: c.intro,
+  isPartOf: { '@id': `${SITE.url}/#website` }, inLanguage: 'tr-TR',
+  mainEntity: { '@type': 'ItemList', itemListElement: list.slice(0, 30).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE.url + postUrl(p) })) } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: c.name, item: pageUrl } ] }];
 ---
-<Base title={`${c.name} ipuçları ve çözümleri`} description={c.intro.length > 160 ? c.intro.slice(0, c.intro.lastIndexOf(' ', 155)) + '…' : c.intro} noindex={list.length === 0}>
+<Base title={`${c.name} ipuçları ve çözümleri`} description={c.intro.length > 160 ? c.intro.slice(0, c.intro.lastIndexOf(' ', 155)) + '…' : c.intro} noindex={list.length === 0} schema={schema}>
 <nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><span>{c.name}</span></nav>
 <h1 style="font-size:40px;margin:14px 0 8px">{c.name}</h1>
 <p class="lead">{c.intro}</p>
-{list.length ? <div class="grid">{list.map((p, i) => <Card post={p} i={i} />)}</div> : <div class="empty">Bu kategoride yazılar çok yakında.</div>}
+{body.length > 0 && <div class="cat-body">{body.map((t) => <p>{t}</p>)}</div>}
+{list.length ? <div class="grid">{list.map((p, i) => <Card post={p} i={i} eager={i === 0} />)}</div> : <div class="empty">Bu kategoride yazılar çok yakında.</div>}
 </Base>

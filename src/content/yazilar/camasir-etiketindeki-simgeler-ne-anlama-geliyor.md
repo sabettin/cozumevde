@@ -5,7 +5,7 @@ description: >-
   Kıyafet etiketlerindeki yıkama, ağartma, kurutma, ütüleme ve kuru temizleme
   simgelerinin anlamları. Kıyafetlerinizi doğru yıkayın.
 category: temizlik
-date: '2026-12-12T15:00'
+date: '2026-12-13T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-cristian-rojas-8030176.jpg
@@ -26,6 +26,7 @@ faq:
       Etiketi olmayan bir kıyafeti en güvenli seçenekle, yani 30 derecede,
       hassas programda ve düşük sıkma devriyle yıkayın. Kurutma makinesi yerine
       asarak kurutun. Bu ayarlar çoğu kumaş için risksizdir.
+imageCredit: "Cristian Rojas / Pexels"
 ---
 Bir kazağın tek yıkamada çekmesi ya da beyaz gömleğin lekelenmesi çoğu zaman etiketteki küçük simgelerin göz ardı edilmesinden kaynaklanır. Uluslararası bakım simgeleri beş temel şekle dayanır. Bu şekilleri öğrendiğinizde tüm etiketleri okuyabilirsiniz.
 

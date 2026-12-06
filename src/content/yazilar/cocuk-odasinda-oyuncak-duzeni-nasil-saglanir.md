@@ -5,7 +5,7 @@ description: >-
   Oyuncakların her yere yayılmasını önlemek için kutu sistemi, rotasyon yöntemi
   ve çocuğun kendi toplayabileceği düzen önerileri.
 category: duzen-depolama
-date: '2026-12-12T18:00'
+date: '2026-12-13T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-artbovich-7031881.jpg
@@ -27,6 +27,7 @@ faq:
       Kısa süreli ve somut hedefler koymak (örneğin önce tüm arabalar), birlikte
       toplamak ve çabasını takdir etmek çocuğun bu alışkanlığı kazanmasını
       kolaylaştırır.
+imageCredit: "Artbovich / Pexels"
 ---
 Çocuk odasında düzen, çocuğun kendisinin de sürdürebileceği kadar basit olmalıdır. Karmaşık sistemler kısa sürede bozulur. Amaç her şeyin bir "evi" olması ve çocuğun bu evi tanımasıdır.
 

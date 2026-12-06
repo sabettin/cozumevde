@@ -1,5 +1,5 @@
 ---
-title: Air Fryer (Fritöz) Nasıl Temizlenir?
+title: 'Air Fryer Temizliği Nasıl Yapılır? Rezistans Dahil Adım Adım'
 slug: air-fryer-fritoz-nasil-temizlenir
 description: >-
   Yağsız fritöz sepetinde biriken yağ ve kabuk tutmuş artıkları kaplamaya zarar
@@ -32,6 +32,7 @@ faq:
       yapışkan bir tabaka bırakabilir. Yiyeceği sepete koymadan önce bir fırça
       ya da kâğıt havluyla az miktarda sıvı yağ sürmek daha güvenli bir
       yöntemdir.
+imageCredit: "Fox / Pexels"
 ---
 Air fryer'lar az yağla pişirse de sepette ve haznede yağ birikir. Temizlenmeyen yağ hem kötü koku hem de duman oluşturur. Düzenli ve doğru temizlik cihazın ömrünü uzatır. Biz temizliği zor olduğu için bu ürünü tercih etmemiştik. Ancak evinizde bulunuyorsa aşağıdaki yöntemlerle temizliğini yapabilirsiniz. 
 

@@ -5,7 +5,7 @@ description: >-
   Ev ve balkon bitkilerinde sık görülen yaprak biti ve unlu biti tanıma, sabunlu
   su ve alkolle mücadele, yayılmayı önleme yöntemleri.
 category: bitki
-date: '2026-12-13T18:00'
+date: '2026-12-14T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-maria-r-2151357627-39613000.jpg
@@ -31,6 +31,7 @@ faq:
       Hayır, unlu bitler kendiliğinden kaybolmaz ve zamanla çoğalarak bitkiyi
       zayıflatır. Erken fark edildiğinde alkol ve sabunlu su uygulamalarıyla
       kontrol altına alınabilir.
+imageCredit: "Maria R / Pexels"
 ---
 Yaprak biti ve unlu bit, bitki özsuyunu emerek beslenen küçük zararlılardır. Bitkiyi zayıflatır, yaprakları kıvırır ve yapışkan bir salgı bırakırlar. Erken fark edildiklerinde evde basit yöntemlerle kontrol altına alınabilirler.
 

@@ -1,10 +1,12 @@
 ---
-title: Banyo Derzleri Nasıl Beyazlatılır? 3 Kolay Yöntem
+title: 'Banyo Derz Beyazlatma: Derz Araları Nasıl Beyazlatılır? 3 Yöntem'
+seoTitle: 'Derz Arası Beyazlatma: Banyo Derzleri İçin 3 Yöntem'
 slug: banyo-derzleri-nasil-beyazlatilir
 description: >-
   Kararmış banyo derzlerini karbonat macunu, oksijenli ağartıcı ve küf için
   seyreltilmiş çamaşır suyuyla beyazlatma adımları. Derzlerin tekrar kararmaması
   için öneriler.
+seoDescription: "Kararmış banyo derzlerini karbonat macunu, oksijenli ağartıcı ve seyreltilmiş çamaşır suyuyla beyazlatma adımları; tekrar kararmayı önleme."
 category: temizlik
 date: 2026-11-30
 updated: 2026-11-30

@@ -5,7 +5,7 @@ description: >-
   Fazla deterjan çamaşırı daha temiz yapmaz; aksine kalıntı ve koku bırakır. Su
   sertliği ve kir miktarına göre doğru deterjan dozu.
 category: temizlik
-date: '2026-12-15T12:00'
+date: '2026-12-16T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-rdne-5591578.jpg
@@ -32,6 +32,7 @@ faq:
       Toz ve sıvı deterjanlar genellikle çekmecenin ana yıkama bölmesine konur.
       Kapsüller ise her zaman tamburun dibine, çamaşırlardan önce yerleştirilir.
       Kullandığınız ürünün ambalajındaki talimata uyun.
+imageCredit: "Rdne / Pexels"
 ---
 "Biraz fazla koyayım da iyice temizlensin" düşüncesi çamaşırda en yaygın hatalardan biridir. Fazla deterjan durulanamaz, kumaşta kalır ve hem kir tutar hem de cilt hassasiyetine yol açabilir. Az deterjan ise kiri tam çıkaramaz.
 

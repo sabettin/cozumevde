@@ -1,0 +1,11 @@
+---
+import KodDetayli from '../../../components/KodDetayli.astro';
+import KodSayfasi from '../../../components/KodSayfasi.astro';
+import { MARKALAR, sayfaVar, type Marka, type Kod } from '../../../data/kombi-hata';
+
+export function getStaticPaths() {
+  return MARKALAR.flatMap((m) => m.kodlar.filter((k) => sayfaVar(m.slug, k)).map((k) => ({ params: { marka: m.slug, kod: k.slug }, props: { m, k } })));
+}
+const { m, k } = Astro.props as { m: Marka; k: Kod };
+---
+{k.detay ? <KodDetayli m={m} k={k} /> : <KodSayfasi m={m} k={k} />}

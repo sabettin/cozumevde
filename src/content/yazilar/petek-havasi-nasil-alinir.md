@@ -1,24 +1,39 @@
 ---
-title: "Petek havası nasıl alınır? Adım adım, su taşırmadan"
+title: 'Petek Havası Nasıl Alınır? Kombi Açık mı Olmalı, Adım Adım'
 slug: petek-havasi-nasil-alinir
-description: "Petek üstü soğuk, altı sıcaksa içinde hava vardır. Petek havasını alma adımları, gereken malzemeler, basınç ayarı ve sık yapılan hatalar."
+description: >-
+  Petek üstü soğuk, altı sıcaksa içinde hava vardır. Petek havasını alma
+  adımları, gereken malzemeler, basınç ayarı ve sık yapılan hatalar.
 category: bakim-onarim
-date: 2026-11-29
+date: 2026-12-05T18:00
+updated: 2026-12-04
+draft: false
+image: /images/4.jpg
+imageAlt: Petek
 imageType: temsili
-shortAnswer: "Kombiyi kapatın ve petekler ılıyınca petek üstündeki hava alma vidasını tornavida ya da petek anahtarıyla yavaşça açın. Önce tıslama sesiyle hava çıkar. Su gelmeye başlayınca vidayı kapatın. Tüm peteklerde tekrarlayın, ardından kombi basıncını 1-1,5 bara tamamlayın."
+video: /videos/petek-havasi-nasil-alinir.mp4
+shortAnswer: >-
+  Kombiyi kapatın ve petekler ılıyınca petek üstündeki hava alma vidasını
+  tornavida ya da petek anahtarıyla yavaşça açın. Önce tıslama sesiyle hava
+  çıkar. Su gelmeye başlayınca vidayı kapatın. Tüm peteklerde tekrarlayın,
+  ardından kombi basıncını 1-1,5 bara tamamlayın.
 featured: true
 popular: true
-draft: true
 faq:
-  - q: "Petek havası ne sıklıkla alınmalı?"
-    a: "Isıtma sezonunun başında bir kez almak genellikle yeterlidir. Petekler yine de üstten soğuk kalıyorsa sezon içinde tekrarlanabilir."
-  - q: "Petek havası kombi açıkken alınır mı?"
-    a: "Önerilmez. Pompa çalışırken hava tesisatta dolaşır ve sıcak su yakabilir. Kombiyi kapatıp peteklerin ılımasını bekleyin."
-  - q: "Hava aldıktan sonra kombi basıncı neden düştü?"
-    a: "Çıkan havanın ve suyun yerini doldurmak gerekir. Bu normaldir. Kombinin doldurma musluğuyla basıncı 1-1,5 bara getirin."
+  - q: Petek havası ne sıklıkla alınmalı?
+    a: >-
+      Isıtma sezonunun başında bir kez almak genellikle yeterlidir. Petekler
+      yine de üstten soğuk kalıyorsa sezon içinde tekrarlanabilir.
+  - q: Petek havası kombi açıkken alınır mı?
+    a: >-
+      Önerilmez. Pompa çalışırken hava tesisatta dolaşır ve sıcak su yakabilir.
+      Kombiyi kapatıp peteklerin ılımasını bekleyin.
+  - q: Hava aldıktan sonra kombi basıncı neden düştü?
+    a: >-
+      Çıkan havanın ve suyun yerini doldurmak gerekir. Bu normaldir. Kombinin
+      doldurma musluğuyla basıncı 1-1,5 bara getirin.
 ---
-
-Petekleriniz üst kısımdan soğuk, alt kısımdan sıcaksa ya da peteklerden şırıltı sesi geliyorsa tesisatta hava birikmiş demektir. Hava, sıcak suyun peteği tam doldurmasını engeller. Hem ev geç ısınır hem de kombi boşuna çalışır. İyi haber şu ki petek havasını almak için usta çağırmanıza gerek yok, 15-20 dakikada kendiniz yapabilirsiniz.
+Petekleriniz üst kısımdan soğuk, alt kısımdan sıcaksa ya da peteklerden şırıltı sesi geliyorsa tesisatta hava birikmiş demektir. Hava, sıcak suyun peteği tam doldurmasını engeller. Hem ev geç ısınır hem de kombi boşuna çalışır. İyi haber şu ki petek havasını almak için usta çağırmanıza gerek yok, 15-20 dakikada kendiniz yapabilirsiniz. 
 
 ## Peteğin havalandığı nasıl anlaşılır?
 
@@ -47,7 +62,7 @@ Petekleriniz üst kısımdan soğuk, alt kısımdan sıcaksa ya da peteklerden �
 
 ## Sık yapılan hatalar
 
-- **Kombi çalışırken hava almak:** Pompa havayı tesisatta dolaştırır, işlem verimsiz olur.
+- **Kombi çalışırken hava almak:** Pompa havayı tesisatta dolaştırır, işlem verimsiz olur. Ayrıca sıcak su zarar görmenize neden olabilir. 
 - **Basıncı tamamlamayı unutmak:** Düşük basınçta kombi arıza verebilir ya da hiç çalışmayabilir.
 - **Tek peteği yapıp bırakmak:** Hava başka peteklere kaçabilir. Tüm evi dolaşın.
 

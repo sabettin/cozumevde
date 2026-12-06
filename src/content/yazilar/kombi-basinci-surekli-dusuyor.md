@@ -1,5 +1,5 @@
 ---
-title: "Kombi Basıncı Sürekli Düşüyor: 6 Neden ve Evde Çözüm"
+title: 'Kombi Basıncı Sürekli Düşüyor: Neden Olur, Ne Yapmalı?'
 slug: kombi-basinci-surekli-dusuyor
 description: >-
   Kombi basıncı sürekli düşüyorsa sebep çoğu zaman gizli kaçak, genleşme tankı
@@ -37,6 +37,7 @@ faq:
       Evet. Su soğuyunca hacmi azalır ve gösterge biraz geriler. Sorun, basıncın
       her gün biraz daha aşağıda olması ya da sıcakken ve soğukken arada çok
       büyük fark görülmesidir.
+imageCredit: "Heiko Ruth / Pexels"
 ---
 Kombi basıncı sürekli düşüyorsa sistemde bir yerden su kaybı vardır ya da basıncı dengeleyen parçalardan biri görevini yapmıyordur. En sık sebepler peteklerde veya borularda küçük bir kaçak, genleşme tankının havasının bitmesi ve emniyet ventilinin su atmasıdır. Haftada bir su basmak geçici çözümdür; asıl sebep bulunmazsa kombi kış ortasında arıza verip kapanabilir.
 

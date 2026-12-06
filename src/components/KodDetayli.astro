@@ -1,0 +1,84 @@
+---
+import Base from '../layouts/Base.astro';
+import { MARKALAR, HATA_GUNCELLEME, type Marka, type Kod, type KodDetay } from '../data/kombi-hata';
+import { SITE } from '../data/site';
+import { trDate } from '../data/posts';
+
+const { m, k } = Astro.props as { m: Marka; k: Kod };
+const d = k.detay as KodDetay;
+const url = `${SITE.url}/kombi-hata-kodlari/${m.slug}/${k.slug}/`;
+const guncel = new Date(HATA_GUNCELLEME + 'T12:00:00Z');
+const kodAd = `${m.marka} ${k.kod.replace('.', '')}`;
+const ilgiliHref = (i: { kod?: string; href?: string }) => i.href ?? `/kombi-hata-kodlari/${m.slug}/${i.kod}/`;
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description, url, mainEntityOfPage: url, dateModified: guncel.toISOString(), datePublished: guncel.toISOString(), inLanguage: 'tr-TR', author: { '@type': 'Organization', name: SITE.name, url: SITE.url }, publisher: { '@id': `${SITE.url}/#organization` }, isPartOf: { '@id': `${SITE.url}/#website` } },
+  { '@context': 'https://schema.org', '@type': 'HowTo', name: `${kodAd} arızası nasıl giderilir?`, step: d.adimlar.map((a, n) => ({ '@type': 'HowToStep', position: n + 1, name: a.baslik, text: a.metin })) },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Kombi hata kodları', item: `${SITE.url}/kombi-hata-kodlari/` },
+    { '@type': 'ListItem', position: 3, name: `${m.marka} hata kodları`, item: `${SITE.url}/kombi-hata-kodlari/${m.slug}/` },
+    { '@type': 'ListItem', position: 4, name: `${kodAd} hatası`, item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.sss.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={d.title} seoTitle={d.seoTitle} description={d.description} schema={schema} type="article" modified={guncel}>
+<div class="dg">
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href="/kombi-hata-kodlari/">Kombi hata kodları</a><span>›</span><a href={`/kombi-hata-kodlari/${m.slug}/`}>{m.marka}</a><span>›</span><span>{k.kod.replace('.', '')}</span></nav>
+<h1>{d.title}</h1>
+<p class="meta">Son güncelleme: <time datetime={guncel.toISOString()}>{trDate(guncel)}</time> · Kaynak: {m.marka} Türkçe kullanma kılavuzları</p>
+
+<div class="short"><strong>Kısa cevap</strong><p>{d.kisa}</p></div>
+
+<div class="dg-kartlar">
+{d.kartlar.map((c, n) => <div class={`dg-kart${n === 0 ? ' vurgu' : ''}`}><span>{c.etiket}</span><b>{c.deger}</b>{c.not && <small>{c.not}</small>}</div>)}
+</div>
+
+<div class="prose">
+<h2>{kodAd} hatası nedir, ne demek?</h2>
+<p>{d.giris}</p>
+
+<h2>{kodAd} arızası nasıl giderilir?</h2>
+<ol>
+{d.adimlar.map((a) => <li><strong>{a.baslik}.</strong> {a.metin}</li>)}
+</ol>
+
+<blockquote class="callout warn"><p><strong>Güvenlik:</strong> Ortamda gaz kokusu varsa hiçbir kontrol yapmayın. Elektrik düğmelerine dokunmadan ana gaz vanasını kapatın, pencereleri açın ve 187 Doğalgaz Acil hattını arayın. Kombinin ön kapağını açmak ve gaz valfine müdahale etmek yalnızca yetkili servisin işidir.</p></blockquote>
+</div>
+
+<section class="sec">
+<h2>{kodAd} hatası neden olur?</h2>
+<div class="dg-tablo">
+<table>
+<thead><tr><th>Olası neden</th><th>Nasıl anlaşılır?</th><th>Kim çözer?</th></tr></thead>
+<tbody>
+{d.nedenler.map((n) => <tr><td style="white-space:normal"><b>{n.neden}</b></td><td style="white-space:normal">{n.belirti}</td><td>{n.kim}</td></tr>)}
+</tbody>
+</table>
+</div>
+</section>
+
+<div class="prose">
+{d.kis && <><h2>{d.kis.baslik}</h2>{d.kis.metin.map((p) => <p>{p}</p>)}</>}
+
+<h2>{kodAd} hatası geçmiyorsa ne yapmalı?</h2>
+<ul>{d.servis.map((s) => <li>{s}</li>)}</ul>
+<p>Servisi ararken ekrandaki kodu, kombinin modelini (kombinin altındaki ya da yanındaki etikette yazar) ve hangi kontrolleri yaptığınızı söylemeniz, sorunun daha hızlı bulunmasını sağlar.</p>
+
+{d.fark && <><h2>{d.fark.baslik}</h2><p>{d.fark.metin}</p></>}
+</div>
+
+<section class="faq"><h2 id="sss">Sık sorulan sorular</h2>
+{d.sss.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+</section>
+
+<section class="sec">
+<h2>İlgili rehberler</h2>
+<div class="dg-iller">{d.ilgili.map((i) => <a href={ilgiliHref(i)}>{i.ad}</a>)}<a href={`/kombi-hata-kodlari/${m.slug}/#tablo`}>Tüm {m.marka} hata kodları</a></div>
+</section>
+
+<aside class="tariff"><strong>Kaynaklar</strong>
+<ul>{m.kaynaklar.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.ad}</a></li>)}</ul>
+<p>Çözüm Evde, {m.marka} ile bağlantılı değildir ve yetkili servis değildir. Marka adı yalnızca cihazı tanımlamak için kullanılmıştır. Bilgiler genel amaçlıdır; modeller arasında farklılık olabilir.</p>
+</aside>
+</div>
+</Base>

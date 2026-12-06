@@ -1,5 +1,5 @@
 ---
-title: "Kombi Sıcak Su Vermiyor: Nedenleri ve Evde Çözümü"
+title: 'Kombi Sıcak Su Vermiyor: Neden Olur, Ne Yapmalı?'
 slug: kombi-sicak-su-vermiyor
 description: >-
   Kombi sıcak su vermiyorsa ayar, basınç, filtre ve akış kontrollerini sırayla
@@ -25,6 +25,7 @@ faq:
     a: >-
       Genellikle düşük akış, kireçlenmiş eşanjör ya da arızalı sensör sebep
       olur. Musluğu tam açtığınız hâlde devam ediyorsa servis çağırın.
+imageCredit: "Huum Sauna Heaters / Pexels"
 ---
 Kombi sıcak su vermiyorsa önce sıcak su sıcaklık ayarına, basınca ve musluğun ne kadar açık olduğuna bakın. Kombiler suyu ısıtmak için belli bir akış miktarına ihtiyaç duyar; musluk az açıldığında ateşleme yapmayabilir. Bu basit kontroller sonuç vermezse sıcak su filtresi tıkanmış, akış sensörü ya da eşanjör arızalanmış olabilir.
 

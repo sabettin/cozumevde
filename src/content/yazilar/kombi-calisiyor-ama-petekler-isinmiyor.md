@@ -1,5 +1,5 @@
 ---
-title: "Kombi Çalışıyor Ama Petekler Isınmıyor: Sebepler ve Çözüm"
+title: 'Kombi Çalışıyor Petekler Isınmıyor: Neden Olur, Ne Yapmalı?'
 slug: kombi-calisiyor-ama-petekler-isinmiyor
 description: >-
   Kombi çalışıyor ama petekler ısınmıyorsa ayar, basınç, hava, vana, dengeleme
@@ -37,6 +37,7 @@ faq:
       Bu genellikle dengeleme sorunudur. Kombiye yakın peteklerin vanalarını
       biraz kısıp uzaktakileri tam açık bırakın; birkaç saat sonra farkı
       tekrar kontrol edin.
+imageCredit: "Patrycja Grobelny / Pexels"
 ---
 Kombi çalışıyor ama petekler ısınmıyorsa ilk bakılacak yerler kombinin yaz konumunda kalıp kalmadığı, petek sıcaklık ayarı, basınç ve peteklerdeki havadır. Bu dört kontrol sorunların önemli bir kısmını birkaç dakikada çözer. Hiçbiri işe yaramazsa sebep pompa, üç yollu vana, tıkalı filtre ya da tesisat kirliliği olabilir; bunlar servis gerektirir.
 

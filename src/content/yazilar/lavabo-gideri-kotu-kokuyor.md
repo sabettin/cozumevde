@@ -1,24 +1,36 @@
 ---
-title: 'Lavabo Gideri Kötü Kokuyor: Nedenleri ve Çözümü'
+title: 'Lavabo Gideri Kokuyor: Ne Yapmalı? Mutfak ve Banyo İçin Çözüm'
 slug: lavabo-gideri-kotu-kokuyor
-description: Mutfak ve banyo lavabosundan gelen kötü kokunun en sık nedenleri sifondaki birikinti ve kuruyan su contasıdır. Kimyasal kullanmadan çözüm yolları.
+description: >-
+  Mutfak ve banyo lavabosundan gelen kötü kokunun en sık nedenleri sifondaki
+  birikinti ve kuruyan su contasıdır. Kimyasal kullanmadan çözüm yolları.
 category: mutfak
-date: '2026-11-30'
-draft: true
-featured: false
-popular: false
+date: 2026-12-05T15:00
+updated: 2026-12-04
+draft: false
+image: /images/3.jpg
+imageAlt: Lavabo
+imageType: stok
+featured: true
+popular: true
 faq:
-- q: Kimyasal gider açıcılar güvenli mi?
-  a: Etkili olabilirler ama cilt ve göz için tehlikelidir, borulara zarar verebilir ve asla başka ürünle karıştırılmamalıdır. Önce mekanik yöntemleri deneyin.
-- q: Gider süzgeci gerekli mi?
-  a: Evet; yemek artıklarının ve saçın gidere girmesini engelleyerek hem kokuyu hem tıkanmayı önler.
+  - q: Kimyasal gider açıcılar güvenli mi?
+    a: >-
+      Etkili olabilirler ama cilt ve göz için tehlikelidir, borulara zarar
+      verebilir ve asla başka ürünle karıştırılmamalıdır. Önce mekanik
+      yöntemleri deneyin.
+  - q: Gider süzgeci gerekli mi?
+    a: >-
+      Evet; yemek artıklarının ve saçın gidere girmesini engelleyerek hem kokuyu
+      hem tıkanmayı önler.
 ---
+Lavabodan yükselen kötü koku genellikle iki şeyden kaynaklanır: sifonda biriken yağ, sabun ve yemek artıkları ya da sifondaki suyun kuruması. Sorunu doğru tespit ederseniz çözüm de kolaylaşır. 
 
-Lavabodan yükselen kötü koku genellikle iki şeyden kaynaklanır: sifonda biriken yağ, sabun ve yemek artıkları ya da sifondaki suyun kuruması. Sorunu doğru tespit ederseniz çözüm de kolaylaşır.
+İlk olarak basit ve malzemesiz yöntemleri denemek daha iyi sonuçlar verebilir. Zira dikkatsiz kimsayal kullanımı tesisata ve giderlere zarar verebilir. 
 
 ## Sifon nasıl çalışır?
 
-Lavabonun altındaki kıvrımlı boru (sifon), içinde sürekli bir miktar su tutar. Bu su, kanalizasyon gazının eve girmesini engelleyen bir tıkaç görevi görür. Uzun süre kullanılmayan lavabolarda bu su buharlaşır ve koku başlar.
+Lavabonun altındaki kıvrımlı boru (sifon), içinde sürekli bir miktar su tutar. Bu su, kanalizasyon gazının eve girmesini engelleyen bir tıkaç görevi görür. Uzun süre kullanılmayan lavabolarda bu su buharlaşır ve koku başlar. 
 
 ## 1. Uzun süre kullanılmayan gider
 
@@ -41,7 +53,7 @@ Lavabo kenarındaki küçük taşma deliğinin içi de kir ve küf biriktirir. �
 
 ## Yağ dökmeyin
 
-Kızartma yağı ve yemek yağı gidere döküldüğünde soğuyup katılaşır ve tıkanmaların en büyük nedeni olur. Atık yağı bir şişede biriktirip atık yağ toplama noktalarına verin.
+Kızartma yağı ve yemek yağı gidere döküldüğünde soğuyup katılaşır ve tıkanmaların en büyük nedeni olur. Atık yağı bir şişede biriktirip atık yağ toplama noktalarına verin. Ayrıca atık yağlar, evinizin giderlerinden dışarı atılsa bile şehrin giderlerinde kalıcı olmaya devam ederler ve bir zaman sonra tıkanlıkğa neden olabilirler.
 
 ## Ne zaman tesisatçı çağırmalı?
 
@@ -65,6 +77,8 @@ Lavabonun altındaki dolapta biriken nem de koku yapabilir. Dolabı boşaltıp s
 ## Düzenli bakım
 
 Haftada bir gidere sıcak musluk suyu akıtmak, ayda bir karbonat ve sirke uygulaması yapmak ve gider süzgecini temiz tutmak çoğu evde kokunun tekrar oluşmasını önler. Mutfak lavabosunda bulaşıkları yıkamadan önce tabakları çöpe sıyırmak, gidere giden yağ ve yemek artığı miktarını belirgin şekilde azaltır.
+
+Bu noktada yapılacak pek çok küçük değişiklik veya yeni alışkanlıklar evinizde kötü koku oluşmasının önüne geçecek önemli adımlar olarak karşımıza çıkıyor. 
 
 ## Plastik ve metal sifon farkı
 

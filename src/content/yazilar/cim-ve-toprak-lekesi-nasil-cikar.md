@@ -5,7 +5,7 @@ description: >-
   Çocuk kıyafetleri ve spor giysilerindeki yeşil çim ve toprak lekelerini
   çıkarmanın pratik yöntemleri. Kurumadan önce ve kuruduktan sonra müdahale.
 category: temizlik
-date: '2026-12-14T15:00'
+date: '2026-12-15T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-ann-hannes-45017-6589323.jpg
@@ -31,6 +31,7 @@ faq:
       Beyaz ve jel olmayan diş macunu hafif aşındırıcı olduğu için küçük
       lekelerde bir miktar etkili olabilir. Ancak enzimli leke çıkarıcı ve sıvı
       deterjan çok daha güvenilir sonuç verir ve kumaşı aşındırmaz.
+imageCredit: "Ann Hannes / Pexels"
 ---
 Parkta oynayan çocukların pantolon dizleri ve maç sonrası spor kıyafetleri çim ve toprak lekeleriyle eve gelir. Çim lekesi, bitkinin klorofil ve diğer pigmentlerinden oluşur ve kumaşa sıkı tutunur.
 

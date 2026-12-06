@@ -4,9 +4,47 @@ export const SITE = {
   url: 'https://cozumevde.com',
   description: 'Temizlik, mutfak, düzen, tasarruf, bakım ve bitki bakımı için evde denenmiş, sade ve uygulanabilir çözümler.',
   email: 'iletisim@cozumevde.com',
-  adsenseClient: '', // ör. 'ca-pub-1234567890123456'
+  adsenseClient: 'ca-pub-8414106650708348', // ör. 'ca-pub-1234567890123456'
   // Arama motoru doğrulama kodları (yalnızca content="..." içindeki değer)
-  verify: { google: '', bing: '', yandex: '' },
+  verify: { google: '', bing: '', yandex: 'b1c8a5d6ad067e3f' },
+  // Cloudflare Web Analytics site token'ı (botları saymaz). Kendi ziyaretlerinizi saydırmamak için siteyi bir kez ?ben=1 ile açın; geri almak için ?ben=0.
+  cfBeacon: '794d20f5303042c0ab7b5b3060553a63',
+  // Sitenin doğrulanmış sosyal profilleri (ör. 'https://www.pinterest.com/kullaniciadi/'). Yalnızca gerçekten size ait profilleri yazın.
+  sameAs: [] as string[],
+};
+
+// Kategori sayfalarının girişinde gösterilen ayrıntılı açıklamalar
+export const CATEGORY_BODY: Record<string, string[]> = {
+  temizlik: [
+    'Evde en çok vakit alan işlerin başında temizlik gelir; üstelik yanlış malzeme seçildiğinde hem emek boşa gider hem de yüzeyler zarar görebilir. Bu bölümde banyo ve mutfaktaki kireç, derzlerdeki kararma, küf, yağ lekeleri, kötü kokular ve kumaş lekeleri gibi sık karşılaşılan sorunları tek tek ele alıyoruz.',
+    'Her yazıda önce sorunun nedenini, sonra evde bulunan malzemelerle uygulanabilecek yöntemi adım adım anlatıyoruz. Karbonat, sirke, limon tuzu ya da çamaşır suyu gibi ürünlerin hangi yüzeyde güvenle kullanılabileceğini ve hangilerinin birbirine asla karıştırılmaması gerektiğini ayrıca belirtiyoruz. Özellikle çamaşır suyunun sirke, tuz ruhu ya da amonyaklı ürünlerle birlikte kullanılması zehirli gaz açığa çıkarabilir; bu tür uyarıları yazıların içinde öne çıkarıyoruz.',
+    'Mermer, ahşap, paslanmaz çelik ve teflon gibi hassas yüzeylerde önce görünmeyen küçük bir alanda deneme yapmanızı, ürün etiketindeki ve üretici kılavuzundaki talimatlara uymanızı öneriyoruz.',
+  ],
+  mutfak: [
+    'Mutfak, evin hem en çok kullanılan hem de en hızlı dağılan bölümüdür. Bu kategoride yiyecekleri daha uzun taze tutmanın yollarını, ekmek, sebze ve meyveyi doğru saklama yöntemlerini ve tencere, tava, ahşap kaşık, air fryer gibi mutfak gereçlerinin bakımını anlatıyoruz.',
+    'Önerilerimizi gıda güvenliği kurallarını gözeterek hazırlıyoruz: hangi yiyeceğin buzdolabında, hangisinin oda sıcaklığında saklanması gerektiğini, dondurulmuş gıdanın nasıl çözdürülmesi gerektiğini ve bozulma belirtilerini açıkça yazıyoruz. Şüpheli görünen, kokusu ya da rengi değişmiş bir yiyeceği tüketmemenizi her zaman öneriyoruz.',
+    'Yanık tencere, kokan buzdolabı ya da yağlanmış aspiratör filtresi gibi temizlikle ilgili mutfak sorunlarının çözümlerini de burada ve Temizlik kategorisinde bulabilirsiniz.',
+  ],
+  'duzen-depolama': [
+    'Ev ne kadar büyük olursa olsun dolaplar, çekmeceler ve köşeler zamanla dolar. Bu bölümde gardırop, ayakkabılık, mutfak dolabı ve küçük alanları daha verimli kullanmak için uygulanabilir düzen fikirlerini paylaşıyoruz.',
+    'Önerilerimizin çoğu ek masraf gerektirmez: kıyafetleri daha az yer kaplayacak şekilde katlamak, mevsimlik eşyaları ayırmak, sık kullanılanları el altına almak ve kullanılmayanları elden çıkarmak gibi basit alışkanlıklar üzerine kurulur. Kutu, sepet ya da raf almanız gereken durumlarda bunun gerçekten işe yarayıp yaramayacağını da tartışıyoruz.',
+    'Düzenin kalıcı olması için tek seferlik büyük bir temizlik yerine, her gün birkaç dakikalık küçük adımlar öneriyoruz. Ayakkabı kokusu ve dolap nemi gibi düzenle birlikte gelen sorunların çözümlerine de yazılarımızda yer veriyoruz.',
+  ],
+  tasarruf: [
+    'Elektrik, doğalgaz ve su faturaları ev bütçesinin en büyük kalemleri arasında yer alır. Bu kategoride buzdolabı, çamaşır makinesi, bulaşık makinesi, termosifon ve kombi gibi cihazların ne kadar enerji tükettiğini ve faturayı gerçekten düşüren değişiklikleri anlatıyoruz.',
+    'Hesaplamalarda kullandığımız birim fiyatlar dönemsel olarak değişir; bu yüzden yazılarda verilen rakamları yaklaşık değer olarak görmenizi, kesin tutar için faturanızdaki birim fiyatı ve dağıtım şirketinizin güncel tarifesini kontrol etmenizi öneriyoruz. Elektrik faturasının kWh ve kademe üzerinden nasıl hesaplandığını, doğalgaz faturasının neden yüksek gelebileceğini ve itiraz yollarını ayrı rehberlerde topladık.',
+    'Bulaşık makinesi mi elde yıkama mı, bekleme modundaki cihazlar ne kadar harcar gibi sık sorulan soruların cevaplarını da bu bölümde bulabilirsiniz.',
+  ],
+  'bakim-onarim': [
+    'Musluk damlatması, tıkalı gider, kötü kokan lavabo, gıcırdayan kapı ya da basıncı düşen kombi gibi sorunlar çoğu zaman küçük bir müdahaleyle çözülebilir. Bu bölümde evde güvenle yapabileceğiniz kontrolleri ve basit onarımları adım adım anlatıyoruz.',
+    'Kombi ve doğalgaz tesisatıyla ilgili yazılarda yalnızca kullanıcının yapması güvenli olan işlemlere (basınç kontrolü, petek havası alma, termostat ayarı gibi) yer veriyoruz. Kombinin kasasını açmak, gaz ya da baca bağlantılarına müdahale etmek yalnızca yetkili servisin işidir. Gaz kokusu aldığınızda 187 Doğalgaz Acil hattını aramanızı, karbonmonoksit belirtilerinde ise ortamı hemen terk edip 112’yi aramanızı öneriyoruz.',
+    'Her yazının sonunda, hangi durumda işi kendiniz yapmayı bırakıp bir ustaya ya da servise başvurmanız gerektiğini de açıkça belirtiyoruz.',
+  ],
+  bitki: [
+    'Salon ve balkon bitkileri doğru ışık, su ve toprakla yıllarca sağlıklı kalabilir; ancak sararan yapraklar, kök çürümesi ya da haşereler çoğu zaman yanlış bakımın işaretidir. Bu kategoride aloe vera gibi popüler bitkilerin bakımını, az ışıklı evlere uygun türleri ve yaprak temizliği gibi rutin işleri anlatıyoruz.',
+    'Sulama sıklığı bitkinin türüne, saksının büyüklüğüne, mevsime ve evin sıcaklığına göre değiştiği için kesin gün sayısı yerine toprağın nemini kontrol etmeyi öneriyoruz. Fazla sulama, ev bitkilerinin kurumasına yol açan en yaygın nedenlerden biridir.',
+    'Evde çocuk ya da evcil hayvan varsa, bazı bitkilerin yutulduğunda zararlı olabileceğini unutmayın; bitki seçerken bu bilgiyi de göz önünde bulundurun.',
+  ],
 };
 
 export const CATEGORIES = [

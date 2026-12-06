@@ -5,7 +5,7 @@ description: >-
   Bulaşık makinesi nasıl temizlenir? Filtre, püskürtme kolları, kapı contası ve
   bakım yıkaması adım adım; kötü koku ve iyi yıkamama sorunlarına çözüm.
 category: temizlik
-date: '2026-12-11T15:00'
+date: '2026-12-12T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-wendelinjacober-1447956.jpg
@@ -21,6 +21,7 @@ faq:
     a: >-
       Yıkama bittikten sonra kapağı aralık bırakmak içerideki nemin çıkmasını ve
       koku oluşmamasını sağlar.
+imageCredit: "Wendelinjacober / Pexels"
 ---
 Bulaşık makinesi kendini yıkıyor gibi görünse de içinde yemek artıkları, yağ ve kireç birikir. Sonuç: kötü koku, bulaşıkların üzerinde kalıntı ve zamanla verim kaybı. Ayda bir yapılan kısa bir bakım bu sorunların çoğunu önler.
 

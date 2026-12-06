@@ -2,13 +2,16 @@
 import { postUrl, readMin, trDate, BGS, type Post } from '../data/posts';
 import { catBySlug } from '../data/site';
 import authorData from '../data/yazar.json';
-interface Props { post: Post; i?: number }
-const { post, i = 0 } = Astro.props;
+interface Props { post: Post; i?: number; eager?: boolean }
+const { post, i = 0, eager = false } = Astro.props;
 const d = post.data;
+const alt = d.imageAlt && d.imageAlt.trim().split(/\s+/).length >= 3 ? d.imageAlt : d.title;
 ---
 <a href={postUrl(post)} class="card">
 <div class="ph" style={`background:${BGS[i % BGS.length]}`}>
-{d.image && <img src={d.image} alt={d.imageAlt || d.title} loading="lazy" decoding="async">}
+{d.image && (eager
+  ? <img src={d.image} alt={alt} loading="eager" fetchpriority="high" decoding="async" data-sizes="(max-width: 600px) 100vw, 400px">
+  : <img src={d.image} alt={alt} loading="lazy" decoding="async" data-sizes="(max-width: 600px) 100vw, 400px">)}
 </div>
 <span class="kicker">{catBySlug(d.category)?.name}</span>
 <h3>{d.title}</h3>

@@ -3,7 +3,7 @@ title: Balkonda Domates Nasıl Yetiştirilir?
 slug: balkonda-domates-nasil-yetistirilir
 description: Balkonda saksıda domates nasıl yetiştirilir? Tür ve saksı seçimi, güneş ihtiyacı, sulama, destek, budama ve gübreleme ile bol ürün için öneriler.
 category: bitki
-date: '2026-12-18T15:00'
+date: '2026-12-19T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-nesrine-elbehi-2162023314-37926251.jpg
@@ -19,6 +19,7 @@ faq:
   a: Domates fideleri, gece sıcaklıklarının istikrarlı şekilde ılık seyrettiği ve don riskinin geçtiği ilkbahar sonunda dikilmelidir. Bölgenizin iklimine göre bu dönem değişebilir.
 - q: Bir domates bitkisi kaç kilo ürün verir?
   a: Verim tür, saksı boyutu, güneş ve bakıma göre büyük ölçüde değişir. Saksıda iyi bakılan çeri domatesler sezon boyunca düzenli olarak ürün verir; büyük meyveli türler ise daha az ama iri meyve verir.
+imageCredit: "Nesrine Elbehi / Pexels"
 ---
 Kendi yetiştirdiğiniz domatesin tadı marketten alınandan çok farklıdır. Güneş alan bir balkonunuz varsa saksıda domates yetiştirmek oldukça mümkündür.
 

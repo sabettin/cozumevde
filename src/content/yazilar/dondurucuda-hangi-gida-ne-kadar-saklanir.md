@@ -5,7 +5,7 @@ description: >-
   Et, tavuk, balık, ekmek, sebze ve pişmiş yemeklerin dondurucuda kalite kaybı
   olmadan ne kadar saklanabileceği, doğru paketleme ve etiketleme ipuçları.
 category: mutfak
-date: '2026-12-17T18:00'
+date: '2026-12-18T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-kevin-malik-9031968.jpg
@@ -26,6 +26,7 @@ faq:
       -18 derecede sürekli donmuş kalan et güvenlik açısından genellikle sorun
       oluşturmaz, ancak uzun sürede tadı ve dokusu bozulabilir. Paket
       yırtılmışsa ya da belirgin dondurucu yanığı varsa kalite düşük olacaktır.
+imageCredit: "Kevin Malik / Pexels"
 ---
 Dondurucu, gıda israfını azaltmanın en etkili araçlarından biridir. -18 derecede gıdalardaki mikroorganizmaların gelişimi durur. Ancak zaman geçtikçe lezzet, renk ve doku bozulabilir. Bu yüzden saklama süreleri genellikle güvenlik değil kalite açısından önerilir.
 

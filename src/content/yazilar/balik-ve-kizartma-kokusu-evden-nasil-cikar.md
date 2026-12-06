@@ -3,7 +3,7 @@ title: Balık ve Kızartma Kokusu Evden Nasıl Çıkar?
 slug: balik-ve-kizartma-kokusu-evden-nasil-cikar
 description: Balık pişirme ve kızartma sonrası evde kalan kokuyu önlemek ve gidermek için havalandırma, kaynatma, sirke ve karbonat yöntemleri.
 category: temizlik
-date: '2026-12-07T18:00'
+date: '2026-12-08T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-rdne-10432706.jpg
@@ -19,6 +19,7 @@ faq:
   a: Kıyafetleri açık havada havalandırmak çoğu zaman yeterlidir. Koku devam ediyorsa yıkama sırasında durulama bölmesine yarım bardak beyaz sirke eklemek kokunun giderilmesine yardımcı olur.
 - q: Balık kokusu ne kadar sürede geçer?
   a: İyi havalandırma ve temizlikle koku genellikle birkaç saat içinde belirgin şekilde azalır. Tekstillere ve aspiratör filtresine sinmişse temizlik yapılmadıkça günlerce devam edebilir.
+imageCredit: "Rdne / Pexels"
 ---
 Balık ve kızartma yemeklerinin kokusu, yemek bittikten saatler hatta günler sonra bile evde hissedilebilir. Koku yağ buharıyla birlikte perdelere, tekstillere ve yüzeylere yapışır. Pişirme sırasında ve sonrasında alınacak birkaç önlem bu sorunu büyük ölçüde azaltır.
 

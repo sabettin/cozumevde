@@ -5,7 +5,7 @@ description: >-
   Mutfak çöp kovasındaki kötü kokuyu önlemenin pratik yolları: torba seçimi,
   kova temizliği, ıslak atıkların yönetimi ve karbonat.
 category: mutfak
-date: '2026-12-15T15:00'
+date: '2026-12-16T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-cup-of-couple-6632867.jpg
@@ -21,6 +21,7 @@ faq:
     a: >-
       Torbaları sık değiştirin, kovayı yıkayın ve meyve kabuklarını uzun süre
       bekletmeyin.
+imageCredit: "Cup Of Couple / Pexels"
 ---
 Mutfakta kötü koku varsa ilk bakılacak yer çöp kovasıdır. Koku genellikle torbadan sızan sıvıların kovanın dibinde birikmesinden ve uzun süre bekleyen ıslak atıklardan kaynaklanır.
 

@@ -5,7 +5,7 @@ description: >-
   Gıda güvenliği uzmanları çiğ tavuğu yıkamayı neden önermiyor? Çapraz bulaşma
   riski, güvenli hazırlık ve doğru pişirme sıcaklığı.
 category: mutfak
-date: '2026-12-14T12:00'
+date: '2026-12-15T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-karyna-panchenko-10842246.jpg
@@ -30,6 +30,7 @@ faq:
       Yeterince pişmiş tavuk derisi güvenle yenebilir. Ancak deri yağ oranı
       yüksek olduğu için tüketim miktarını beslenme tercihlerinize göre
       ayarlayabilirsiniz.
+imageCredit: "Karyna Panchenko / Pexels"
 ---
 Birçok mutfakta çiğ tavuğu pişirmeden önce musluk altında yıkamak alışkanlıktır. Ancak gıda güvenliği kuruluşları bu uygulamayı önermemektedir. Bunun nedeni, yıkamanın faydadan çok risk getirmesidir.
 

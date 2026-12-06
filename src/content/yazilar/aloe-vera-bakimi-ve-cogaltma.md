@@ -1,5 +1,5 @@
 ---
-title: "Aloe vera bakımı ve çoğaltma: Evde sağlıklı yetiştirme rehberi"
+title: 'Aloe Vera Bakımı Nasıl Yapılır? Evde Yetiştirme ve Çoğaltma'
 slug: aloe-vera-bakimi-ve-cogaltma
 description: Aloe vera ne sıklıkla sulanır, ne kadar güneş ister, hangi toprağı
   sever ve yavrularından nasıl çoğaltılır? Kolay bakım rehberi ve dikkat

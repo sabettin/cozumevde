@@ -5,7 +5,7 @@ description: >-
   Banyo kazaları özellikle yaşlılar ve çocuklar için risklidir. Kaymaz paspas,
   tutunma barı, aydınlatma ve düzenle banyoyu güvenli hale getirin.
 category: bakim-onarim
-date: '2026-12-10T15:00'
+date: '2026-12-11T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-hugoteconecta-641939723-37567709.jpg
@@ -32,6 +32,7 @@ faq:
       yapmaz. Paspaslar ise daha geniş bir alanı kaplar ama düzenli olarak
       kaldırılıp kurutulması gerekir. Temizlik kolaylığı isteyenler için bant
       daha pratiktir.
+imageCredit: "Hugoteconecta / Pexels"
 ---
 Banyo, ev kazalarının en sık yaşandığı yerlerden biridir. Islak ve kaygan zemin, sert yüzeyler ve dar alan düşme riskini artırır. Özellikle evde yaşlı ya da küçük çocuk varsa birkaç önlem büyük fark yaratır.
 

@@ -1,5 +1,5 @@
 ---
-title: Çeken Kazak Eski Haline Getirilebilir mi?
+title: 'Çeken Kazak Nasıl Açılır? Eski Haline Döner mi?'
 slug: ceken-kazak-eski-haline-getirilebilir-mi
 description: >-
   Yıkamada çeken yün kazağı saç kremi ya da bebek şampuanı yöntemiyle kısmen
@@ -27,6 +27,7 @@ faq:
       tekrarlayabilirsiniz. Her denemede lifler biraz daha gevşer. Ancak birkaç
       denemeden sonra ölçüler değişmiyorsa keçeleşme kalıcı hâle gelmiş
       demektir.
+imageCredit: "Arina Krasnikova / Pexels"
 ---
 Yanlış sıcaklıkta yıkanan bir kazak birkaç beden küçülebilir. İyi haber şu ki, liflerin tamamen keçeleşmediği durumlarda kazağı kısmen geri esnetmek mümkündür. Bu yöntem özellikle yün ve kaşmir gibi hayvansal liflerde işe yarar.
 

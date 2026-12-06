@@ -5,7 +5,7 @@ description: >-
   Mutfaktaki bulaşık süngeri en çok bakteri barındıran eşyalardan biridir.
   Süngeri temiz tutmanın yolları ve değiştirme sıklığı.
 category: mutfak
-date: '2026-12-09T15:00'
+date: '2026-12-10T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-rdne-5591896.jpg
@@ -20,6 +20,7 @@ faq:
       değildir.
   - q: Tel süngerde de aynı kurallar geçerli mi?
     a: Evet; paslanmaya başlayan ya da parçalanan tel süngerleri değiştirin.
+imageCredit: "Rdne / Pexels"
 ---
 Bulaşık süngeri sürekli nemli, gözenekli ve yemek artığıyla temas eden bir eşyadır. Bu üç özellik onu mikroorganizmalar için ideal bir ortam yapar. Araştırmalar mutfak süngerlerinin evdeki en yoğun bakteri barındıran eşyalar arasında olduğunu göstermektedir.
 

@@ -1,5 +1,6 @@
 ---
-title: "Elektrikli Termosifon Tasarrufu Nasıl Yapılır? 10 Etkili Yol"
+title: 'Termosifon Nasıl Tasarruflu Kullanılır? Elektrik Tasarrufunun 10 Yolu'
+seoTitle: 'Termosifon Nasıl Tasarruflu Kullanılır? 10 Yol'
 slug: elektrikli-termosifon-tasarrufu-nasil-yapilir
 description: "Elektrikli termosifonda tasarruf için doğru derece, zaman ayarlı priz, gece tarifesi, kireç bakımı ve yalıtım gibi faturayı düşüren 10 pratik yol."
 category: tasarruf

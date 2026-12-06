@@ -5,7 +5,7 @@ description: >-
   Kör bıçak keskin bıçaktan daha tehlikelidir. Evde bileme taşı, masat ve basit
   bileyicilerle mutfak bıçağını doğru bilemenin yolları.
 category: mutfak
-date: '2026-12-08T15:00'
+date: '2026-12-09T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-sash2s-17216356.jpg
@@ -19,6 +19,7 @@ faq:
       duyarlar.
   - q: Bıçağımın keskin olduğunu nasıl anlarım?
     a: Bir domatesin kabuğunu bastırmadan kolayca kesiyorsa bıçak keskindir.
+imageCredit: "Sash2s / Pexels"
 ---
 Kör bir bıçak, kesmek için daha fazla güç uygulamanızı gerektirir ve bu da kaymaya, dolayısıyla kazalara yol açar. Keskin bir bıçak daha güvenlidir ve sebzeleri ezmeden keser.
 

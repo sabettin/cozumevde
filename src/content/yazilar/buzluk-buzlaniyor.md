@@ -1,25 +1,29 @@
 ---
-title: "Buzluk Buzlanıyor: Neden Olur, Buz Nasıl Çözülür?"
+title: 'Buzluk Neden Buz Tutuyor? Buzlanma Nasıl Çözülür ve Önlenir'
 slug: buzluk-buzlaniyor
 description: >-
   Buzluk neden buzlanır ve karlanır? Statik ve no-frost buzlukta buzlanmanın
   nedenleri, buzluğu güvenle çözdürme adımları ve buzlanmayı önleme yolları.
 category: bakim-onarim
-date: 2026-12-02
-draft: true
+date: 2026-12-05T12:00
+updated: 2026-12-04
+draft: false
+image: /images/2.jpg
 imageAlt: Duvarları kalın buz tabakasıyla kaplanmış dondurucu çekmeceleri
 imageType: stok
 shortAnswer: >-
-  Statik buzluklarda buzlanma normaldir; buz 5 mm'yi geçtiğinde buzluğu
-  boşaltıp fişi çekin ve kapağı açık bırakarak buzun erimesini bekleyin. No-frost
+  Statik buzluklarda buzlanma normaldir; buz 5 mm'yi geçtiğinde buzluğu boşaltıp
+  fişi çekin ve kapağı açık bırakarak buzun erimesini bekleyin. No-frost
   buzluklarda kalın buzlanma ise genellikle kapak contasının iyi kapatmadığını,
   kapağın açık kaldığını ya da defrost sisteminin arızalandığını gösterir. Buzu
   bıçak ya da sivri cisimle kazımayın.
+featured: true
+popular: true
 faq:
   - q: Buzluğu çözdürmek ne kadar sürer?
     a: >-
-      Buzun kalınlığına ve oda sıcaklığına göre birkaç saat ile bir gün
-      arasında sürer. İçine sıcak su dolu bir kap koymak süreyi kısaltır.
+      Buzun kalınlığına ve oda sıcaklığına göre birkaç saat ile bir gün arasında
+      sürer. İçine sıcak su dolu bir kap koymak süreyi kısaltır.
   - q: Buzlanma elektrik tüketimini artırır mı?
     a: >-
       Evet. Kalın buz tabakası yalıtım gibi davranır; dondurucu aynı soğuğu
@@ -27,10 +31,12 @@ faq:
 ---
 Dondurucu çekmeceleri zor açılıyor, duvarlar beyaz bir karla kaplanmış ya da kapak kapanmıyorsa buzluk buzlanmıştır. Buzlanma hem yer kaplar hem de buzdolabının **daha fazla elektrik** harcamasına neden olur.
 
+Sorunu en kısa yoldan çözmek için aşağıdaki yöntemleri uygulayabilirsiniz. 
+
 ## Buzluğunuz statik mi, no-frost mu?
 
 - **Statik buzluk:** Duvarlarda zamanla buz birikmesi **normaldir**. Belirli aralıklarla elle çözdürmek gerekir.
-- **No-frost buzluk:** Buz biriktirmeyecek şekilde tasarlanmıştır; fan ve otomatik çözme sistemi vardır. Kalın buz oluşuyorsa bir sorun vardır.
+- **No-frost buzluk:** Buz biriktirmeyecek şekilde tasarlanmıştır; fan ve otomatik çözme sistemi vardır. Kalın buz oluşuyorsa bir sorun vardır. 
 
 ## Buzlanmanın nedenleri
 

@@ -1,5 +1,5 @@
 ---
-title: "Çamaşır Makinesi Sesli Çalışıyor ve Yürüyor: Çözümü"
+title: 'Çamaşır Makinesi Yürüyor ve Sesli Çalışıyorsa Ne Yapmalı?'
 slug: camasir-makinesi-sesli-calisiyor-ve-yuruyor
 description: >-
   Çamaşır makinesi sıkmada titriyor, zıplıyor ya da yürüyorsa ne yapmalı?
@@ -30,6 +30,7 @@ faq:
       Kaygan zeminlerde makinenin kaymasını azaltabilir ve sesi biraz düşürür.
       Ancak ayarsız ayakları ya da çıkarılmamış nakliye cıvatalarını telafi
       etmez.
+imageCredit: "Vlad Deep / Pexels"
 ---
 Çamaşır makinesi sıkma işlemine başladığı anda ciddi bir ses çıkarır. Geçtiğimiz günlerde bu bizim de başımıza geldi. Makine çok ciddi şekilde ses çıkarıyor ve yerinde duramıyordu, bilyesi değişti ve sorun çözüldü. Ancak çoğu durum kullanıcının makineyi kullanma biçimiyle ilgili olmaktadır. 
 

@@ -5,11 +5,11 @@ description: >-
   Plastik ve kumaş duş perdelerindeki pembe-siyah lekeleri ve sabun kalıntısını
   çamaşır makinesinde ya da elde temizlemenin yolları.
 category: temizlik
-date: '2026-12-18T12:00'
+date: '2026-12-19T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-andreaedavis-9139239.jpg
-imageType: temsili
+imageType: stok
 featured: false
 popular: false
 faq:
@@ -24,6 +24,7 @@ faq:
       Küf plastiğin yüzeyindeyse seyreltilmiş çamaşır suyuyla silinerek çıkar.
       Ancak küf perdenin içine işlemiş ve kalıcı lekeler bırakmışsa perdeyi
       değiştirmek daha hijyenik bir çözümdür.
+imageCredit: "Andreaedavis / Pexels"
 ---
 Duş perdesinin alt kısmında oluşan pembe ya da siyah lekeler, nemli ortamda çoğalan bakteri ve küflerdir. Perde sürekli ıslak kaldığında bu lekeler hızla yayılır. Neyse ki çoğu duş perdesi kolayca temizlenebilir.
 

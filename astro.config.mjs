@@ -55,15 +55,87 @@ const optimizeImages = () => ({
           const i = info[decodeURI(src)] || info[src];
           if (!i) return m;
           let attrs = pre + 'src="' + src + '"' + post;
+          let sizes = '(max-width: 820px) 100vw, 820px';
+          attrs = attrs.replace(/\s*data-sizes="([^"]*)"/, (_, v) => { sizes = v; return ''; });
           if (!/\swidth=/.test(' ' + attrs)) attrs += ` width="${i.w}" height="${i.h}"`;
           if (!/loading=|fetchpriority=/.test(attrs)) attrs += ' loading="lazy" decoding="async"';
           const set = i.small ? `${i.small} 800w, ${i.webp} ${i.w}w` : `${i.webp} ${i.w}w`;
           if (src.toLowerCase().endsWith('.webp') && !i.small) return `<img ${attrs}>`;
-          return `<picture><source type="image/webp" srcset="${set}" sizes="(max-width: 820px) 100vw, 820px"><img ${attrs}></picture>`;
+          return `<picture><source type="image/webp" srcset="${set}" sizes="${sizes}"><img ${attrs}></picture>`;
         });
         if (outHtml !== html) await writeFile(h, outHtml);
       }
       logger.info(`${Object.keys(info).length} görsel işlendi, ${htmls.length} sayfa güncellendi`);
+    },
+  },
+});
+
+// Yayında olmayan (taslak ya da ileri tarihli) sayfalara giden iç bağlantıları düz metne çevirir.
+// Böylece kırık (404) bağlantı oluşmaz; hedef yazı yayına girince sonraki derlemede bağlantı geri gelir.
+const fixInternalLinks = () => ({
+  name: 'kirik-ic-baglanti',
+  hooks: {
+    'astro:build:done': async ({ dir, logger }) => {
+      const root = fileURLToPath(dir);
+      const { existsSync } = await import('node:fs');
+      const walk = async (d) => (await Promise.all((await readdir(d, { withFileTypes: true }))
+        .map((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]))).flat();
+      const htmls = (await walk(root)).filter((f) => f.endsWith('.html'));
+      const exists = (href) => {
+        let p = href.split('#')[0].split('?')[0];
+        if (!p || p === '/') return true;
+        try { p = decodeURI(p); } catch {}
+        const f = path.join(root, p);
+        return existsSync(f) && (!p.endsWith('/') || existsSync(path.join(f, 'index.html')));
+      };
+      const re = /<a\s[^>]*?href="(\/(?!\/)[^"]*)"[^>]*>([\s\S]*?)<\/a>/g;
+      let fixed = 0;
+      for (const h of htmls) {
+        const html = await readFile(h, 'utf8');
+        const out = html.replace(re, (m, href, text) => (exists(href) ? m : (fixed++, text)));
+        if (out !== html) await writeFile(h, out);
+      }
+      logger.info(`${fixed} yayında olmayan iç bağlantı düz metne çevrildi`);
+    },
+  },
+});
+
+
+// "Şunu da okuyun" kutusunu yazının ortasına (ikinci ara başlığın önüne) taşır.
+// Sayfa ilk açılışta kaymaz; yazıda ikiden az ara başlık varsa kutu yazının sonunda kalır.
+const midReadNext = () => ({
+  name: 'okuma-onerisi',
+  hooks: {
+    'astro:build:done': async ({ dir, logger }) => {
+      const root = fileURLToPath(dir);
+      const walk = async (d) => (await Promise.all((await readdir(d, { withFileTypes: true }))
+        .map((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]))).flat();
+      const htmls = (await walk(root)).filter((f) => f.endsWith('.html'));
+      let moved = 0;
+      for (const h of htmls) {
+        let html = await readFile(h, 'utf8');
+        // Doldurulmamış yazar notu / görsel yer tutucularını (✍️ [SENİN NOTUN], 📷 [GÖRSEL]) yayında gizler.
+        const clean = html.replace(/<blockquote>\s*<p>\s*(✍️|📷)[\s\S]*?<\/blockquote>\s*/g, '');
+        if (clean !== html) { html = clean; await writeFile(h, html); }
+        // "> **Dikkat:**" gibi satırları renkli uyarı / ipucu kutusuna çevirir.
+        const kinds = { 'Dikkat': 'warn', 'Güvenlik': 'warn', 'Uyarı': 'warn', 'İpucu': 'tip', 'Püf noktası': 'tip', 'Püf Noktası': 'tip', 'Önemli': 'info', 'Not': 'info' };
+        const styled = html.replace(/<blockquote>(\s*<p>\s*<strong>([^<:]+):?<\/strong>)/g, (m, rest, k) => {
+          const c = kinds[k.trim().replace(/:$/, '')];
+          return c ? `<blockquote class="callout ${c}">${rest}` : m;
+        });
+        if (styled !== html) { html = styled; await writeFile(h, html); }
+        const box = html.match(/<aside class="readnext"[\s\S]*?<\/aside>/);
+        const start = html.indexOf('<div class="prose">');
+        if (!box || start < 0) continue;
+        const end = html.indexOf(box[0]);
+        const body = html.slice(start, end);
+        const hs = [...body.matchAll(/<h2[\s>]/g)];
+        if (hs.length < 2) continue;
+        const at = start + hs[1].index;
+        const out = html.slice(0, at) + box[0] + html.slice(at, end) + html.slice(end + box[0].length);
+        await writeFile(h, out); moved++;
+      }
+      logger.info(`${moved} yazıda okuma önerisi ortaya taşındı`);
     },
   },
 });
@@ -91,11 +163,22 @@ const lastmods = (() => {
   return map;
 })();
 
+// Veri dosyasından üretilen sayfaların (hata kodları, doğalgaz limitleri) güncelleme tarihleri
+const dataDate = (file, key) => { try { const m = readFileSync(file, 'utf8').match(new RegExp(key + "\\s*=\\s*'([\\d-]{10})'")); return m ? new Date(m[1] + 'T12:00:00Z') : null; } catch { return null; } };
+const hataTarih = dataDate('src/data/kombi-hata.ts', 'HATA_GUNCELLEME');
+const limitTarih = dataDate('src/data/dogalgaz-limit.ts', 'LIMIT_GUNCELLEME');
+
 export default defineConfig({
   site: 'https://cozumevde.com',
   trailingSlash: 'always',
   integrations: [sitemap({
     filter: (p) => !p.includes('/ara/'),
-    serialize: (item) => { const d = lastmods[item.url]; if (d && !isNaN(d)) item.lastmod = d.toISOString(); return item; },
-  }), optimizeImages()],
+    serialize: (item) => {
+      let d = lastmods[item.url];
+      if (!d && item.url.includes('/kombi-hata-kodlari/')) d = hataTarih;
+      if (!d && item.url.includes('/dogalgaz-limitleri/')) d = limitTarih;
+      if (d && !isNaN(d)) item.lastmod = d.toISOString();
+      return item;
+    },
+  }), midReadNext(), fixInternalLinks(), optimizeImages()],
 });

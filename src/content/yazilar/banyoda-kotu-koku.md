@@ -5,7 +5,7 @@ description: >-
   Temizlenmiş banyonun hâlâ kötü kokmasının nedenleri: gider, sifon, rezervuar,
   silikon, havalandırma ve havlular. Kaynağı bulup kalıcı çözüm.
 category: temizlik
-date: '2026-12-09T18:00'
+date: '2026-12-10T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-collab-media-173741945-23985794.jpg
@@ -27,6 +27,7 @@ faq:
       kaldırmaz. Kaynağı bulup temizledikten sonra hafif bir koku isterseniz
       karbonat ya da kurutulmuş lavanta gibi doğal yöntemleri tercih
       edebilirsiniz.
+imageCredit: "Collab Media / Pexels"
 ---
 Banyo yeni temizlendiği halde kötü kokuyorsa sorun genellikle görünmeyen bir yerdedir. Kokunun türüne ve geldiği yere göre nedeni tespit edebilirsiniz.
 

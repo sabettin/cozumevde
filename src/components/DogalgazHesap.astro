@@ -1,0 +1,61 @@
+---
+import { ILLER, KADEME_FIYAT } from '../data/dogalgaz-limit';
+interface Props { secili?: string }
+const { secili = 'istanbul' } = Astro.props;
+const veri = JSON.stringify({ iller: ILLER.map((i) => [i.slug, i.il, i.aylik]), k1: KADEME_FIYAT.k1, k2: KADEME_FIYAT.k2 });
+---
+<section class="dg-hesap" id="hesapla" aria-labelledby="dg-hesap-h">
+<h2 id="dg-hesap-h">Doğalgaz limiti hesaplama</h2>
+<p class="meta">Faturanızdaki ilk ve son okuma tarihini ve dönem tüketimini (Sm³) girin; hangi kademeden faturalanacağınızı ay ay görün.</p>
+<form class="dg-form" onsubmit="return false">
+<label>İl
+<select name="il">{ILLER.map((i) => <option value={i.slug} selected={i.slug === secili}>{i.il}</option>)}</select>
+</label>
+<label>İlk okuma tarihi<input type="date" name="bas" required></label>
+<label>Son okuma tarihi<input type="date" name="son" required></label>
+<label>Dönem tüketimi (Sm³)<input type="number" name="tuk" min="0" step="0.01" inputmode="decimal" placeholder="ör. 240"></label>
+<label>Hane sayısı <small>(merkezi sistemde daire sayısı, bireysel ise 1)</small><input type="number" name="hane" min="1" step="1" value="1"></label>
+</form>
+<div class="dg-sonuc" aria-live="polite"></div>
+<p class="dg-not">Hesap, BOTAŞ uygulama esaslarına göre yapılır: her takvim ayı ayrı değerlendirilir, o ayın limiti <em>günlük limit × dönemdeki gün sayısı</em> olarak bulunur. Tüketimin günlere eşit dağıldığı varsayılır; dağıtım şirketinizin hesabı küçük farklar gösterebilir. TL tutarları yalnızca BOTAŞ toptan fiyatını (Kademe-1: {KADEME_FIYAT.k1.toLocaleString('tr-TR')} TL, Kademe-2: {KADEME_FIYAT.k2.toLocaleString('tr-TR')} TL / Sm³) gösterir; dağıtım bedeli ve vergiler dahil değildir.</p>
+<script type="application/json" id="dg-veri" set:html={veri}></script>
+</section>
+<script is:inline>
+(function(){
+var root=document.getElementById('hesapla'); if(!root) return;
+var V=JSON.parse(document.getElementById('dg-veri').textContent);
+var AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+var f=root.querySelector('form'), out=root.querySelector('.dg-sonuc');
+var nf=function(x,d){return x.toLocaleString('tr-TR',{minimumFractionDigits:d==null?2:d,maximumFractionDigits:d==null?2:d})};
+var iso=function(d){return d.toISOString().slice(0,10)};
+var bugun=new Date(); bugun=new Date(Date.UTC(bugun.getFullYear(),bugun.getMonth(),bugun.getDate()));
+f.son.value=iso(bugun); f.bas.value=iso(new Date(bugun.getTime()-30*864e5));
+function hesap(){
+  var il=V.iller.find(function(x){return x[0]===f.il.value}); if(!il) return;
+  var b=new Date(f.bas.value+'T00:00:00Z'), s=new Date(f.son.value+'T00:00:00Z');
+  var tuk=parseFloat(String(f.tuk.value).replace(',','.')), hane=Math.max(1,parseInt(f.hane.value)||1);
+  if(isNaN(b)||isNaN(s)||s<=b){out.innerHTML='<p class="dg-uyari">Son okuma tarihi ilk okuma tarihinden sonra olmalı.</p>';return}
+  var gun=Math.round((s-b)/864e5); if(gun>70){out.innerHTML='<p class="dg-uyari">Dönem en fazla 70 gün olabilir.</p>';return}
+  var parca={},sira=[];
+  for(var t=new Date(b);t<s;t=new Date(t.getTime()+864e5)){var k=t.getUTCFullYear()+'-'+t.getUTCMonth(); if(!parca[k]){parca[k]={y:t.getUTCFullYear(),m:t.getUTCMonth(),g:0};sira.push(k)} parca[k].g++}
+  var rows='',top1=0,top2=0,kalan=null;
+  sira.forEach(function(k){
+    var p=parca[k], ayGun=new Date(Date.UTC(p.y,p.m+1,0)).getUTCDate();
+    var gl=Math.round(il[2][p.m]/ayGun*100)/100, lim=gl*p.g*hane;
+    var c=isNaN(tuk)?null:tuk*p.g/gun, k2=c!==null&&c>lim;
+    var bed=c===null?null:c*(k2?V.k2:V.k1); if(c!==null){if(k2)top2+=bed;else top1+=bed}
+    rows+='<tr><td>'+AY[p.m]+' '+p.y+'</td><td>'+p.g+'</td><td>'+nf(gl*hane)+'</td><td>'+nf(lim)+'</td><td>'+(c===null?'–':nf(c))+'</td><td>'+(c===null?'–':(k2?'<b class="k2">Kademe-2</b>':'<b class="k1">Kademe-1</b>'))+'</td></tr>';
+    if(c!==null&&kalan===null) kalan=lim-c;
+  });
+  var ozet='';
+  if(!isNaN(tuk)){
+    var hepsi=top1+top2, k1Hepsi=tuk*V.k1;
+    ozet= top2>0
+      ? '<p class="dg-ozet bad">Bu dönemde en az bir ayda limit aşılıyor. O ayın <b>tüketiminin tamamı</b> Kademe-2 fiyatından faturalanır. BOTAŞ payı yaklaşık <b>'+nf(hepsi,0)+' TL</b>; limit aşılmasaydı <b>'+nf(k1Hepsi,0)+' TL</b> olurdu (fark '+nf(hepsi-k1Hepsi,0)+' TL).</p>'
+      : '<p class="dg-ozet ok">Tüketiminiz limitin altında: tamamı <b>Kademe-1</b> fiyatından faturalanır. BOTAŞ payı yaklaşık <b>'+nf(hepsi,0)+' TL</b>.</p>';
+  }
+  out.innerHTML=ozet+'<div class="dg-tablo"><table><thead><tr><th>Ay</th><th>Gün</th><th>Günlük limit</th><th>Dönem limiti</th><th>Tahmini tüketim</th><th>Kademe</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+}
+f.addEventListener('input',hesap); f.addEventListener('change',hesap); hesap();
+})();
+</script>

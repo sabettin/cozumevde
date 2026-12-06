@@ -5,7 +5,7 @@ description: >-
   Lavabo altı ve banyo dolaplarını düzenlemek için pratik fikirler: kutular, raf
   ekleme, kategoriye ayırma ve son kullanma tarihi kontrolü.
 category: duzen-depolama
-date: '2026-12-07T15:00'
+date: '2026-12-08T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-juventa-bathroom-furniture-2156010318-34000142.jpg
@@ -30,6 +30,7 @@ faq:
       değişen sıcaklığı ve nemi parfümün kokusunu zamanla bozabilir. Parfümleri
       serin, karanlık bir dolapta, örneğin yatak odasında saklamak daha
       uygundur.
+imageCredit: "Juventa Bathroom Furniture / Pexels"
 ---
 Banyo dolabı, kullanılmayan şampuan şişeleri, unutulmuş krem tüpleri ve yarım kalmış temizlik ürünleriyle kolayca karmaşaya döner. Küçük bir düzenleme hem yer açar hem de sabah hazırlığını hızlandırır.
 

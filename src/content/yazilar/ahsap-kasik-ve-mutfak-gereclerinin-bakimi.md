@@ -1,5 +1,6 @@
 ---
-title: Ahşap Kaşık ve Mutfak Gereçlerinin Bakımı
+title: 'Tahta Kaşık Nasıl Temizlenir? Ahşap Mutfak Gereçlerinin Bakımı'
+seoTitle: 'Tahta Kaşık Nasıl Temizlenir? Ahşap Gereç Bakımı'
 slug: ahsap-kasik-ve-mutfak-gereclerinin-bakimi
 description: >-
   Ahşap kaşık, spatula ve servis gereçlerinin çatlamasını ve koku tutmasını
@@ -29,6 +30,7 @@ faq:
       Yeni gereci ılık sabunlu suyla yıkayıp tamamen kurutun, ardından ince bir
       tabaka gıdaya uygun mineral yağ sürüp bir gece bekletin. Bu ilk yağlama,
       ahşabın yemek kokusu ve rengi emmesini azaltır.
+imageCredit: "Cup Of Couple / Pexels"
 ---
 Özellikle teflon tavaların çizilmemesi için tercih edilen ahşap tahta ve kaşıklar bu özelliğinin yanı sıra ısıyı iletmez ve elde kolayca tutulur. Doğru bakımla yıllarca kullanılabilirler. En büyük düşmanları uzun süreli nem ve yüksek ısıdır.
 

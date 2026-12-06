@@ -8,7 +8,7 @@ Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamınd
 
 ## Veri sorumlusu
 
-Veri sorumlusu, Site'nin sahibi olan **cozumevde.com**'dur. İletişim: [iletisim@cozumevde.com](mailto:iletisim@cozumevde.com)
+Veri sorumlusu, Site'nin sahibi olan **cozumevde.com**'dur. İletişim: <!--email_off-->[iletisim@cozumevde.com](mailto:iletisim@cozumevde.com)<!--/email_off-->
 
 ## Hangi verileri işliyoruz?
 
@@ -36,7 +36,7 @@ E-posta yazışmaları, talebiniz sonuçlandıktan sonra en fazla 2 yıl saklan�
 
 ## KVKK md. 11 kapsamındaki haklarınız
 
-Kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini ya da silinmesini isteme, aktarıldığı üçüncü kişileri bilme, itiraz etme ve zararın giderilmesini talep etme haklarına sahipsiniz. Taleplerinizi [iletisim@cozumevde.com](mailto:iletisim@cozumevde.com) adresine iletebilirsiniz. Talepler en geç 30 gün içinde ücretsiz olarak sonuçlandırılır.
+Kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini ya da silinmesini isteme, aktarıldığı üçüncü kişileri bilme, itiraz etme ve zararın giderilmesini talep etme haklarına sahipsiniz. Taleplerinizi <!--email_off-->[iletisim@cozumevde.com](mailto:iletisim@cozumevde.com)<!--/email_off--> adresine iletebilirsiniz. Talepler en geç 30 gün içinde ücretsiz olarak sonuçlandırılır.
 
 ## Değişiklikler
 

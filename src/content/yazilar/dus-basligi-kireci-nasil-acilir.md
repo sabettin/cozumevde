@@ -5,7 +5,7 @@ description: >-
   Tıkanmış duş başlığı deliklerini sirke ve limon tuzu ile sökmeden ya da
   sökerek temizlemenin pratik yolları. Su basıncını geri kazanın.
 category: temizlik
-date: '2026-12-17T12:00'
+date: '2026-12-18T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-karola-g-4194866.jpg
@@ -38,6 +38,7 @@ faq:
       Duş başlığının küçük deliklerinden geçen su, her duştan sonra delik
       ağızlarında kuruyarak mineral bırakır. Sert su bölgelerinde bu birikim
       birkaç hafta içinde akışı etkileyecek seviyeye ulaşabilir.
+imageCredit: "Karola G / Pexels"
 ---
 Duş başlığından gelen su incelmiş, yana fışkırıyor ya da bazı deliklerden hiç gelmiyorsa delikler kireçle tıkanmıştır. Bu sorun birkaç saatlik bekletmeyle kolayca çözülür.
 

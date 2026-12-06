@@ -5,7 +5,7 @@ description: >-
   Banyo paspasları sürekli nemli kaldığı için hızla kirlenir. Kaymaz tabanlı
   paspasları zarar vermeden yıkama ve kurutma rehberi.
 category: temizlik
-date: '2026-12-08T18:00'
+date: '2026-12-09T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-artbovich-6580219.jpg
@@ -32,6 +32,7 @@ faq:
       kullanılabilir. Renkli paspaslarda renk açma, kaymaz tabanlı paspaslarda
       ise tabanı yıpratma riski olduğu için oksijenli ağartıcı daha güvenli bir
       seçenektir.
+imageCredit: "Artbovich / Pexels"
 ---
 Banyo paspası ıslak ayaklar, su sıçramaları ve sürekli nem nedeniyle evdeki en hızlı kirlenen tekstillerden biridir. Düzenli yıkanmadığında kötü koku ve küf oluşabilir.
 

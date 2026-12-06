@@ -5,7 +5,7 @@ description: >-
   Duş ve lavabo giderlerinde saç tıkanıklığını pompa, gider teli ve sifon
   temizliğiyle kimyasal kullanmadan açmanın adımları.
 category: bakim-onarim
-date: '2026-12-09T12:00'
+date: '2026-12-10T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-artbovich-7005271.jpg
@@ -33,6 +33,7 @@ faq:
       tıkanıklığını tek başına açmaz. Ayrıca plastik borularda ve contalarda
       hasara yol açabilir. Musluktan gelen en sıcak suyu kullanmak daha
       güvenlidir.
+imageCredit: "Artbovich / Pexels"
 ---
 Banyo giderlerini tıkayan en yaygın neden saçtır. Saç, sabun kalıntısıyla birleşerek borunun içinde yoğun bir tıkaç oluşturur. Kimyasal gider açıcılara başvurmadan önce mekanik yöntemleri denemek hem daha güvenli hem de genellikle daha etkilidir.
 

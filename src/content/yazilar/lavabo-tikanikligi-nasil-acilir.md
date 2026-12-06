@@ -1,10 +1,11 @@
 ---
-title: Lavabo tıkanıklığı nasıl açılır? Usta çağırmadan 5 yöntem
+title: 'Lavabo Tıkanıklığı Nasıl Açılır? Evde Usta Çağırmadan 5 Yöntem'
 slug: lavabo-tikanikligi-nasil-acilir
 description: >-
   Banyo ve mutfak lavabosu tıkanınca evde deneyebileceğiniz 5 yöntem: sıcak su,
   karbonat ve sirke, vantuz, sifon temizliği ve spiral. Kimyasal kullanırken
   dikkat edilecekler.
+seoDescription: "Tıkanan lavaboyu evde açmanın 5 yolu: sıcak su, karbonat ve sirke, vantuz, sifon temizliği ve spiral. Kimyasal kullanırken dikkat edilecekler."
 category: bakim-onarim
 date: 2026-11-29
 updated: 2026-11-30
@@ -31,6 +32,7 @@ faq:
     a: >-
       En yaygın sebep yağ birikimidir. Yağlı suyu ve kızartma yağını lavaboya
       dökmeyin; kâğıt havluyla silip çöpe atın.
+imageCredit: "Karola G / Pexels"
 ---
 Su lavabodan yavaş akmaya başladıysa ya da hiç akmıyorsa tıkanıklık büyük ihtimalle gidere yakın bir yerdedir. Saç ve sabun artıkları genelde banyo giderlerinin tıkanmasına neden olurken, yağ ve yemek artıkları da mutfak giderlerinin tıkanmasına neden olmaktadır. Tıkanan giderin açılması için aşağı yer alan yöntemleri en basitinden başlayarak deneyebilirsiniz. n.
 

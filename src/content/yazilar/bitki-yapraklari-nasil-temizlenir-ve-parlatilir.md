@@ -1,5 +1,6 @@
 ---
-title: Bitki Yaprakları Nasıl Temizlenir ve Parlatılır?
+title: 'Bitki Yaprakları Nasıl Temizlenir? Neyle Silinir, Nasıl Parlatılır?'
+seoTitle: 'Bitki Yaprakları Nasıl Temizlenir ve Parlatılır?'
 slug: bitki-yapraklari-nasil-temizlenir-ve-parlatilir
 description: >-
   Ev bitkilerinin yapraklarındaki toz ışık alımını azaltır. Yaprakları güvenle
@@ -32,6 +33,7 @@ faq:
       Evinizdeki toz miktarına bağlı olarak ayda bir silmek çoğu bitki için
       yeterlidir. Pencere kenarında ya da yoğun trafikli bir caddeye bakan
       evlerde daha sık temizlik gerekebilir.
+imageCredit: "Karoriproduction / Pexels"
 ---
 Ev bitkilerinin yaprakları zamanla toz tutar. Toz yalnızca görüntüyü bozmaz; ışığın yaprağa ulaşmasını engelleyerek fotosentezi azaltabilir ve zararlıların fark edilmesini zorlaştırır.
 

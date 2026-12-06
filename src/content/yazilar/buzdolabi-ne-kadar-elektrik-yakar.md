@@ -1,5 +1,5 @@
 ---
-title: Buzdolabı Ne Kadar Elektrik Yakar? Aylık Hesap
+title: 'Buzdolabı Ne Kadar Elektrik Harcar? Aylık ve Günlük Hesaplama'
 slug: buzdolabi-ne-kadar-elektrik-yakar
 description: >-
   Buzdolabı ayda ne kadar elektrik yakar? Enerji etiketinden aylık tüketim ve
@@ -31,6 +31,7 @@ faq:
       harcayabilir. Ancak yeni buzdolabının fiyatını bu tasarrufla geri kazanmak
       yıllar sürer. Eski cihaz arızalıysa ya da çok yakıyorsa değiştirmek daha
       mantıklıdır.
+imageCredit: "Alex Tyson / Unsplash"
 ---
 Buzdolabı evde 7 gün 24 saat çalışan tek cihazdır. Tek tek bakıldığında az yakar gibi görünse de yıllık toplamda faturanın önemli bir kısmını oluşturur. Ne kadar harcadığını öğrenmenin en kolay yolu **enerji etiketidir**. 
 

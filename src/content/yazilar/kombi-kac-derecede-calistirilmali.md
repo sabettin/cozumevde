@@ -1,67 +1,136 @@
 ---
-title: Kombi Kaç Derecede Çalıştırılmalı? Doğalgaz Tasarrufu
+title: Kombi Kaç Derecede Çalıştırılmalı? Doğru Ayar Tablosu
 slug: kombi-kac-derecede-calistirilmali
-description: Kombi ayarları, oda sıcaklığı, termostat kullanımı ve petek vanalarıyla doğalgaz faturasını düşürmenin pratik yolları.
+description: >-
+  Kombi kaç derece olmalı? Dış havaya göre petek suyu sıcaklığı tablosu, oda oda
+  ideal sıcaklık, sıcak su ayarı, termostatlı ve termostatsız kombi ayarı ile
+  faturayı şişiren 6 hata.
+seoDescription: "Kombi kaç derece olmalı? Dış havaya göre petek suyu tablosu, oda oda ideal sıcaklık, sıcak su ayarı ve faturayı şişiren 6 hata."
 category: tasarruf
-date: '2026-11-30'
-draft: true
-featured: false
-popular: false
+date: 2026-12-06T15:00
+updated: 2026-12-05
+draft: false
+image: /images/kombi.jpg
+imageAlt: Kombi panelinde petek suyu sıcaklığının ayarlanması
+imageType: stok
+shortAnswer: >-
+  Kombideki derece oda sıcaklığı değil, peteklere giden suyun sıcaklığıdır.
+  Yoğuşmalı kombilerde ılıman havada 45 °C civarı, sıfırın altındaki günlerde
+  50-55 °C çoğu ev için yeterlidir. Oda termostatı varsa petek suyunu 50-55
+  °C'de sabitleyip termostatı salonda 20-21 °C'ye ayarlayın. Sıcak su için 40-45
+  °C yeterlidir. Oda sıcaklığını 1 derece düşürmek tüketimi yaklaşık %6-7
+  azaltır.
+featured: true
+popular: true
 faq:
-- q: Kombiyi sürekli açık tutmak mı, açıp kapatmak mı daha tasarruflu?
-  a: Evin yalıtımına, dış hava sıcaklığına ve kullanım alışkanlıklarına bağlıdır. Termostatla belirli bir sıcaklıkta tutmak çoğu durumda daha dengeli bir tüketim sağlar.
-- q: Kombi basıncı ne olmalı?
-  a: Genellikle soğukken 1–2 bar aralığı önerilir; kombinizin kılavuzundaki değeri esas alın.
-- q: Kombi ECO modu ne işe yarar?
-  a: Birçok kombide bulunan ECO ya da konfor modları, sıcak su hazırlama ve ısıtma davranışını tasarrufa göre ayarlar. Modların tam olarak ne yaptığı markaya göre değişir; kombinizin kullanım kılavuzundan açıklamasını kontrol edin.
+  - q: Kombi 45 derecede ev ısınır mı?
+    a: >-
+      Ilıman havada, yalıtımı iyi ve petekleri yeterli büyüklükteki evlerde
+      genellikle ısınır. Dış hava sıfırın altına düştüğünde ya da ev
+      yalıtımsızsa 45 °C yetmeyebilir; bu durumda dereceyi 5'er 5'er artırıp
+      evin tepkisini izleyin.
+  - q: Kombiyi en yüksek dereceye almak evi daha hızlı ısıtır mı?
+    a: >-
+      Belirgin bir fark yaratmaz ama gaz tüketimini artırır, yoğuşmalı
+      kombilerde de verimi düşürür. Ev ısındıktan sonra yüksek ayarda bırakılan
+      kombi gereğinden fazla yakar.
+  - q: Kombiyi sürekli açık tutmak mı, açıp kapatmak mı daha tasarruflu?
+    a: >-
+      Kısa süreli çıkışlarda ve gece kapatmak yerine birkaç derece düşürmek çoğu
+      ev için daha dengelidir. Bir günden uzun süre evde olmayacaksanız düşük
+      sıcaklıkta ya da donma koruma modunda bırakabilirsiniz.
+  - q: Kombi basıncı ne olmalı?
+    a: >-
+      Genellikle sistem soğukken 1-2 bar aralığı önerilir. Kombinizin
+      kılavuzundaki değeri esas alın; basınç sık düşüyorsa servise gösterin.
+  - q: Kombi ECO modu ne işe yarar?
+    a: >-
+      ECO ya da konfor modları, sıcak suyu sürekli hazır tutma gibi davranışları
+      tasarrufa göre ayarlar. Tam olarak ne yaptığı markaya göre değişir;
+      kullanım kılavuzundan kontrol edin.
+  - q: Kombi ne zaman açılmalı?
+    a: >-
+      Sabit bir tarih yerine ev içi sıcaklığa bakın. Evin içi 18-19 °C'nin
+      altına inmeye başladığında kombiyi düşük derecede çalıştırmaya başlamak
+      genellikle uygundur.
 ---
+"Kombi kaç derece olmalı?" sorusunun cevabı tek bir rakam değildir, çünkü kombide iki farklı derece vardır ve doğru ayar dış havaya, evin yalıtımına ve kombinin tipine göre değişir. Aşağıdaki tablolarla kendi evinize uygun ayarı birkaç dakikada bulabilirsiniz.
 
-Kış aylarında doğalgaz faturası ev bütçesinin önemli bir kalemini oluşturur. Kombinin doğru ayarlanması ve birkaç alışkanlık değişikliği, konforu azaltmadan tüketimi düşürebilir.
+## Kombideki derece neyi gösterir?
 
-## Kombi ayarları
+Kombi panelindeki iki ayar sık karıştırılır:
 
-Kombilerde genellikle iki ayar bulunur: kalorifer (petek) suyu sıcaklığı ve kullanım (musluk) suyu sıcaklığı.
+- **Kalorifer (petek) suyu sıcaklığı:** Kombiden peteklere giden suyun sıcaklığıdır, odanın sıcaklığı **değildir**. Genellikle radyatör simgesiyle gösterilir.
+- **Kullanım (musluk) suyu sıcaklığı:** Duş ve lavabodan akan sıcak suyun sıcaklığıdır. Genellikle musluk simgesiyle gösterilir.
 
-- **Petek suyu sıcaklığı:** Çok yüksek ayar her zaman daha hızlı ısınma ve tasarruf anlamına gelmez. Özellikle yoğuşmalı kombilerde daha düşük su sıcaklıkları verimliliği artırır. Hava çok soğuk değilse orta seviyeler genellikle yeterlidir. Kombinizin kullanım kılavuzu ve servis önerisi en doğru bilgiyi verir.
-- **Kullanım suyu:** Duş ve bulaşık için çok yüksek sıcaklık gerekmez; ılık-sıcak bir ayar hem tasarruf sağlar hem de haşlanma riskini azaltır.
+Oda sıcaklığını ise ancak **oda termostatıyla** ya da bir termometreyle ölçerek ayarlayabilirsiniz.
 
-## Oda sıcaklığı
+## Dış havaya göre petek suyu sıcaklığı
 
-Gündüz yaşam alanları için 20–22 derece çoğu kişi için konforludur. Oda termostatı ayarını bir iki derece düşürmek tüketimde fark yaratabilir. Gece ve evde kimse yokken sıcaklığı biraz düşürmek mantıklıdır; ancak kombiyi tamamen kapatıp ev çok soğuduktan sonra yeniden yüksek ısıtmak her zaman tasarruflu değildir.
+| Dış hava | Yoğuşmalı kombi | Yoğuşmasız (eski tip) kombi |
+| ---------------------- | --------------- | --------------------------- |
+| 5 °C ve üzeri (ılıman) | 45 °C civarı | 55-60 °C |
+| 0 ile 5 °C arası | 45-50 °C | 60-65 °C |
+| 0 ile -10 °C arası | 50-55 °C | 65-70 °C |
+| -10 °C'nin altı | 55-60 °C | 70 °C civarı |
 
-## Oda termostatı
+Tablodaki değerler başlangıç noktasıdır. Yalıtımı iyi, güney cepheli ve petekleri büyük evlerde alt değerler yeter. Yalıtımsız, kuzey cepheli ya da petekleri küçük evlerde üst değerler gerekebilir. Ayarı birden 10 derece değiştirmek yerine **5'er derece** değiştirip evin bir gün içindeki tepkisini izleyin. Kombinizin kılavuzundaki öneriler her zaman önceliklidir. Kombiyi aniden en yüksek seviyede almak evin için de ani bir ısı değişimi yaratmaz ancak gaz tüketimini ve dolayısıyla fatura tutarını artırır. 
 
-Kablolu ya da kablosuz oda termostatı, kombinin ortam sıcaklığına göre çalışıp durmasını sağlar. Programlanabilir modeller gün içinde farklı sıcaklıklar ayarlamanıza imkân tanır.
+**Düğmesinde rakam olmayan kombilerde:** Ilıman havada düğmeyi orta konumun biraz altına, sıfırın altındaki günlerde ortanın biraz üstüne getirin. En yüksek konum çoğu evde gereksizdir.
 
-## Termostatik petek vanaları
+## Neden yoğuşmalı kombide düşük derece daha verimli?
 
-Her peteğe takılan termostatik vanalar, odaları ayrı ayrı ayarlamanızı sağlar. Az kullanılan odaları daha düşük sıcaklıkta tutabilirsiniz. Ancak oda termostatının bulunduğu odadaki peteği kısmayın; kombi sürekli çalışabilir.
+Yoğuşmalı kombiler, baca gazındaki su buharını yoğuşturarak normalde dışarı atılacak ısıyı geri kazanır. Bu yoğuşma ancak peteklerden kombiye **dönen su yeterince soğuk** olduğunda gerçekleşir. Petek suyu çok yüksek ayarlanırsa dönüş suyu da sıcak kalır ve kombi bu avantajı kullanamaz. Yani aynı ısı için daha fazla gaz yakar. Kombinizin yoğuşmalı olup olmadığını üzerindeki etiketten ya da kullanım kılavuzundan öğrenebilirsiniz.
 
-## Diğer tasarruf önerileri
+## Oda oda ideal sıcaklık
 
-- Peteklerin önünü kalın perde ya da mobilyayla kapatmayın.
-- Pencere ve kapı aralıklarındaki hava kaçaklarını fitille kapatın.
-- Kısa ve etkili havalandırma yapın: Pencereyi uzun süre aralık bırakmak yerine 5–10 dakika tamamen açın.
-- Kombinin yıllık bakımını yetkili servise yaptırın.
+| Oda | Önerilen sıcaklık |
+| -------------------------- | ----------------- |
+| Salon / oturma odası | 20-22 °C |
+| Yatak odası | 18-20 °C |
+| Çocuk odası | 19-21 °C |
+| Banyo (kullanım sırasında) | 22-23 °C |
+| Az kullanılan oda | 16-17 °C |
+| Gece (tüm ev) | 17-18 °C |
 
-## Yoğuşmalı kombilerde düşük sıcaklık neden önemli?
+Oda sıcaklığını **1 derece düşürmek tüketimi yaklaşık %6-7 azaltır.** Evini 23-24 °C'de tutan bir hane, 21 °C'ye inerek faturasında hissedilir bir fark görebilir. Bebek, yaşlı ya da hasta bireylerin olduğu evlerde sıcaklığı fazla düşürmeyin.
 
-Yoğuşmalı kombiler, baca gazındaki su buharını yoğuşturarak normalde kaybolan ısıyı geri kazanır. Bu yoğuşma, peteklerden kombiye dönen suyun yeterince soğuk olduğu durumlarda gerçekleşir. Petek suyu sıcaklığı çok yüksek ayarlandığında dönüş suyu da sıcak kalır ve kombi yoğuşma avantajını kullanamaz. Bu yüzden yoğuşmalı kombilerde orta seviyede bir petek sıcaklığı hem konfor hem de verim açısından daha uygundur.
+## Sıcak su kaç derece olmalı?
 
-## Dış hava sıcaklığına göre ayar
+Duş ve bulaşık için **40-45 °C** çoğu ev için yeterlidir. Daha yüksek ayar hem gaz harcatır hem de musluktan çok sıcak su gelip soğuk suyla karıştırılmasına, yani boşa ısıtmaya yol açar. Küçük çocuklu evlerde düşük ayar haşlanma riskini de azaltır.
 
-Havanın ılık olduğu sonbahar ve ilkbahar günlerinde petek suyu sıcaklığını düşük tutmak yeterlidir. Kışın en soğuk günlerinde ise biraz yükseltmek gerekebilir. Bazı kombilerde dış hava sensörü bulunur ve bu ayarı otomatik olarak yapar. Sensör yoksa ayarı mevsime göre birkaç kez elle değiştirmek, kombinin her gün gereğinden yüksek sıcaklıkta çalışmasını önler.
+## Oda termostatı varsa nasıl ayarlanır?
 
-## Evde kimse yokken
+Oda termostatı, ev istenen sıcaklığa ulaşınca kombiyi durdurur; düşünce yeniden çalıştırır. Bu durumda:
 
-Gün içinde ev uzun süre boş kalıyorsa oda sıcaklığını birkaç derece düşürmek tasarruf sağlar. Programlanabilir bir oda termostatı, eve dönmeden kısa süre önce ısıtmayı yeniden başlatarak konforu korur. Birkaç günlük seyahatlerde ise kombiyi tamamen kapatmak yerine en düşük seviyede ya da donma koruma modunda bırakmak, tesisatın donmasını ve dönüşte evin çok soğuk olmasını önler.
+1. Kombideki petek suyu sıcaklığını **50-55 °C** civarında sabitleyin.
+2. Termostatı salonda **20-21 °C**'ye ayarlayın.
+3. Programlanabilir termostatta gece ve evde kimse olmadığı saatler için 17-18 °C girin.
+4. Ayarlarla sık oynamayın; sistemin dengeye oturmasına izin verin.
 
-## Sık yapılan hatalar
+**Termostatın yeri önemli:** Yerden yaklaşık 1,5 metre yükseklikte, petek, soba, mutfak ve doğrudan güneş almayan, cereyan yapmayan bir iç duvara konmalıdır. Peteğin yanına konan termostat oda ısınmadan "yeterli" sanıp kombiyi erken kapatır.
 
-- **Petek suyunu en yüksek seviyeye ayarlamak:** Ev daha hızlı ısınmaz, verim düşer.
-- **Termostatı çok yüksek ayarlayıp pencere açmak:** Isı doğrudan dışarı kaçar.
-- **Kombi bakımını ihmal etmek:** Kirli eşanjör ve bozuk ayarlar tüketimi artırır.
+Termostatı olan odadaki peteğin vanasını kısmayın; aksi halde o oda hiç ısınmaz ve kombi durmadan çalışır. Termostatın faydası için: [Oda Termostatı Tasarruf Ettirir mi?](/oda-termostati-tasarruf-ettirir-mi/)
 
-## Bakımlı kombi daha az yakar
+## Oda termostatı yoksa nasıl ayarlanır?
 
-Yıllık bakımda eşanjör temizlenir, yanma ayarları kontrol edilir ve basınç düzeltilir. Bakımsız bir kombide biriken kir ve kireç, ısı transferini zorlaştırarak aynı konfor için daha fazla gaz harcanmasına neden olur. Bakımı ısıtma sezonu başlamadan, sonbaharda yaptırmak kışın olası arızaların önüne de geçer.
+1. Salona basit bir dijital termometre koyun.
+2. Petek suyunu yukarıdaki tablodan dış havaya göre ayarlayın.
+3. Salon gün içinde 22 °C'yi aşıyorsa petek suyunu 5 derece düşürün; 19 °C'nin altında kalıyorsa 5 derece artırın.
+4. Az kullanılan odaların petek vanalarını kısın, ama tamamen kapatmayın.
+5. Mevsim boyunca birkaç kez (ılıman sonbahar, en soğuk ocak-şubat, ılıman ilkbahar) ayarı güncelleyin.
+
+## Faturayı şişiren 6 hata
+
+- **Petek suyunu en yüksek seviyeye almak:** Ev daha hızlı ısınmaz, verim düşer.
+- **Kombiyi gün içinde sık sık kapatıp açmak:** Soğuyan duvarları yeniden ısıtmak uzun sürer. Ayrıntısı: [Kombi Gece Kapatılmalı mı?](/kombi-gece-kapatilmali-mi/)
+- **Termostatı yüksek ayarlayıp pencere aralık bırakmak:** Isı doğrudan dışarı kaçar. Bunun yerine günde birkaç kez 5-10 dakika tam açık havalandırma yapın.
+- **Peteklerin önünü kapatmak:** Kanepe, kalın perde ya da petek örtüsü ısının odaya yayılmasını engeller. Peteğin önünün mümkün mertebe açık olmasına dikkat edin.
+- **Petek havasını almamak:** Üstü soğuk kalan petek odayı yarım ısıtır. Bkz. [Petek Havası Nasıl Alınır?](/petek-havasi-nasil-alinir/)
+- **Yıllık bakımı atlamak:** Kirlenen eşanjör aynı konfor için daha fazla gaz harcatır. Bakımı ısıtma sezonu başlamadan yaptırmak kışın arızaları da önler.
+
+## Kademeye dikkat
+
+Kademeli tarifede ilinizin aylık limitini aşarsanız o dönemin tamamı daha pahalı fiyattan faturalanır. Kış ortasında doğru kombi ayarı, faturanın kademeye takılıp takılmayacağını belirleyebilir. Ayrıntılar için [Doğalgaz Faturası Neden Yüksek Gelir?](/dogalgaz-faturasi-neden-yuksek-gelir/) ve [Doğalgaz Kademe Sınırını Aşmamak İçin Ne Yapmalı?](/dogalgaz-kademe-sinirini-asmamak-icin-ne-yapmali/) yazılarımıza bakın.
+
+**Kısa özet:** Yoğuşmalı kombide petek suyu 45-55 °C, salon 20-21 °C, yatak odası 18-20 °C, sıcak su 40-45 °C. Gece kapatmak yerine 2-4 derece düşürün ve yılda bir bakım yaptırın.

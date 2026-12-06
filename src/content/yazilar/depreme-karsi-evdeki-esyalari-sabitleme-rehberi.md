@@ -5,7 +5,7 @@ description: >-
   Deprem sırasında devrilen dolap, raf ve televizyonlar ciddi yaralanmalara
   neden olabilir. Ev eşyalarını sabitlemenin yolları ve deprem çantası.
 category: bakim-onarim
-date: '2026-12-11T18:00'
+date: '2026-12-12T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-artbovich-7546725.jpg
@@ -27,6 +27,7 @@ faq:
       Deprem çantası çıkış kapısına yakın, kolay ulaşılabilir ve üzerine eşya
       düşmeyecek bir yerde saklanmalıdır. Evdeki herkes çantanın yerini
       bilmelidir.
+imageCredit: "Artbovich / Pexels"
 ---
 Deprem sırasında yaralanmaların önemli bir kısmı devrilen mobilya ve düşen eşyalardan kaynaklanır. Türkiye gibi deprem riski yüksek bir ülkede evdeki eşyaları sabitlemek, alınabilecek en etkili ve ucuz önlemlerden biridir.
 

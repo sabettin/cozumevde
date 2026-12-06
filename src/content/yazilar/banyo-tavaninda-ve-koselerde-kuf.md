@@ -1,5 +1,6 @@
 ---
-title: "Banyo Tavanında ve Köşelerde Küf: Neden Olur, Nasıl Önlenir?"
+title: 'Banyo Tavanında Küf Nasıl Temizlenir? Neden Olur, Nasıl Önlenir?'
+seoTitle: 'Banyo Tavanında Küf Nasıl Temizlenir, Nasıl Önlenir?'
 slug: banyo-tavaninda-ve-koselerde-kuf
 description: >-
   Banyo tavanında ve köşelerde küf neden olur, nasıl temizlenir? Küçük alanlarda
@@ -24,6 +25,7 @@ faq:
       Küf görüldüğü anda temizlenmelidir; küçük lekeler birkaç günde
       yayılabilir. Küfe yatkın banyolarda ayda bir tavan köşelerini ve silikon
       kenarlarını kontrol etmek, sorunu büyümeden yakalamanızı sağlar.
+imageCredit: "Polina Kovaleva / Pexels"
 ---
 Banyo tavanları, sürekli nemi barındırmasından dolayı en sık küflenen noktaların başında gelmektedir. Küf; nem, karanlık ve durgun hava bulduğu her yerde çoğalır. Yalnızca görüntü sorunu değildir; özellikle alerjisi ve astımı olan kişilerde solunum yollarını etkileyebilir.
 

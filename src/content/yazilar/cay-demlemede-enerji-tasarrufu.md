@@ -5,7 +5,7 @@ description: >-
   Su kaynatırken elektrikli su ısıtıcısı mı, ocak mı daha verimli? Demlik ve
   çaydanlık kullanımında enerji tasarrufu sağlayan pratik öneriler.
 category: tasarruf
-date: '2026-12-06T12:00'
+date: '2026-12-21T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-anna-pou-8329912.jpg
@@ -33,6 +33,7 @@ faq:
       Demlik altı ısıtıcılar genellikle düşük güçte çalışır, ancak saatlerce
       açık bırakıldığında toplam tüketim artar. Çay içilmeyeceği zamanlarda
       kapatmak hem tasarruf sağlar hem de çayın acılaşmasını önler.
+imageCredit: "Anna Pou / Pexels"
 ---
 Sabah kahvaltılarının bir numaralı ortağı olan çayı kaynatırken hangi yöntemlere başvurursak daha karlı çıkarız? Doğru yöntemle beraber yıl boyunca faturalarda ciddi farklar oluşması mümkün olabilir. 
 

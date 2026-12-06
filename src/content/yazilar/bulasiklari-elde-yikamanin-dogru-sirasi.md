@@ -5,7 +5,7 @@ description: >-
   Elde bulaşık yıkarken su ve deterjandan tasarruf etmenin, hijyenik ve hızlı
   yıkamanın yolları. Hangi bulaşık önce yıkanmalı?
 category: mutfak
-date: '2026-12-11T12:00'
+date: '2026-12-12T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-kampus-7964651.jpg
@@ -32,6 +32,7 @@ faq:
       Temiz bir bulaşıklıkta kendi kendine kuruyan bulaşık genellikle daha
       hijyeniktir. Kurulama bezi kullanacaksanız bezin temiz ve kuru olmasına
       dikkat edin ve her gün değiştirin.
+imageCredit: "Kampus / Pexels"
 ---
 Bulaşık makinesi olmayan ya da az bulaşık için makine çalıştırmak istemeyen evlerde elde yıkama hâlâ yaygındır. Doğru sıralama, hem daha az su ve deterjan harcamanızı hem de daha temiz bir sonuç almanızı sağlar.
 

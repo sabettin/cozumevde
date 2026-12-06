@@ -1,5 +1,5 @@
 ---
-title: Bulaşık Makinesi mi, Elde Yıkama mı? Hangisi Daha Tasarruflu?
+title: 'Bulaşık Makinesi mi Elde Yıkama mı Daha Tasarruflu?'
 slug: bulasik-makinesi-mi-elde-yikama-mi
 description: >-
   Bulaşık makinesi mi, elde yıkama mı daha tasarruflu? Su ve enerji
@@ -33,6 +33,7 @@ faq:
       Makineyi hemen çalıştırmayacaksanız ve bulaşıklar birkaç gün bekleyecekse,
       kısa ön durulama programı artıkların kurumasını ve kokuyu önler. Aynı gün
       çalıştıracaksanız gerek yoktur.
+imageCredit: "Karola G / Pexels"
 ---
 Düşüncelerin aksine yeni nesi bulaşık makineleri, tam dolu olarak çalıştırıldığında elde yıkamaya göre kat kat daha az su tüketimi yapmaktadır. 
 
