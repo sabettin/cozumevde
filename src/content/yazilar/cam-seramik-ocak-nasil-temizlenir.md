@@ -5,7 +5,7 @@ description: >-
   Cam seramik ocak nasıl temizlenir? Yanık ve kabuklaşmış lekeler, kireç izleri
   ve şeker taşmaları için doğru yöntemler; ocağı çizmeden temizleme.
 category: mutfak
-date: '2026-12-13T12:00'
+date: '2026-12-14T12:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-artbovich-7045349.jpg

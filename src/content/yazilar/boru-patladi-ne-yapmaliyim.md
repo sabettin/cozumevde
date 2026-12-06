@@ -5,9 +5,9 @@ description: >-
   Evde su borusu patladığında ilk ne yapılmalı? Ana vana, elektrik, hasarı
   azaltma, kimi arayacağınız ve sigortanın masrafı karşılayıp karşılamadığı.
 category: bakim-onarim
-date: '2026-12-06'
+date: '2026-12-07T19:00'
 updated: '2026-12-06'
-draft: true
+draft: false
 shortAnswer: >-
   Boru patladığında önce ana su vanasını kapatın, su elektrik prizlerine ya da
   cihazlara ulaştıysa sigortayı indirin, musluklardan kalan suyu boşaltın ve

@@ -5,9 +5,9 @@ description: >-
   Su borularının donmaması için ne yapılmalı? Dış cephe, balkon ve bodrumdaki
   borular için yalıtım, damlatma ve vana önlemleri adım adım.
 category: bakim-onarim
-date: '2026-12-06'
+date: '2026-12-07T09:00'
 updated: '2026-12-06'
-draft: true
+draft: false
 shortAnswer: >-
   Su borusunun donmaması için açıkta kalan boruları kauçuk veya köpük yalıtımla
   sarın, soğuk gecelerde musluğu ince bir çizgi hâlinde akıtın, dolap kapaklarını

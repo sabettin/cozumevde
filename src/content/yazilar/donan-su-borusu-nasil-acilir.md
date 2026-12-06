@@ -5,9 +5,9 @@ description: >-
   Donan su borusu nasıl açılır, kendiliğinden açılır mı? Saç kurutma makinesi,
   sıcak havlu ve doğru sırayla güvenli çözme yöntemi.
 category: bakim-onarim
-date: '2026-12-06'
+date: '2026-12-07T11:00'
 updated: '2026-12-06'
-draft: true
+draft: false
 shortAnswer: >-
   Donan su borusunu açmak için önce musluğu açık bırakın, ardından donmuş bölgeyi
   musluğa en yakın taraftan başlayarak saç kurutma makinesi ya da sıcak suya

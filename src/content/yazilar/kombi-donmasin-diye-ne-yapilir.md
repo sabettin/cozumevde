@@ -5,9 +5,9 @@ description: >-
   Kombi donmasın diye ne yapılmalı, kombinin donduğu nasıl anlaşılır, donan kombi
   nasıl çözülür ve garantiye girer mi? Kış için kontrol listesi.
 category: bakim-onarim
-date: '2026-12-06'
+date: '2026-12-07T15:00'
 updated: '2026-12-06'
-draft: true
+draft: false
 shortAnswer: >-
   Kombinin donmaması için elektriğini ve gazını kesmeyin, basıncı 1-1,5 bar
   arasında tutun, balkondaki kombinin altındaki boruları yalıtın ve evi uzun süre

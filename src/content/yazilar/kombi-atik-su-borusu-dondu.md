@@ -5,9 +5,9 @@ description: >-
   Yoğuşmalı kombinin atık su (tahliye) borusu donunca kombi arıza verir. Donan
   borunun nasıl çözüleceği ve bir daha donmaması için yapılacaklar.
 category: bakim-onarim
-date: '2026-12-06'
+date: '2026-12-07T17:00'
 updated: '2026-12-06'
-draft: true
+draft: false
 shortAnswer: >-
   Kombi atık su borusu donduysa borunun dışarıdaki kısmına ılık-sıcak su dökün ya
   da sıcak havlu sarın, buz çözülünce kombiyi resetleyin. Kalıcı çözüm borunun

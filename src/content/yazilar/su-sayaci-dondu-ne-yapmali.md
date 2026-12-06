@@ -5,9 +5,9 @@ description: >-
   Su sayacı (su saati) dondu mu? Nasıl anlaşılır, nasıl güvenle çözülür, kimi
   aramalı ve sayacın donmaması için kutuya ne konur?
 category: bakim-onarim
-date: '2026-12-06'
+date: '2026-12-07T13:00'
 updated: '2026-12-06'
-draft: true
+draft: false
 shortAnswer: >-
   Su sayacı donduysa önce sayaçtan sonraki vanayı kapatın, sayacı sıcak havlu ya
   da saç kurutma makinesiyle yavaşça ısıtın. Sayaç camı çatlamış, gövdesi

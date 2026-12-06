@@ -114,6 +114,9 @@ const midReadNext = () => ({
       let moved = 0;
       for (const h of htmls) {
         let html = await readFile(h, 'utf8');
+        // Doldurulmamış yazar notu / görsel yer tutucularını (✍️ [SENİN NOTUN], 📷 [GÖRSEL]) yayında gizler.
+        const clean = html.replace(/<blockquote>\s*<p>\s*(✍️|📷)[\s\S]*?<\/blockquote>\s*/g, '');
+        if (clean !== html) { html = clean; await writeFile(h, html); }
         // "> **Dikkat:**" gibi satırları renkli uyarı / ipucu kutusuna çevirir.
         const kinds = { 'Dikkat': 'warn', 'Güvenlik': 'warn', 'Uyarı': 'warn', 'İpucu': 'tip', 'Püf noktası': 'tip', 'Püf Noktası': 'tip', 'Önemli': 'info', 'Not': 'info' };
         const styled = html.replace(/<blockquote>(\s*<p>\s*<strong>([^<:]+):?<\/strong>)/g, (m, rest, k) => {
