@@ -1,36 +1,41 @@
 ---
-title: 'Donan Su Borusu Nasıl Açılır? Plastik ve Metal Boruda Güvenli Yöntem'
+title: Donan Su Borusu Nasıl Açılır? Plastik ve Metal Boruda Güvenli Yöntem
 slug: donan-su-borusu-nasil-acilir
 description: >-
   Donan su borusu nasıl açılır, kendiliğinden açılır mı? Saç kurutma makinesi,
   sıcak havlu ve doğru sırayla güvenli çözme yöntemi.
 category: bakim-onarim
-date: '2026-12-07T11:00'
-updated: '2026-12-06'
+date: 2026-12-07T11:00
+updated: 2026-12-06
 draft: false
+image: /images/1su boruları.jpg
+imageType: temsili
 shortAnswer: >-
-  Donan su borusunu açmak için önce musluğu açık bırakın, ardından donmuş bölgeyi
-  musluğa en yakın taraftan başlayarak saç kurutma makinesi ya da sıcak suya
-  batırılmış havluyla yavaşça ısıtın. Açık ateş ve kaynar su kullanmayın.
+  Donan su borusunu açmak için önce musluğu açık bırakın, ardından donmuş
+  bölgeyi musluğa en yakın taraftan başlayarak saç kurutma makinesi ya da sıcak
+  suya batırılmış havluyla yavaşça ısıtın. Açık ateş ve kaynar su kullanmayın.
+featured: true
+popular: true
 faq:
   - q: Donan su borusu kendiliğinden açılır mı?
     a: >-
-      Hava sıfırın üzerine çıkınca çoğu zaman açılır ama bu saatler, bazen günler
-      sürebilir. Bekledikçe çatlama riski sürer. Boru ulaşılabilir bir yerdeyse
-      kontrollü şekilde çözmek daha güvenlidir.
+      Hava sıfırın üzerine çıkınca çoğu zaman açılır ama bu saatler, bazen
+      günler sürebilir. Bekledikçe çatlama riski sürer. Boru ulaşılabilir bir
+      yerdeyse kontrollü şekilde çözmek daha güvenlidir.
   - q: Donan boruya sıcak su dökülür mü?
     a: >-
-      Kaynar su özellikle plastik borulara ve bağlantı parçalarına zarar verebilir,
-      ani ısı farkı metal boruyu da çatlatabilir. Ilık-sıcak suya batırılmış havlu
-      sarmak daha güvenlidir.
+      Kaynar su özellikle plastik borulara ve bağlantı parçalarına zarar
+      verebilir, ani ısı farkı metal boruyu da çatlatabilir. Ilık-sıcak suya
+      batırılmış havlu sarmak daha güvenlidir.
   - q: Boru duvarın içindeyse ne yapmalı?
     a: >-
-      Odanın ısısını artırın, duvar dibine ısıtıcıyı güvenli mesafede yöneltin ve
-      musluğu açık bırakın. Birkaç saat içinde açılmazsa bir tesisatçıya başvurun.
+      Odanın ısısını artırın, duvar dibine ısıtıcıyı güvenli mesafede yöneltin
+      ve musluğu açık bırakın. Birkaç saat içinde açılmazsa bir tesisatçıya
+      başvurun.
 ---
 Donan su borusu en güvenli şekilde yavaş ısıtılarak açılır. Musluğu açık bırakın, donmuş kısmı musluğa en yakın noktadan başlayarak saç kurutma makinesi ya da sıcak havluyla ısıtın ve suyun akmaya başlamasını bekleyin. Acele edip açık ateş ya da kaynar su kullanmak borunun çatlamasına yol açabilir.
 
-> ✍️ **[SENİN NOTUN]** Daha önce donmuş bir boruyu açtın mı ya da açıldığına şahit oldun mu? Ne kadar sürdü, ne kullanıldı? Kısa bir deneyim buraya çok yakışır.
+Eğer ağır bir donma olayı meydana gelmemişse eğer boru kısa süre içerisinde açılmaya başlayacaktır. İnce boruların evin içinde olmasına özen gösteriyorduk, böylece donma olayı daha az meydana geliyordu.
 
 ## Başlamadan önce: Boru çatlamış mı?
 
@@ -68,7 +73,7 @@ Boru dolap içindeyse kapakları açın. Bodrum ya da balkon gibi alanlarda elek
 
 Su gelmeye başladıktan sonra musluğu birkaç dakika açık tutun. Ardından boruyu ve bağlantıları damlama açısından kontrol edin.
 
-> ✍️ **[SENİN NOTUN]** Buraya kendi pratik ipucunu ekleyebilirsin (ör. "bizde termos suyuyla havlu ısıtılırdı" gibi).
+Burada dikkat etmeniz gereken nokta sabit ve yüksek ısıyı bir anda boruya tutmamak olmalıdır. Zira boru bu ısıya dayanamayarak erir ve tesisat zarar görebilir. 
 
 ## Plastik boru dondu: Nelere dikkat?
 
@@ -87,8 +92,6 @@ Evlerde yaygın olan PPR (plastik) borular metal borulardan daha geç çatlar am
 - 2-3 saat uğraşmanıza rağmen su gelmiyorsa
 - Boruda çatlak, sızıntı ya da şişkinlik görüyorsanız
 - Sorun bina ana hattında ya da sayaçtaysa (sayaç için su idaresini arayın)
-
-> 📷 **[GÖRSEL]** Kendi çektiğin bir fotoğraf (havlu sarılmış boru, buzlanmış musluk vb.) eklersen yazının güvenilirliği artar.
 
 ## İlgili yazılar
 
