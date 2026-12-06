@@ -1,0 +1,68 @@
+---
+import Base from '../../layouts/Base.astro';
+import { MARKALAR, HATA_GUNCELLEME, detayliKodlar } from '../../data/kombi-hata';
+import { SITE } from '../../data/site';
+import { trDate } from '../../data/posts';
+
+const url = `${SITE.url}/kombi-hata-kodlari/`;
+const guncel = new Date(HATA_GUNCELLEME + 'T12:00:00Z');
+const detay = detayliKodlar();
+const title = 'Kombi Hata Kodları: Anlamları ve Evde Yapılabilecek Kontroller';
+const desc = 'Kombi ekranındaki hata kodlarının ne anlama geldiğini marka marka anlatıyoruz. Servisi çağırmadan önce evde güvenle yapabileceğiniz kontroller ve reset adımları.';
+const faq = [
+  { q: 'Kombi hata kodu verince ilk ne yapmalıyım?', a: 'Önce ekrandaki kodu ve markayı not edin. Ardından evde gaz olup olmadığını (ocağı yakarak), kombinin basınç göstergesini ve kombinin altındaki gaz vanasını kontrol edin. Bu üç kontrol, en sık görülen hataların büyük bölümünü açıklar.' },
+  { q: 'Reset tuşuna sürekli basmak kombiye zarar verir mi?', a: 'Birkaç deneme zarar vermez, ancak üreticiler art arda deneme sayısını sınırlar. Hata her resetten sonra geri geliyorsa kombi gerçek bir arızayı bildiriyordur; denemeye devam etmek yerine yetkili servisi arayın.' },
+  { q: 'Aynı kod farklı markalarda aynı anlama mı gelir?', a: 'Hayır. Örneğin F28 Vaillant’ta ateşleme hatasıdır, başka bir markada tamamen farklı bir arızayı gösterebilir. Bu yüzden kodu her zaman kombinin markasıyla birlikte arayın.' },
+  { q: 'Gaz kokusu alıyorsam ne yapmalıyım?', a: 'Elektrik düğmelerine, prizlere ve zile dokunmayın, ateş yakmayın. Ana gaz vanasını kapatın, pencereleri açın, binadan çıkın ve 187 Doğalgaz Acil hattını arayın.' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, url, description: desc, dateModified: guncel.toISOString(), inLanguage: 'tr-TR', isPartOf: { '@id': `${SITE.url}/#website` }, publisher: { '@id': `${SITE.url}/#organization` } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Kombi hata kodları', item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={title} seoTitle="Kombi Hata Kodları ve Çözümleri (Marka Marka Rehber)" description={desc} schema={schema}>
+<div class="dg">
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><span>Kombi hata kodları</span></nav>
+<h1>{title}</h1>
+<p class="lead">Kombi bir sorun algıladığında kendini kilitler ve ekranda bir kod gösterir. Bu kodlar markadan markaya değişir. Aşağıda markanızı seçerek kodun ne anlama geldiğini, evde neleri kontrol edebileceğinizi ve ne zaman servis çağırmanız gerektiğini bulabilirsiniz.</p>
+<p class="meta">Son güncelleme: <time datetime={guncel.toISOString()}>{trDate(guncel)}</time> · Kaynak: üreticilerin Türkçe kullanma kılavuzları</p>
+
+<section class="sec">
+<h2>Markanızı seçin</h2>
+<div class="dg-kartlar">
+{MARKALAR.map((m) => <a class="dg-kart" href={`/kombi-hata-kodlari/${m.slug}/`}><span>{m.kodlar.length} hata kodu</span><b>{m.marka}</b><small>{m.modeller}</small></a>)}
+</div>
+</section>
+
+{detay.length > 0 && <section class="sec">
+<h2>Ayrıntılı çözüm rehberleri</h2>
+<div class="dg-iller">{detay.map(({ m, k }) => <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{m.marka} {k.kod.replace('.', '')} <small>{k.anlam}</small></a>)}</div>
+</section>}
+
+<div class="prose">
+<h2>Hangi kod çıkarsa çıksın, önce bunlara bakın</h2>
+<p>Kombi hatalarının büyük bölümü birkaç basit nedene dayanır. Servisi aramadan önce aşağıdaki kontrolleri yapmak hem zaman hem servis ücreti kazandırabilir.</p>
+<ol>
+<li><strong>Gaz geliyor mu?</strong> Ocağı yakmayı deneyin. Ocak da yanmıyorsa sorun sayaçta, vanada ya da bölgesel kesintidedir. Kartlı sayaçlarda kontörün bitip bitmediğine bakın.</li>
+<li><strong>Kombinin gaz vanası açık mı?</strong> Kombinin altındaki sarı kollu vananın kolu boruyla aynı yöndeyse açıktır.</li>
+<li><strong>Basınç yeterli mi?</strong> Kombinin göstergesinde basınç çoğu modelde 1–1,5 bar arasında olmalı. Düşükse kombinin su doldurma musluğuyla tamamlanabilir; basınç sık sık düşüyorsa tesisatta kaçak olabilir.</li>
+<li><strong>Elektrik ve sigorta yerinde mi?</strong> Ekran tamamen kapalıysa kombinin prizini ve sigortasını kontrol edin.</li>
+<li><strong>Yoğuşma hortumu ve baca açık mı?</strong> Soğuk havada dışarıdan geçen yoğuşma hortumu donabilir, baca ucunun önü kar ya da buzla kapanabilir.</li>
+</ol>
+<p>Bu kontrollerden sonra kombinin reset (arıza giderme) tuşuna basın. Hata geçmiyorsa denemeyi sınırlı tutun ve markanızın yetkili servisini arayın.</p>
+
+<blockquote class="callout warn"><p><strong>Güvenlik:</strong> Kombinin ön kapağını açmak, gaz valfine, baca bağlantısına ya da elektronik karta müdahale etmek yalnızca yetkili servisin işidir. Bu bölümde yalnızca kullanıcının güvenle yapabileceği kontrollere yer veriyoruz.</p></blockquote>
+</div>
+
+<section class="faq"><h2 id="sss">Sık sorulan sorular</h2>
+{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+</section>
+
+<aside class="tariff"><strong>Bilgilendirme</strong>
+<p>Çözüm Evde, adı geçen kombi markalarının hiçbiriyle bağlantılı değildir; yetkili servis değildir. Marka adları yalnızca hangi cihazdan söz edildiğini belirtmek için kullanılır. Kod anlamları üreticilerin kullanma kılavuzlarından derlenmiştir; modeller arasında farklılık olabilir.</p>
+</aside>
+</div>
+</Base>
