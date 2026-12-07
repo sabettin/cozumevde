@@ -3,7 +3,7 @@ media:
   output: /images
 content:
 - name: yazilar
-  label: 📚 Tüm yazılar (300)
+  label: 📚 Tüm yazılar (301)
   type: collection
   path: src/content/yazilar
   view:
@@ -490,7 +490,7 @@ content:
     label: Yazı
     type: rich-text
 - name: kat-tasarruf
-  label: 📂 Tasarruf (36)
+  label: 📂 Tasarruf (37)
   type: collection
   path: src/content/yazilar
   view:
