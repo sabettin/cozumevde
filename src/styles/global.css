@@ -198,3 +198,8 @@ picture{display:contents}
 .dg-serit-ic{display:flex;flex-direction:column;gap:2px}.dg-serit-ic b{font-family:var(--head);font-size:17px}.dg-serit-ic span{font-size:14px;color:#DCE7DF}
 .dg-serit-btn{background:#F3E6CC;color:#1F4D3A;font-weight:700;padding:9px 16px;border-radius:999px;font-size:14px;white-space:nowrap}
 @media(max-width:600px){.dg-serit{padding:10px 14px}.dg-serit-ic b{font-size:15px}.dg-serit-ic span{font-size:13px}}
+.dg-kutu{border:1px solid var(--line);border-left:4px solid var(--green);background:#F3F7F4;border-radius:10px;padding:14px 16px;margin:18px 0}
+.dg-kutu strong{display:block;margin-bottom:8px}.dg-kutu form{display:flex;gap:8px;flex-wrap:wrap}
+.dg-kutu select{flex:1;min-width:160px;padding:9px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+.dg-kutu button{padding:9px 16px;border:0;border-radius:8px;background:var(--green);color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.dg-kutu small{display:block;margin-top:8px}

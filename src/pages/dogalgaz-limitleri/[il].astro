@@ -21,8 +21,8 @@ const artis = (yeni: number, eski: number) => Math.round(((yeni - eski) / eski) 
 const o = ornek(ara);
 const ilde = ek(i.il, 'de'), ile = ek(i.il, 'e');
 const yil = i.aylik.reduce((a, b) => a + b, 0);
-const title = `${i.il} Doğalgaz Limiti 2026: Aralık ${tr(ara)} m³`;
-const desc = `${i.il} doğalgaz kademe limiti Aralık 2026'da ${tr(ara)} Sm³ (günlük ${tr(gAra)}), Kasım'da ${tr(kas)} Sm³. 12 aylık tablo, limit hesaplama ve örnek fatura.`;
+const title = `${i.il} Doğalgaz Limiti Kaç m³? Aralık 2026: ${tr(ara)} m³`;
+const desc = `${ilde} Aralık 2026 doğalgaz limiti ${tr(ara)} m³, günde ortalama ${tr(gAra)} m³. Aşarsanız ayın tamamı Kademe-2'den faturalanır. Ocak limiti, hesaplama aracı ve örnek fatura burada.`;
 const faq = [
   { q: `${i.il} Aralık ayı doğalgaz limiti kaç metreküp?`, a: `${i.il} için Aralık 2026 doğalgaz kademe limiti ${tr(ara)} Sm³, günlük limit ${tr(gAra)} Sm³. Bu miktarı aşmayan konutların Aralık tüketiminin tamamı Kademe-1 fiyatından faturalanır.` },
   { q: `${i.il} Kasım ayı doğalgaz limiti ne kadar?`, a: `${i.il} için Kasım 2026 limiti ${tr(kas)} Sm³ (günlük ${tr(gKas)} Sm³). BOTAŞ 30 Ekim 2026'da Kasım limitini ${tr(i.eski[0])} Sm³'ten ${tr(kas)} Sm³'e güncelledi.` },
@@ -38,7 +38,7 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title={`${i.il} Doğalgaz Limiti 2026: Aralık ve Kasım Kademe Sınırı`} seoTitle={title} description={desc} schema={schema}>
+<Base title={`${i.il} Doğalgaz Limiti 2026: Aralık ve Kasım Kademe Sınırı`} seoTitle={title} description={desc} image={`/og/dogalgaz/${i.slug}.png`} schema={schema}>
 <div class="dg">
 <nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href="/dogalgaz-limitleri/">Doğalgaz limitleri</a><span>›</span><span>{i.il}</span></nav>
 <h1>{i.il} Doğalgaz Limiti 2026: Aralık ve Kasım Kademe Sınırı</h1>
