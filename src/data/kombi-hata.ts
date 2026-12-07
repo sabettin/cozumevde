@@ -523,7 +523,7 @@ export const markaBul = (slug: string) => MARKALAR.find((m) => m.slug === slug)!
 
 // En çok aranan kodlar için ayrı sayfa (otomatik tamamlamaya göre seçildi).
 // tur: markalar arası "aynı hata" bağlantıları için; not: o koda özgü açıklama.
-export type Tur = 'atesleme' | 'basinc' | 'isinma' | 'baca' | 'fan';
+export type Tur = 'atesleme' | 'basinc' | 'isinma' | 'baca' | 'fan' | 'elektrik';
 export type SayfaBilgi = { tur: Tur; ad?: string; not: string; cozum?: string[] };
 export const SAYFALAR: Record<string, SayfaBilgi> = {
   'ariston/501': { tur: 'atesleme', not: '501, Ariston kombilerde en sık görülen kilitlenme kodudur: kombi ateşleme denemelerini bitirmiş ama alevi algılayamamıştır. Kartlı sayaçta kontörün bitmesi, kapalı gaz vanası, kış gecelerinde düşen gaz basıncı ve donmuş yoğuşma hortumu en sık nedenlerdir. Öncesinde ekranda 5P3 gibi ateşleme uyarıları görülebilir. Birkaç resetten sonra geçmiyorsa elektrot, gaz valfi ya da kart kontrolü için servis gerekir.' },
@@ -539,7 +539,7 @@ export const SAYFALAR: Record<string, SayfaBilgi> = {
   'bosch/ea': { tur: 'atesleme', not: 'EA, Bosch kombilerde alev algılanmadığını gösteren en yaygın koddur. Bosch, bu kodu gördüğünüzde önce gaz vanasını, ardından su basıncını kontrol etmenizi öneriyor. Kartlı sayaçlarda kontör bitince de bu kod görünür; yükleme sonrası reset atmak çoğu zaman yeterlidir.' },
   'bosch/227': { tur: 'atesleme', not: '227, Bosch Condens 2300i W gibi sayısal kod kullanan modellerde “alev algılanmıyor” anlamına gelir; harfli kod kullanan modellerdeki EA ile aynı durumdur. Bosch bu kodda önce gaz vanasının açık olup olmadığının kontrol edilmesini öneriyor.' },
   'bosch/ce': { tur: 'basinc', not: 'CE, Bosch kombilerde tesisat basıncının düştüğünü gösterir ve Bosch basıncın 1,2 bara yükseltilmesini öneriyor. Yeni montaj ya da petek havası alındıktan sonra basıncın düşmesi normaldir; ama bir iki haftada bir tekrar ediyorsa kaçak aranmalıdır.' },
-  'buderus/6a-227': { tur: 'atesleme', ad: '6A (227)', not: 'Buderus kombilerde 6A ana kod, 227 ise alt koddur; ikisi birlikte “alev algılanmıyor” anlamına gelir. Kombi dört ateşleme denemesinden sonra kendini kilitler. Elektrik kesintisinden hemen sonra da sık görülür; gaz vanası açıksa birkaç reset denemesi çoğu zaman sorunu çözer.' },
+  'buderus/6a-227': { tur: 'atesleme', ad: '6A', not: 'Buderus kombilerde 6A ana kod, 227 ise alt koddur; ikisi birlikte “alev algılanmıyor” anlamına gelir. Kombi dört ateşleme denemesinden sonra kendini kilitler. Elektrik kesintisinden hemen sonra da sık görülür; gaz vanası açıksa birkaç reset denemesi çoğu zaman sorunu çözer.' },
   'buderus/2e': { tur: 'basinc', not: '2E, Buderus kombilerde dolum basıncının çok düşük olduğunu gösterir. Buderus, su eklemenin kombi soğukken yapılmasını ve basıncın 1–2 bar arasında tutulmasını öneriyor. Ekranda 2E 357 görünüyorsa bu bir arıza değil, kombinin hava alma işlevinin çalıştığını gösterir.' },
   'baymak/e01': { tur: 'atesleme', not: 'E01, Baymak’ın hem eski hem yeni serilerinde aynı anlama gelir: brülör birkaç ateşleme denemesinde yanmamıştır. Baymak kılavuzları bu hatada RESET tuşunu, sorun sürerse yetkili servisi öneriyor. Yeni montajlarda ve sayaç değişiminden sonra gaz hattında kalan hava da E01’e yol açabilir.' },
   'baymak/e03': { tur: 'isinma', not: 'Baymak’ta E03’ün anlamı seriye göre değişir. Duotec, Lambert ve Luna Avant gibi yeni modellerde limit termostatın devreye girdiğini, yani kombinin aşırı ısındığını gösterir; çoğu zaman kapalı petek vanaları, tesisattaki hava ya da düşük basınç neden olur. Eski Eco serisi kombilerde ise E03 baca ya da hava basınç anahtarı hatasıdır ve baca ucunun tıkanmasıyla ilgilidir.' },
@@ -556,7 +556,23 @@ export const SAYFALAR: Record<string, SayfaBilgi> = {
   'alarko/e04': { tur: 'basinc', not: 'Alarko’da E04, kalorifer devresinde su basıncının düştüğünü gösterir. Alarko tesisatın kombi soğuk ve kapalıyken 1,2 bara doldurulmasını öneriyor; basınç düzelince kombi kendiliğinden çalışır. Soğukken fazla doldurmak, ısınınca basıncın 3 barı aşmasına yol açabilir.' },
   'ferroli/a01': { tur: 'atesleme', not: 'Ferroli’de A ile başlayan kodlar kalıcı kilitlenmedir ve A01 brülörün yanmadığını gösterir. Gaz gelmemesi, gaz hattında hava, elektrot ya da gaz valfi sorunu ve düşük gaz basıncı başlıca nedenlerdir. Reset tuşu yaklaşık 1 saniye basılı tutulur.' },
   'ferroli/f37': { tur: 'basinc', not: 'Ferroli’de F ile başlayan kodlar geçicidir: F37 basınç düşük olduğu sürece görünür ve tesisat doldurulunca reset gerekmeden kendiliğinden kalkar. Basınç doğruyken F37 sürüyorsa basınç anahtarı ya da kablosu arızalı olabilir.' },
+  'vaillant/f75': { tur: 'basinc', not: 'Vaillant kombilerde F75, pompa çalışmaya başladığında tesisatta beklenen basınç artışının algılanmadığını gösterir. En sık nedenleri düşük su basıncı ve peteklerde ya da kombide kalan havadır; bu ikisi düzeltildiği hâlde kod sürüyorsa pompa ya da basınç sensörü kontrol edilmelidir. F22 ile birlikte ya da ondan sonra görülmesi yaygındır.' },
+  'baymak/f37': { tur: 'basinc', not: 'Baymak’ın Duotec, Lambert ve Luna Avant gibi yeni serilerinde F37, tesisat su basıncının 0,4 barın altına düştüğünü gösterir; eski Eco serisinde aynı durum E10 koduyla görünür. Basınç tamamlandığında uyarı reset gerekmeden kalkar. Birkaç günde bir tekrar ediyorsa sürekli su eklemek yerine kaçak aranmalıdır.' },
+  'arcelik/f37': { tur: 'basinc', not: 'Arçelik’in yeni modellerinde F37 su basıncının düştüğünü gösterir; bazı modellerde aynı durum E10, çevirmeli düğmeli eski modellerde A04 olarak görünür. Arçelik basıncın kombi kapalıyken doldurma vanasıyla 1–1,5 bar arasına getirilmesini öneriyor.' },
+  'arcelik/e98': { tur: 'elektrik', not: 'Arçelik kombilerde E98, kombinin aldığı şebeke elektriğinde (voltaj) sorun olduğunu gösterir. Elektrik kesintisi ya da dalgalanmasından sonra kendiliğinden geçebilir. Sık tekrar ediyorsa kombinin bağlı olduğu priz, sigorta ve topraklama bir elektrikçiye kontrol ettirilmeli; regülatör kullanılıyorsa onun da arızalı olup olmadığına bakılmalıdır.' },
+  'arcelik/e03': { tur: 'baca', not: 'Arçelik kombilerde E03, baca sigortasının devreye girdiğini, yani atık gaz sıcaklığının güvenli sınırın dışına çıktığını gösterir. Baca gazının dışarı düzgün atılamaması tehlikeli olabileceği için bu kodda kombiyi tekrar tekrar resetlemeyin; baca ucunun kapalı olup olmadığına dışarıdan bakın ve yetkili servisi arayın.', cozum: ['Kombiyi tekrar tekrar resetlemeyin.', 'Dışarıdaki baca ucunun kar, buz ya da başka bir şeyle kapanmadığını güvenli bir yerden kontrol edin.', 'Ortamda baş ağrısı, baş dönmesi ya da gaz kokusu varsa pencereleri açın, ortamı terk edin; gaz kokusunda 187’yi arayın.', 'Baca sigortası hatası için yetkili servisi arayın.'] },
 };
 export const sayfaAnahtar = (m: string, k: string) => `${m}/${k}`;
 export const sayfaVar = (m: string, k: Kod) => !!k.detay || !!SAYFALAR[sayfaAnahtar(m, k.slug)];
 export const kodAdi = (m: string, k: Kod) => SAYFALAR[sayfaAnahtar(m, k.slug)]?.ad ?? k.kod.replace(/\./g, '');
+
+// Markasız aramalar ("kombi f37 hatası") için kod bazlı ortak sayfalar — Google otomatik tamamlamaya göre seçildi.
+export const kodNorm = (k: string) => k.toLowerCase().replace(/[^a-z0-9]/g, '').replace(/^([a-z]+)0+(\d)/, '$1$2');
+export const ORTAK_KODLAR: { slug: string; ad: string }[] = [
+  { slug: 'f37', ad: 'F37' }, { slug: 'f4', ad: 'F4' }, { slug: 'e01', ad: 'E01' }, { slug: 'ap', ad: 'AP' },
+  { slug: 'f7', ad: 'F7' }, { slug: 'e10', ad: 'E10' }, { slug: 'f28', ad: 'F28' }, { slug: 'f1', ad: 'F1' },
+  { slug: 'e03', ad: 'E03' }, { slug: 'f22', ad: 'F22' }, { slug: 'f29', ad: 'F29' }, { slug: 'e05', ad: 'E05' },
+  { slug: 'e02', ad: 'E02' }, { slug: 'a01', ad: 'A01' }, { slug: 'e04', ad: 'E04' },
+];
+export const ortakEslesme = (slug: string) => MARKALAR.flatMap((m) =>
+  m.kodlar.filter((k) => k.kod.split(/\s*[\/–-]\s*|\s+/).some((p) => kodNorm(p) === kodNorm(slug))).map((k) => ({ m, k })));

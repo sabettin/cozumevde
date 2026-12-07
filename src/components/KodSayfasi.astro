@@ -29,7 +29,7 @@ const benzer = MARKALAR.filter((x) => x.slug !== m.slug).flatMap((x) => x.kodlar
   .map((y) => ({ href: `/kombi-hata-kodlari/${x.slug}/${y.slug}/`, ad: `${x.marka} ${kodAdi(x.slug, y)}` })));
 const ayniMarka = m.kodlar.filter((y) => y.slug !== k.slug && sayfaVar(m.slug, y))
   .map((y) => ({ href: `/kombi-hata-kodlari/${m.slug}/${y.slug}/`, ad: `${m.marka} ${kodAdi(m.slug, y)}` }));
-const turAd: Record<string, string> = { atesleme: 'ateşleme / alev', basinc: 'düşük su basıncı', isinma: 'aşırı ısınma', baca: 'baca / hava akışı', fan: 'fan' };
+const turAd: Record<string, string> = { atesleme: 'ateşleme / alev', basinc: 'düşük su basıncı', isinma: 'aşırı ısınma', baca: 'baca / hava akışı', fan: 'fan', elektrik: 'elektrik besleme' };
 
 const sss = [
   { q: `${m.marka} kombi ${ad} hatası ne demek?`, a: `${k.anlam}.${k.seri ? ` Bu anlam ${k.seri} için geçerlidir.` : ''}` },

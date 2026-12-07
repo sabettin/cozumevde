@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { MARKALAR, HATA_GUNCELLEME, detayliKodlar, kodAdi } from '../../data/kombi-hata';
+import { MARKALAR, HATA_GUNCELLEME, detayliKodlar, kodAdi, ORTAK_KODLAR, ortakEslesme } from '../../data/kombi-hata';
 import { SITE } from '../../data/site';
 import { trDate } from '../../data/posts';
 
@@ -37,8 +37,13 @@ const schema = [
 </div>
 </section>
 
+<section class="sec">
+<h2>Koda göre kombi hata kodları</h2>
+<div class="dg-iller">{ORTAK_KODLAR.filter((o) => ortakEslesme(o.slug).length).map((o) => <a href={`/kombi-hata-kodlari/${o.slug}/`}>Kombi {o.ad} hatası</a>)}</div>
+</section>
+
 {detay.length > 0 && <section class="sec">
-<h2>En çok aranan kombi hata kodları</h2>
+<h2>Markaya göre en çok aranan hata kodları</h2>
 <div class="dg-iller">{detay.map(({ m, k }) => <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{m.marka} {kodAdi(m.slug, k)} hatası</a>)}</div>
 </section>}
 
