@@ -1,17 +1,20 @@
 ---
-title: "Doğalgaz Limitini Aştım mı? Sayaçtan 2 Dakikada Nasıl Anlaşılır"
-seoTitle: "Doğalgaz Limitini Aştım mı? Sayaçtan Nasıl Anlaşılır"
+title: Doğalgaz Limitini Aştım mı? Sayaçtan 2 Dakikada Nasıl Anlaşılır
 slug: dogalgaz-limitini-astim-mi-nasil-anlarim
 description: >-
-  Doğalgaz kademe limitini aşıp aşmadığınızı fatura gelmeden sayaçtan
-  öğrenin: endeks okuma, günlük limitle karşılaştırma, örnek hesap ve limite
+  Doğalgaz kademe limitini aşıp aşmadığınızı fatura gelmeden sayaçtan öğrenin:
+  endeks okuma, günlük limitle karşılaştırma, örnek hesap ve limite
   yaklaştıysanız yapmanız gerekenler.
-seoDescription: "Doğalgaz limitini aştım mı? Sayaç endeksini okuyup ilinizin günlük limitiyle karşılaştırın; örnek hesap ve limite yaklaşınca yapılacaklar."
+seoTitle: Doğalgaz Limitini Aştım mı? Sayaçtan Nasıl Anlaşılır
+seoDescription: >-
+  Doğalgaz limitini aştım mı? Sayaç endeksini okuyup ilinizin günlük limitiyle
+  karşılaştırın; örnek hesap ve limite yaklaşınca yapılacaklar.
 category: tasarruf
-date: '2026-12-08T18:00'
+date: 2026-12-08T18:00
 updated: 2026-12-07
 draft: false
-imageAlt: Doğalgaz sayacının endeks göstergesi okunuyor
+image: /images/11petek.jpg
+imageAlt: Petek ve açıp kapama vanası
 imageType: stok
 shortAnswer: >-
   Sayacın son okuma tarihindeki endeksini faturanızdan bulun, bugünkü endeksten
@@ -19,11 +22,13 @@ shortAnswer: >-
   limitiyle karşılaştırın; örneğin Aralık 2026'da günlük limit İstanbul'da
   yaklaşık 8,4 m³, Ankara'da 13,5 m³. Günlük ortalamanız limitin üzerindeyse ay
   sonunda Kademe-2'ye geçme ihtimaliniz yüksektir.
+featured: true
+popular: true
 faq:
   - q: Limiti aştığımı faturadan nasıl anlarım?
     a: >-
-      Faturada tüketimin hangi kademeden hesaplandığı yazar. Kademe-2 ifadesi
-      ya da birim fiyatın belirgin şekilde yükselmesi, o ay limitin aşıldığını
+      Faturada tüketimin hangi kademeden hesaplandığı yazar. Kademe-2 ifadesi ya
+      da birim fiyatın belirgin şekilde yükselmesi, o ay limitin aşıldığını
       gösterir.
   - q: Limiti aşarsam sadece fazla kısım mı pahalı olur?
     a: >-
@@ -31,26 +36,24 @@ faq:
       faturalanır.
   - q: Ay ortasında limite yaklaştım, ne yapmalıyım?
     a: >-
-      Kalan günler için günlük hedefinizi yeniden hesaplayın, oda sıcaklığını 1-2
-      derece düşürün, kullanılmayan odaların peteklerini kısın ve sayacı iki
+      Kalan günler için günlük hedefinizi yeniden hesaplayın, oda sıcaklığını
+      1-2 derece düşürün, kullanılmayan odaların peteklerini kısın ve sayacı iki
       günde bir okuyun.
   - q: Fatura dönemi iki aya yayılıyorsa nasıl hesaplanır?
     a: >-
       Her takvim ayı ayrı değerlendirilir. O aya düşen gün sayısı, ilin günlük
       limitiyle çarpılarak o ayın limiti bulunur.
 ---
-Kademeli tarifede faturayı beklemek, sürprizi de beklemek demek. Oysa limiti aşıp aşmadığınızı ay bitmeden, sayacınıza bakarak birkaç dakikada görebilirsiniz.
-
-<!-- KENDİ CÜMLEN: Kendi sayacını okurken yaşadığın bir şeyi 1-2 cümleyle ekle. -->
+Kademeli tarifede faturayı beklemek, sürprizi de beklemek demek. Oysa limiti aşıp aşmadığınızı ay bitmeden, sayacınıza bakarak birkaç dakikada görebilirsiniz. Ne kadar metreküp kullandığınızı takip ederek faturanızın ne kadar geleceği hakkında fikir sahibi olabilirsiniz.
 
 ## 1. İlinizin limitini öğrenin
 
 Her ilin her ay için ayrı bir limiti var. Güncel rakamları [81 il doğalgaz limitleri tablosunda](/dogalgaz-limitleri/) bulabilirsiniz; il adına tıklayınca o ilin aylık ve günlük limitleri açılır. Örneğin Aralık 2026 için:
 
-- [İstanbul](/dogalgaz-limitleri/istanbul/): 259,35 m³ (günde ~8,4 m³)
-- [Ankara](/dogalgaz-limitleri/ankara/): 420 m³ (günde ~13,5 m³)
-- [İzmir](/dogalgaz-limitleri/izmir/): 196,23 m³ (günde ~6,3 m³)
-- [Bursa](/dogalgaz-limitleri/bursa/): 281,66 m³ (günde ~9,1 m³)
+- [İstanbul](/dogalgaz-limitleri/istanbul/): 259,35 m³ (günde \~8,4 m³)
+- [Ankara](/dogalgaz-limitleri/ankara/): 420 m³ (günde \~13,5 m³)
+- [İzmir](/dogalgaz-limitleri/izmir/): 196,23 m³ (günde \~6,3 m³)
+- [Bursa](/dogalgaz-limitleri/bursa/): 281,66 m³ (günde \~9,1 m³)
 
 ## 2. Sayaçtaki endeksi okuyun
 
@@ -70,8 +73,8 @@ Tarihleri ve tüketimi girerek ay ay sonucu görmek isterseniz [doğalgaz limiti
 
 ## Limite yaklaştıysanız ne yapmalı?
 
-1. **Kalan günler için yeni hedef koyun.** Ayın limitinden şimdiye kadarki tüketimi çıkarıp kalan güne bölün.
-2. **Sıcaklığı 1-2 derece düşürün.** 20-21 °C çoğu ev için yeterli. Doğru ayar için [kombi kaç derecede çalıştırılmalı](/kombi-kac-derecede-calistirilmali/) yazısına bakın.
+1. **Kalan günler için yeni hedef koyun.** Ayın limitinden şimdiye kadarki tüketimi çıkarıp kalan güne bölün. Özellikle gündüzleri güneş ışığından faydalanın ve mümkün olduğunca kombiden tasarruf yapmaya çalışın. 
+2. **Sıcaklığı 1-2 derece düşürün.** 20-21 °C çoğu ev için yeterli. Doğru ayar için [kombi kaç derecede çalıştırılmalı](/kombi-kac-derecede-calistirilmali/) yazısına bakın. 
 3. **Geceleri kapatmak yerine kısın.** Ayrıntılar: [kombi gece kapatılmalı mı?](/kombi-gece-kapatilmali-mi/)
 4. **Kullanılmayan odaların peteklerini kısın, kapılarını kapalı tutun.**
 5. **Peteklerin havasını alın.** Eksik ısınan petek kombiyi daha uzun çalıştırır: [petek havası nasıl alınır](/petek-havasi-nasil-alinir/).
