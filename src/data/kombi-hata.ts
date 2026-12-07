@@ -473,6 +473,48 @@ export const MARKALAR: Marka[] = [
       { kod: 'F.22', slug: 'f22', anlam: 'Tesisat basıncı düşük, ısıtma sisteminde yeterli su yok', evde: 'Evet', cozum: basincDusuk('1,0–1,4') },
     ],
   },
+  {
+    marka: 'Ariston',
+    slug: 'ariston',
+    giris: 'Ariston kombiler (Clas One, Genus One, Alteas One gibi seriler) üç haneli sayısal kodlar kullanır. Kodun ilk hanesi arızanın bölümünü gösterir: 1xx ısıtma devresi ve su basıncı, 3xx elektronik kart, 5xx ateşleme ve alev. Ekranda “Err” yazısıyla birlikte görünürler; örneğin “Err 501”. Türkiye’de en çok aranan kodlar 501 (alev yok) ve 108 (su basıncı düşük) kodlarıdır.',
+    basinc: 'Ariston Clas One kılavuzuna göre basınç tesisat soğukken kontrol edilmeli ve 0,6–1,5 bar arasında olmalıdır. Düşük basınçta ekranda 108 görünür.',
+    reset: 'Kalıcı (kilitlenen) hatalarda önce nedeni giderip RESET tuşuna basın. Kılavuza göre 15 dakika içinde en fazla 5 reset yapılabilir; hata birkaç resetten sonra yine geliyorsa yetkili servisi arayın.',
+    modeller: 'Clas One, Clas Net One, Clas System One, Genus One ve benzeri yoğuşmalı modeller',
+    seoKodlar: ['501', '108', '5P3'],
+    kaynaklar: [
+      { ad: 'Ariston Clas One / Clas Net One kullanma kılavuzu (PDF, İngilizce)', url: 'https://www.appliancesdirect.co.uk/files/pdf/ClasOne38%20-%20User%20Manual.pdf' },
+    ],
+    kodlar: [
+      { kod: '501', slug: '501', anlam: 'Alev algılanmadı; kombi ateşleme yaptı ama yanma gerçekleşmedi', evde: 'Kısmen', cozum: ateslemeAdim('RESET tuşuna bir kez basın.') },
+      { kod: '108', slug: '108', anlam: 'Tesisat su basıncı yetersiz; su eklenmesi gerekiyor', evde: 'Evet', cozum: basincDusuk('1–1,5', 'Basınç düzelince gerekirse RESET tuşuna basın.') },
+      { kod: '5P3', slug: '5p3', anlam: 'Ateşleme denemesi başarısız oldu; kombi yeniden deniyor (bu aşamada kilitlenmez)', evde: 'Kısmen', cozum: ['Gaz vanasının açık olduğunu ve evde gaz bulunduğunu kontrol edin.', 'Kod kısa süre görünüp kombi yanıyorsa bir şey yapmanız gerekmez.', 'Sık tekrar ediyor ya da 501 ile kilitleniyorsa servis gerekir.'] },
+      { kod: '101', slug: '101', anlam: 'Aşırı ısınma: kalorifer suyu çok ısındı', evde: 'Kısmen', cozum: asiriIsinma('RESET tuşuna basın.') },
+      { kod: '103', slug: '103', anlam: 'Yetersiz su dolaşımı (sirkülasyon)', evde: 'Kısmen', cozum: havaAl('Gerekirse RESET tuşuna basın.') },
+      { kod: '3xx (305, 306, 307)', slug: '3xx', anlam: 'Elektronik kart arızası', evde: 'Hayır' },
+    ],
+  },
+  {
+    marka: 'Baxi',
+    slug: 'baxi',
+    giris: 'Baxi kombiler E harfiyle başlayan iki haneli kodlar kullanır (ekranda E01, E10 gibi). Kodlar gaz, emniyet termostatı, baca, sensör ve su basıncı başlıklarında toplanır. En çok aranan kodlar E10 (su basıncı düşük) ve E01 (ateşleme / gaz yok) kodlarıdır.',
+    basinc: 'Baxi kombilerde E10 kodu tesisat basıncının düştüğünü gösterir. Basınç tesisat soğukken kontrol edilmeli ve kombinin göstergesinde yeşil bölgede (çoğu modelde 1–1,5 bar) olmalıdır.',
+    reset: 'Ekranda kodla birlikte “R” görünüyorsa hata kullanıcı tarafından sıfırlanabilir: R (reset) tuşunu birkaç saniye basılı tutun. Hata tekrar ediyorsa servisi arayın.',
+    modeller: 'Eco 3, Eco Compact ve benzeri modeller',
+    seoKodlar: ['E10', 'E01', 'E03'],
+    kaynaklar: [
+      { ad: 'Baxi Eco 3 kullanma kılavuzu, arıza tablosu', url: 'https://www.manualslib.com/manual/786973/Baxi-Eco-3.html?page=6' },
+      { ad: 'Baxi Eco Compact kullanma kılavuzu, arıza tablosu', url: 'https://manualslib.mx/manual/192276/Baxi-Eco-Compact.html?page=38' },
+    ],
+    kodlar: [
+      { kod: 'E10', slug: 'e10', anlam: 'Tesisat su basıncı düşük', evde: 'Evet', cozum: basincDusuk('1–1,5', 'Basınç düzelince gerekirse reset tuşuna basın.') },
+      { kod: 'E01', slug: 'e01', anlam: 'Ateşleme başarısız / gaz gelmiyor', evde: 'Kısmen', cozum: ateslemeAdim('Reset tuşunu birkaç saniye basılı tutun.') },
+      { kod: 'E02', slug: 'e02', anlam: 'Emniyet (limit) termostatı devreye girdi; su aşırı ısındı', evde: 'Kısmen', cozum: asiriIsinma('Reset tuşunu birkaç saniye basılı tutun.') },
+      { kod: 'E03', slug: 'e03', anlam: 'Baca termostatı ya da hava presostatı devreye girdi', evde: 'Kısmen', cozum: ['Baca ucunun önünün kar, buz ya da başka bir şeyle kapanmadığını kontrol edin.', 'Reset tuşunu birkaç saniye basılı tutun.', 'Tekrar ediyorsa baca ve fan servis tarafından kontrol edilmelidir.'] },
+      { kod: 'E05', slug: 'e05', anlam: 'Kalorifer suyu sıcaklık sensörü (NTC) arızası', evde: 'Hayır' },
+      { kod: 'E06', slug: 'e06', anlam: 'Kullanım suyu sıcaklık sensörü (NTC) arızası', evde: 'Hayır' },
+      { kod: 'E25', slug: 'e25', anlam: 'Kazan suyu sıcaklığı en yüksek değeri aştı (çoğunlukla dolaşım yetersiz)', evde: 'Kısmen', cozum: havaAl('Gerekirse reset tuşunu birkaç saniye basılı tutun.') },
+    ],
+  },
 ];
 
 export const detayliKodlar = () =>
@@ -484,6 +526,10 @@ export const markaBul = (slug: string) => MARKALAR.find((m) => m.slug === slug)!
 export type Tur = 'atesleme' | 'basinc' | 'isinma' | 'baca' | 'fan';
 export type SayfaBilgi = { tur: Tur; ad?: string; not: string; cozum?: string[] };
 export const SAYFALAR: Record<string, SayfaBilgi> = {
+  'ariston/501': { tur: 'atesleme', not: '501, Ariston kombilerde en sık görülen kilitlenme kodudur: kombi ateşleme denemelerini bitirmiş ama alevi algılayamamıştır. Kartlı sayaçta kontörün bitmesi, kapalı gaz vanası, kış gecelerinde düşen gaz basıncı ve donmuş yoğuşma hortumu en sık nedenlerdir. Öncesinde ekranda 5P3 gibi ateşleme uyarıları görülebilir. Birkaç resetten sonra geçmiyorsa elektrot, gaz valfi ya da kart kontrolü için servis gerekir.' },
+  'ariston/108': { tur: 'basinc', not: '108, Ariston kombilerde tesisatta yeterli su olmadığını gösterir. Clas One kılavuzu doldurma için MODE tuşunun 5 saniye basılı tutulup ekranda “PURGE” görünmesini, ardından doldurma musluğunun açılıp basınç yeterli olunca kapatılmasını tarif eder. Basınç sık sık düşüyorsa tesisatta kaçak vardır; sürekli su eklemek yerine kaçağın buldurulması gerekir.' },
+  'baxi/e10': { tur: 'basinc', not: 'E10, Baxi kombilerde tesisat basıncının düştüğünü gösterir ve çoğu zaman kullanıcı tarafından birkaç dakikada çözülür. Petek havası alındıktan sonra basıncın düşmesi normaldir. Birkaç günde bir tekrar ediyorsa peteklerde, vanalarda ya da genleşme tankında sorun olabilir.' },
+  'baxi/e01': { tur: 'atesleme', not: 'E01, Baxi kombilerde ateşlemenin başarısız olduğunu, yani brülöre gaz ulaşmadığını ya da alevin algılanmadığını gösterir. Önce gaz vanasını ve kartlı sayacın kontörünü kontrol edin. Gaz varken resetten sonra yine çıkıyorsa elektrot ya da gaz valfi için servis gerekir.' },
   'vaillant/f22': { tur: 'basinc', not: 'F22, Vaillant kombilerde en sık görülen kodlardan biridir ve çoğu zaman kullanıcı tarafından birkaç dakikada çözülür. Basınç birkaç günde bir yeniden düşüyorsa sorun kombide değil tesisattadır: peteklerde, vanalarda ya da genleşme tankında kaçak olabilir. Bu durumda sürekli su eklemek yerine kaçağın bulunması gerekir.' },
   'vaillant/f29': { tur: 'atesleme', not: 'F29, F28’e benzer ama farklıdır: kombi yanmayı başarmış, çalışırken alevi kaybetmiştir. Kış gecelerinde doğalgaz basıncının düştüğü saatlerde, rüzgârlı havalarda ya da yoğuşma hortumu donduğunda sık görülür. Hatalı topraklama da F29’un bilinen nedenlerindendir; bu yüzden tekrar ediyorsa elektrik tesisatı da kontrol ettirilmelidir.' },
   'demirdokum/f04': { tur: 'atesleme', ad: 'F4', not: 'F4 (ekranda F04) Demirdöküm’ün Atron gibi eski serilerinde iyonizasyon hatasıdır: kombi ateşleme yapar ama alevi algılayamaz. Taşınma, sayaç değişimi ya da gaz kesintisinden sonra boruda kalan hava nedeniyle de görülebilir. Gaz vanası açıkken birkaç resetten sonra geçmiyorsa elektrot ya da kart kontrolü gerekir.' },
