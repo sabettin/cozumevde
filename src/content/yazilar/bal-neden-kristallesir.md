@@ -5,7 +5,7 @@ description: Balın kristalleşmesi bozulduğu anlamına mı gelir? Kristalleşm
 category: mutfak
 date: '2026-12-08T12:00'
 updated: 2026-11-30
-draft: false
+draft: true
 image: /images/pexels-pixabay-315420.jpg
 imageType: stok
 featured: false

@@ -6,9 +6,9 @@ description: >-
   limitini öğrenme, sayaçtan günlük takip ve kademeye takılmamak için 9 pratik
   ayar.
 category: tasarruf
-date: 2026-12-02
+date: '2026-12-08T12:00'
 updated: 2026-12-02
-draft: true
+draft: false
 imageAlt: Doğalgaz sayacındaki metreküp göstergesinin okunması
 imageType: stok
 shortAnswer: >-
@@ -47,7 +47,7 @@ faq:
 
 ## 1. İlinizin limitini öğrenin
 
-BOTAŞ, il bazlı aylık limitleri internet sitesinde yayımlar ve dönem dönem günceller. Kasım ve aralık limitleri 2026 sonbaharında yenilendi. Kendi ilinizin **bu ayki limitini** not edin.
+BOTAŞ, il bazlı aylık limitleri internet sitesinde yayımlar ve dönem dönem günceller. Kasım ve aralık limitleri 2026 sonbaharında yenilendi. Kendi ilinizin **bu ayki limitini** not edin; 81 ilin güncel rakamları [doğalgaz limitleri tablosunda](/dogalgaz-limitleri/).
 
 ## 2. Limiti günlük hedefe bölün
 
