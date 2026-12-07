@@ -1,18 +1,22 @@
 ---
-title: 'Kombi Donmasın Diye Ne Yapılır? Donduğu Nasıl Anlaşılır?'
+title: Kombi Donmasın Diye Ne Yapılır? Donduğu Nasıl Anlaşılır?
 slug: kombi-donmasin-diye-ne-yapilir
 description: >-
-  Kombi donmasın diye ne yapılmalı, kombinin donduğu nasıl anlaşılır, donan kombi
-  nasıl çözülür ve garantiye girer mi? Kış için kontrol listesi.
+  Kombi donmasın diye ne yapılmalı, kombinin donduğu nasıl anlaşılır, donan
+  kombi nasıl çözülür ve garantiye girer mi? Kış için kontrol listesi.
 category: bakim-onarim
-date: '2026-12-07T15:00'
-updated: '2026-12-06'
+date: 2026-12-07T15:00
+updated: 2026-12-06
 draft: false
+image: /images/1petek.jpg
+imageType: temsili
 shortAnswer: >-
   Kombinin donmaması için elektriğini ve gazını kesmeyin, basıncı 1-1,5 bar
-  arasında tutun, balkondaki kombinin altındaki boruları yalıtın ve evi uzun süre
-  boş bırakacaksanız kombiyi kapatmak yerine düşük sıcaklıkta çalışır hâlde
+  arasında tutun, balkondaki kombinin altındaki boruları yalıtın ve evi uzun
+  süre boş bırakacaksanız kombiyi kapatmak yerine düşük sıcaklıkta çalışır hâlde
   bırakın.
+featured: true
+popular: true
 faq:
   - q: Kombi kaç derecede donar?
     a: >-
@@ -23,16 +27,16 @@ faq:
   - q: Kombi donması garantiye girer mi?
     a: >-
       Üreticilerin çoğu donmayı kullanım ve ortam kaynaklı bir hasar sayar ve
-      garanti kapsamı dışında tutar. Kesin bilgi için kombinizin garanti belgesine
-      bakın.
+      garanti kapsamı dışında tutar. Kesin bilgi için kombinizin garanti
+      belgesine bakın.
   - q: Evden uzun süre ayrılırken kombi kapatılmalı mı?
     a: >-
-      Hayır. Kombiyi bekleme ya da düşük sıcaklık konumunda bırakın. Elektriği veya
-      gazı kesilen kombinin donma koruması çalışmaz.
+      Hayır. Kombiyi bekleme ya da düşük sıcaklık konumunda bırakın. Elektriği
+      veya gazı kesilen kombinin donma koruması çalışmaz.
 ---
 Kombinin donmaması için en önemli kural, kombinin elektriğini ve gazını kesmemektir. Günümüz kombilerinin neredeyse hepsinde donma koruması vardır; kombi içindeki su belli bir sıcaklığın altına düşünce pompa ve brülör kısa süreliğine kendiliğinden çalışır. Ama bu koruma ancak kombi açık ve enerjisi varken işe yarar.
 
-> ✍️ **[SENİN NOTUN]** Kombin nerede duruyor (mutfak, balkon, banyo)? Balkondaysa kışın ne gibi önlem alıyorsun? Kendi durumunu 2-3 cümleyle yaz.
+Kombinin pek çok evde iç tarafta olduğunu gördüm. Bu durum hem kombiye ev sahibinin hızlı bir şekilde ulaşması ve kombinin sağlığı açısından oldukça önemli bir nokta olarak karşımıza çıkıyor.
 
 ## Kombi neden donar?
 
@@ -68,7 +72,7 @@ Kombi açık balkondaysa kombi dolabı ya da rüzgâr kesici bir panel işe yara
 
 Evi haftalarca, elektrik ve gaz kapalı şekilde bırakacaksanız tesisattaki suyun yetkili servis tarafından boşaltılması en güvenli yoldur. Kendi başınıza boşaltmaya çalışmayın.
 
-> ✍️ **[SENİN NOTUN]** Kendi kombinin markasında donma korumasıyla ilgili gördüğün bir ayar, ışık ya da uyarı varsa buraya ekle.
+Yeterli teknik bilgiye veya gerekli malzemelere sahip değilseniz kesinlikle kombiye müdahale etmeyiniz. Yetkili servisi çağırmanız en sağlıklı yol olacaktır. 
 
 ## Kombinin donduğu nasıl anlaşılır?
 
@@ -91,8 +95,6 @@ Sadece sıcak su gelmiyor ama petekler ısınıyorsa sorun kombide değil, evin 
 ## Kombi donması garantiye girer mi?
 
 Çoğu kombi üreticisi donmayı kullanım ya da ortam kaynaklı bir hasar sayar ve garanti kapsamı dışında tutar. Donma sonrası değişen eşanjör ve pompa gibi parçalar ciddi masraf çıkarabilir. Kesin bilgi için garanti belgesine ve servisinize danışın.
-
-> 📷 **[GÖRSEL]** Kendi kombinin altındaki yalıtılmış borulardan bir fotoğraf ekleyebilirsin.
 
 ## İlgili kombi yazıları
 
