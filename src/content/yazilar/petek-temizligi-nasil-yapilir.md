@@ -92,6 +92,15 @@ Bu işlem tesisatın boşaltılmasını, bağlantıların açılmasını ve sist
 - **Temizlikten sonra basıncı kontrol etmemek:** İşlem sonrası kombi basıncı düşük kalırsa kombi arıza verir. Doğru değer için [Kombi Basıncı Düşüyor: Ne Yapmalı?](/kombi-basinci-dusuyor-ne-yapmali/) yazımıza bakın.
 - **Petek önünü kapatmak:** Kalın perde, mobilya ya da üzerine kurutulan çamaşır ısının odaya yayılmasını engeller. Kombi her ne kadar verimli çalışsa da peteğin önünde bir takım engeller olursa petek verimli şekilde ısıyı yayamayacaktır.
 
+## Petek temizliği hakkında merak edilen diğer konular
+
+- Temizliğe gerçekten gerek var mı? [Petek Temizliği Gerekli mi? Evde 10 Dakikada Kendiniz Anlayın](/petek-temizligi-gerekli-mi/)
+- Hangi yöntem size uygun? [İlaçlı mı, Makineli mi? Petek Temizleme Yöntemleri](/ilacli-mi-makineli-mi-petek-temizleme-yontemleri/)
+- Ne kadar tutar? [Petek Temizliği Fiyatları 2026](/petek-temizligi-fiyatlari/)
+- Ne sıklıkla yapılmalı? [Petek Temizliği Kaç Yılda Bir Yapılır?](/petek-temizligi-kac-yilda-bir-yapilir/)
+- Masrafı kim öder? [Petek Temizliği Kiracıya mı Ait, Ev Sahibine mi?](/petek-temizligi-kiraciya-mi-ait/)
+- Temizlikten sonra ısınmıyorsa: [Petek Temizliğinden Sonra Petekler Isınmıyor](/petek-temizliginden-sonra-petekler-isinmiyor/)
+
 ## Isınmayı ve faturayı birlikte düşünün
 
 Temiz bir tesisat tek başına yetmez; kombinin doğru derecede çalışması da önemlidir. [Kombi Kaç Derecede Çalıştırılmalı?](/kombi-kac-derecede-calistirilmali/) ve [Pencere ve Kapılardan Isı Kaçağı Nasıl Önlenir?](/pencere-ve-kapilardan-isi-kacagi-nasil-onlenir/) yazılarımız ısınmayı iyileştirmenize yardımcı olur.
