@@ -2,11 +2,14 @@
 // Markasız kod araması için ortak sayfa: "kombi f37 hatası"
 import Base from '../layouts/Base.astro';
 import { HATA_GUNCELLEME, SAYFALAR, sayfaAnahtar, sayfaVar, ortakEslesme, ORTAK_KODLAR } from '../data/kombi-hata';
+import { ORTAK_EK } from '../data/kombi-hata-ek';
 import { SITE } from '../data/site';
 import { trDate } from '../data/posts';
 
 const { o } = Astro.props as { o: { slug: string; ad: string } };
 const es = ortakEslesme(o.slug);
+const oek = ORTAK_EK[o.slug];
+const ilkCumle = (t: string) => (t.match(/^.*?[.!?](\s|$)/)?.[0] ?? t).trim();
 const markalar = [...new Set(es.map((x) => x.m.marka))];
 const url = `${SITE.url}/kombi-hata-kodlari/${o.slug}/`;
 const guncel = new Date(HATA_GUNCELLEME + 'T12:00:00Z');
@@ -25,8 +28,7 @@ const kisa = es.length === 1
   : `${o.ad} kodu tek bir arızayı göstermez; anlamı kombinin markasına göre değişir. ${es.map((x) => `${x.m.marka} kombilerde ${kucuk(x.k.anlam)}`).join('. ')}. Markanız kombinin ön kapağında ya da ekran çevresinde yazar.`;
 const faq = [
   { q: `Kombi ${o.ad} hatası ne demek?`, a: kisa },
-  { q: `Kombi ${o.ad} hatası nasıl resetlenir?`, a: es.map((x) => `${x.m.marka}: ${x.m.reset}`).join(' ') },
-  { q: `${o.ad} hatası geçmiyorsa ne yapmalıyım?`, a: 'Kontrolleri yaptığınız ve reset attığınız hâlde hata geri geliyorsa denemeyi bırakın. Kombinin kapağını açmadan yetkili servisi arayın; ekrandaki kodu, kombinin markasını ve modelini söyleyin.' },
+  { q: `Kombi ${o.ad} hatası nasıl resetlenir?`, a: es.map((x) => `${x.m.marka}: ${ilkCumle(x.m.reset)}`).join(' ') },
 ];
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, url, mainEntityOfPage: url, dateModified: guncel.toISOString(), datePublished: guncel.toISOString(), inLanguage: 'tr-TR', author: { '@type': 'Organization', name: SITE.name, url: SITE.url }, publisher: { '@id': `${SITE.url}/#organization` }, isPartOf: { '@id': `${SITE.url}/#website` } },
@@ -44,6 +46,8 @@ const schema = [
 <p class="lead">{kisa}</p>
 <p class="meta">Son güncelleme: <time datetime={guncel.toISOString()}>{trDate(guncel)}</time> · Kaynak: üreticilerin Türkçe kullanma kılavuzları</p>
 
+{oek && <div class="prose"><p>{oek.giris}</p>{oek.bolumler?.map((b) => <><h2>{b.baslik}</h2><p>{b.metin}</p></>)}</div>}
+
 <section class="sec">
 <h2 id="tablo">Kombi {o.ad} hatası markaya göre ne demek?</h2>
 <div class="dg-tablo"><table>
@@ -56,18 +60,14 @@ const schema = [
 {es.map((x) => <>
 <h2 id={x.m.slug}>{x.m.marka} kombi {o.ad} hatası nasıl giderilir?</h2>
 <p><strong>Anlamı:</strong> {x.k.anlam}.{x.k.seri && <> <em>({x.k.seri})</em></>}</p>
-{SAYFALAR[sayfaAnahtar(x.m.slug, x.k.slug)] && <p>{SAYFALAR[sayfaAnahtar(x.m.slug, x.k.slug)].not}</p>}
-{adim(x).length > 0 ? <ol>{adim(x).map((c) => <li>{c}</li>)}</ol> : <p>Bu arıza kombinin içindeki bir parçayla ilgilidir; evde giderilemez. Kombinin elektriğini kapatıp açmak dışında müdahale etmeyin, yetkili servisi arayın.</p>}
-<p><strong>{x.m.marka} reset:</strong> {x.m.reset}</p>
+{sayfaVar(x.m.slug, x.k)
+  ? <p>{ilkCumle(x.k.detay?.kisa ?? SAYFALAR[sayfaAnahtar(x.m.slug, x.k.slug)]?.not ?? '')} Adım adım kontroller, neden tablosu ve reset yöntemi ayrıntılı rehberde.</p>
+  : <>{adim(x).length > 0 ? <ol>{adim(x).map((c) => <li>{c}</li>)}</ol> : <p>Bu arıza kombinin içindeki bir parçayla ilgilidir; evde giderilemez. Kombinin elektriğini kapatıp açmak dışında müdahale etmeyin, yetkili servisi arayın.</p>}
+<p><strong>{x.m.marka} reset:</strong> {x.m.reset}</p></>}
 <p><a href={sayfaVar(x.m.slug, x.k) ? `/kombi-hata-kodlari/${x.m.slug}/${x.k.slug}/` : `/kombi-hata-kodlari/${x.m.slug}/`}>{sayfaVar(x.m.slug, x.k) ? `${x.m.marka} ${o.ad} hatası ayrıntılı rehber →` : `Tüm ${x.m.marka} hata kodları →`}</a></p>
 </>)}
 
-<h2>Kombi {o.ad} hatası verdiğinde ne zaman servis çağırmalı?</h2>
-<ul>
-<li>Tabloda “Hayır” yazıyorsa ya da kontrollerden sonra hata her resette geri geliyorsa.</li>
-<li>Kombiden yanık kokusu, olağan dışı ses ya da su sızıntısı geliyorsa.</li>
-<li>Gaz kokusu alıyorsanız: kombiye dokunmayın, ana gaz vanasını kapatın, pencereleri açın ve 187 Doğalgaz Acil hattını arayın.</li>
-</ul>
+<blockquote class="callout warn"><p><strong>Ne zaman servis?</strong> Tabloda “Hayır” yazıyorsa ya da {o.ad} kontrollere rağmen her resette geri geliyorsa. Gaz kokusu alırsanız kombiye dokunmayın, ana gaz vanasını kapatın ve 187’yi arayın.</p></blockquote>
 </div>
 
 <section class="faq"><h2 id="sss">Sık sorulan sorular</h2>

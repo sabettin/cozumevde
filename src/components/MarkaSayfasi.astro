@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { MARKALAR, HATA_GUNCELLEME, sayfaVar, type Marka } from '../data/kombi-hata';
+import { MARKALAR, HATA_GUNCELLEME, sayfaVar, kodNorm, type Marka } from '../data/kombi-hata';
 import { SITE } from '../data/site';
 import { trDate } from '../data/posts';
 
@@ -9,10 +9,11 @@ const url = `${SITE.url}/kombi-hata-kodlari/${m.slug}/`;
 const guncel = new Date(HATA_GUNCELLEME + 'T12:00:00Z');
 const title = `${m.marka} Kombi Hata Kodları ve Anlamları`;
 const desc = `${m.marka} kombi hata kodları ve anlamları: ${m.seoKodlar.join(', ')} ve diğer kodlar ne demek, evde nasıl giderilir? Reset ve basınç ayarı adım adım.`;
+const enCok = m.seoKodlar.map((sk) => m.kodlar.find((k) => k.kod.split(/\s*[\/–-]\s*|\s+/).some((p) => kodNorm(p) === kodNorm(sk)))).filter(Boolean) as Marka['kodlar'];
 const faq = [
-  { q: `${m.marka} kombi reset tuşu ne işe yarar, nasıl kullanılır?`, a: m.reset },
+  ...(enCok.length ? [{ q: `${m.marka} kombide en çok görülen hata kodları ne demek?`, a: enCok.map((k) => `${k.kod.replace(/\./g, '')}: ${k.anlam}.`).join(' ') }] : []),
   { q: `${m.marka} kombi basıncı kaç bar olmalı?`, a: m.basinc },
-  { q: `${m.marka} kombide hangi hataları kendim çözebilirim?`, a: `Düşük basınç, kapalı gaz vanası, kartlı sayaçta biten kontör, donmuş yoğuşma hortumu ve peteklerdeki hava gibi nedenlere bağlı hatalar çoğu zaman kullanıcı tarafından giderilebilir. Tablodaki “Evde çözülebilir mi?” sütunu bunu gösterir. Fan, kart, sensör ve gaz valfi arızaları yalnızca yetkili servisin işidir.` },
+  { q: `${m.marka} kombi nasıl resetlenir?`, a: m.reset },
 ];
 const schema = [
   { '@context': 'https://schema.org', '@type': 'WebPage', name: title, url, description: desc, dateModified: guncel.toISOString(), inLanguage: 'tr-TR', isPartOf: { '@id': `${SITE.url}/#website` }, publisher: { '@id': `${SITE.url}/#organization` } },
@@ -55,18 +56,11 @@ const schema = [
 
 <h2>{m.marka} kombi reset nasıl yapılır?</h2>
 <p>{m.reset}</p>
-<p>Reset, arızanın nedenini ortadan kaldırmaz; yalnızca kombiye yeniden deneme şansı verir. Bu yüzden önce gaz vanasını, basıncı ve (yoğuşmalı modellerde) yoğuşma hortumunu kontrol edip sonra reset atın.</p>
 
 <h2>{m.marka} kombi basıncı kaç bar olmalı?</h2>
-<p>{m.basinc} Basınç düşükse kombinin altındaki doldurma musluğunu yavaşça açıp göstergeyi izleyerek tamamlayın, hedef değere gelince musluğu kapatın. Basınç birkaç günde bir yeniden düşüyorsa tesisatta ya da kombide kaçak olabilir: <a href="/kombi-basinci-surekli-dusuyor/">Kombi basıncı sürekli düşüyor</a>.</p>
+<p>{m.basinc} Sık düşüyorsa: <a href="/kombi-basinci-surekli-dusuyor/">Kombi basıncı sürekli düşüyor</a>.</p>
 
-<h2>{m.marka} kombi hata veriyor, ne zaman servis çağırmalı?</h2>
-<ul>
-<li>Tabloda “Hayır” yazan bir kod görüyorsanız.</li>
-<li>Kontrolleri yaptığınız hâlde hata her resetten sonra geri geliyorsa.</li>
-<li>Kombiden yanık kokusu, olağan dışı ses ya da su sızıntısı geliyorsa.</li>
-<li>Gaz kokusu alıyorsanız: kombiye dokunmayın, ana gaz vanasını kapatın, pencereleri açın ve 187 Doğalgaz Acil hattını arayın.</li>
-</ul>
+<blockquote class="callout warn"><p><strong>Ne zaman servis?</strong> Tabloda “Hayır” yazan kodlarda ve kontrollere rağmen geri gelen hatalarda. Gaz kokusu alırsanız kombiye dokunmayın, ana gaz vanasını kapatın, pencereleri açın ve 187’yi arayın.</p></blockquote>
 </div>
 
 <section class="faq"><h2 id="sss">Sık sorulan sorular</h2>

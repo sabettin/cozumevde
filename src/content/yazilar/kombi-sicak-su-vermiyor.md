@@ -64,10 +64,11 @@ Bu normaldir. Kombi musluk suyuna öncelik verir ve o sırada ısıtmayı durdur
 - Ekranda arıza kodu çıkıyorsa
 - Kış konumunda petekler ısınıyor ama sıcak su hiç gelmiyorsa
 
-Arıza kodunun anlamını kombinizin kullanım kılavuzundan ya da üreticinin destek sayfasından kontrol edin; kodlar markadan markaya değişir. Kombinin kapağını açmayın. Gaz kokusu alırsanız kombiyi kapatın, pencereleri açın ve 187 Doğalgaz Acil'i arayın.
+Arıza kodunun anlamını [kombi hata kodları](/kombi-hata-kodlari/) sayfamızdan markanızı seçerek ya da kombinizin kullanım kılavuzundan kontrol edin; kodlar markadan markaya değişir. Sıcak suyu açınca kombi hiç yanmıyorsa en sık görülen kod ateşleme hatasıdır: [kombi E01 hatası](/kombi-hata-kodlari/e01/). Kombinin kapağını açmayın. Gaz kokusu alırsanız kombiyi kapatın, pencereleri açın ve 187 Doğalgaz Acil'i arayın.
 
 ## İlgili kombi yazıları
 
+- [Kombi hata kodları: marka marka anlamları](/kombi-hata-kodlari/)
 - [Kombi basıncı sürekli düşüyor: nedenleri ve çözümü](/kombi-basinci-surekli-dusuyor/)
 - [Kombi çalışıyor ama petekler ısınmıyor: 7 sebep](/kombi-calisiyor-ama-petekler-isinmiyor/)
 - [Kombiden ses gelmesi normal mi?](/kombiden-ses-gelmesi/)
