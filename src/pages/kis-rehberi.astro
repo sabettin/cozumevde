@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { getPosts, postSlug, postUrl } from '../data/posts';
+import { getPosts, postSlug, postUrl, readMin, BGS } from '../data/posts';
 import { SITE } from '../data/site';
 const posts = await getPosts();
 const GRUPLAR = [
@@ -19,7 +19,10 @@ for (const id of ONCELIK) {
   listeler[id] = posts.filter((p) => !kullanildi.has(p.id) && g.re.test(postSlug(p)) && !/dondurucu|donmus-et/.test(postSlug(p)));
   listeler[id].forEach((p) => kullanildi.add(p.id));
 }
-const gruplar = GRUPLAR.map((g) => ({ ...g, liste: listeler[g.id] })).filter((g) => g.liste.length);
+const gorselOnce = (l: typeof posts) => [...l.filter((p) => p.data.image), ...l.filter((p) => !p.data.image)];
+const gruplar = GRUPLAR.map((g) => ({ ...g, liste: gorselOnce(listeler[g.id]) })).filter((g) => g.liste.length);
+const RENK: Record<string, string> = { kombi: '#1F4D3A', petek: '#C2562B', fatura: '#C98A1B', donma: '#3D6FB6', soba: '#8A5A2B', nem: '#5E7C8A' };
+const alt = (p: (typeof posts)[number]) => (p.data.imageAlt && p.data.imageAlt.trim().split(/\s+/).length >= 3 ? p.data.imageAlt : p.data.title);
 const url = `${SITE.url}/kis-rehberi/`;
 const title = 'Kış Rehberi: Kombi, Petek, Doğalgaz Faturası ve Donmaya Karşı Önlemler';
 const desc = 'Kışa hazırlık için tek sayfa: kombi arızaları ve hata kodları, petek ısınmıyor sorunu, il il doğalgaz kademe limitleri, fatura tasarrufu, boru ve sayaç donması.';
@@ -41,13 +44,26 @@ const schema = [
 <a href="/kombi-hata-kodlari/"><b>Kombi hata kodları</b><span>Marka marka kodların anlamı ve çözümü</span></a>
 </div>
 
-<nav class="toc" aria-label="Bölümler"><strong>Bölümler</strong><ol>{gruplar.map((g) => <li><a href={`#${g.id}`}>{g.baslik}</a></li>)}</ol></nav>
+<nav class="kis-cips" aria-label="Bölümler">{gruplar.map((g) => <a href={`#${g.id}`} style={`--r:${RENK[g.id]}`}><i></i>{g.baslik}<small>{g.liste.length}</small></a>)}</nav>
 
-{gruplar.map((g) => (
-<section class="sec kis-grup" id={g.id}>
-<h2>{g.baslik}</h2>
-<p>{g.acik}</p>
-<ul>{g.liste.map((p) => <li><a href={postUrl(p)}>{p.data.title}</a></li>)}</ul>
+{gruplar.map((g) => {
+const [ilk, ...diger] = g.liste;
+return (
+<section class="kis-bolum" id={g.id} style={`--r:${RENK[g.id]}`}>
+<header class="kis-bas"><h2>{g.baslik}</h2><p>{g.acik}</p></header>
+<a class="kis-one" href={postUrl(ilk)}>
+<div class="kis-img" style={`background:${BGS[0]}`}>{ilk.data.image && <img src={ilk.data.image} alt={alt(ilk)} loading="lazy" decoding="async" data-sizes="(max-width: 700px) 100vw, 560px">}</div>
+<div class="kis-one-m"><span class="kis-etiket">Öne çıkan</span><h3>{ilk.data.title}</h3>{ilk.data.description && <p>{ilk.data.description}</p>}<span class="kis-sure">{readMin(ilk)} dk okuma →</span></div>
+</a>
+{diger.length > 0 && (
+<div class="kis-serit">{diger.map((p, i) => (
+<a class="kis-kart" href={postUrl(p)}>
+<div class="kis-img" style={`background:${BGS[(i + 1) % BGS.length]}`}>{p.data.image && <img src={p.data.image} alt={alt(p)} loading="lazy" decoding="async" data-sizes="(max-width: 700px) 70vw, 260px">}</div>
+<h3>{p.data.title}</h3>
+</a>
+))}</div>
+)}
 </section>
-))}
+);
+})}
 </Base>
