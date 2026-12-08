@@ -1,17 +1,19 @@
 ---
-title: "Pelet Soba Nasıl Yakılır? Otomatik ve Manuel Sobada Adım Adım"
+title: Pelet Soba Nasıl Yakılır? Otomatik ve Manuel Sobada Adım Adım
 slug: pelet-soba-nasil-yakilir
 description: >-
-  Pelet soba nasıl yakılır? Otomatik sobada ilk çalıştırma ve ateşleme
-  adımları, manuel sobada tutuşturma yöntemi, soba neden yanmaz ve ateşleme
-  hatası verirse ne yapılır.
-seoTitle: "Pelet Soba Nasıl Yakılır? Adım Adım Yakma ve Ateşleme"
+  Pelet soba nasıl yakılır? Otomatik sobada ilk çalıştırma ve ateşleme adımları,
+  manuel sobada tutuşturma yöntemi, soba neden yanmaz ve ateşleme hatası verirse
+  ne yapılır.
+seoTitle: Pelet Soba Nasıl Yakılır? Adım Adım Yakma ve Ateşleme
 seoDescription: >-
   Otomatik pelet sobası düğmeyle kendi ateşlenir; manuel sobada tutuşturucuyla
   yakılır. Adım adım yakma, ilk çalıştırma ve yanmama nedenleri.
 category: bakim-onarim
-date: 2026-12-08T16:00
-draft: true
+date: 2026-12-08T13:01
+updated: 2026-12-08
+draft: false
+image: /images/2pelet soba.jpg
 imageAlt: Pelet sobasının yanma potasında yeni tutuşan alev
 imageType: stok
 shortAnswer: >-
@@ -19,8 +21,10 @@ shortAnswer: >-
   emin olduktan sonra açma düğmesine basmanız yeterli; soba peleti kendisi
   potaya taşır ve rezistansla 5-15 dakikada ateşler. Manuel sobada potaya bir
   avuç pelet koyup üstüne tutuşturucu jel ya da kalıp yerleştirir, kibritle
-  yakar ve alev oturunca kapağı kapatırsınız. Benzin, tiner, kolonya gibi
-  yanıcı sıvılar kesinlikle kullanılmaz.
+  yakar ve alev oturunca kapağı kapatırsınız. Benzin, tiner, kolonya gibi yanıcı
+  sıvılar kesinlikle kullanılmaz.
+featured: true
+popular: true
 faq:
   - q: Pelet soba kaç dakikada yanar?
     a: >-
@@ -41,7 +45,7 @@ faq:
 ---
 Pelet sobasını yakmak odun sobasından çok daha kolay, ama sobanın türüne göre yöntem değişiyor. Otomatik sobada iş çoğunlukla bir düğmeye bakıyor. Manuel sobada ise birkaç dakikalık el işi gerekiyor. İkisini de sırasıyla anlatıyoruz.
 
-<!-- KENDİ CÜMLEN: Kendi sobanı nasıl yaktığına dair kısa bir not ekle. -->
+Artık sobalar da teknolojiye ayak uydurmaya başladı. Eski sobalar gibi yakma işlemi zahmetli olmuyor. Bazen tek tuş bazen de ufak birkaç işlemle soba hemen alev alıyor ve odayı ısıtmaya başlıyor.
 
 ## Önce sobanızın türünü bilin
 
@@ -78,14 +82,14 @@ Helezon (besleme vidası) boşsa peletin potaya ulaşması uzun sürer ve soba a
 
 ## Asla yapmayın
 
-- **Benzin, tiner, kolonya, alkol** ya da başka yanıcı sıvılar kullanmayın. Pelet sobasının küçük yanma odasında ani parlama ve patlama riski çok yüksektir.
+- **Benzin, tiner, kolonya, alkol** ya da başka yanıcı sıvılar kullanmayın. Pelet sobasının küçük yanma odasında ani parlama ve patlama riski çok yüksektir. Hızlı bir şekilde tutuşan ve etrafına ciddi zararlar verme potansiyeli bulunan bu maddeleri yalnızca pelet sobalarda değil, diğer yerlerde de kullanmamaya dikkat edin.
 - Ateşleme hatasından sonra potadaki yanmamış peleti **boşaltmadan** yeniden ateşlemeyin. Potada biriken pelet aynı anda tutuşup alev geri tepmesine yol açabilir.
 - Sobayı, sıcakken sönmüş görünse bile **suyla söndürmeye** çalışmayın. Doğru yöntem için [pelet soba nasıl söndürülür](/pelet-soba-nasil-sondurulur/) yazısına bakın.
 
 ## Soba yanmıyorsa ne yapmalı?
 
 | Belirti | Olası neden | Ne yapmalı |
-|---|---|---|
+| --------------------------------- | ----------------------------------------- | ----------------------------------------------------- |
 | Ateşleme süresi doluyor, alev yok | Helezon boş, hazne boş | Hazneyi doldurun, besleme işlevini çalıştırın |
 | Potada pelet var ama tutuşmuyor | Pota külle tıkalı ya da rezistans arızalı | Potayı temizleyin; yine yanmazsa servis çağırın |
 | Alev çıkıp sönüyor | Nemli pelet, kapak açık, baca tıkalı | Kuru pelet kullanın, kapağı ve bacayı kontrol edin |
