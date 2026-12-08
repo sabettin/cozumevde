@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PeletHesap from '../../components/PeletHesap.astro';
+import PeletOyun from '../../components/PeletOyun.astro';
 import { PELET, KARSILASTIRMA, PELET_KAYNAKLAR, PELET_GUNCELLEME, faydaliKwh, tl } from '../../data/pelet';
 import { getPosts, postSlug, postUrl, trDate } from '../../data/posts';
 import { SITE } from '../../data/site';
@@ -46,6 +47,8 @@ const schema = [
 <div class="short"><strong>Kısa cevap</strong><p>8 kW'lık bir pelet sobası orta kademede saatte yaklaşık <b>{tl(orn, 1)} kg</b> pelet yakar; günde 12 saat yanarsa <b>{tl(orn * 12)} kg</b>, yani aşağı yukarı bir çuval (15 kg) eder. Bu kullanımla ayda yaklaşık {Math.ceil(orn * 12 * 30 / 15)} çuval pelet gerekir. Ton fiyatı {tl(PELET.tonFiyat)} TL iken bu, elektrik dahil ayda yaklaşık <b>{tl(Math.round((orn * 12 * 30 * kgFiyat + 23 * KARSILASTIRMA.elektrik) / 10) * 10)} TL</b> demek.</p></div>
 
 <PeletHesap />
+
+<PeletOyun />
 
 <section class="sec">
 <h2 id="tablo">Soba gücüne göre pelet tüketimi tablosu</h2>
