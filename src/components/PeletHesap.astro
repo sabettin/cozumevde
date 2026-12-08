@@ -1,0 +1,58 @@
+---
+import { PELET, KARSILASTIRMA, faydaliKwh, tl } from '../data/pelet';
+const veri = JSON.stringify({ ...PELET, ...KARSILASTIRMA, faydali: faydaliKwh });
+---
+<section class="dg-hesap" id="pelet-hesap" aria-labelledby="pelet-hesap-h">
+<h2 id="pelet-hesap-h">Pelet soba tüketim ve maliyet hesaplama</h2>
+<p class="meta">Sobanızın gücünü, hangi kademede ve günde kaç saat yaktığınızı girin. Günlük ve aylık pelet ihtiyacınızı, çuval sayısını ve aynı ısının doğalgaz, klima ve elektrikli ısıtıcıyla maliyetini görün.</p>
+<form class="dg-form" onsubmit="return false">
+<label>Soba gücü (kW)
+<select name="guc">{[5, 6, 7, 8, 10, 12, 15].map((k) => <option value={k} selected={k === 8}>{k} kW</option>)}</select>
+</label>
+<label>Genelde hangi kademede yanıyor?
+<select name="kademe"><option value="0.4">Düşük (kısık)</option><option value="0.65" selected>Orta</option><option value="0.9">Yüksek (tam güç)</option></select>
+</label>
+<label>Günde kaç saat yanıyor?<input type="number" name="saat" min="1" max="24" step="1" value="12" inputmode="numeric"></label>
+<label>Pelet fiyatı (TL)<input type="number" name="fiyat" min="1" step="1" value={PELET.tonFiyat} inputmode="numeric"></label>
+<label>Fiyat birimi
+<select name="birim"><option value="ton" selected>1 ton için</option><option value="cuval">15 kg çuval için</option></select>
+</label>
+</form>
+<div class="dg-sonuc" aria-live="polite"></div>
+<p class="dg-not">Varsayımlar: 1 kg pelet {tl(PELET.isilDeger, 1)} kWh enerji içerir, soba verimi %{Math.round(PELET.verim * 100)} (1 kg peletten odaya yaklaşık {tl(faydaliKwh, 1)} kWh ısı). Soba çalışırken ortalama {PELET.calismaW} W, ateşlemede {PELET.atesW} W elektrik çeker. Doğalgaz vergiler dahil Kademe-1 {tl(KARSILASTIRMA.gazK1, 2)} TL, Kademe-2 {tl(KARSILASTIRMA.gazK2, 2)} TL/m³ (Türkiye ortalaması); 1 m³ gazdan kombide yaklaşık {tl(KARSILASTIRMA.gazKwh, 1)} kWh ısı. Elektrik {tl(KARSILASTIRMA.elektrik, 2)} TL/kWh, klimada ortalama verim katsayısı {KARSILASTIRMA.klimaCop}. Ay 30 gün alınmıştır. Sonuçlar yaklaşıktır; pelet kalitesi, evin yalıtımı ve dış sıcaklık tüketimi değiştirir.</p>
+<script type="application/json" id="pelet-veri" set:html={veri}></script>
+</section>
+<script is:inline>
+(function(){
+var root=document.getElementById('pelet-hesap'); if(!root) return;
+var V=JSON.parse(document.getElementById('pelet-veri').textContent);
+var f=root.querySelector('form'), out=root.querySelector('.dg-sonuc');
+var nf=function(x,d){return x.toLocaleString('tr-TR',{minimumFractionDigits:d||0,maximumFractionDigits:d||0})};
+function hesap(){
+  var guc=parseFloat(f.guc.value), kad=parseFloat(f.kademe.value);
+  var saat=Math.min(24,Math.max(1,parseFloat(f.saat.value)||0));
+  var fiyat=parseFloat(String(f.fiyat.value).replace(',','.'));
+  if(!(fiyat>0)){out.innerHTML='<p class="dg-ozet bad">Pelet fiyatını girin.</p>';return}
+  var kgFiyat=f.birim.value==='ton'?fiyat/1000:fiyat/V.cuvalKg;
+  var isiKw=guc*kad, kgSaat=isiKw/V.faydali, kgGun=kgSaat*saat, kgAy=kgGun*30;
+  var cuvalSaat=V.cuvalKg/kgSaat, cuvalAy=kgAy/V.cuvalKg, tonGun=1000/kgGun;
+  var elKwhAy=(V.calismaW*saat+V.atesW*V.atesDk/60)/1000*30, elTl=elKwhAy*V.elektrik;
+  var peletTl=kgAy*kgFiyat+elTl, isiAy=isiKw*saat*30;
+  var gazM3=isiAy/V.gazKwh;
+  var satir=[
+    ['Pelet soba',peletTl,nf(kgAy)+' kg pelet + '+nf(elKwhAy)+' kWh elektrik'],
+    ['Doğalgaz (Kademe-1)',gazM3*V.gazK1,nf(gazM3)+' m³'],
+    ['Doğalgaz (Kademe-2)',gazM3*V.gazK2,nf(gazM3)+' m³, limit aşılırsa'],
+    ['Klima (ısıtma)',isiAy/V.klimaCop*V.elektrik,nf(isiAy/V.klimaCop)+' kWh elektrik'],
+    ['Elektrikli ısıtıcı',isiAy*V.elektrik,nf(isiAy)+' kWh elektrik']
+  ];
+  var sirali=satir.slice().sort(function(a,b){return a[1]-b[1]});
+  var sira=sirali.map(function(s){return s[0]}).indexOf('Pelet soba')+1;
+  var rows=satir.map(function(s){return '<tr'+(s[0]==='Pelet soba'?' class="guncel"':'')+'><td>'+s[0]+'</td><td><b>'+nf(s[1])+' TL</b></td><td>'+s[2]+'</td></tr>'}).join('');
+  out.innerHTML='<p class="dg-ozet ok">Sobanız saatte yaklaşık <b>'+nf(kgSaat,2)+' kg</b>, günde <b>'+nf(kgGun,1)+' kg</b> pelet yakar. 15 kg\'lık bir çuval <b>'+nf(cuvalSaat,1)+' saat</b> yeter; ayda yaklaşık <b>'+nf(Math.ceil(cuvalAy))+' çuval</b> ('+nf(kgAy)+' kg) gerekir, 1 ton pelet <b>'+nf(tonGun)+' gün</b> gider. Aylık pelet ve elektrik maliyeti yaklaşık <b>'+nf(peletTl)+' TL</b>.</p>'
+   +'<p class="meta">Aynı ısıyı (ayda '+nf(isiAy)+' kWh) başka yöntemlerle almanın maliyeti:</p><div class="dg-tablo"><table><thead><tr><th>Yöntem</th><th>Aylık maliyet</th><th>Tüketim</th></tr></thead><tbody>'+rows+'</tbody></table></div>'
+   +'<p class="meta">Bu ayarlarla pelet, beş seçenek arasında '+(sira===1?'<b>en ucuz</b> yöntem.':sira===5?'<b>en pahalı</b> yöntem.':'ucuzdan pahalıya <b>'+sira+'. sırada</b>.')+' Pelet sobasının elektrik payı ayda yaklaşık '+nf(elTl)+' TL.</p>';
+}
+f.addEventListener('input',hesap); f.addEventListener('change',hesap); hesap();
+})();
+</script>

@@ -1,0 +1,84 @@
+---
+// Markasız kod araması için ortak sayfa: "kombi f37 hatası"
+import Base from '../layouts/Base.astro';
+import { HATA_GUNCELLEME, SAYFALAR, sayfaAnahtar, sayfaVar, ortakEslesme, ORTAK_KODLAR } from '../data/kombi-hata';
+import { ORTAK_EK } from '../data/kombi-hata-ek';
+import { SITE } from '../data/site';
+import { trDate } from '../data/posts';
+
+const { o } = Astro.props as { o: { slug: string; ad: string } };
+const es = ortakEslesme(o.slug);
+const oek = ORTAK_EK[o.slug];
+const ilkCumle = (t: string) => (t.match(/^.*?[.!?](\s|$)/)?.[0] ?? t).trim();
+const markalar = [...new Set(es.map((x) => x.m.marka))];
+const url = `${SITE.url}/kombi-hata-kodlari/${o.slug}/`;
+const guncel = new Date(HATA_GUNCELLEME + 'T12:00:00Z');
+const title = `Kombi ${o.ad} Hatası Nedir? Markaya Göre Anlamı ve Çözümü`;
+const seoTitle = `Kombi ${o.ad} Hatası Nedir, Nasıl Giderilir? Markaya Göre`;
+const descRaw = `Kombi ${o.ad} hatası ne demek? ${markalar.join(', ')} kombilerde ${o.ad} kodunun anlamı, evde yapılacak kontroller ve servis gereken durumlar.`;
+const description = descRaw.length <= 160 ? descRaw : descRaw.slice(0, 157).replace(/\s+\S*$/, '') + '…';
+const adim = (x: (typeof es)[number]) => SAYFALAR[sayfaAnahtar(x.m.slug, x.k.slug)]?.cozum ?? x.k.cozum ?? x.k.detay?.adimlar.map((a) => `${a.baslik}: ${a.metin}`) ?? [];
+const kucuk = (t: string) => t.charAt(0).toLocaleLowerCase('tr') + t.slice(1);
+const turler = es.map((x) => SAYFALAR[sayfaAnahtar(x.m.slug, x.k.slug)]?.tur);
+const ayni = es.length > 1 && turler.every((t) => t && t === turler[0]);
+const kisa = es.length === 1
+  ? `Listemizdeki kombi markaları arasında ${o.ad} kodu yalnızca ${markalar[0]} kombilerde görülür ve şu anlama gelir: ${kucuk(es[0].k.anlam)}. Aşağıda evde yapabileceğiniz kontrolleri ve servis gereken durumları bulabilirsiniz.`
+  : ayni
+  ? `${o.ad} kodu ${markalar.join(', ')} kombilerde aynı soruna işaret eder: ${kucuk(es[0].k.anlam)}. Eşik değerler ve reset yöntemi markaya göre biraz değişir; aşağıda her markayı ayrı ayrı anlattık.`
+  : `${o.ad} kodu tek bir arızayı göstermez; anlamı kombinin markasına göre değişir. ${es.map((x) => `${x.m.marka} kombilerde ${kucuk(x.k.anlam)}`).join('. ')}. Markanız kombinin ön kapağında ya da ekran çevresinde yazar.`;
+const faq = [
+  { q: `Kombi ${o.ad} hatası ne demek?`, a: kisa },
+  { q: `Kombi ${o.ad} hatası nasıl resetlenir?`, a: es.map((x) => `${x.m.marka}: ${ilkCumle(x.m.reset)}`).join(' ') },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, url, mainEntityOfPage: url, dateModified: guncel.toISOString(), datePublished: guncel.toISOString(), inLanguage: 'tr-TR', author: { '@type': 'Organization', name: SITE.name, url: SITE.url }, publisher: { '@id': `${SITE.url}/#organization` }, isPartOf: { '@id': `${SITE.url}/#website` } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Kombi hata kodları', item: `${SITE.url}/kombi-hata-kodlari/` },
+    { '@type': 'ListItem', position: 3, name: `Kombi ${o.ad} hatası`, item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={title} seoTitle={seoTitle} description={description} schema={schema} type="article" modified={guncel}>
+<div class="dg">
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href="/kombi-hata-kodlari/">Kombi hata kodları</a><span>›</span><span>Kombi {o.ad} hatası</span></nav>
+<h1>{title}</h1>
+<p class="lead">{kisa}</p>
+<p class="meta">Son güncelleme: <time datetime={guncel.toISOString()}>{trDate(guncel)}</time> · Kaynak: üreticilerin Türkçe kullanma kılavuzları</p>
+
+{oek && <div class="prose"><p>{oek.giris}</p>{oek.bolumler?.map((b) => <><h2>{b.baslik}</h2><p>{b.metin}</p></>)}</div>}
+
+<section class="sec">
+<h2 id="tablo">Kombi {o.ad} hatası markaya göre ne demek?</h2>
+<div class="dg-tablo"><table>
+<thead><tr><th>Marka</th><th>Anlamı</th><th>Evde çözülebilir mi?</th></tr></thead>
+<tbody>{es.map((x) => <tr><td><b>{sayfaVar(x.m.slug, x.k) ? <a href={`/kombi-hata-kodlari/${x.m.slug}/${x.k.slug}/`}>{x.m.marka}</a> : <a href={`/kombi-hata-kodlari/${x.m.slug}/`}>{x.m.marka}</a>}</b>{x.k.seri && <small style="display:block;color:var(--soft);font-weight:400;white-space:normal;max-width:180px">{x.k.seri}</small>}</td><td style="white-space:normal">{x.k.anlam}</td><td style="white-space:normal">{x.k.evde === 'Hayır' ? 'Hayır, servis gerekir' : x.k.evde}</td></tr>)}</tbody>
+</table></div>
+</section>
+
+<div class="prose">
+{es.map((x) => <>
+<h2 id={x.m.slug}>{x.m.marka} kombi {o.ad} hatası nasıl giderilir?</h2>
+<p><strong>Anlamı:</strong> {x.k.anlam}.{x.k.seri && <> <em>({x.k.seri})</em></>}</p>
+{sayfaVar(x.m.slug, x.k)
+  ? <p>{ilkCumle(x.k.detay?.kisa ?? SAYFALAR[sayfaAnahtar(x.m.slug, x.k.slug)]?.not ?? '')} Adım adım kontroller, neden tablosu ve reset yöntemi ayrıntılı rehberde.</p>
+  : <>{adim(x).length > 0 ? <ol>{adim(x).map((c) => <li>{c}</li>)}</ol> : <p>Bu arıza kombinin içindeki bir parçayla ilgilidir; evde giderilemez. Kombinin elektriğini kapatıp açmak dışında müdahale etmeyin, yetkili servisi arayın.</p>}
+<p><strong>{x.m.marka} reset:</strong> {x.m.reset}</p></>}
+<p><a href={sayfaVar(x.m.slug, x.k) ? `/kombi-hata-kodlari/${x.m.slug}/${x.k.slug}/` : `/kombi-hata-kodlari/${x.m.slug}/`}>{sayfaVar(x.m.slug, x.k) ? `${x.m.marka} ${o.ad} hatası ayrıntılı rehber →` : `Tüm ${x.m.marka} hata kodları →`}</a></p>
+</>)}
+
+<blockquote class="callout warn"><p><strong>Ne zaman servis?</strong> Tabloda “Hayır” yazıyorsa ya da {o.ad} kontrollere rağmen her resette geri geliyorsa. Gaz kokusu alırsanız kombiye dokunmayın, ana gaz vanasını kapatın ve 187’yi arayın.</p></blockquote>
+</div>
+
+<section class="faq"><h2 id="sss">Sık sorulan sorular</h2>
+{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+</section>
+
+<aside class="tariff"><p>Çözüm Evde hiçbir kombi markasıyla bağlantılı değildir ve yetkili servis değildir. Marka adları yalnızca cihazı tanımlamak için kullanılmıştır.</p></aside>
+<section class="sec">
+<h2>Diğer sık aranan kombi hata kodları</h2>
+<div class="dg-iller">{ORTAK_KODLAR.filter((x) => x.slug !== o.slug && ortakEslesme(x.slug).length).map((x) => <a href={`/kombi-hata-kodlari/${x.slug}/`}>Kombi {x.ad} hatası</a>)}</div>
+<p><a href="/kombi-hata-kodlari/">← Tüm markaların hata kodları</a></p>
+</section>
+</div>
+</Base>

@@ -1,7 +1,9 @@
 ---
+import { ILLER as DG_ILLER } from '../data/dogalgaz-limit';
 import { MARKALAR } from '../data/kombi-hata';
 import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import PeletOyun from '../components/PeletOyun.astro';
 import { getPosts, postSlug, postUrl, readMin, trDate, type Post } from '../data/posts';
 import { SITE, catBySlug } from '../data/site';
 import authorData from '../data/yazar.json';
@@ -83,6 +85,7 @@ const altOf = (p: any) => (p.imageAlt && p.imageAlt.trim().split(/\s+/).length >
 </figure>
 )}
 {d.shortAnswer && <div class="short"><strong>Kısa cevap</strong><p>{d.shortAnswer}</p></div>}
+{kind === 'post' && String(entry.data.slug || entry.id).startsWith('pelet-soba') && <PeletOyun />}
 {d.video && (
 <figure class="vid">
 <video controls playsinline preload="none" poster={d.video.replace(/\.mp4$/, '.webp')} width="1080" height="1920">
@@ -103,6 +106,16 @@ const altOf = (p: any) => (p.imageAlt && p.imageAlt.trim().split(/\s+/).length >
 <li>Baş ağrısı, baş dönmesi, mide bulantısı ya da uyku hâli gibi belirtiler <b>karbonmonoksit</b> zehirlenmesine işaret edebilir. Ortamı hemen havalandırıp terk edin ve <b>112</b>'yi arayın. Kombinin bulunduğu yerde bir karbonmonoksit dedektörü bulundurmanız iyi olur.</li>
 <li>Kombinin kasasını açmayın; iç parçalara, gaz ve baca bağlantılarına yalnızca <b>yetkili servis</b> müdahale etmelidir. Bu yazıdaki adımlar kullanıcının güvenle yapabileceği kontrollerle sınırlıdır.</li>
 </ul></aside>
+)}
+{gasTopic2 && (
+<aside class="dg-kutu" aria-label="İlinizin doğalgaz limiti">
+<strong>İlinizin Aralık doğalgaz limiti kaç m³?</strong>
+<form action="/dogalgaz-limitleri/" onsubmit="var v=this.il.value;if(v){location.href='/dogalgaz-limitleri/'+v+'/';return false}">
+<select name="il" aria-label="İl seçin"><option value="">İl seçin</option>{DG_ILLER.map((i) => <option value={i.slug}>{i.il}</option>)}</select>
+<button type="submit">Limitimi göster</button>
+</form>
+<small>81 ilin güncel kademe limitleri: <a href="/dogalgaz-limitleri/">doğalgaz limitleri tablosu</a> · Tüm kış yazıları: <a href="/kis-rehberi/">Kış Rehberi</a></small>
+</aside>
 )}
 <div class="prose"><Content /></div>
 {kombiTopic && (

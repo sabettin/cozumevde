@@ -45,7 +45,7 @@ Yoğuşmalı kombiler, baca gazındaki ısıyı geri kazanırken su üretir. Bu 
 - Kombi ateşleme yapıp kısa süre sonra kapanıyor
 - Kombiden fokurdama ya da gurultu sesi geliyor
 - Borunun dışarıdaki ucunda buz ya da sarkıt var
-- Ekranda yoğuşma ya da sifonla ilgili bir arıza kodu görünüyor (kod markaya göre değişir, kullanım kılavuzuna bakın)
+- Ekranda yoğuşma ya da sifonla ilgili bir arıza kodu görünüyor (kod markaya göre değişir; örneğin ECA’da [E54](/kombi-hata-kodlari/eca/e54/), Vaillant’ta çoğu zaman [F28](/kombi-hata-kodlari/vaillant/f28/) ateşleme hatası olarak görünür)
 
 ## Donan atık su borusu nasıl çözülür?
 
@@ -79,6 +79,7 @@ Kombi birkaç denemeye rağmen arıza veriyorsa ya da kombinin içinden su sız�
 
 ## İlgili kombi yazıları
 
+- [Kombi hata kodları: marka marka anlamları](/kombi-hata-kodlari/)
 - [Kombi sürekli kapanıp açılıyor: nedenleri ve çözümü](/kombi-surekli-kapanip-aciliyor/)
 - [Kombi sıcak su vermiyor: nedenleri ve evde çözümü](/kombi-sicak-su-vermiyor/)
 - [Kombi basıncı sürekli düşüyor: nedenleri ve çözümü](/kombi-basinci-surekli-dusuyor/)

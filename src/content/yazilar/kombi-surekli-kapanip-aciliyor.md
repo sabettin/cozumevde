@@ -102,6 +102,7 @@ Kombinin kapağını açmayın. Gaz kokusu alırsanız kombiyi kapatın, pencere
 
 ## İlgili kombi yazıları
 
+- [Kombi E01 hatası: markaya göre anlamı](/kombi-hata-kodlari/e01/)
 - [Kombi basıncı sürekli düşüyor: nedenleri ve çözümü](/kombi-basinci-surekli-dusuyor/)
 - [Kombi çalışıyor ama petekler ısınmıyor: 7 sebep](/kombi-calisiyor-ama-petekler-isinmiyor/)
 - [Kombi sıcak su vermiyor: nedenleri ve evde çözümü](/kombi-sicak-su-vermiyor/)

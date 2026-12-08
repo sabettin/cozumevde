@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import { getPosts, postSlug, postUrl, BGS } from '../data/posts';
+import { SITE } from '../data/site';
+const posts = await getPosts();
+const GRUPLAR = [
+  { id: 'kombi', baslik: 'Kombi sorunları ve ayarları', acik: 'Kombi çalışmıyor, basınç düşüyor, ses geliyor ya da kaç derecede çalıştırmalı diye düşünüyorsanız buradan başlayın.', re: /kombi/ },
+  { id: 'petek', baslik: 'Petek ve ısınma', acik: 'Petekler ısınmıyorsa, ev geç ısınıyorsa ya da ek ısıtıcı kullanıyorsanız.', re: /petek|isitici|battaniye|klima|isi-kacagi|ruzgar-onleyici|sofben/ },
+  { id: 'fatura', baslik: 'Doğalgaz ve elektrik faturası', acik: 'Kademe limiti, yüksek gelen fatura ve kışın tasarruf.', re: /dogalgaz|fatura|termosifon|bekleme-modu/ },
+  { id: 'donma', baslik: 'Boru, sayaç ve kombi donması', acik: 'Soğuk gecelerden önce alınacak önlemler ve donma olduysa yapılacaklar.', re: /don(an|mus|masin)|donmas|boru|sayac|patladi/ },
+  { id: 'soba', baslik: 'Pelet soba', acik: 'Pelet sobası ne kadar yakar, nasıl yakılır ve söndürülür, bakımı nasıl yapılır?', re: /pelet|soba/ },
+  { id: 'nem', baslik: 'Nem, cam terlemesi ve küf', acik: 'Kışın kapalı evde artan nem ve küf sorunları.', re: /terlem|kuf|rutubet|bugulan/ },
+];
+const kullanildi = new Set<string>();
+const ONCELIK = ['soba', 'donma', 'fatura', 'nem', 'petek', 'kombi'];
+const listeler: Record<string, typeof posts> = {};
+for (const id of ONCELIK) {
+  const g = GRUPLAR.find((x) => x.id === id)!;
+  listeler[id] = posts.filter((p) => !kullanildi.has(p.id) && g.re.test(postSlug(p)) && !/dondurucu|donmus-et/.test(postSlug(p)));
+  listeler[id].forEach((p) => kullanildi.add(p.id));
+}
+const gorselOnce = (l: typeof posts) => [...l.filter((p) => p.data.image), ...l.filter((p) => !p.data.image)];
+const gruplar = GRUPLAR.map((g) => ({ ...g, liste: gorselOnce(listeler[g.id]) })).filter((g) => g.liste.length);
+const RENK: Record<string, string> = { kombi: '#1F4D3A', petek: '#C2562B', fatura: '#C98A1B', donma: '#3D6FB6', soba: '#8A5A2B', nem: '#5E7C8A' };
+const alt = (p: (typeof posts)[number]) => (p.data.imageAlt && p.data.imageAlt.trim().split(/\s+/).length >= 3 ? p.data.imageAlt : p.data.title);
+const url = `${SITE.url}/kis-rehberi/`;
+const title = 'Kış Rehberi: Kombi, Petek, Doğalgaz Faturası ve Donmaya Karşı Önlemler';
+const desc = 'Kışa hazırlık için tek sayfa: kombi arızaları ve hata kodları, petek ısınmıyor sorunu, il il doğalgaz kademe limitleri, fatura tasarrufu, boru ve sayaç donması.';
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, url, description: desc, inLanguage: 'tr-TR', isPartOf: { '@id': `${SITE.url}/#website` } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Kış Rehberi', item: url } ] },
+];
+---
+<Base title={title} seoTitle="Kış Rehberi: Kombi, Petek, Doğalgaz ve Donma Önlemleri" description={desc} image="/og/dogalgaz/index.png" schema={schema}>
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><span>Kış Rehberi</span></nav>
+<h1>Kış Rehberi</h1>
+<p class="lead">Kombiden petek bakımına, doğalgaz kademe limitinden donan borulara kadar kışın evde karşılaşılan sorunların hepsi tek sayfada.</p>
+
+<div class="kis-araclar">
+<a href="/dogalgaz-limitleri/"><b>İl il doğalgaz limitleri</b><span>81 ilin Aralık limiti ve hesaplama aracı</span></a>
+<a href="/pelet-soba/"><b>Pelet soba hesaplama</b><span>Günde kaç kilo yakar, ayda kaç TL tutar</span></a>
+<a href="/kombi-hata-kodlari/"><b>Kombi hata kodları</b><span>Marka marka kodların anlamı ve çözümü</span></a>
+</div>
+
+<nav class="kis-cips" aria-label="Bölümler">{gruplar.map((g) => <a href={`#${g.id}`} style={`--r:${RENK[g.id]}`}><i></i>{g.baslik}<small>{g.liste.length}</small></a>)}</nav>
+
+{gruplar.map((g) => (
+<section class="kis-bolum" id={g.id} style={`--r:${RENK[g.id]}`}>
+<header class="kis-bas"><h2>{g.baslik}</h2><p>{g.acik}</p></header>
+<div class="kis-serit">{g.liste.map((p, i) => (
+<a class="kis-kart" href={postUrl(p)}>
+<div class="kis-img" style={`background:${BGS[i % BGS.length]}`}>{p.data.image && <img src={p.data.image} alt={alt(p)} loading="lazy" decoding="async" data-sizes="(max-width: 700px) 70vw, 260px">}</div>
+<h3>{p.data.title}</h3>
+</a>
+))}</div>
+</section>
+))}
+</Base>

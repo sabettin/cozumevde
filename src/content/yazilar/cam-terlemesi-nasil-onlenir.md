@@ -2,14 +2,15 @@
 title: 'Cam Terlemesi Neden Olur, Nasıl Önlenir? Kışın Evde 7 Çözüm'
 slug: cam-terlemesi-nasil-onlenir
 description: >-
-  Kışın pencere camlarının terlemesinin sebebi ev içindeki nemdir. Cam
-  buğulanmasını önlemenin 7 pratik yolu ve çift camın içi buğulanırsa
-  yapılacaklar.
+  Cam terlemesi neden olur, nasıl önlenir? Kışın pencerede biriken suyu
+  azaltan 7 pratik yol, buğunun içte, dışta ya da cam arasında olmasının
+  anlamı.
 category: bakim-onarim
 date: '2026-12-01T15:00'
-updated: 2026-11-30
+updated: 2026-12-08
 draft: false
 image: /images/pexels-iebarts-38893932.jpg
+imageAlt: "Kış sabahı içten buğulanmış ve kenarında su damlaları biriken pencere camı"
 imageType: stok
 shortAnswer: >-
   Cam terlemesi, ev içindeki nemli havanın soğuk camda yoğuşmasıdır. Evi günde
@@ -28,9 +29,19 @@ faq:
       Cam terlemesi tek başına tehlikeli değildir. Ancak su pencere kenarlarına
       akarsa zamanla küf ve doğrama hasarı yapabilir. Biriken suyu her sabah
       silin.
+  - q: Camın dış yüzeyi buğulanıyorsa sorun var mı?
+    a: >-
+      Hayır. Serin ve nemli sabahlarda camın dış yüzeyinde yoğuşma olabilir;
+      bu genellikle camın iyi yalıtım yaptığını gösterir ve gün ısındıkça
+      kendiliğinden kaybolur.
+  - q: Cam terlemesi için ev içi nem yüzde kaç olmalı?
+    a: >-
+      Kış aylarında iç ortam nemini yüzde 40-60 aralığında tutmak hem cam
+      terlemesini hem küf riskini azaltır. Ucuz bir dijital nem ölçerle
+      kontrol edebilirsiniz.
 imageCredit: "Iebarts / Pexels"
 ---
-Kış sabahları camların içten [buğulanması](/banyo-aynasinin-bugulanmasi-nasil-onlenir/) ve pencere kenarına su birikmesi çok yaygın bir sorundur. Bunun sebebi basittir: Ev içindeki sıcak ve nemli hava soğuk cama değince yoğuşur ve su damlacıklarına dönüşür. Sorun aslında camda değil, gün boyunca evin içinde oluşan nemdedir.
+Cam terlemesi, ev içindeki sıcak ve nemli havanın soğuk cama değip su damlacıklarına dönüşmesidir. Önlemenin yolu evdeki nemi azaltmaktır: günde birkaç kez kısa ve tam havalandırma, çamaşırı içeride kurutmamak, mutfak ve banyo buharını dışarı atmak ve nemi yüzde 40-60 arasında tutmak. Sorun aslında camda değil, gün boyunca evin içinde oluşan nemdedir; kış sabahları camların içten [buğulanması](/banyo-aynasinin-bugulanmasi-nasil-onlenir/) ve pencere kenarında su birikmesi bu yüzden çok yaygındır.
 
 ## Cam neden terler?
 
@@ -39,15 +50,25 @@ Kış sabahları camların içten [buğulanması](/banyo-aynasinin-bugulanmasi-n
 - Ev az havalandırılınca bu nem dışarı atılamaz.
 - Tek camlı ya da yalıtımı zayıf pencerelerin iç yüzeyi daha soğuk olur ve daha çok terler.
 
+## Buğu nerede: içte, dışta ya da cam arasında
+
+Buğunun camın hangi yüzeyinde olduğu, sorunun kaynağını gösterir:
+
+| Buğu nerede? | Ne anlama gelir? | Ne yapmalı? |
+|---|---|---|
+| Odaya bakan iç yüzeyde | Ev içi nem yüksek | Havalandırın, nem kaynaklarını azaltın |
+| Dış yüzeyde (sabahları) | Serin, nemli havada normal yoğuşma; cam iyi yalıtıyor | Bir şey yapmanıza gerek yok, gün ısınınca geçer |
+| İki camın arasında | Isıcam ünitesinin sızdırmazlığı bozulmuş | Silerek geçmez; cam ünitesi değişmeli |
+
 ## Cam terlemesini önlemenin 7 yolu
 
 ### 1. Kısa ve sık havalandırın
 
-Gün içinde evin havalandırılması bu noktada oldukça önemlidir. Günde 2-3 kez 5-10 dakika boyunca pencerelerin tamamen açılması gerekmektedir. Bu yöntem nemli havanın hızlı bir şekilde evden atılmasına yardımcı olur ayrıca bu süre zarfında duvarlar soğumayacağı için evin sıcaklığı ciddi derecede etkilenmez. 
+Gün içinde evin havalandırılması bu noktada oldukça önemlidir. Günde 2-3 kez 5-10 dakika boyunca pencerelerin tamamen açılması gerekmektedir. Bu yöntem nemli havanın hızlı bir şekilde evden atılmasına yardımcı olur; ayrıca bu süre zarfında duvarlar soğumayacağı için evin sıcaklığı ciddi derecede etkilenmez.
 
 ### 2. Çamaşırı içeride kurutmayın
 
-Çamaşırlar kururken havaya litrelerce su salınmasına neden olur ve bu da nem yapar. Mümkün olduğunca çamaşırları balkonda veya açık havada kurutun. Eğer içeride kurutmanız gerekiyorsa odanın kapısını kapatın ve pencereyi hafif aralık bırakın böylece nemli hava dışarıya çıkacaktır. 
+Çamaşırlar kururken havaya litrelerce su salınmasına neden olur ve bu da nem yapar. Mümkün olduğunca çamaşırları balkonda veya açık havada kurutun. Eğer içeride kurutmanız gerekiyorsa odanın kapısını kapatın ve pencereyi hafif aralık bırakın; böylece nemli hava dışarıya çıkacaktır.
 
 ### 3. Mutfakta aspiratör kullanın
 
@@ -63,17 +84,13 @@ Kalın perdeler camın önündeki havayı hapseder ve cam daha da soğur. Peteğ
 
 ### 6. Nemi ölçün ve gerekirse nem alıcı kullanın
 
-Ev içi nemin yüzde 40-60 arasında olması idealdir. Eğer nem değeri sürekli olarak 65-70 gibi aralıklarda çıkıyorsa bir nem alıcı cihaz kullanmanız tavsiye edilmektedir. 
+Ucuz bir dijital nem ölçer (higrometre) sorunun boyutunu gösterir. Ev içi nemin yüzde 40-60 arasında olması idealdir. Nem değeri sürekli yüzde 65-70 civarında çıkıyorsa havalandırmayı artırın ya da bir nem alma cihazı kullanın.
 
 ### 7. Evi eşit ısıtın
 
-Kullanılmayan odaları tamamen soğuk bırakmak o odalardaki camların ve duvarların daha çok terlemesine yol açar. Odaları düşük de olsa ısıtın.
+Kullanılmayan odaları tamamen soğuk bırakmak o odalardaki camların ve duvarların daha çok terlemesine yol açar. Odaları düşük de olsa ısıtın; peteklerin tam ısınmadığını düşünüyorsanız önce [petek havası alma](/petek-havasi-nasil-alinir/) adımlarını deneyin.
 
 > **İpucu:** Sabahları biriken suyu kuru bir bez ya da cam çekçeğiyle silin. Pencere kenarında bekleyen su zamanla [küfe](/banyo-tavaninda-ve-koselerde-kuf/) ve conta hasarına yol açar.
-
-## Çift camın içi buğulanıyorsa
-
-Isıcam denilen çift camların iki katmanı arasında buğu oluşuyorsa camın sızdırmazlığı bozulmuştur. Bu durum havalandırmayla düzelmez. Yapılabilecek en iyi hareket camın değiştirilmesi olacaktır.
 
 ## Sık yapılan hatalar
 
@@ -81,11 +98,12 @@ Isıcam denilen çift camların iki katmanı arasında buğu oluşuyorsa camın 
 - **Suyu silip bırakmak:** Cam suyu silinmezse ya da silinip pencere kenarında bırakılırsa, birikinti pervaz ve silikon araları küflenir. Suyu kuru bir bezle alıp bezi de kurutun.
 - **Kalın perdeyi cama yapıştırmak:** Perde ile cam arasında hava dolaşmazsa cam soğuk kalır ve daha çok terler. Perdeyi geceleri camdan biraz uzak tutun.
 - **Çamaşırları kapalı odada kurutmak:** Bir makine çamaşır kururken odaya litrelerce su buharı verir.
+- **Kapalı odada tüplü ya da bacasız ısıtıcı kullanmak:** Bu ısıtıcılar yanarken havaya su buharı verir ve camları daha çok terletir. Daha önemlisi, havalandırılmayan odada karbonmonoksit zehirlenmesi riski taşır. Baş ağrısı, baş dönmesi ya da bulantı fark ederseniz hemen ortamı terk edip havalandırın ve 112'yi arayın.
 
-## Evin nemini ölçün
+## Ne zaman usta çağırmalı, pencere değişimi gerekir mi?
 
-Ucuz bir dijital nem ölçer (higrometre) sorunun boyutunu gösterir. Kış aylarında iç ortam nemini yüzde 40-60 aralığında tutmak hem cam terlemesini hem küf riskini azaltır. Nem sürekli yüzde 60'ın üzerindeyse havalandırmayı artırmayı ya da bir nem alma cihazı kullanmayı düşünebilirsiniz.
+Terleme yalnızca camın iç ya da dış yüzeyinde oluyorsa bu normaldir; iç yüzeydeki havalandırmayla azalır, dış yüzeydeki kendiliğinden geçer. Şu durumlarda bir pencere ustasına başvurun:
 
-## Ne zaman pencere değişimi gerekir?
-
-Terleme yalnızca camın dış yüzeyinde ya da odanın içinde oluyorsa bu normaldir ve havalandırmayla azalır. Ancak çift camın iki katmanı arasında buğu oluşuyorsa camın sızdırmazlığı bozulmuştur; silerek düzelmez. Bu durumda yalnızca cam ünitesini değiştirmek genellikle yeterlidir.
+- Çift camın iki katmanı arasında buğu oluşuyorsa: sızdırmazlık bozulmuştur, silerek düzelmez. Genellikle yalnızca cam ünitesini değiştirmek yeterlidir; tüm pencereyi değiştirmek gerekmez.
+- Nem normal aralıkta olduğu hâlde pencere kenarından su sızıyor ya da conta çevresinde sürekli küf oluşuyorsa: conta veya montaj boşluğu kontrol edilmelidir.
+- Tek camlı pencerelerde terleme her önleme rağmen sürüyorsa: ısıcama geçiş kalıcı çözüm olabilir.

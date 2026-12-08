@@ -1,12 +1,16 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { MARKALAR, HATA_GUNCELLEME, detayliKodlar, kodAdi } from '../../data/kombi-hata';
+import { MARKALAR, HATA_GUNCELLEME, detayliKodlar, kodAdi, ORTAK_KODLAR, ortakEslesme, sayfaVar } from '../../data/kombi-hata';
 import { SITE } from '../../data/site';
 import { trDate } from '../../data/posts';
 
 const url = `${SITE.url}/kombi-hata-kodlari/`;
 const guncel = new Date(HATA_GUNCELLEME + 'T12:00:00Z');
 const detay = detayliKodlar();
+// Kod bulucu için küçük veri: marka, kodun parçaları, anlamı ve bağlantı
+const bulucu = MARKALAR.map((m) => ({ s: m.slug, a: m.marka, k: m.kodlar.map((k) => ({
+  p: k.kod.split(/\s*[\/–-]\s*|\s+/).filter(Boolean), g: k.kod, n: k.anlam, e: k.evde, r: k.seri ?? '',
+  h: sayfaVar(m.slug, k) ? `/kombi-hata-kodlari/${m.slug}/${k.slug}/` : `/kombi-hata-kodlari/${m.slug}/#tablo` })) }));
 const title = 'Kombi Hata Kodları ve Anlamları: Marka Marka Arıza Kodları Listesi';
 const desc = 'Kombi ekranındaki hata kodlarının ne anlama geldiğini marka marka anlatıyoruz. Servisi çağırmadan önce evde güvenle yapabileceğiniz kontroller ve reset adımları.';
 const faq = [
@@ -30,15 +34,61 @@ const schema = [
 <p class="lead">Kombi bir sorun algıladığında kendini kilitler ve ekranda bir kod gösterir. Bu kodlar markadan markaya değişir. Aşağıda markanızı seçerek kodun ne anlama geldiğini, evde neleri kontrol edebileceğinizi ve ne zaman servis çağırmanız gerektiğini bulabilirsiniz.</p>
 <p class="meta">Son güncelleme: <time datetime={guncel.toISOString()}>{trDate(guncel)}</time> · Kaynak: üreticilerin Türkçe kullanma kılavuzları</p>
 
+<section class="sec kb" aria-labelledby="kb-baslik">
+<h2 id="kb-baslik">Hata kodunu hızlıca bulun</h2>
+<p>Markanızı seçin ve ekranda gördüğünüz kodu yazın. E03, 03E, E.03 ya da F.28 gibi farklı yazımları tanır.</p>
+<form class="kb-form" onsubmit="return false">
+<label>Marka<select id="kb-marka"><option value="">Tüm markalar</option>{MARKALAR.map((m) => <option value={m.slug}>{m.marka}</option>)}</select></label>
+<label>Kod<input id="kb-kod" type="text" inputmode="text" autocomplete="off" placeholder="Örn. E01, F28, 501" maxlength="10" /></label>
+</form>
+<div id="kb-sonuc" aria-live="polite"></div>
+</section>
+<script type="application/json" id="kb-veri" set:html={JSON.stringify(bulucu)} />
+<script is:inline>
+(function(){
+  var veri = JSON.parse(document.getElementById('kb-veri').textContent);
+  var mSel = document.getElementById('kb-marka'), kIn = document.getElementById('kb-kod'), out = document.getElementById('kb-sonuc');
+  function norm(t){ t = (t||'').toLowerCase().replace(/[^a-z0-9]/g,''); var r = t.match(/^(\d+)([a-z]+)$/); if (r) t = r[2] + r[1]; return t.replace(/^([a-z]+)0+(\d)/,'$1$2'); }
+  function esc(t){ return String(t).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function ara(){
+    var q = norm(kIn.value), ms = mSel.value; out.innerHTML = '';
+    if (!q) return;
+    var bul = [];
+    veri.forEach(function(m){ if (ms && m.s !== ms) return; m.k.forEach(function(k){ if (k.p.some(function(p){ return norm(p) === q; })) bul.push({ m: m, k: k }); }); });
+    if (!bul.length) { out.innerHTML = '<p class="kb-yok">Bu kodu listemizde bulamadık. Kodu ve markayı kontrol edin ya da <a href="#markalar">marka sayfalarına</a> göz atın.</p>'; return; }
+    out.innerHTML = bul.slice(0, 8).map(function(x){
+      var ev = x.k.e === 'Hayır' ? 'Servis gerekir' : (x.k.e === 'Evet' ? 'Çoğu zaman evde çözülür' : 'Kısmen evde çözülür');
+      return '<a class="kb-kart" href="' + x.k.h + '"><span>' + esc(x.m.a) + ' · ' + esc(x.k.g) + '</span><b>' + esc(x.k.n) + '</b>' + (x.k.r ? '<small>' + esc(x.k.r) + '</small>' : '') + '<em>' + ev + ' →</em></a>';
+    }).join('');
+  }
+  kIn.addEventListener('input', ara); mSel.addEventListener('change', ara);
+})();
+</script>
+<style is:global>
+.kb{background:var(--card,#f7f5f0);border-radius:14px;padding:18px 18px 8px}
+.kb-form{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 12px}
+.kb-form label{display:flex;flex-direction:column;font-size:13px;font-weight:600;gap:4px;flex:1 1 160px}
+.kb-form select,.kb-form input{font:inherit;font-size:16px;padding:10px 12px;border:1px solid #cfc8bb;border-radius:10px;background:#fff}
+#kb-sonuc{display:grid;gap:10px;margin-bottom:10px}
+.kb-kart{display:flex;flex-direction:column;gap:3px;padding:12px 14px;border:1px solid #e2ddd3;border-radius:12px;background:#fff;text-decoration:none;color:inherit}
+.kb-kart span{font-size:12px;color:var(--soft,#6b665d)}.kb-kart small{color:var(--soft,#6b665d)}.kb-kart em{font-style:normal;font-size:13px;color:var(--accent,#b4532a);font-weight:600}
+.kb-yok{font-size:14px}
+</style>
+
 <section class="sec">
-<h2>Markanızı seçin</h2>
+<h2 id="markalar">Markanızı seçin</h2>
 <div class="dg-kartlar">
 {MARKALAR.map((m) => <a class="dg-kart" href={`/kombi-hata-kodlari/${m.slug}/`}><span>{m.kodlar.length} hata kodu</span><b>{m.marka}</b><small>{m.modeller}</small></a>)}
 </div>
 </section>
 
+<section class="sec">
+<h2>Koda göre kombi hata kodları</h2>
+<div class="dg-iller">{ORTAK_KODLAR.filter((o) => ortakEslesme(o.slug).length).map((o) => <a href={`/kombi-hata-kodlari/${o.slug}/`}>Kombi {o.ad} hatası</a>)}</div>
+</section>
+
 {detay.length > 0 && <section class="sec">
-<h2>En çok aranan kombi hata kodları</h2>
+<h2>Markaya göre en çok aranan hata kodları</h2>
 <div class="dg-iller">{detay.map(({ m, k }) => <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{m.marka} {kodAdi(m.slug, k)} hatası</a>)}</div>
 </section>}
 

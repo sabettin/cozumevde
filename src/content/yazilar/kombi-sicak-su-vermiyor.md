@@ -100,6 +100,8 @@ Bu normaldir. Kombi musluk suyuna öncelik verir ve o sırada ısıtmayı durdur
 - Resetten sonra aynı arıza kodu tekrar çıkıyorsa
 - Kış konumunda petekler ısınıyor ama sıcak su hiç gelmiyorsa (üç yollu vana)
 
+Arıza kodunun anlamını [kombi hata kodları](/kombi-hata-kodlari/) sayfamızdan markanızı seçerek ya da kombinizin kullanım kılavuzundan kontrol edin; kodlar markadan markaya değişir. Sıcak suyu açınca kombi hiç yanmıyorsa en sık görülen kod ateşleme hatasıdır: [kombi E01 hatası](/kombi-hata-kodlari/e01/).
+
 Yıllık kombi bakımı eşanjör ve filtredeki kireci erken fark etmeyi sağlar; sıcak su sorunu sık yaşanıyorsa bakımı aksatmayın.
 
 ## Güvenlik uyarısı
@@ -108,6 +110,7 @@ Kombinin kapağını açmayın ve gaz vanası ya da gaz bağlantısına kendiniz
 
 ## İlgili kombi yazıları
 
+- [Kombi hata kodları: marka marka anlamları](/kombi-hata-kodlari/)
 - [Kombi basıncı sürekli düşüyor: nedenleri ve çözümü](/kombi-basinci-surekli-dusuyor/)
 - [Kombi çalışıyor ama petekler ısınmıyor: 7 sebep](/kombi-calisiyor-ama-petekler-isinmiyor/)
 - [Kombiden ses gelmesi normal mi?](/kombiden-ses-gelmesi/)

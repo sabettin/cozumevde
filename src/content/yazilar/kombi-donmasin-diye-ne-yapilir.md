@@ -77,7 +77,7 @@ Yeterli teknik bilgiye veya gerekli malzemelere sahip değilseniz kesinlikle kom
 ## Kombinin donduğu nasıl anlaşılır?
 
 - Kombi çalışıyor ama petekler ısınmıyor ve sıcak su gelmiyor
-- Ekranda arıza kodu ya da yanıp sönen ışık var
+- Ekranda arıza kodu ya da yanıp sönen ışık var (kodun anlamı için: [kombi hata kodları](/kombi-hata-kodlari/))
 - Pompa çalışıyor ama kombi ateşleme yapmıyor
 - Kombinin altındaki borularda buzlanma veya çatlak var
 - Basınç birden düştü ve altta su birikintisi oluştu
