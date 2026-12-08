@@ -12,7 +12,7 @@ seoDescription: >-
 category: tasarruf
 date: 2026-12-08T13:00
 updated: 2026-12-08
-draft: true
+draft: false
 image: /images/1pelet soba.jpg
 imageAlt: Pelet soba
 imageType: stok
