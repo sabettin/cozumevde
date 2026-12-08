@@ -11,7 +11,7 @@ seoDescription: >-
   çalışmaya devam eder; fiş çekilmez. Manuel soba ve elektrik kesintisi için
   adımlar.
 category: bakim-onarim
-date: 2026-12-09T18:00
+date: 2026-12-08T19:00
 draft: true
 imageAlt: Pelet sobasının kumanda panelinde kapatma düğmesi
 imageType: stok

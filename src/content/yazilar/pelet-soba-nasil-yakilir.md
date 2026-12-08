@@ -10,7 +10,7 @@ seoDescription: >-
   Otomatik pelet sobası düğmeyle kendi ateşlenir; manuel sobada tutuşturucuyla
   yakılır. Adım adım yakma, ilk çalıştırma ve yanmama nedenleri.
 category: bakim-onarim
-date: 2026-12-09T15:00
+date: 2026-12-08T16:00
 draft: true
 imageAlt: Pelet sobasının yanma potasında yeni tutuşan alev
 imageType: stok

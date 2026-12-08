@@ -10,7 +10,7 @@ seoDescription: >-
   8 kW pelet soba orta kademede saatte ~1,2 kg, günde 12 saatte ~15 kg yakar.
   Soba gücüne göre tüketim tablosu, çuval ve ton hesabı.
 category: tasarruf
-date: 2026-12-09T12:00
+date: 2026-12-08T13:00
 draft: true
 imageAlt: Pelet sobasının haznesine 15 kg'lık çuvaldan pelet dökülmesi
 imageType: stok

@@ -6,7 +6,7 @@ description: >-
   yapılabilen dış temizlik, iç temizliğin servisle yapılması ve sık yapılan
   hatalar.
 category: tasarruf
-date: 2026-12-08T15:00
+date: 2026-12-09T15:00
 updated: 2026-12-07
 draft: false
 image: /images/1petekk.jpg

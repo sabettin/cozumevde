@@ -10,7 +10,7 @@ seoDescription: >-
   Doğalgaz limitini aştım mı? Sayaç endeksini okuyup ilinizin günlük limitiyle
   karşılaştırın; örnek hesap ve limite yaklaşınca yapılacaklar.
 category: tasarruf
-date: 2026-12-08T18:00
+date: 2026-12-09T12:00
 updated: 2026-12-07
 draft: false
 image: /images/11petek.jpg
