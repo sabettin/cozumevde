@@ -1,0 +1,92 @@
+---
+import Base from '../../layouts/Base.astro';
+import PeletHesap from '../../components/PeletHesap.astro';
+import { PELET, KARSILASTIRMA, PELET_KAYNAKLAR, PELET_GUNCELLEME, faydaliKwh, tl } from '../../data/pelet';
+import { getPosts, postSlug, postUrl, trDate } from '../../data/posts';
+import { SITE } from '../../data/site';
+
+const url = `${SITE.url}/pelet-soba/`;
+const guncel = new Date(PELET_GUNCELLEME + 'T12:00:00Z');
+const yazilar = (await getPosts()).filter((p) => /pelet/.test(postSlug(p)));
+const kg = (kw: number, oran: number) => (kw * oran) / faydaliKwh;
+const GUCLER = [5, 6, 8, 10, 12, 15];
+const kgFiyat = PELET.tonFiyat / 1000;
+const birim = [
+  { ad: 'Pelet (ton alımı, ' + tl(PELET.tonFiyat) + ' TL/ton)', tl: kgFiyat / faydaliKwh },
+  { ad: 'Pelet (tek çuval, 600 TL/15 kg)', tl: 40 / faydaliKwh },
+  { ad: 'Doğalgaz, Kademe-1', tl: KARSILASTIRMA.gazK1 / KARSILASTIRMA.gazKwh },
+  { ad: 'Doğalgaz, Kademe-2', tl: KARSILASTIRMA.gazK2 / KARSILASTIRMA.gazKwh },
+  { ad: 'Klima (inverter)', tl: KARSILASTIRMA.elektrik / KARSILASTIRMA.klimaCop },
+  { ad: 'Elektrikli ısıtıcı', tl: KARSILASTIRMA.elektrik },
+].sort((a, b) => a.tl - b.tl);
+const orn = kg(8, 0.65);
+const faq = [
+  { q: 'Pelet soba günde kaç kilo yakar?', a: `8 kW'lık bir soba orta kademede saatte yaklaşık ${tl(orn, 1)} kg pelet yakar. Günde 12 saat yanarsa ${tl(orn * 12)} kg, yani yaklaşık bir çuval (15 kg) eder. Tam güçte bu miktar saatte ${tl(kg(8, 0.9), 1)} kg'a çıkar.` },
+  { q: '15 kg pelet kaç saat yanar?', a: `8 kW'lık soba orta kademede 15 kg peleti yaklaşık ${tl(15 / orn)} saatte, kısık kademede ${tl(15 / kg(8, 0.4))} saatte, tam güçte ${tl(15 / kg(8, 0.9))} saatte bitirir.` },
+  { q: '1 ton pelet kaç gün gider?', a: `8 kW'lık soba orta kademede günde 12 saat yanarsa 1 ton pelet yaklaşık ${tl(1000 / (orn * 12))} gün gider. Bütün kış (Kasım–Mart) tek ana ısıtıcı olarak kullanılan bir soba için genellikle 2-3 ton pelet gerekir.` },
+  { q: 'Pelet soba doğalgazdan ucuz mu?', a: `Güncel fiyatlarla genellikle hayır. Odaya verilen 1 kWh ısı, ton fiyatıyla alınan peletle yaklaşık ${tl(kgFiyat / faydaliKwh, 2)} TL, doğalgazda Kademe-1'de ${tl(KARSILASTIRMA.gazK1 / KARSILASTIRMA.gazKwh, 2)} TL, Kademe-2'de ${tl(KARSILASTIRMA.gazK2 / KARSILASTIRMA.gazKwh, 2)} TL tutuyor. Pelet asıl doğalgazın olmadığı evlerde anlam kazanıyor.` },
+  { q: 'Pelet soba elektrik harcar mı?', a: `Otomatik pelet sobaları elektrikle çalışır: çalışırken ortalama 20-100 W, ateşleme sırasında 5-15 dakika boyunca 150-450 W çeker. Günde 12 saat yanan bir soba ayda yaklaşık 20-25 kWh elektrik harcar; bu da yaklaşık ${tl(23 * KARSILASTIRMA.elektrik)} TL'dir.` },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Pelet Soba Hesaplama: Günde Kaç Kilo Yakar, Ayda Kaç TL Tutar?', url, dateModified: guncel.toISOString(), inLanguage: 'tr-TR', isPartOf: { '@id': `${SITE.url}/#website` }, publisher: { '@id': `${SITE.url}/#organization` } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Kış Rehberi', item: SITE.url + '/kis-rehberi/' },
+    { '@type': 'ListItem', position: 3, name: 'Pelet soba', item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title="Pelet Soba Hesaplama: Günde Kaç Kilo Yakar, Ayda Kaç TL Tutar?" seoTitle="Pelet Soba Hesaplama: Günde Kaç Kg Yakar, Ayda Kaç TL?" description="Pelet sobanız günde kaç kilo yakar, 15 kg çuval kaç saat gider, ayda kaç TL tutar? Soba gücüne göre hesaplayın; doğalgaz, klima ve elektrikli ısıtıcıyla maliyetini karşılaştırın." schema={schema}>
+<div class="dg">
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href="/kis-rehberi/">Kış Rehberi</a><span>›</span><span>Pelet soba</span></nav>
+<h1>Pelet Soba Hesaplama: Günde Kaç Kilo Yakar, Ayda Kaç TL Tutar?</h1>
+<p class="lead">Pelet sobasının ne kadar yakacağı; sobanın gücüne, hangi kademede çalıştığına ve günde kaç saat açık kaldığına bağlı. Aşağıdaki araçla kendi sobanızın tüketimini ve aylık maliyetini hesaplayabilir, aynı ısının doğalgazla ya da klimayla kaça mal olacağını görebilirsiniz.</p>
+<p class="meta">Son güncelleme: <time datetime={guncel.toISOString()}>{trDate(guncel)}</time></p>
+
+<div class="short"><strong>Kısa cevap</strong><p>8 kW'lık bir pelet sobası orta kademede saatte yaklaşık <b>{tl(orn, 1)} kg</b> pelet yakar; günde 12 saat yanarsa <b>{tl(orn * 12)} kg</b>, yani aşağı yukarı bir çuval (15 kg) eder. Bu kullanımla ayda yaklaşık {Math.ceil(orn * 12 * 30 / 15)} çuval pelet gerekir. Ton fiyatı {tl(PELET.tonFiyat)} TL iken bu, elektrik dahil ayda yaklaşık <b>{tl(Math.round((orn * 12 * 30 * kgFiyat + 23 * KARSILASTIRMA.elektrik) / 10) * 10)} TL</b> demek.</p></div>
+
+<PeletHesap />
+
+<section class="sec">
+<h2 id="tablo">Soba gücüne göre pelet tüketimi tablosu</h2>
+<p>Tablo, saatte yakılan pelet miktarını ve 15 kg'lık bir çuvalın kaç saat yettiğini gösterir. Kısık kademe gücün yaklaşık %40'ı, orta kademe %65'i, tam güç %90'ı olarak alınmıştır.</p>
+<div class="dg-tablo">
+<table>
+<thead><tr><th>Soba gücü</th><th>Kısık (kg/saat)</th><th>Orta (kg/saat)</th><th>Tam güç (kg/saat)</th><th>15 kg çuval (orta kademe)</th><th>Günde 12 saat (orta)</th></tr></thead>
+<tbody>
+{GUCLER.map((k) => <tr class={k === 8 ? 'guncel' : ''}><td><b>{k} kW</b></td><td>{tl(kg(k, 0.4), 2)}</td><td>{tl(kg(k, 0.65), 2)}</td><td>{tl(kg(k, 0.9), 2)}</td><td>{tl(15 / kg(k, 0.65), 1)} saat</td><td>{tl(kg(k, 0.65) * 12, 1)} kg</td></tr>)}
+</tbody>
+</table>
+</div>
+<p class="meta">Üreticilerin kataloglarında verdiği değerler de bu aralıktadır: 8 kW'lık sobalar için genellikle saatte 0,6–2 kg yazılır. Nemli ya da düşük kaliteli pelet aynı ısı için daha fazla yakar.</p>
+</section>
+
+<section class="sec">
+<h2 id="maliyet">1 kWh ısı kaça mal oluyor? Pelet, doğalgaz ve elektrik</h2>
+<p>Farklı yakıtları karşılaştırmanın en doğru yolu, odaya verilen her 1 kWh ısının fiyatına bakmak. Aşağıdaki rakamlar ucuzdan pahalıya sıralıdır.</p>
+<div class="dg-tablo">
+<table>
+<thead><tr><th>Isınma yöntemi</th><th>1 kWh ısının maliyeti</th></tr></thead>
+<tbody>{birim.map((b) => <tr class={b.ad.startsWith('Pelet (ton') ? 'guncel' : ''}><td>{b.ad}</td><td><b>{tl(b.tl, 2)} TL</b></td></tr>)}</tbody>
+</table>
+</div>
+<p>Bugünkü fiyatlarla doğalgaz, Kademe-2'ye geçilse bile peletten ucuz; inverter klima ise hepsinden ucuz. Satıcıların "pelet en ekonomik yakıt" iddiası, doğalgazın devlet desteğiyle satıldığı Türkiye için şu an geçerli değil. Pelet asıl <strong>doğalgazın olmadığı evlerde</strong> anlam kazanıyor: maliyeti elektrikli ısıtıcıya yakın, ama bir salonu tek başına ısıtabilecek güçte. Yıllık elektrik tüketimi 4.000 kWh'i aşan evler daha pahalı tarifeye geçtiği için, elektrikle bütün evi ısıtmaya çalışmaktansa pelet çoğu zaman daha mantıklı. Peleti tonla almak, tek tek çuval almaktan iki kattan fazla ucuz.</p>
+</section>
+
+{yazilar.length > 0 && (
+<section class="sec kis-grup" id="rehber">
+<h2>Pelet soba rehberi</h2>
+<ul>{yazilar.map((p) => <li><a href={postUrl(p)}>{p.data.title}</a></li>)}</ul>
+</section>
+)}
+
+<section class="faq"><h2 id="sss">Sık sorulan sorular</h2>
+{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+</section>
+
+<aside class="tariff"><strong>Kaynaklar ve varsayımlar</strong>
+<p>Pelet ton fiyatı, Aralık 2026'da torbalı çam peleti için üretici ve satıcıların ilan ettiği fiyatlardan (14.000–18.000 TL/ton, KDV dahil) alınmıştır; tek çuval fiyatı internetteki 15 kg satışlarından (550–685 TL) alınmıştır. Fiyatlar bölgeye göre değişir; hesaplama aracına kendi fiyatınızı girebilirsiniz.</p>
+<ul>{PELET_KAYNAKLAR.map((k) => <li><a href={k.url} target="_blank" rel="noopener">{k.ad}</a></li>)}</ul>
+</aside>
+</div>
+</Base>

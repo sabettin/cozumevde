@@ -8,10 +8,11 @@ const GRUPLAR = [
   { id: 'petek', baslik: 'Petek ve ısınma', acik: 'Petekler ısınmıyorsa, ev geç ısınıyorsa ya da ek ısıtıcı kullanıyorsanız.', re: /petek|isitici|battaniye|klima|isi-kacagi|ruzgar-onleyici|sofben/ },
   { id: 'fatura', baslik: 'Doğalgaz ve elektrik faturası', acik: 'Kademe limiti, yüksek gelen fatura ve kışın tasarruf.', re: /dogalgaz|fatura|termosifon|bekleme-modu/ },
   { id: 'donma', baslik: 'Boru, sayaç ve kombi donması', acik: 'Soğuk gecelerden önce alınacak önlemler ve donma olduysa yapılacaklar.', re: /don(an|mus|masin)|donmas|boru|sayac|patladi/ },
+  { id: 'soba', baslik: 'Pelet soba', acik: 'Pelet sobası ne kadar yakar, nasıl yakılır ve söndürülür, bakımı nasıl yapılır?', re: /pelet|soba/ },
   { id: 'nem', baslik: 'Nem, cam terlemesi ve küf', acik: 'Kışın kapalı evde artan nem ve küf sorunları.', re: /terlem|kuf|rutubet|bugulan/ },
 ];
 const kullanildi = new Set<string>();
-const ONCELIK = ['donma', 'fatura', 'nem', 'petek', 'kombi'];
+const ONCELIK = ['soba', 'donma', 'fatura', 'nem', 'petek', 'kombi'];
 const listeler: Record<string, typeof posts> = {};
 for (const id of ONCELIK) {
   const g = GRUPLAR.find((x) => x.id === id)!;
@@ -36,6 +37,7 @@ const schema = [
 
 <div class="kis-araclar">
 <a href="/dogalgaz-limitleri/"><b>İl il doğalgaz limitleri</b><span>81 ilin Aralık limiti ve hesaplama aracı</span></a>
+<a href="/pelet-soba/"><b>Pelet soba hesaplama</b><span>Günde kaç kilo yakar, ayda kaç TL tutar</span></a>
 <a href="/kombi-hata-kodlari/"><b>Kombi hata kodları</b><span>Marka marka kodların anlamı ve çözümü</span></a>
 </div>
 
