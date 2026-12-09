@@ -3,10 +3,12 @@ import Base from '../layouts/Base.astro';
 import { MARKALAR, HATA_GUNCELLEME, sayfaVar, kodNorm, type Marka } from '../data/kombi-hata';
 import { SITE } from '../data/site';
 import { trDate } from '../data/posts';
+import KombiIkon from './KombiIkon.astro';
+import OnKontrol from './OnKontrol.astro';
 
 const { m } = Astro.props as { m: Marka };
 const url = `${SITE.url}/kombi-hata-kodlari/${m.slug}/`;
-const guncel = new Date(HATA_GUNCELLEME + 'T12:00:00Z');
+const guncel = new Date((m.guncelleme ?? HATA_GUNCELLEME) + 'T12:00:00Z');
 const title = `${m.marka} Kombi Hata Kodları ve Anlamları`;
 const desc = `${m.marka} kombi hata kodları ve anlamları: ${m.seoKodlar.join(', ')} ve diğer kodlar ne demek, evde nasıl giderilir? Reset ve basınç ayarı adım adım.`;
 const enCok = m.seoKodlar.map((sk) => m.kodlar.find((k) => k.kod.split(/\s*[\/–-]\s*|\s+/).some((p) => kodNorm(p) === kodNorm(sk)))).filter(Boolean) as Marka['kodlar'];
@@ -14,6 +16,8 @@ const faq = [
   ...(enCok.length ? [{ q: `${m.marka} kombide en çok görülen hata kodları ne demek?`, a: enCok.map((k) => `${k.kod.replace(/\./g, '')}: ${k.anlam}.`).join(' ') }] : []),
   { q: `${m.marka} kombi basıncı kaç bar olmalı?`, a: m.basinc },
   { q: `${m.marka} kombi nasıl resetlenir?`, a: m.reset },
+  ...(m.semboller ? [{ q: `${m.marka} kombi ekranındaki semboller ne anlama gelir?`, a: m.semboller.liste.map((x) => `${x.ad}: ${x.anlam}`).join(' ') }] : []),
+  ...(m.kodlar.some((k) => k.diger) ? [{ q: `${m.marka} kombide aynı hata neden farklı kodla görünüyor?`, a: m.kodNotu ?? '' }] : []),
 ];
 const schema = [
   { '@context': 'https://schema.org', '@type': 'WebPage', name: title, url, description: desc, dateModified: guncel.toISOString(), inLanguage: 'tr-TR', isPartOf: { '@id': `${SITE.url}/#website` }, publisher: { '@id': `${SITE.url}/#organization` } },
@@ -37,12 +41,27 @@ const schema = [
 <table>
 <thead><tr><th>Kod</th><th>Anlamı</th><th>Evde çözülebilir mi?</th></tr></thead>
 <tbody>
-{m.kodlar.map((k) => <tr><td><b>{sayfaVar(m.slug, k) ? <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{k.kod}</a> : k.kod}</b>{k.seri && <small style="display:block;color:var(--soft);font-weight:400;white-space:normal;max-width:180px">{k.seri}</small>}</td><td style="white-space:normal">{k.anlam}</td><td style="white-space:normal;min-width:90px">{sayfaVar(m.slug, k) ? <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{k.evde} → çözüm</a> : k.cozum ? <a href={`#${k.slug}`}>{k.evde} → çözüm</a> : <>Hayır, servis gerekir</>}</td></tr>)}
+{m.kodlar.map((k) => <tr><td><b>{sayfaVar(m.slug, k) ? <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{k.kod}</a> : k.kod}</b>{k.diger && <span style="color:var(--soft);font-weight:400"> / {k.diger}</span>}{k.seri && <small style="display:block;color:var(--soft);font-weight:400;white-space:normal;max-width:180px">{k.seri}</small>}</td><td style="white-space:normal">{k.anlam}</td><td style="white-space:normal;min-width:90px">{sayfaVar(m.slug, k) ? <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{k.evde} → çözüm</a> : k.cozum ? <a href={`#${k.slug}`}>{k.evde} → çözüm</a> : <>Hayır, servis gerekir</>}</td></tr>)}
 </tbody>
 </table>
 </div>
-<p class="meta">Bu tablo {m.modeller} için geçerlidir. Eski ya da farklı seri modellerde kodlar değişebilir; kesin bilgi için cihazınızın kılavuzuna bakın. Bağlantılı kodlar için adım adım çözüm rehberi hazırladık.</p>
+<p class="meta">Bu tablo {m.modeller} için geçerlidir. Eski ya da farklı seri modellerde kodlar değişebilir; kesin bilgi için cihazınızın kılavuzuna bakın. Bağlantılı kodlar için adım adım çözüm rehberi hazırladık.{m.kodNotu && <> {m.kodNotu}</>}</p>
 </section>
+
+<OnKontrol marka={m.marka} />
+
+{m.semboller && <section class="sec" id="semboller">
+<h2>{m.semboller.baslik}</h2>
+<p>{m.semboller.giris}</p>
+<div class="k-sembol">
+{m.semboller.liste.map((x) => <div class="k-sembol-kart"><KombiIkon ad={x.ikon} /><div><b>{x.ad}</b><p>{x.anlam}</p></div></div>)}
+</div>
+{m.semboller.mesajlar && <div class="dg-tablo"><table>
+<thead><tr><th>Ekranda</th><th>Ne demek?</th></tr></thead>
+<tbody>{m.semboller.mesajlar.map((x) => <tr><td><b>{x.mesaj}</b></td><td style="white-space:normal">{x.anlam}</td></tr>)}</tbody>
+</table></div>}
+<p class="meta">Kaynak: {m.semboller.kaynak} İkonlar temsilîdir; kombinizdeki çizim biraz farklı olabilir.</p>
+</section>}
 
 <div class="prose">
 <h2>Evde çözülebilen {m.marka} hata kodları nasıl giderilir?</h2>
@@ -78,3 +97,8 @@ const schema = [
 </section>
 </div>
 </Base>
+<style>
+.k-sembol{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:14px 0}
+.k-sembol-kart{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+.k-sembol-kart p{margin:4px 0 0;font-size:14px;color:var(--muted)}
+</style>

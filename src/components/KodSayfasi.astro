@@ -5,6 +5,7 @@ import { MARKALAR, HATA_GUNCELLEME, SAYFALAR, sayfaAnahtar, sayfaVar, kodAdi, ty
 import { EK } from '../data/kombi-hata-ek';
 import { SITE } from '../data/site';
 import { trDate } from '../data/posts';
+import OnKontrol from './OnKontrol.astro';
 
 const { m, k } = Astro.props as { m: Marka; k: Kod };
 const s = SAYFALAR[sayfaAnahtar(m.slug, k.slug)];
@@ -12,7 +13,7 @@ const ek = EK[sayfaAnahtar(m.slug, k.slug)];
 const gazTuru = ['atesleme', 'baca', 'fan', 'isinma'].includes(s.tur);
 const ad = kodAdi(m.slug, k);
 const url = `${SITE.url}/kombi-hata-kodlari/${m.slug}/${k.slug}/`;
-const guncel = new Date(HATA_GUNCELLEME + 'T12:00:00Z');
+const guncel = new Date((m.guncelleme ?? HATA_GUNCELLEME) + 'T12:00:00Z');
 const adimlar = s.cozum ?? k.cozum ?? [];
 const anlam = k.anlam.charAt(0).toLocaleLowerCase('tr') + k.anlam.slice(1);
 
@@ -69,6 +70,7 @@ const schema = [
 <p>{s.not}</p>
 
 {adimlar.length > 0 && <>
+<OnKontrol marka={m.marka} />
 <h2>{m.marka} {ad} hatası nasıl giderilir?</h2>
 <ol>{adimlar.map((a) => <li>{a}</li>)}</ol>
 </>}

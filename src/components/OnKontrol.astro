@@ -1,0 +1,20 @@
+---
+// Teşhisten önce 1 dakikalık kontrol kutusu (tüm hata kodu sayfalarında ortak)
+const { marka } = Astro.props as { marka?: string };
+---
+<aside class="on-kontrol" aria-label="Teşhisten önce kontrol">
+<strong>Servisi aramadan önce 1 dakikalık kontrol</strong>
+<ul>
+<li><b>Gaz:</b> Ocak yanıyor mu? Kartlı sayaçta kontör bitmiş olabilir.</li>
+<li><b>Elektrik:</b> Kombinin ekranı açık mı, sigortası atmış mı?</li>
+<li><b>Basınç:</b> Gösterge soğukken yaklaşık 1–2 bar arasında mı?</li>
+<li><b>Vanalar:</b> Kombinin altındaki vanalar ve en az birkaç petek vanası açık mı?</li>
+<li><b>Dışarısı:</b> Baca ucu ya da yoğuşma hortumu kar, buz veya başka bir şeyle kapanmış mı?</li>
+<li><b>Not alın:</b> Ekrandaki kodu ve {marka ? `${marka} kombinizin` : 'kombinizin'} etiketindeki model adını yazın; servis sorunu daha hızlı bulur.</li>
+</ul>
+</aside>
+<style>
+.on-kontrol{background:#F3F7F4;border:1px solid #D5E3DA;border-radius:12px;padding:16px 18px;margin:20px 0}
+.on-kontrol strong{font-family:var(--head);display:block;margin-bottom:6px}
+.on-kontrol ul{margin:0;padding-left:20px;display:grid;gap:4px;font-size:15px}
+</style>

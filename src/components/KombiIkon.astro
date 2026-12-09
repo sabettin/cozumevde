@@ -1,0 +1,18 @@
+---
+// Kombi ekranı sembolleri için sade, kendi çizimimiz olan ikonlar (marka görseli değildir).
+import type { SembolIkon } from '../data/kombi-hata';
+const { ad } = Astro.props as { ad: SembolIkon };
+---
+<svg class="k-ikon" viewBox="0 0 32 32" width="40" height="40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+{ad === 'radyator' && <><rect x="5" y="8" width="22" height="16" rx="2"/><path d="M10 8v16M15 8v16M20 8v16M8 27v-3M24 27v-3"/></>}
+{ad === 'musluk' && <><path d="M6 12h12a4 4 0 0 1 4 4v3"/><path d="M6 9v6M12 7h4M14 7v5"/><path d="M22 23c0 1.5-1 2.5-2 2.5s-2-1-2-2.5 2-4 2-4 2 2.5 2 4z"/></>}
+{ad === 'alev' && <path d="M16 4c1 5 7 7 7 14a7 7 0 0 1-14 0c0-4 2-6 3-8 1 3 2 4 3 4-1-4 0-7 1-10z"/>}
+{ad === 'basinc' && <><path d="M6 22a10 10 0 1 1 20 0"/><path d="M16 22l5-7"/><circle cx="16" cy="22" r="1.5"/></>}
+{ad === 'eco' && <><path d="M7 25C7 13 15 7 25 7c0 10-6 18-18 18z"/><path d="M7 25l10-10"/></>}
+{ad === 'konfor' && <><circle cx="16" cy="16" r="5"/><path d="M16 4v3M16 25v3M4 16h3M25 16h3M7.5 7.5l2 2M22.5 22.5l2 2M7.5 24.5l2-2M22.5 9.5l2-2"/></>}
+{ad === 'gunes' && <><rect x="5" y="12" width="22" height="13" rx="1"/><path d="M5 18.5h22M12.5 12v13M19.5 12v13M16 4v4"/></>}
+{ad === 'anahtar' && <path d="M20 5a6 6 0 0 0-5.6 8.2L5 22.6V27h4.4l9.4-9.4A6 6 0 1 0 20 5z"/>}
+{ad === 'uyari' && <><path d="M16 5l12 21H4z"/><path d="M16 13v6M16 23h.01"/></>}
+{ad === 'reset' && <><path d="M26 16a10 10 0 1 1-3-7.1"/><path d="M26 5v6h-6"/></>}
+</svg>
+<style>.k-ikon{color:var(--green);flex:none}</style>
