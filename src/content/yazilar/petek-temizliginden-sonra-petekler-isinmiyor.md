@@ -3,54 +3,57 @@ title: "Petek Temizliğinden Sonra Petekler Isınmıyor: Nedenleri ve Çözümü
 slug: petek-temizliginden-sonra-petekler-isinmiyor
 description: >-
   Petek temizliğinden sonra petekler ısınmıyor mu? Kalan hava, düşük basınç,
-  kapalı vana, tıkanan kombi filtresi ve sızdıran rakor gibi en sık 7 nedeni
-  ve her birinin evde nasıl kontrol edileceğini adım adım anlattık.
+  kapalı vana, tıkanan kombi filtresi ve sızdıran rakor gibi en sık 7 nedeni ve
+  her birinin evde nasıl kontrol edileceğini adım adım anlattık.
 seoTitle: "Petek Temizliğinden Sonra Petekler Isınmıyor: 7 Neden"
 seoDescription: >-
-  Temizlik sonrası ısınmayan peteklerin en sık nedeni tesisatta kalan hava
-  ve düşük basınçtır. 7 nedeni, evde yapılacak kontrolleri ve ustayı ne
-  zaman geri çağırmanız gerektiğini öğrenin.
+  Temizlik sonrası ısınmayan peteklerin en sık nedeni tesisatta kalan hava ve
+  düşük basınçtır. 7 nedeni, evde yapılacak kontrolleri ve ustayı ne zaman geri
+  çağırmanız gerektiğini öğrenin.
 category: bakim-onarim
 date: 2026-12-09T17:00
+updated: 2026-12-09
 draft: true
-imageAlt: Temizlik sonrası soğuk kalan kalorifer peteği ve hava alma vanası
+image: /images/2petek.jpg
+imageAlt: Pencere önündeki petekler
 imageType: stok
 shortAnswer: >-
   En sık neden tesisatta kalan havadır: temizlikte sistem boşaltılıp
   doldurulduğu için petekler havalanır. Önce kombi kapalıyken her peteğin
   havasını alın, sonra kombi basıncını soğukken 1-1,5 bara getirin. Hâlâ
-  ısınmıyorsa petek vanalarının açık olup olmadığına ve kombinin pislik
-  tutucu filtresine bakın. Rakor sızdırıyor, kombi hata veriyor ya da
-  birden fazla petek baştan sona soğuksa ustayı geri çağırın.
+  ısınmıyorsa petek vanalarının açık olup olmadığına ve kombinin pislik tutucu
+  filtresine bakın. Rakor sızdırıyor, kombi hata veriyor ya da birden fazla
+  petek baştan sona soğuksa ustayı geri çağırın.
+featured: false
+popular: false
 faq:
   - q: Temizlikten sonra peteklerin havası kaç kez alınmalı?
     a: >-
       İlk gün birkaç saat arayla 2-3 kez, sonraki günlerde ısınma tamamen
-      düzelene kadar günde bir kez kontrol etmek yeterlidir. Temizlik
-      sonrası sistemdeki hava birkaç gün içinde peteklerin üst kısmına
-      toplanır.
+      düzelene kadar günde bir kez kontrol etmek yeterlidir. Temizlik sonrası
+      sistemdeki hava birkaç gün içinde peteklerin üst kısmına toplanır.
   - q: Temizlikten sonra kombi basıncı neden düşüyor?
     a: >-
-      Hava alındıkça sistemdeki boşluk suyla dolar ve basınç düşer; bu
-      ilk günlerde normaldir. Basıncı soğukken 1-1,5 bara tamamlayın.
-      Hava alma bittikten sonra da basınç düşmeye devam ediyorsa bir rakor,
-      vana ya da petekte sızıntı olabilir.
+      Hava alındıkça sistemdeki boşluk suyla dolar ve basınç düşer; bu ilk
+      günlerde normaldir. Basıncı soğukken 1-1,5 bara tamamlayın. Hava alma
+      bittikten sonra da basınç düşmeye devam ediyorsa bir rakor, vana ya da
+      petekte sızıntı olabilir.
   - q: Temizlikten sonra kombiden ses gelmesi normal mi?
     a: >-
       İlk günlerde havadan kaynaklanan fokurdama sesi normaldir ve hava
       alındıkça geçer. Uğultu, tıkırtı ya da pompa sesi birkaç gün sonra da
-      sürüyorsa çözülen tortunun pompaya ya da filtreye gittiği
-      düşünülebilir; ustaya bildirin.
+      sürüyorsa çözülen tortunun pompaya ya da filtreye gittiği düşünülebilir;
+      ustaya bildirin.
   - q: Usta işi kötü mü yaptı, nasıl anlarım?
     a: >-
       Hava alınıp basınç ayarlandıktan sonra birden fazla petek hâlâ alttan
-      soğuksa tortu tam atılamamış olabilir. Bu durumda ustayı arayıp
-      kontrol isteyin; birçok usta temizlik sonrası kısa süre içinde
-      ücretsiz kontrol yapar.
+      soğuksa tortu tam atılamamış olabilir. Bu durumda ustayı arayıp kontrol
+      isteyin; birçok usta temizlik sonrası kısa süre içinde ücretsiz kontrol
+      yapar.
 ---
 Petek temizliği yaptırdınız, ama petekler beklediğiniz gibi ısınmıyor, hatta bazıları öncekinden de soğuk. Bu durum düşündüğünüzden daha yaygın ve çoğu zaman temizliğin kötü yapıldığı anlamına gelmez. Temizlik sırasında tesisat boşaltılıp yeniden doldurulduğu için sistemin dengesi bozulur ve birkaç basit ayar gerekir.
 
-<!-- KENDİ CÜMLEN: Temizlik sonrası kendi evinde ya da çevrende yaşanan bir ısınmama durumunu 1-2 cümleyle ekle. -->
+Peteklerin içinde bir süredir var olan tortu vb. maddeler boşaltıldığından dolayın bunların kaplamış olduğu alanların tekrardan sıcak su ile doldurulması ve suyu o alanı ısıtması birkaç gün zaman alacaktır.
 
 ## Önce şunu bilin: İlk 1-3 gün normaldir
 
@@ -63,6 +66,7 @@ Temizlikten hemen sonraki günlerde sistemde hâlâ hava kabarcıkları dolaşı
 **Neden:** Temizlik sonrası dolumda tesisata hava girer ve tamamı tek seferde alınamaz.
 
 **Çözüm:**
+
 1. Kombiyi kapatın ve petekler biraz soğusun.
 2. Kombiye en yakın petekten başlayın. Hava alma vanasının altına bir bez ve küçük bir kap tutun.
 3. Vanayı tornavida ya da hava alma anahtarıyla yavaşça çevirin. Önce tıslama sesiyle hava gelir.
@@ -79,7 +83,7 @@ Ayrıntılı anlatım için [petek havası nasıl alınır](/petek-havasi-nasil-
 
 **Çözüm:** Kombi soğukken basıncı doldurma musluğundan **1-1,5 bar** arasına getirin. Hava alma işlemlerinden sonra basıncı her seferinde tekrar kontrol edin. Hava alma bittikten sonra bile basınç düşmeye devam ediyorsa bir yerde sızıntı vardır; [kombi basıncı sürekli düşüyor](/kombi-basinci-surekli-dusuyor/) yazısındaki kontrolleri yapın.
 
-<!-- KENDİ CÜMLEN: Kombi basıncını ayarlarken dikkat ettiğin ya da zorlandığın bir şeyi 1-2 cümleyle ekle. -->
+Tüm bunlara rağmen kombide düzelme olmuyorsa temizlik yaptırdığınız yerle iletişime geçebilirsiniz.
 
 ## 3. Petek vanası kapalı ya da yarı açık kalmış
 
@@ -126,7 +130,7 @@ Ayrıntılı anlatım için [petek havası nasıl alınır](/petek-havasi-nasil-
 ## Hızlı kontrol tablosu
 
 | Belirti | En olası neden | İlk yapılacak |
-|---|---|---|
+| ----------------------- | -------------------------------- | ------------------------------- |
 | Üst soğuk, alt sıcak | Hava | Havasını alın |
 | Bütün petekler ılık | Düşük basınç ya da tıkalı filtre | Basıncı 1-1,5 bara getirin |
 | Tek petek tamamen soğuk | Kapalı ya da takılı vana | Vanaları kontrol edin |
