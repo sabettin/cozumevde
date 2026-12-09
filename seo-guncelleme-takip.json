@@ -1,136 +1,136 @@
 {
-  "aciklama": "GÖREV 1 — yayındaki yazılar. Her gün sıradaki 2 'bekliyor' yazı rakip analiziyle güncellenir, PR açılır, kullanıcı onaylayınca yayına alınır. durum: bekliyor / pr-acik / yayinda",
-  "gunluk": 2,
-  "sira": [
-    {
-      "slug": "kombi-basinci-surekli-dusuyor",
-      "dosya": "kombi-basinci-surekli-dusuyor.md",
-      "durum": "yayinda"
-    },
-    {
-      "slug": "kombi-calisiyor-ama-petekler-isinmiyor",
-      "dosya": "kombi-calisiyor-ama-petekler-isinmiyor.md",
-      "durum": "yayinda"
-    },
-    {
-      "slug": "kombi-surekli-kapanip-aciliyor",
-      "dosya": "kombi-surekli-kapanip-aciliyor.md",
-      "durum": "yayinda"
-    },
-    {
-      "slug": "kombiden-ses-gelmesi",
-      "dosya": "kombiden-ses-gelmesi.md",
-      "durum": "yayinda"
-    },
-    {
-      "slug": "kombi-sicak-su-vermiyor",
-      "dosya": "kombi-sicak-su-vermiyor.md",
-      "durum": "yayinda"
-    },
-    {
-      "slug": "elektrik-faturasi-nasil-hesaplanir",
-      "dosya": "elektrik-faturasi-nasil-hesaplanir.md",
-      "durum": "yayinda"
-    },
-    {
-      "slug": "elektrikli-termosifon-tasarrufu-nasil-yapilir",
-      "dosya": "elektrikli-termosifon-tasarrufu-nasil-yapilir.md",
-      "durum": "yayinda"
-    },
-    {
-      "slug": "cam-terlemesi-nasil-onlenir",
-      "dosya": "cam-terlemesi-nasil-onlenir.md",
-      "durum": "yayinda"
-    },
-    {
-      "slug": "evde-elektrik-faturasini-dusurmenin-15-pratik-yolu",
-      "dosya": "evde-elektrik-faturasini-dusurmenin-15-pratik-yolu.md",
-      "durum": "pr-acik"
-    },
-    {
-      "slug": "buzdolabi-ne-kadar-elektrik-yakar",
-      "dosya": "buzdolabi-ne-kadar-elektrik-yakar.md",
-      "durum": "pr-acik"
-    },
-    {
-      "slug": "buzdolabinin-elektrik-tuketimini-azaltmanin-yollari",
-      "dosya": "buzdolabinin-elektrik-tuketimini-azaltmanin-yollari.md",
-      "durum": "bekliyor"
-    },
-    {
-      "slug": "lavabo-tikanikligi-nasil-acilir",
-      "dosya": "lavabo-tikanikligi-nasil-acilir.md",
-      "durum": "bekliyor"
-    },
-    {
-      "slug": "banyo-tavaninda-ve-koselerde-kuf",
-      "dosya": "banyo-tavaninda-ve-koselerde-kuf.md",
-      "durum": "bekliyor"
-    },
-    {
-      "slug": "klozetteki-sari-leke-nasil-cikar",
-      "dosya": "klozetteki-sari-leke-nasil-cikar.md",
-      "durum": "bekliyor"
-    },
-    {
-      "slug": "banyo-derzleri-nasil-beyazlatilir",
-      "dosya": "banyo-derzleri-nasil-beyazlatilir.md",
-      "durum": "bekliyor"
-    },
-    {
-      "slug": "tencere-dibindeki-yanik-nasil-cikar-malzemeye-gore-yontem",
-      "dosya": "tencere-dibindeki-yanik-nasil-cikar-malzemeye-gore-yontem.md",
-      "durum": "bekliyor"
-    },
-    {
-      "slug": "camasir-makinesi-sesli-calisiyor-ve-yuruyor",
-      "dosya": "camasir-makinesi-sesli-calisiyor-ve-yuruyor.md",
-      "durum": "bekliyor"
-    },
-    {
-      "slug": "air-fryer-fritoz-nasil-temizlenir",
-      "dosya": "air-fryer-fritoz-nasil-temizlenir.md",
-      "durum": "bekliyor"
-    },
-    {
-      "slug": "ahsap-kasik-ve-mutfak-gereclerinin-bakimi",
-      "dosya": "ahsap-kasik-ve-mutfak-gereclerinin-bakimi.md",
-      "durum": "bekliyor"
-    },
-    {
-      "slug": "ekmek-bayatlamadan-nasil-saklanir",
-      "dosya": "ekmek-bayatlamadan-nasil-saklanir.md",
-      "durum": "bekliyor"
-    },
-    {
-      "slug": "buzdolabindaki-koku-nasil-gider",
-      "dosya": "buzdolabindaki-koku-nasil-gider.md",
-      "durum": "bekliyor"
-    },
-    {
-      "slug": "ayakkabilik-duzeni-ve-ayakkabi-kokusunu-onleme",
-      "dosya": "ayakkabilik-duzeni-ve-ayakkabi-kokusunu-onleme.md",
-      "durum": "bekliyor"
-    },
-    {
-      "slug": "banyo-aynasinin-bugulanmasi-nasil-onlenir",
-      "dosya": "banyo-aynasinin-bugulanmasi-nasil-onlenir.md",
-      "durum": "bekliyor"
-    },
-    {
-      "slug": "bitki-yapraklari-nasil-temizlenir-ve-parlatilir",
-      "dosya": "bitki-yapraklari-nasil-temizlenir-ve-parlatilir.md",
-      "durum": "bekliyor"
-    },
-    {
-      "slug": "aloe-vera-bakimi-ve-cogaltma",
-      "dosya": "aloe-vera-bakimi-ve-cogaltma.md",
-      "durum": "bekliyor"
-    },
-    {
-      "slug": "kiyafet-nasil-katlanir-dolapta-yer-kaplamasin",
-      "dosya": "kiyafet-nasil-katlanir-dolapta-yer-kaplamasin.md",
-      "durum": "bekliyor"
-    }
-  ]
+ "aciklama": "GÖREV 1 — yayındaki yazılar. Her gün sıradaki 2 'bekliyor' yazı rakip analiziyle güncellenir, PR açılır, kullanıcı onaylayınca yayına alınır. durum: bekliyor / pr-acik / yayinda",
+ "gunluk": 2,
+ "sira": [
+  {
+   "slug": "kombi-basinci-surekli-dusuyor",
+   "dosya": "kombi-basinci-surekli-dusuyor.md",
+   "durum": "yayinda"
+  },
+  {
+   "slug": "kombi-calisiyor-ama-petekler-isinmiyor",
+   "dosya": "kombi-calisiyor-ama-petekler-isinmiyor.md",
+   "durum": "yayinda"
+  },
+  {
+   "slug": "kombi-surekli-kapanip-aciliyor",
+   "dosya": "kombi-surekli-kapanip-aciliyor.md",
+   "durum": "yayinda"
+  },
+  {
+   "slug": "kombiden-ses-gelmesi",
+   "dosya": "kombiden-ses-gelmesi.md",
+   "durum": "yayinda"
+  },
+  {
+   "slug": "kombi-sicak-su-vermiyor",
+   "dosya": "kombi-sicak-su-vermiyor.md",
+   "durum": "yayinda"
+  },
+  {
+   "slug": "elektrik-faturasi-nasil-hesaplanir",
+   "dosya": "elektrik-faturasi-nasil-hesaplanir.md",
+   "durum": "yayinda"
+  },
+  {
+   "slug": "elektrikli-termosifon-tasarrufu-nasil-yapilir",
+   "dosya": "elektrikli-termosifon-tasarrufu-nasil-yapilir.md",
+   "durum": "yayinda"
+  },
+  {
+   "slug": "cam-terlemesi-nasil-onlenir",
+   "dosya": "cam-terlemesi-nasil-onlenir.md",
+   "durum": "yayinda"
+  },
+  {
+   "slug": "evde-elektrik-faturasini-dusurmenin-15-pratik-yolu",
+   "dosya": "evde-elektrik-faturasini-dusurmenin-15-pratik-yolu.md",
+   "durum": "pr-acik"
+  },
+  {
+   "slug": "buzdolabi-ne-kadar-elektrik-yakar",
+   "dosya": "buzdolabi-ne-kadar-elektrik-yakar.md",
+   "durum": "pr-acik"
+  },
+  {
+   "slug": "buzdolabinin-elektrik-tuketimini-azaltmanin-yollari",
+   "dosya": "buzdolabinin-elektrik-tuketimini-azaltmanin-yollari.md",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "lavabo-tikanikligi-nasil-acilir",
+   "dosya": "lavabo-tikanikligi-nasil-acilir.md",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "banyo-tavaninda-ve-koselerde-kuf",
+   "dosya": "banyo-tavaninda-ve-koselerde-kuf.md",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "klozetteki-sari-leke-nasil-cikar",
+   "dosya": "klozetteki-sari-leke-nasil-cikar.md",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "banyo-derzleri-nasil-beyazlatilir",
+   "dosya": "banyo-derzleri-nasil-beyazlatilir.md",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "tencere-dibindeki-yanik-nasil-cikar-malzemeye-gore-yontem",
+   "dosya": "tencere-dibindeki-yanik-nasil-cikar-malzemeye-gore-yontem.md",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "camasir-makinesi-sesli-calisiyor-ve-yuruyor",
+   "dosya": "camasir-makinesi-sesli-calisiyor-ve-yuruyor.md",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "air-fryer-fritoz-nasil-temizlenir",
+   "dosya": "air-fryer-fritoz-nasil-temizlenir.md",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ahsap-kasik-ve-mutfak-gereclerinin-bakimi",
+   "dosya": "ahsap-kasik-ve-mutfak-gereclerinin-bakimi.md",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ekmek-bayatlamadan-nasil-saklanir",
+   "dosya": "ekmek-bayatlamadan-nasil-saklanir.md",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "buzdolabindaki-koku-nasil-gider",
+   "dosya": "buzdolabindaki-koku-nasil-gider.md",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ayakkabilik-duzeni-ve-ayakkabi-kokusunu-onleme",
+   "dosya": "ayakkabilik-duzeni-ve-ayakkabi-kokusunu-onleme.md",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "banyo-aynasinin-bugulanmasi-nasil-onlenir",
+   "dosya": "banyo-aynasinin-bugulanmasi-nasil-onlenir.md",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "bitki-yapraklari-nasil-temizlenir-ve-parlatilir",
+   "dosya": "bitki-yapraklari-nasil-temizlenir-ve-parlatilir.md",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "aloe-vera-bakimi-ve-cogaltma",
+   "dosya": "aloe-vera-bakimi-ve-cogaltma.md",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "kiyafet-nasil-katlanir-dolapta-yer-kaplamasin",
+   "dosya": "kiyafet-nasil-katlanir-dolapta-yer-kaplamasin.md",
+   "durum": "bekliyor"
+  }
+ ]
 }
