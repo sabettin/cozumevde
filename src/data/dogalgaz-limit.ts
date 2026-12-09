@@ -3,7 +3,7 @@
 // Kasım–Aralık: BOTAŞ'ın 30 Ekim 2026'da güncellediği tablo (188939-aylik-tuketim-limitleri1.pdf)
 // 'eski': Kasım–Aralık için güncelleme öncesi değerler
 export type IlLimit = { il: string; slug: string; aylik: number[]; eski: number[] };
-export const LIMIT_GUNCELLEME = '2026-12-06';
+export const LIMIT_GUNCELLEME = '2026-12-09';
 export const AYLAR = ['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
 export const AY_GUN = [31,28,31,30,31,30,31,31,30,31,30,31];
 export const KADEME_FIYAT = { k1: 10.625, k2: 18 }; // BOTAŞ toptan, TL/Sm³, 4 Nisan 2026 tarifesi (vergiler ve dağıtım bedeli hariç)
