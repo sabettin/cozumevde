@@ -13,7 +13,7 @@ seoDescription: >-
 category: bakim-onarim
 date: 2026-12-09T17:00
 updated: 2026-12-09
-draft: true
+draft: false
 image: /images/2petek.jpg
 imageAlt: Pencere önündeki petekler
 imageType: stok
@@ -24,8 +24,8 @@ shortAnswer: >-
   ısınmıyorsa petek vanalarının açık olup olmadığına ve kombinin pislik tutucu
   filtresine bakın. Rakor sızdırıyor, kombi hata veriyor ya da birden fazla
   petek baştan sona soğuksa ustayı geri çağırın.
-featured: false
-popular: false
+featured: true
+popular: true
 faq:
   - q: Temizlikten sonra peteklerin havası kaç kez alınmalı?
     a: >-
