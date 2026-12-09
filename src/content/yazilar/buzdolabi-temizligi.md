@@ -86,3 +86,5 @@ Kapsamlı temizlik, buzdolabının düzenini yeniden kurmak için de iyi bir fı
 ## Ne sıklıkla temizlemeli?
 
 Döküntüleri hemen silmek, haftada bir raflara göz atıp eskiyen yiyecekleri ayıklamak ve üç ayda bir kapsamlı temizlik yapmak çoğu ev için yeterli bir düzendir. Yaz aylarında ve kalabalık evlerde kapsamlı temizliği daha sık yapmak gerekebilir.
+
+Temizlik sırasında buzlukta kalın bir buz tabakası fark ederseniz nedenini ve çözümünü [buzluk neden buz tutuyor](/buzluk-buzlaniyor/) yazımızda anlattık.

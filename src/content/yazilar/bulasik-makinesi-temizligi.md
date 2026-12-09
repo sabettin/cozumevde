@@ -77,3 +77,5 @@ Bulaşıkları makineye koymadan önce büyük yemek artıklarını çöpe sıy�
 Bardak ve tabaklarda kalan beyaz lekeler genellikle sert su ve yetersiz tuzdan kaynaklanır. Önce tuz haznesinin dolu olduğundan emin olun. Ardından makinenin su sertliği ayarını kılavuzdan kontrol edin; bölgenizin suyuna göre ayar yapılmamışsa yumuşatma sistemi yeterince çalışmaz. Parlatıcı kullanmak da kurumadan kaynaklanan su izlerini azaltır.
 
 Lekeler sirkeli bir bezle silindiğinde çıkıyorsa kireçtir; çıkmıyorsa camda kalıcı bir matlaşma (korozyon) oluşmuş olabilir. Bu durumda daha düşük sıcaklıkta yıkama yapmak ve deterjanı azaltmak sorunun ilerlemesini yavaşlatır.
+
+Makineyi kullanmak gerçekten daha mı ekonomik, merak ediyorsanız [bulaşık makinesi mi elde yıkama mı daha tasarruflu](/bulasik-makinesi-mi-elde-yikama-mi/) yazımızda su ve elektrik hesabını karşılaştırdık.

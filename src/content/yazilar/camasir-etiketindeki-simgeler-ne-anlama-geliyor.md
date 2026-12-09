@@ -92,3 +92,5 @@ Yıkamadan önce çamaşırları yalnızca renge göre değil, etiketteki sıcak
 ## Kurutma makinesi noktaları
 
 Kurutma makinesi simgesinin içindeki daire de ısıyı noktalarla gösterir. Tek nokta düşük ısıda, iki nokta normal ısıda kurutma anlamına gelir. İçi tamamen dolu siyah daire ise ısısız, yalnızca havayla kurutmayı ifade eder. Elastan içeren tayt, spor giyim ve mayolarda tek nokta ya da çarpılı simgeye özellikle dikkat edin.
+
+Etikete dikkat etmeden yıkanıp küçülen bir yün giysiniz varsa [çeken kazak eski haline getirilebilir mi](/ceken-kazak-eski-haline-getirilebilir-mi/) yazımızdaki adımları deneyebilirsiniz.

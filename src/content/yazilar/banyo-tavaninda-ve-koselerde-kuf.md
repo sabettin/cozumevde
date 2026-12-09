@@ -84,3 +84,5 @@ Duş sonrasında banyodaki nem çok kısa sürede yüzde 80-90'a çıkabilir. Bu
 - **Üzerine doğrudan boya yapmak:** Küf birkaç hafta içinde boyanın üzerinden tekrar çıkar.
 - **Sirke ve çamaşır suyunu art arda kullanmak:** Zehirli gaz oluşabilir.
 - **Temizlikten sonra yüzeyi ıslak bırakmak:** Küf çok hızlı geri gelir.
+
+Küfün asıl kaynağı banyodaki nemdir; duş sonrası buharı azaltmak için [banyo aynasının buğulanması nasıl önlenir](/banyo-aynasinin-bugulanmasi-nasil-onlenir/) yazımızdaki önerileri de uygulayabilirsiniz.

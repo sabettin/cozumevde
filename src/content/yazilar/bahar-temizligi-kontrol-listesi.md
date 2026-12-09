@@ -29,7 +29,7 @@ Kış aylarında kapalı pencereler, kalorifer ve uzun süre evde geçen günler
 ## Mutfak
 
 - Buzdolabını boşaltıp içini temizleyin; arka ızgaranın tozunu alın.
-- Fırın, mikrodalga ve aspiratör filtrelerini temizleyin.
+- Fırın, mikrodalga ve aspiratör filtrelerini temizleyin ([aspiratör filtresi nasıl temizlenir](/aspirator-filtresi-nasil-temizlenir/)).
 - Dolapların içini boşaltıp silin; son kullanma tarihlerini kontrol edin.
 - Dolap kapaklarındaki yağ tabakasını temizleyin.
 - Bulaşık makinesinin filtresini ve kollarını temizleyin.

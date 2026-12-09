@@ -97,4 +97,4 @@ Buzdolabının ön tarafına "önce tüketilecekler" için küçük bir alan ay�
 
 ## Dondurucu düzeni
 
-Dondurucuda da düzen önemlidir. Yiyecekleri düz poşetlerde dondurmak, kitap gibi dik dizmenizi ve yer kazanmanızı sağlar. Her poşetin üzerine içeriği ve dondurma tarihini yazın. Et, sebze, ekmek ve hazır yemekler için ayrı çekmeceler ayırmak, dondurucuda unutulan yiyecek miktarını azaltır.
+Dondurucuda da düzen önemlidir. Yiyecekleri düz poşetlerde dondurmak, kitap gibi dik dizmenizi ve yer kazanmanızı sağlar. Her poşetin üzerine içeriği ve dondurma tarihini yazın. Et, sebze, ekmek ([ekmek bayatlamadan nasıl saklanır](/ekmek-bayatlamadan-nasil-saklanir/)) ve hazır yemekler için ayrı çekmeceler ayırmak, dondurucuda unutulan yiyecek miktarını azaltır.

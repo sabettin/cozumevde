@@ -97,3 +97,5 @@ Temizliğe ve havalandırmaya rağmen kanalizasyon kokusu devam ediyorsa, koku �
 - Plastik gider teli
 
 Bu malzemelerle kokunun kaynaklarının büyük çoğunluğunu tek seferde kontrol edip temizleyebilirsiniz.
+
+Koku lavabodan geliyorsa [lavabo gideri kokuyor: ne yapmalı](/lavabo-gideri-kotu-kokuyor/), klozette sararma da varsa [klozetteki sarı lekeler nasıl çıkar](/klozetteki-sari-leke-nasil-cikar/) yazılarımıza bakabilirsiniz.

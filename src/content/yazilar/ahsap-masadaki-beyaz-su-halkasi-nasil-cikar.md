@@ -82,3 +82,5 @@ Mutfak ve yemek masalarında günlük kullanım için yıkanabilir masa örtüs�
 
 - **Halkayı sert bir bezle ovmak:** Cila aşınır ve iz genişler.
 - **Ütüyü buharlı ve yüksek ısıda kullanmak:** Yüzeye daha fazla nem verir ve cilayı bozabilir.
+
+Ahşap yüzeydeki iz su halkası değil de bir çizikse [ahşap mobilyadaki çizikler nasıl giderilir](/ahsap-mobilyadaki-cizikler-nasil-giderilir/) yazımızdaki yöntemlere göz atabilirsiniz.
