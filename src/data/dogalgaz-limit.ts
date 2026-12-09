@@ -7,7 +7,12 @@ export const LIMIT_GUNCELLEME = '2026-12-06';
 export const AYLAR = ['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
 export const AY_GUN = [31,28,31,30,31,30,31,31,30,31,30,31];
 export const KADEME_FIYAT = { k1: 10.625, k2: 18 }; // BOTAŞ toptan, TL/Sm³, 4 Nisan 2026 tarifesi (vergiler ve dağıtım bedeli hariç)
+// Vergiler (ÖTV, KDV) ve sistem kullanım bedeli dahil ortalama konut fiyatı, TL/m³ (Ekim–Kasım 2026 basın haberleri; dağıtım bölgesine göre değişir)
+export const TUKETICI_FIYAT = { k1: 17.88, k2: 26.73 };
+// Bilinen dağıtım şirketleri (il slug → şirket)
+export const DAGITIM: Record<string, string> = { istanbul: 'İGDAŞ', ankara: 'Başkentgaz', izmir: 'İzmirgaz', bursa: 'Bursagaz', antalya: 'Enerya Antalya', erzurum: 'Palen', kayseri: 'Kayserigaz' };
 export const KAYNAKLAR = [
+  { ad: 'Yeni Asır – Vergiler ve SKB dahil Kademe-1/Kademe-2 metreküp fiyatları (Kasım 2026)', url: 'https://www.yeniasir.com.tr/ekonomi/2026/11/15/dogal-gazda-kis-destegi-artiyor-20-milyon-aboneye-fatura-mujdesi' },
   { ad: 'BOTAŞ – Kasım-Aralık 2026 aylık tüketim limitleri (PDF)', url: 'https://www.botas.gov.tr/uploads/dosyaYoneticisi/188939-aylik-tuketim-limitleri1.pdf' },
   { ad: 'BOTAŞ – Kademeli fiyat uygulamasına esas aylık tüketim limitleri (PDF)', url: 'https://www.botas.gov.tr/uploads/dosyaYoneticisi/325499-kfu_limitler.pdf' },
   { ad: 'BOTAŞ – Kademeli fiyat uygulaması esasları (PDF)', url: 'https://www.botas.gov.tr/uploads/dosyaYoneticisi/796925-kfu-esaslari_tarife-eki.pdf' },

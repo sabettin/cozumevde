@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import DogalgazHesap from '../../components/DogalgazHesap.astro';
-import { ILLER, KAYNAKLAR, KADEME_FIYAT, LIMIT_GUNCELLEME, type IlLimit } from '../../data/dogalgaz-limit';
+import { ILLER, KAYNAKLAR, KADEME_FIYAT, TUKETICI_FIYAT, DAGITIM, LIMIT_GUNCELLEME, type IlLimit } from '../../data/dogalgaz-limit';
 import { tr, gunluk, ornek, AYLAR, ek } from '../../data/dogalgaz-yardim';
 import { SITE } from '../../data/site';
 import { trDate } from '../../data/posts';
@@ -21,6 +21,9 @@ const artis = (yeni: number, eski: number) => Math.round(((yeni - eski) / eski) 
 const o = ornek(ara);
 const ilde = ek(i.il, 'de'), ile = ek(i.il, 'e');
 const yil = i.aylik.reduce((a, b) => a + b, 0);
+const dag = DAGITIM[i.slug];
+const ilin = ek(i.il, 'in');
+const tAlt = o.alt * TUKETICI_FIYAT.k1, tUst = o.ust * TUKETICI_FIYAT.k2;
 const title = `${i.il} Doğalgaz Limiti ve Kademeleri Aralık 2026: ${tr(ara)} m³`;
 const desc = `${i.il} aralık ayı doğalgaz limiti (kademe sınırı) 2026: ${tr(ara)} m³, günde ortalama ${tr(gAra)} m³. Aşarsanız ayın tamamı Kademe-2'den faturalanır. Ocak limiti, hesaplama aracı ve örnek fatura burada.`;
 const faq = [
@@ -29,6 +32,8 @@ const faq = [
   { q: `${i.il} doğalgaz kademeleri nedir, kademe sınırı kaç m³?`, a: `${ilde} konutlarda iki kademe var. Aralık 2026'da aylık ${tr(ara)} Sm³'e kadar tüketim Kademe-1 (BOTAŞ fiyatı ${tr(KADEME_FIYAT.k1, 3)} TL/Sm³), bu sınırı aşan konutların o ayki tüketiminin tamamı Kademe-2 (${tr(KADEME_FIYAT.k2, 0)} TL/Sm³) fiyatından faturalanır. Kademe sınırı her ay değişir; Kasım'da ${tr(kas)} Sm³, Ocak'ta ${tr(i.aylik[0])} Sm³.` },
   { q: `${i.il} doğalgaz kotası ne kadar?`, a: `Halk arasında "doğalgaz kotası" ya da "doğalgaz sınırı" denen değer, BOTAŞ'ın kademe limitidir. ${i.il} için Aralık 2026 kotası ${tr(ara)} Sm³, yani günde ortalama ${tr(gAra)} Sm³. Kota aşılınca gaz kesilmez, yalnızca o ayın tamamı daha pahalı Kademe-2'den faturalanır.` },
   { q: `${ilde} limiti aşarsam ne olur?`, a: `O ayın tüketiminin tamamı Kademe-2 fiyatından faturalanır. Örneğin Aralık'ta ${o.ust} Sm³ kullanan bir hanenin BOTAŞ payı Kademe-1'de yaklaşık ${tr(o.ustK1, 0)} TL iken, limit aşıldığı için yaklaşık ${tr(o.ustBedel, 0)} TL olur.` },
+  { q: `${i.il} doğalgaz metreküp fiyatı 2026 ne kadar?`, a: `BOTAŞ'ın konut toptan fiyatı Kademe-1'de ${tr(KADEME_FIYAT.k1, 3)} TL, Kademe-2'de ${tr(KADEME_FIYAT.k2, 0)} TL/Sm³. ÖTV, KDV ve sistem kullanım bedeli eklendiğinde faturaya yansıyan ortalama fiyat Kademe-1'de yaklaşık ${tr(TUKETICI_FIYAT.k1)} TL, Kademe-2'de yaklaşık ${tr(TUKETICI_FIYAT.k2)} TL/m³ olur. ${dag ? `${ilde} dağıtım şirketi ${dag}; kesin birim fiyat faturanızda yazar.` : 'Kesin birim fiyat, bağlı olduğunuz dağıtım şirketinin sistem kullanım bedeline göre birkaç lira değişebilir ve faturanızda yazar.'}` },
+  { q: `${i.il} doğalgaz limiti ilçeye göre değişir mi?`, a: `Hayır. Kademe limiti il bazında belirlenir; ${ilin} tüm ilçelerinde Aralık 2026 için aynı ${tr(ara)} Sm³ limiti geçerlidir. Merkezi sistemli binalarda toplam tüketim daire sayısına bölünerek bu limitle karşılaştırılır.` },
   { q: `${i.il} Ocak ayı doğalgaz limiti ne kadar olacak?`, a: `BOTAŞ'ın Nisan 2026 tablosunda ${i.il} için Ocak limiti ${tr(i.aylik[0])} Sm³ (günlük ${tr(gOca)} Sm³). BOTAŞ, Kasım ve Aralık için yaptığı gibi Ocak limitini de güncelleyebilir; güncelleme açıklanırsa bu sayfa yenilenir.` },
 ];
 const schema = [
@@ -76,6 +81,10 @@ const schema = [
 <p>Aralık limiti {tr(ara)} Sm³. Ay boyunca <strong>{o.alt} Sm³</strong> kullanan bir hane limitin altında kalır; tüketiminin tamamı Kademe-1'den hesaplanır ve BOTAŞ payı yaklaşık <strong>{tr(o.altBedel, 0)} TL</strong> olur.</p>
 <p><strong>{o.ust} Sm³</strong> kullanan hane limiti yalnızca birkaç metreküp aşar, ama o ayın tüketiminin tamamı Kademe-2'den hesaplanır: BOTAŞ payı yaklaşık <strong>{tr(o.ustBedel, 0)} TL</strong>. Aynı tüketim Kademe-1'de {tr(o.ustK1, 0)} TL tutardı; fark yaklaşık {tr(o.ustBedel - o.ustK1, 0)} TL.</p>
 <p>Bu tutarlar yalnızca BOTAŞ toptan fiyatını (Kademe-1: {tr(KADEME_FIYAT.k1, 3)} TL, Kademe-2: {tr(KADEME_FIYAT.k2, 0)} TL / Sm³) gösterir. Faturanıza ayrıca dağıtım bedeli, ÖTV ve KDV eklenir; güncel birim fiyat için bölgenizdeki doğalgaz dağıtım şirketine bakın.</p>
+
+<h2>{i.il} doğalgaz metreküp fiyatı 2026 ve faturaya yansıyan tutar</h2>
+<p>Vergiler ve sistem kullanım bedeli dahil edildiğinde konutlarda faturaya yansıyan ortalama metreküp fiyatı <strong>Kademe-1'de yaklaşık {tr(TUKETICI_FIYAT.k1)} TL</strong>, <strong>Kademe-2'de yaklaşık {tr(TUKETICI_FIYAT.k2)} TL</strong>. Bu fiyatlarla {ilde} Aralık'ta {o.alt} m³ kullanan bir hanenin gaz bedeli yaklaşık <strong>{tr(tAlt, 0)} TL</strong>, limiti aşıp {o.ust} m³ kullanan hanenin ise yaklaşık <strong>{tr(tUst, 0)} TL</strong> olur.</p>
+<p>{dag ? <>{ilde} doğalgaz dağıtımını <strong>{dag}</strong> yapar. </> : null}Sistem kullanım bedeli dağıtım şirketine göre değiştiği için birim fiyat illere göre birkaç lira farklı olabilir; kendi fiyatınızı faturanızdaki birim fiyat satırından ya da dağıtım şirketinizin mobil uygulamasından görebilirsiniz. Limit ise ilçeye göre değişmez: {ilin} tüm ilçelerinde aynı kademe sınırı uygulanır.</p>
 
 <h2>Fatura dönemi iki aya yayılırsa</h2>
 <p>Sayaç okuma tarihleri genellikle ay başına denk gelmez. Örneğin 15 Kasım – 15 Aralık dönemini kapsayan bir faturada Kasım'ın 15 günü için limit {tr(gKas)} × 15 = {tr(gKas * 15)} Sm³, Aralık'ın 15 günü için {tr(gAra)} × 15 = {tr(gAra * 15)} Sm³ olarak hesaplanır. Her ay kendi limitiyle ayrı ayrı karşılaştırılır; birinde limit aşılırsa yalnızca o ayın tüketimi Kademe-2'den faturalanır.</p>

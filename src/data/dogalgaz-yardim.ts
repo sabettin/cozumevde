@@ -9,11 +9,12 @@ export const ornek = (limit: number) => {
 };
 export { AYLAR };
 // Türkçe ek: ek(il,'de') → "İzmir'de", "Kars'ta"; ek(il,'e') → "Rize'ye", "Kars'a"
-export const ek = (ad: string, tur: 'de' | 'e') => {
+export const ek = (ad: string, tur: 'de' | 'e' | 'in') => {
   const k = ad.toLocaleLowerCase('tr');
   const sesli = [...k].reverse().find((c) => 'aıoueiöü'.includes(c)) || 'a';
   const kalin = 'aıou'.includes(sesli);
   const son = k[k.length - 1];
   if (tur === 'de') return `${ad}'${'fstkçşhp'.includes(son) ? 't' : 'd'}${kalin ? 'a' : 'e'}`;
+  if (tur === 'in') { const h = 'aı'.includes(sesli) ? 'ı' : 'ei'.includes(sesli) ? 'i' : 'ou'.includes(sesli) ? 'u' : 'ü'; return `${ad}'${'aıoueiöü'.includes(son) ? 'n' : ''}${h}n`; }
   return `${ad}'${'aıoueiöü'.includes(son) ? 'y' : ''}${kalin ? 'a' : 'e'}`;
 };
