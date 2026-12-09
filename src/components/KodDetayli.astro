@@ -1,13 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
-import { MARKALAR, HATA_GUNCELLEME, type Marka, type Kod, type KodDetay } from '../data/kombi-hata';
+import { MARKALAR, HATA_GUNCELLEME, sayfaVar, kodAdi, type Marka, type Kod, type KodDetay } from '../data/kombi-hata';
+import OnKontrol from './OnKontrol.astro';
 import { SITE } from '../data/site';
 import { trDate } from '../data/posts';
 
 const { m, k } = Astro.props as { m: Marka; k: Kod };
 const d = k.detay as KodDetay;
 const url = `${SITE.url}/kombi-hata-kodlari/${m.slug}/${k.slug}/`;
-const guncel = new Date(HATA_GUNCELLEME + 'T12:00:00Z');
+const guncel = new Date((m.guncelleme ?? HATA_GUNCELLEME) + 'T12:00:00Z');
+const digerKodlar = m.kodlar.filter((x) => x.slug !== k.slug && sayfaVar(m.slug, x));
 const kodAd = `${m.marka} ${k.kod.replace('.', '')}`;
 const ilgiliHref = (i: { kod?: string; href?: string }) => i.href ?? `/kombi-hata-kodlari/${m.slug}/${i.kod}/`;
 const schema = [
@@ -36,6 +38,8 @@ const schema = [
 <div class="prose">
 <h2>{kodAd} hatası nedir, ne demek?</h2>
 <p>{d.giris}</p>
+
+<OnKontrol marka={m.marka} />
 
 <h2>{kodAd} arızası nasıl giderilir?</h2>
 <ol>
@@ -67,6 +71,15 @@ const schema = [
 {d.fark && <><h2>{d.fark.baslik}</h2><p>{d.fark.metin}</p></>}
 </div>
 
+{d.gorunum && <section class="sec">
+<h2>{d.gorunum.baslik}</h2>
+<p>{d.gorunum.giris}</p>
+<div class="dg-tablo"><table>
+<thead><tr><th>Ekranda</th><th>Ne demek?</th></tr></thead>
+<tbody>{d.gorunum.satirlar.map((r) => <tr><td><b>{r.ekran}</b></td><td style="white-space:normal">{r.anlam}</td></tr>)}</tbody>
+</table></div>
+</section>}
+
 <section class="faq"><h2 id="sss">Sık sorulan sorular</h2>
 {d.sss.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
 </section>
@@ -75,6 +88,11 @@ const schema = [
 <h2>İlgili rehberler</h2>
 <div class="dg-iller">{d.ilgili.map((i) => <a href={ilgiliHref(i)}>{i.ad}</a>)}<a href={`/kombi-hata-kodlari/${m.slug}/#tablo`}>Tüm {m.marka} hata kodları</a></div>
 </section>
+
+{digerKodlar.length > 0 && <section class="sec">
+<h2>{m.marka} kombinin diğer hata kodları</h2>
+<div class="dg-iller">{digerKodlar.map((x) => <a href={`/kombi-hata-kodlari/${m.slug}/${x.slug}/`}>{m.marka} {kodAdi(m.slug, x)}</a>)}{m.semboller && <a href={`/kombi-hata-kodlari/${m.slug}/#semboller`}>{m.marka} ekran sembolleri</a>}</div>
+</section>}
 
 <aside class="tariff"><strong>Kaynaklar</strong>
 <ul>{m.kaynaklar.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.ad}</a></li>)}</ul>

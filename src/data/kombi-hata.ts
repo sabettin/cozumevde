@@ -25,6 +25,7 @@ export type KodDetay = {
   fark?: { baslik: string; metin: string };
   sss: Sss[];
   ilgili: { kod?: string; href?: string; ad: string }[];
+  gorunum?: { baslik: string; giris: string; satirlar: { ekran: string; anlam: string }[] }; // kodun farklı ekran/kart sürümlerindeki adları
 };
 
 export type Kod = {
@@ -34,6 +35,7 @@ export type Kod = {
   evde: 'Evet' | 'Kısmen' | 'Hayır';
   cozum?: string[]; // evde yapılabilecek adımlar (Evet/Kısmen kodlarda)
   seri?: string; // kodun geçerli olduğu model serisi
+  diger?: string; // aynı arızanın başka kart/ekran sürümündeki adı (ör. ECA E03 = A03)
   detay?: KodDetay;
 };
 
@@ -47,7 +49,13 @@ export type Marka = {
   seoKodlar: string[]; // en çok aranan kodlar (başlıkta kullanılır)
   kaynaklar: Kaynak[];
   kodlar: Kod[];
+  guncelleme?: string; // marka bazında son güncelleme (yoksa HATA_GUNCELLEME)
+  kodNotu?: string; // tablo altındaki kod adları notu
+  semboller?: { baslik: string; giris: string; liste: Sembol[]; mesajlar?: { mesaj: string; anlam: string }[]; kaynak: string };
 };
+
+export type SembolIkon = 'radyator' | 'musluk' | 'alev' | 'basinc' | 'eco' | 'konfor' | 'gunes' | 'anahtar' | 'uyari' | 'reset';
+export type Sembol = { ikon: SembolIkon; ad: string; anlam: string };
 
 const VAILLANT_KAYNAK: Kaynak[] = [
   { ad: 'Vaillant ecoTEC intro kullanma kılavuzu (PDF, Türkçe)', url: 'https://www.vaillant.com.tr/downloads/ecotec-intro-0020289236-08-2753413.pdf' },
@@ -311,32 +319,76 @@ export const MARKALAR: Marka[] = [
   {
     marka: 'ECA',
     slug: 'eca',
-    giris: 'ECA kombilerde E ile başlayan kodlar kilitlenen arızalardır; neden giderildikten sonra Reset tuşuna basılması gerekir. F ile başlayan kodlar ise geçici uyarılardır ve neden ortadan kalkınca kendiliğinden kaybolur, reset ile silinmez. Google’da sık aranan “ECA e5” hatası, ekranda E05 olarak görünen fan hatasıdır.',
-    basinc: 'ECA Proteus Premix kılavuzuna göre tesisat soğukken 1,5–2 bara doldurulmalıdır. Basınç 0,4 bar ve altına inince F37, yaklaşık 3,3 barı geçince F40 uyarısı görünür.',
+    giris: 'ECA kombilerde E ile başlayan kodlar kilitlenen arızalardır; neden giderildikten sonra Reset tuşuna basılması gerekir. F ile başlayan kodlar ise geçici uyarılardır ve neden ortadan kalkınca kendiliğinden kaybolur, reset ile silinmez. Kombinizdeki elektronik karta göre aynı arıza ekranda farklı harfle görünebilir: E03 yerine A03, F37 yerine C37 gibi. Google’da sık aranan “ECA e5” hatası, ekranda E05 olarak görünen fan hatasıdır.',
+    basinc: 'ECA Proteus Premix kılavuzuna göre tesisat soğukken 1,5–2 bara doldurulmalıdır. Basınç 0,4 bar ve altına inince F37 (bazı kombilerde C37), yaklaşık 3,3 barı geçince F40 uyarısı görünür.',
     reset: 'E kodlarında önce nedeni giderip Reset tuşuna bir kez basın. F kodları reset ile silinmez, kendiliğinden kalkar. Ekranda “AP” (hava alma modu) yazarken Reset tuşuna basmayın. Bir saat içinde 5’ten fazla reset denemesi F13 uyarısına yol açar.',
-    modeller: 'Proteus Premix, Citius Premix ve benzeri yoğuşmalı modeller',
+    modeller: 'Proteus Premix, Citius Premix, Confeo Premix ve benzeri yoğuşmalı modeller',
     seoKodlar: ['E01', 'E5', 'E03'],
+    guncelleme: '2026-12-09',
+    kodNotu: 'Kod sütununda ikinci ad görünüyorsa (E03 / A03 gibi), ECA servis kayıtlarında bu iki kod aynı arızayı gösterir; kombinizdeki karta göre ekranda yalnızca biri çıkar.',
     kaynaklar: [
+      { ad: 'E.C.A. Servis – Ortak arıza kodları ve çözümleri', url: 'https://ecaservis.com.tr/ariza-kodlari/ortak-ariza-kodlari' },
       { ad: 'E.C.A. Proteus Premix kurulum ve kullanma kılavuzu (PDF, Rusça baskı)', url: 'https://master-water.ru/files/pdf/proteus-premix-manual-rus-compressed.pdf' },
+      { ad: 'E.C.A. Proteus Premix installation and user’s operating instructions (PDF, İngilizce)', url: 'https://www.c-o-k.ru/library/instructions/e-c-a/kondensacionnye-kotly/130610.pdf' },
     ],
+    semboller: {
+      baslik: 'ECA kombi ekranındaki semboller ne anlama gelir?',
+      giris: 'ECA Proteus Premix gibi ekranlı modellerde hata kodu dışında birkaç sembol ve kısa yazı görünür. Bunların çoğu arıza değil, kombinin o anda ne yaptığını gösterir. Bir sembolün yanıp sönmesi çoğu zaman kombinin o işi yapmak için çalıştığı anlamına gelir.',
+      liste: [
+        { ikon: 'radyator', ad: 'Petek (kalorifer) sembolü', anlam: 'Kalorifer açık demektir. Isıtma isteği varken saniyede bir yanıp söner. Kış modunda sıcak su kullanılırken sabit yanar.' },
+        { ikon: 'musluk', ad: 'Musluk (sıcak su) sembolü', anlam: 'Sıcak su açık demektir. Musluktan sıcak su açıldığında yanıp söner. Yaz modunda sabit yanar, su ısıtılırken yanıp söner.' },
+        { ikon: 'alev', ad: 'Alev sembolü', anlam: 'Brülör yanıyor demektir. Tek çubuk kombinin yarı güçten az, iki çubuk yarı güçten fazla çalıştığını gösterir. Alev sembolü görünmüyorsa kombi o anda yanmıyordur.' },
+        { ikon: 'basinc', ad: 'Basınç göstergesi', anlam: 'Tesisattaki su basıncını 0–3 bar arasında, yarım bar adımlarla gösterir. F37 uyarısından sonra su eklerken basınç değeri sıcaklık hanesinde görünür.' },
+        { ikon: 'eco', ad: 'ECO', anlam: 'Ekonomi modu yalnızca kaloriferde çalışır; kombi aç-kapa çalışarak yakıt tasarrufu yapar. Arıza değildir.' },
+        { ikon: 'konfor', ad: 'Konfor', anlam: 'Konfor modu yalnızca kaloriferde çalışır; kombi gücünü ayarlayarak evi daha hızlı ısıtır. Arıza değildir.' },
+      ],
+      mesajlar: [
+        { mesaj: 'OFF', anlam: 'Kombi bekleme modunda. Kalorifer ve sıcak su isteklerine yanıt vermez; arıza değildir.' },
+        { mesaj: 'AP', anlam: 'Otomatik hava alma, yaklaşık 160 saniye sürer. Bu sırada Reset tuşuna basmayın; bitince kombi kendiliğinden normale döner.' },
+        { mesaj: 'ASE', anlam: 'Yıllık bakım hatırlatması. Kombi çalışmaya devam eder; yetkili servisle bakım randevusu alın.' },
+        { mesaj: 'Yanıp sönen E kodu', anlam: 'Kilitlenen arıza. Nedeni giderip Reset tuşuna bir kez basın.' },
+        { mesaj: 'Yanıp sönen F kodu', anlam: 'Geçici uyarı. Reset ile silinmez; neden ortadan kalkınca kendiliğinden kaybolur.' },
+      ],
+      kaynak: 'ECA Proteus Premix kullanma kılavuzu. Diğer ECA modellerinde ekran düzeni farklı olabilir.',
+    },
     kodlar: [
-      { kod: 'E01', slug: 'e01', anlam: 'Ateşleme başarısız; kombiye gaz gelmiyor', evde: 'Kısmen', cozum: ateslemeAdim('Reset tuşuna bir kez basın.') },
-      { kod: 'E03', slug: 'e03', anlam: 'Su sıcaklığı 90 °C’yi geçti (aşırı ısınma)', evde: 'Kısmen', cozum: ['Kombinin altındaki vanaların açık olduğundan emin olun.', 'Kalorifer modunda en az bir petek vanasının açık olduğunu kontrol edin.', 'Basıncı kontrol edin ve peteklerin havasını alın.', 'Reset tuşuna basın. Tekrar ediyorsa servisi arayın.'] },
-      { kod: 'E05', slug: 'e05', anlam: 'Fan 1 dakikadan uzun süre geri bildirim vermedi (“e5” hatası)', evde: 'Hayır' },
+      { kod: 'E01', diger: 'A01', slug: 'e01', anlam: 'Ateşleme başarısız; kombiye gaz gelmiyor', evde: 'Kısmen', cozum: ateslemeAdim('Reset tuşuna bir kez basın.') },
+      { kod: 'E03', diger: 'A03', slug: 'e03', anlam: 'Su sıcaklığı 90 °C’yi geçti (aşırı ısınma)', evde: 'Kısmen', cozum: ['Kombinin altındaki vanaların açık olduğundan emin olun.', 'Kalorifer modunda en az bir petek vanasının açık olduğunu kontrol edin.', 'Basıncı kontrol edin ve peteklerin havasını alın.', 'Reset tuşuna basın. Tekrar ediyorsa servisi arayın.'] },
+      { kod: 'E05', diger: 'A05', slug: 'e05', anlam: 'Fan 1 dakikadan uzun süre geri bildirim vermedi (“e5” hatası)', evde: 'Hayır' },
+      { kod: 'E06', diger: 'A06', slug: 'e06', anlam: 'Fan istenen hıza ulaşamıyor', evde: 'Hayır' },
       { kod: 'E54', slug: 'e54', anlam: 'Yoğuşma suyu sifonu tıkalı', evde: 'Kısmen', cozum: ['Dışarıdan geçen yoğuşma hortumunun donmadığını ve ezilmediğini kontrol edin.', 'Reset tuşuna basın.', 'Hata sürerse sifonun temizlenmesi gerekir; kılavuz bunu tarif etse de kombinin kapağını açmak gerektiği için servise yaptırmanızı öneririz.'] },
-      { kod: 'E82', slug: 'e82', anlam: 'Alev 4 dakika içinde 3’ten fazla kez söndü', evde: 'Kısmen', cozum: ateslemeAdim('Reset tuşuna bir kez basın.') },
-      { kod: 'F37', slug: 'f37', anlam: 'Su basıncı düşük (0,4 bar ve altı)', evde: 'Evet', cozum: basincDusuk('1,5–2', 'Basınç 0,8 barı geçince uyarı kendiliğinden kalkar.') },
-      { kod: 'F40', slug: 'f40', anlam: 'Su basıncı çok yüksek (yaklaşık 3,3 bar)', evde: 'Kısmen', cozum: ['Doldurma musluğunun tam kapalı olduğundan emin olun.', 'Kombinin elektriğini kapatıp yeniden açın.', 'Basınç yüksek kalıyorsa ya da tekrar yükseliyorsa servisi arayın.'] },
-      { kod: 'F34', slug: 'f34', anlam: 'Besleme gerilimi düşük (170 V altı)', evde: 'Kısmen', cozum: voltaj },
-      { kod: 'F13', slug: 'f13', anlam: 'Bir saat içinde 5’ten fazla reset yapıldı', evde: 'Hayır' },
-      { kod: 'E02', slug: 'e02', anlam: 'Gaz valfi kapalıyken alev algılandı', evde: 'Hayır' },
-      { kod: 'E08', slug: 'e08', anlam: 'Alev arızası (kart kaynaklı olabilir)', evde: 'Hayır' },
-      { kod: 'E09', slug: 'e09', anlam: 'Gaz valfinden geri bildirim yok', evde: 'Hayır' },
-      { kod: 'E12 / E21', slug: 'e12-e21', anlam: 'Elektronik kart arızası', evde: 'Hayır' },
-      { kod: 'E15 – E18', slug: 'e15-e18', anlam: 'Sıcaklık sensörü hataları', evde: 'Hayır' },
-      { kod: 'E33 / E35', slug: 'e33-e35', anlam: 'Dönüş ya da kalorifer suyu sensöründe kısa devre veya kopukluk', evde: 'Hayır' },
-      { kod: 'E80', slug: 'e80', anlam: 'Dönüş sensörü gidiş sensöründen yüksek değer okuyor', evde: 'Hayır' },
-      { kod: 'F07', slug: 'f07', anlam: 'Baca gazı sıcaklığı 95 °C’yi geçti', evde: 'Hayır' },
+      { kod: 'E82', diger: 'A82', slug: 'e82', anlam: 'Alev 4 dakika içinde 3’ten fazla kez söndü', evde: 'Kısmen', cozum: ateslemeAdim('Reset tuşuna bir kez basın.') },
+      { kod: 'F37', diger: 'C37', slug: 'f37', anlam: 'Su basıncı düşük (0,4 bar ve altı)', evde: 'Evet', cozum: basincDusuk('1,5–2', 'Basınç 0,8 barı geçince uyarı kendiliğinden kalkar.') },
+      { kod: 'F40', diger: 'C40', slug: 'f40', anlam: 'Su basıncı çok yüksek (yaklaşık 3,3 bar)', evde: 'Kısmen', cozum: ['Doldurma musluğunun tam kapalı olduğundan emin olun.', 'Kombinin elektriğini kapatıp yeniden açın.', 'Basınç yüksek kalıyorsa ya da tekrar yükseliyorsa servisi arayın.'] },
+      { kod: 'F10', slug: 'f10', anlam: 'Su dolaşımı zayıf (tesisat, pompa ya da eşanjörde tıkanıklık)', evde: 'Kısmen', cozum: ['Kombinin altındaki gidiş ve dönüş vanalarının açık olduğunu kontrol edin.', 'En az birkaç petek vanasının açık olduğundan emin olun.', 'Basıncı kontrol edin ve peteklerin havasını alın.', 'Uyarı sürüyorsa tesisatta, pompada ya da eşanjörde tıkanıklık olabilir; servisi arayın. Eski tesisatlarda petek temizliği gerekebilir.'] },
+      { kod: 'F34', diger: 'C34', slug: 'f34', anlam: 'Besleme gerilimi düşük (170 V altı)', evde: 'Kısmen', cozum: voltaj },
+      { kod: 'F13', diger: 'C13', slug: 'f13', anlam: 'Bir saat içinde 5’ten fazla reset yapıldı', evde: 'Hayır' },
+      { kod: 'F41', diger: 'C41', slug: 'f41', anlam: 'Otomatik doldurma hatası', evde: 'Hayır' },
+      { kod: 'F42', diger: 'C42', slug: 'f42', anlam: 'Doldurma beklenen sürede tamamlanamadı', evde: 'Hayır' },
+      { kod: 'F43', diger: 'C43', slug: 'f43', anlam: 'Düşük basınç tekrarladı, doldurma kilitlendi', evde: 'Hayır' },
+      { kod: 'F47', diger: 'C47', slug: 'f47', anlam: 'Su basınç sensörü hatası', evde: 'Hayır' },
+      { kod: 'E02', diger: 'A02', slug: 'e02', anlam: 'Gaz valfi kapalıyken alev algılandı', evde: 'Hayır' },
+      { kod: 'E08', diger: 'A08', slug: 'e08', anlam: 'Alev arızası (kart kaynaklı olabilir)', evde: 'Hayır' },
+      { kod: 'E09', diger: 'A09', slug: 'e09', anlam: 'Gaz valfinden geri bildirim yok', evde: 'Hayır' },
+      { kod: 'A88', slug: 'a88', anlam: 'Çalışmaya başlayamadan 3’ten fazla alev algılama hatası', evde: 'Hayır' },
+      { kod: 'A89', slug: 'a89', anlam: '24 saat içinde 3’ten fazla alev algılama hatası', evde: 'Hayır' },
+      { kod: 'F08', slug: 'f08', anlam: 'İyonizasyon (alev algılama) devresi hatası', evde: 'Hayır' },
+      { kod: 'F07', diger: 'C07', slug: 'f07', anlam: 'Baca gazı sıcaklığı 95 °C’yi geçti', evde: 'Hayır' },
+      { kod: 'F58', diger: 'A07', slug: 'f58', anlam: 'Baca gazı yüksek sıcaklıkta kilitlenme (bir günde iki kez F07)', evde: 'Hayır' },
+      { kod: 'F53', diger: 'C53', slug: 'f53', anlam: 'Baca gazı sıcaklık sensörü hatası', evde: 'Hayır' },
+      { kod: 'F64', slug: 'f64', anlam: 'Fan ya da fan kablosu hatası', evde: 'Hayır' },
+      { kod: 'E12 / E21', diger: 'A12 / A21', slug: 'e12-e21', anlam: 'Elektronik kart arızası', evde: 'Hayır' },
+      { kod: 'A00', slug: 'a00', anlam: 'Elektronik kart yazılım hatası', evde: 'Kısmen', cozum: ['Reset tuşuna basın.', 'Kombinin fişini çekin, 1 dakika bekleyip yeniden takın ve Reset tuşuna basın.', 'Hata sürüyorsa kart kontrolü için yetkili servisi arayın.'] },
+      { kod: 'F25', diger: 'C25', slug: 'f25', anlam: 'Elektronik kart (yazılım) arızası', evde: 'Kısmen', cozum: elektrikKapaAc },
+      { kod: 'F49', slug: 'f49', anlam: 'Ekran kartı ile ana kart arasında haberleşme hatası', evde: 'Hayır' },
+      { kod: 'E15 – E18', diger: 'A15 – A18', slug: 'e15-e18', anlam: 'Sıcaklık sensörü hataları', evde: 'Hayır' },
+      { kod: 'E33 / E35', diger: 'A33 / A35', slug: 'e33-e35', anlam: 'Dönüş ya da kalorifer suyu sensöründe kısa devre veya kopukluk', evde: 'Hayır' },
+      { kod: 'E80', diger: 'A80', slug: 'e80', anlam: 'Dönüş sensörü gidiş sensöründen yüksek değer okuyor', evde: 'Hayır' },
+      { kod: 'F81', diger: 'C81', slug: 'f81', anlam: 'Sıcaklık sensörü sapma testi bekleniyor', evde: 'Kısmen', cozum: ['Kombinin elektriğini kapatın, 5 dakika bekleyip yeniden açın.', 'Kod ekranda kalıyorsa sensör ya da kart kontrolü için servisi arayın.'] },
+      { kod: 'F52', diger: 'C52', slug: 'f52', anlam: 'Kullanım suyu sıcaklık sensörü hatası', evde: 'Hayır' },
+      { kod: 'F39', diger: 'C39', slug: 'f39', anlam: 'Dış hava sensörü hatası', evde: 'Hayır', seri: 'Dış hava sensörü bağlı kombilerde' },
+      { kod: 'F50', diger: 'C50', slug: 'f50', anlam: 'Boyler sensörü hatası', evde: 'Hayır', seri: 'Boylerli sistemlerde' },
+      { kod: 'F51', diger: 'C51', slug: 'f51', anlam: 'Solar (güneş paneli) sensörü hatası', evde: 'Hayır', seri: 'Solar sisteme bağlı kombilerde' },
     ],
   },
   {

@@ -67,10 +67,10 @@ export const DETAYLAR: Record<string, KodDetay> = {
   },
 
   'eca/e03': {
-    title: 'ECA Kombi E03 Hatası Nedir? Aşırı Isınma Uyarısı ve Çözümü',
+    title: 'ECA Kombi E03 (A03) Hatası Nedir? Aşırı Isınma Uyarısı ve Çözümü',
     seoTitle: 'ECA Kombi E03 Hatası Nedir, Nasıl Giderilir? (Aşırı Isınma)',
-    description: 'ECA kombi E03 hatası, kalorifer suyunun 90 °C’yi geçtiğini gösterir. Kapalı petek vanaları, hava, düşük basınç ve tıkalı filtre kontrolleriyle evde ne yapabileceğinizi anlattık.',
-    kisa: 'ECA kombide E03, kombiden çıkan ve kombiye dönen suyun 90 °C’yi geçtiğini, yani kombinin aşırı ısındığını gösterir. En sık nedeni suyun dolaşamamasıdır: tüm petek vanalarının kapalı olması, kombinin altındaki vanaların kapalı kalması, tesisatta hava ya da düşük basınç. Bunları düzeltip Reset tuşuna basın. Hata geri geliyorsa pompa, filtre ya da eşanjör tıkanıklığı için servis gerekir.',
+    description: 'ECA kombi E03 (bazı kombilerde A03) hatası, kalorifer suyunun 90 °C’yi geçtiğini gösterir. Petek vanası, hava, basınç ve tıkanıklık kontrolleriyle evde neler yapılır?',
+    kisa: 'ECA kombide E03 (bazı kombilerde ekranda A03), kombiden çıkan ve kombiye dönen suyun 90 °C’yi geçtiğini, yani kombinin aşırı ısındığını gösterir. En sık nedeni suyun dolaşamamasıdır: tüm petek vanalarının kapalı olması, kombinin altındaki vanaların kapalı kalması, tesisatta hava ya da düşük basınç. Bunları düzeltip Reset tuşuna basın. Hata geri geliyorsa pompa, filtre ya da eşanjör tıkanıklığı için servis gerekir.',
     kartlar: [
       { etiket: 'Kılavuzdaki tanım', deger: 'Su 90 °C’yi geçti', not: 'Hem giden hem dönen suda' },
       { etiket: 'Evde çözülebilir mi?', deger: 'Çoğu zaman evet', not: 'Vana, basınç ve hava kontrolüyle' },
@@ -92,6 +92,8 @@ export const DETAYLAR: Record<string, KodDetay> = {
       { neden: 'Pislik tutucu filtre ya da eşanjör tıkalı', belirti: 'Eski tesisat, petekler az ısınıyor, kombi sık kapanıp açılıyor', kim: 'Servis' },
       { neden: 'Pompa sıkışmış ya da arızalı', belirti: 'Özellikle yaz boyunca kapalı kalan kombinin ilk çalıştırmasında', kim: 'Servis' },
       { neden: 'Sıcaklık sensörü arızası', belirti: 'Petekler ılıkken bile E03 çıkıyor', kim: 'Servis' },
+      { neden: 'Kombinin içindeki by-pass (üç yollu vana grubu) çalışmıyor', belirti: 'Vanalar açık, basınç doğru ama E03 sık tekrarlıyor; sıcak su kullanırken de görülebilir', kim: 'Servis' },
+      { neden: 'Elektronik kart arızası', belirti: 'Diğer tüm nedenler elendiği hâlde hata sürüyor', kim: 'Servis' },
     ],
     servis: [
       'Vanalar açık, basınç doğru ve hava alınmış olduğu hâlde E03 geri geliyorsa',
@@ -113,9 +115,20 @@ export const DETAYLAR: Record<string, KodDetay> = {
       { q: 'ECA E03 hatası ne demek?', a: 'ECA kombilerde E03, kombiye giren ve kombiden çıkan suyun 90 °C’yi geçtiğini, yani kombinin aşırı ısındığını gösterir. Çoğu zaman suyun dolaşamamasından kaynaklanır.' },
       { q: 'Petekler kapalıyken ECA kombi neden E03 verir?', a: 'Kombi ısıttığı suyu peteklere gönderemeyince su kombinin içinde hızla ısınır. ECA kılavuzu bu yüzden ısıtma modunda en az bir petek vanasının açık bırakılmasını ister.' },
       { q: 'ECA E03 hatası nasıl resetlenir?', a: 'Kombinin birkaç dakika soğumasını bekleyin, vanaları ve basıncı kontrol edin, sonra Reset tuşuna bir kez basın. Neden giderilmeden basılan reset hatayı kısa sürede geri getirir.' },
+      { q: 'ECA kombide A03 ne demek?', a: 'A03, E03 ile aynı arızadır: giden ya da dönen su 90 °C’yi geçmiştir. ECA’nın servis kayıtlarında bu iki kod birlikte geçer; kombinizdeki elektronik karta göre ekranda yalnızca biri görünür. Bu sayfadaki kontroller A03 için de geçerlidir.' },
       { q: 'ECA E03 hatası tehlikeli mi?', a: 'Kombi suyu 90 °C’de keserek kendini korur, bu yüzden E03 doğrudan tehlike değildir. Ancak sık tekrarlıyorsa pompa ve eşanjörün zorlandığını gösterir; servis kontrolü gerekir.' },
     ],
+    gorunum: {
+      baslik: 'ECA kombide E03 ekranda nasıl görünür?',
+      giris: 'ECA kombilerde kullanılan elektronik karta göre aynı arıza ekranda farklı harfle görünebilir. ECA’nın yetkili servis sitesi bu kodu “E03-A03” olarak tek arıza altında listeliyor.',
+      satirlar: [
+        { ekran: 'E03', anlam: 'Proteus Premix gibi modellerde: giden ya da dönen su 90 °C’yi geçti. Nedeni giderip Reset tuşuna basılır.' },
+        { ekran: 'A03', anlam: 'Aynı arıza, farklı kartlı ECA kombilerde. Kontroller ve çözüm adımları aynıdır.' },
+        { ekran: 'F10', anlam: 'Ayrı bir kod: zayıf su dolaşımı uyarısıdır. E03 gibi suyun dolaşamamasıyla ilgili olduğu için aynı kontroller (vana, basınç, hava) burada da ilk adımdır.' },
+      ],
+    },
     ilgili: [
+      { kod: 'f10', ad: 'ECA F10' },
       { kod: 'e01', ad: 'ECA E01' },
       { kod: 'f37', ad: 'ECA F37' },
       { href: '/kombi-hata-kodlari/e03/', ad: 'Kombi E03 hatası (tüm markalar)' },
