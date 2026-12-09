@@ -3,20 +3,24 @@ import Base from '../../layouts/Base.astro';
 import { MARKALAR, HATA_GUNCELLEME, detayliKodlar, kodAdi, ORTAK_KODLAR, ortakEslesme, sayfaVar } from '../../data/kombi-hata';
 import { SITE } from '../../data/site';
 import { trDate } from '../../data/posts';
+import KombiIkon from '../../components/KombiIkon.astro';
 
 const url = `${SITE.url}/kombi-hata-kodlari/`;
-const guncel = new Date(HATA_GUNCELLEME + 'T12:00:00Z');
+const guncel = new Date('2026-12-09T12:00:00Z');
+const sembolluMarkalar = MARKALAR.filter((m) => m.semboller);
 const detay = detayliKodlar();
 // Kod bulucu için küçük veri: marka, kodun parçaları, anlamı ve bağlantı
 const bulucu = MARKALAR.map((m) => ({ s: m.slug, a: m.marka, k: m.kodlar.map((k) => ({
-  p: k.kod.split(/\s*[\/–-]\s*|\s+/).filter(Boolean), g: k.kod, n: k.anlam, e: k.evde, r: k.seri ?? '',
+  p: [k.kod, k.diger ?? ''].join(' / ').split(/\s*[\/–-]\s*|\s+/).filter(Boolean), g: k.diger ? `${k.kod} / ${k.diger}` : k.kod, n: k.anlam, e: k.evde, r: k.seri ?? '',
   h: sayfaVar(m.slug, k) ? `/kombi-hata-kodlari/${m.slug}/${k.slug}/` : `/kombi-hata-kodlari/${m.slug}/#tablo` })) }));
-const title = 'Kombi Hata Kodları ve Anlamları: Marka Marka Arıza Kodları Listesi';
-const desc = 'Kombi ekranındaki hata kodlarının ne anlama geldiğini marka marka anlatıyoruz. Servisi çağırmadan önce evde güvenle yapabileceğiniz kontroller ve reset adımları.';
+const title = 'Kombi Hata Kodları ve Arıza Sembolleri: Marka Marka Anlamları ve Çözümü';
+const desc = 'Kombi ekranındaki hata kodları ve arıza sembolleri ne anlama gelir? Marka marka anlamlar, kırmızı ışık, evde yapılabilecek kontroller ve reset adımları.';
 const faq = [
   { q: 'Kombi hata kodu verince ilk ne yapmalıyım?', a: 'Önce ekrandaki kodu ve markayı not edin. Ardından evde gaz olup olmadığını (ocağı yakarak), kombinin basınç göstergesini ve kombinin altındaki gaz vanasını kontrol edin. Bu üç kontrol, en sık görülen hataların büyük bölümünü açıklar.' },
   { q: 'Reset tuşuna sürekli basmak kombiye zarar verir mi?', a: 'Birkaç deneme zarar vermez, ancak üreticiler art arda deneme sayısını sınırlar. Hata her resetten sonra geri geliyorsa kombi gerçek bir arızayı bildiriyordur; denemeye devam etmek yerine yetkili servisi arayın.' },
   { q: 'Aynı kod farklı markalarda aynı anlama mı gelir?', a: 'Hayır. Örneğin F28 Vaillant’ta ateşleme hatasıdır, başka bir markada tamamen farklı bir arızayı gösterebilir. Bu yüzden kodu her zaman kombinin markasıyla birlikte arayın.' },
+  { q: 'Kombide kırmızı ışık yanıyorsa ne yapmalıyım?', a: 'Işıklı (LED’li) kombilerde kırmızı ışık çoğu zaman kombinin bir arıza yüzünden kilitlendiğini gösterir. Önce gaz, basınç ve vanaları kontrol edip reset tuşuna bir kez basın. Işık yeniden yanıyorsa ya da yanıp sönmeye devam ediyorsa ışığın anlamı modele göre değiştiği için kılavuza bakın veya servisi arayın.' },
+  { q: 'Kombi ekranındaki semboller ne anlama gelir?', a: 'Petek sembolü kaloriferi, musluk sembolü sıcak suyu, alev sembolü brülörün yandığını gösterir. Bu semboller yanıp sönüyorsa kombi o işi o anda yapıyordur ve bu bir arıza değildir. Anahtar sembolü servis ya da bakım gerektiğini, ünlem veya üçgen ise bir arıza olduğunu gösterir.' },
   { q: 'Gaz kokusu alıyorsam ne yapmalıyım?', a: 'Elektrik düğmelerine, prizlere ve zile dokunmayın, ateş yakmayın. Ana gaz vanasını kapatın, pencereleri açın, binadan çıkın ve 187 Doğalgaz Acil hattını arayın.' },
 ];
 const schema = [
@@ -27,7 +31,7 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title={title} seoTitle="Kombi Hata Kodları ve Anlamları: Marka Marka Liste ve Çözüm" description={desc} schema={schema}>
+<Base title={title} seoTitle="Kombi Hata Kodları ve Arıza Sembolleri: Marka Marka Anlamları" description={desc} schema={schema}>
 <div class="dg">
 <nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><span>Kombi hata kodları</span></nav>
 <h1>{title}</h1>
@@ -92,6 +96,28 @@ const schema = [
 <div class="dg-iller">{detay.map(({ m, k }) => <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{m.marka} {kodAdi(m.slug, k)} hatası</a>)}</div>
 </section>}
 
+<section class="sec" id="semboller">
+<h2>Kombi arıza sembolleri ve ışıkları ne anlama gelir?</h2>
+<p>Kombinin ekranında kodun yanında küçük semboller de görünür. Bunların çoğu arıza değil, kombinin o anda ne yaptığını gösterir. Genel kural basit: sembol <b>sabit yanıyorsa</b> o işlev açıktır, <b>yanıp sönüyorsa</b> kombi o işi o anda yapıyordur. Çizimler markaya göre biraz farklı olsa da anlamları büyük ölçüde aynıdır.</p>
+<div class="k-sembol">
+{[
+  ['radyator', 'Petek', 'Kalorifer açık. Yanıp sönüyorsa ev ısıtılıyor.'],
+  ['musluk', 'Musluk', 'Sıcak su açık. Yanıp sönüyorsa musluktan sıcak su çekiliyor. Tek başına görünüyorsa kombi yaz modundadır.'],
+  ['alev', 'Alev', 'Brülör yanıyor. Bazı modellerde çubuk sayısı ne kadar güçle yandığını gösterir.'],
+  ['basinc', 'Basınç / damla', 'Tesisat basıncı. Yanıp sönüyorsa basınç uygun aralığın dışındadır; göstergeyi kontrol edin.'],
+  ['anahtar', 'İngiliz anahtarı', 'Servis ya da yıllık bakım gerekiyor. Kombi çoğu zaman çalışmaya devam eder.'],
+  ['uyari', 'Üçgen / ünlem', 'Arıza var. Yanında bir hata kodu görünür; kodu markanızın listesinde arayın.'],
+  ['reset', 'Reset', 'Kombi kilitlenmiş; nedeni giderip reset tuşuna bir kez basmanız gerekiyor.'],
+  ['kar', 'Kar tanesi', 'Donma koruması çalışıyor. Arıza değildir; kombinin elektriğini kesmeyin.'],
+].map(([i, a, n]) => <div class="k-sembol-kart"><KombiIkon ad={i as any} /><div><b>{a}</b><p>{n}</p></div></div>)}
+</div>
+<h3>Kombide kırmızı ışık yanıyorsa</h3>
+<p>Ekranı olmayan, ışıklı (LED’li) kombilerde kırmızı ışık çoğu zaman kombinin bir arıza nedeniyle kilitlendiğini gösterir. Önce gazın gelip gelmediğini, basıncı ve kombinin altındaki vanaları kontrol edin, ardından reset tuşuna bir kez basın. Kırmızı ışık yeniden yanıyorsa ya da belirli bir düzenle yanıp sönüyorsa, ışığın anlamı modele göre değiştiği için kılavuza bakın ya da servisi arayın.</p>
+<h3>Kombinin tüm ışıkları yanıyor ya da birlikte yanıp sönüyorsa</h3>
+<p>Elektrik verildiğinde ışıkların kısa bir süre birlikte yanması birçok modelde normaldir. Işıklar sürekli birlikte yanıyor ya da yanıp sönüyorsa kombinin elektriğini kapatıp bir dakika sonra açın. Durum devam ediyorsa elektronik kart ya da sensör sorunu olabilir; kombinin kapağını açmadan yetkili servisi arayın.</p>
+<p><b>Markanıza göre ekran sembolleri:</b> {sembolluMarkalar.map((m, n) => <>{n ? ' · ' : ''}<a href={`/kombi-hata-kodlari/${m.slug}/#semboller`}>{m.marka}</a></>)}</p>
+</section>
+
 <div class="prose">
 <h2>Kombi hata veriyor: servisi aramadan önce bunlara bakın</h2>
 <p>Kombi hatalarının büyük bölümü birkaç basit nedene dayanır. Servisi aramadan önce aşağıdaki kontrolleri yapmak hem zaman hem servis ücreti kazandırabilir.</p>
@@ -116,3 +142,8 @@ const schema = [
 </aside>
 </div>
 </Base>
+<style>
+.k-sembol{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:14px 0}
+.k-sembol-kart{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+.k-sembol-kart p{margin:4px 0 0;font-size:14px;color:var(--muted)}
+</style>

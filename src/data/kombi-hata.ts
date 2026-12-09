@@ -54,7 +54,7 @@ export type Marka = {
   semboller?: { baslik: string; giris: string; liste: Sembol[]; mesajlar?: { mesaj: string; anlam: string }[]; kaynak: string };
 };
 
-export type SembolIkon = 'radyator' | 'musluk' | 'alev' | 'basinc' | 'eco' | 'konfor' | 'gunes' | 'anahtar' | 'uyari' | 'reset';
+export type SembolIkon = 'radyator' | 'musluk' | 'alev' | 'basinc' | 'eco' | 'konfor' | 'gunes' | 'anahtar' | 'uyari' | 'reset' | 'kar';
 export type Sembol = { ikon: SembolIkon; ad: string; anlam: string };
 
 const VAILLANT_KAYNAK: Kaynak[] = [
@@ -114,6 +114,32 @@ export const MARKALAR: Marka[] = [
     modeller: 'ecoTEC intro, ecoTEC pro, ecoTEC plus ve ecoTEC exclusive gibi yoğuşmalı modeller',
     seoKodlar: ['F28', 'F22', 'F29'],
     kaynaklar: VAILLANT_KAYNAK,
+    guncelleme: '2026-12-09',
+    semboller: {
+      baslik: 'Vaillant kombi ekranındaki S kodları ne demek?',
+      giris: 'Vaillant kombilerde ekranda “S.” ile başlayan bir kod görüyorsanız bu bir arıza değil, kombinin o anda ne yaptığını gösteren durum kodudur. Arıza kodları “F.” ile başlar. Aşağıda en sık karşılaşılan durum kodlarını sade dille açıkladık.',
+      liste: [
+
+      ],
+      mesajlar: [
+        { mesaj: 'S.00', anlam: 'Isı talebi yok, brülör kapalı.' },
+        { mesaj: 'S.04', anlam: 'Kalorifer için brülör yanıyor.' },
+        { mesaj: 'S.14', anlam: 'Sıcak su için brülör yanıyor.' },
+        { mesaj: 'S.08', anlam: 'Kalorifer bekleme süresi; kombi kısa bir ara veriyor.' },
+        { mesaj: 'S.30', anlam: 'Oda termostatı kaloriferi durdurmuş; ev istenen sıcaklıkta.' },
+        { mesaj: 'S.31', anlam: 'Yaz modu açık ya da bağlı kumanda kaloriferi durdurmuş.' },
+        { mesaj: 'S.34', anlam: 'Donma koruması çalışıyor.' },
+        { mesaj: 'S.41', anlam: 'Tesisat basıncı çok yüksek.' },
+        { mesaj: 'S.53', anlam: 'Su basıncı çok düşük olduğu için bekleme; basıncı kontrol edin.' },
+        { mesaj: 'S.54', anlam: 'Tesisatta su yok ya da gidiş-dönüş sıcaklığı çok hızlı yükseliyor (bekleme).' },
+        { mesaj: 'S.76', anlam: 'Servis mesajı: su basıncını kontrol edin.' },
+        { mesaj: 'S.88', anlam: 'Hava alma programı çalışıyor.' },
+        { mesaj: 'S.96 / S.98', anlam: 'Sensörler otomatik test ediliyor; kalorifer kısa süre bekletilir.' },
+        { mesaj: 'rE', anlam: 'Reset denemesi. 5 başarısız denemeden sonra hızlı yanıp söner; servisi arayın.' },
+        { mesaj: 'oF', anlam: 'Kombi kapatıldı (kısa süre görünür).' }
+      ],
+      kaynak: 'Vaillant ecoTEC intro Türkçe kullanma kılavuzu. Kodlar modele göre değişebilir.',
+    },
     kodlar: [
       { kod: 'F.22', slug: 'f22', cozum: ["Kombinin basınç göstergesine bakın; 1 barın altındaysa basınç düşmüştür.", "Kombinin altındaki su doldurma musluğunu yavaşça açın, göstergeyi izleyin ve 1,0–1,4 bar arasına gelince musluğu kapatın.", "Reset tuşuna 3 saniyeden uzun basın.", "Basınç birkaç gün içinde yine düşüyorsa peteklerde, vanalarda ya da kombide kaçak olabilir; servise haber verin."], anlam: 'Tesisattaki su basıncı çok düşük', evde: 'Evet' },
       { kod: 'F.23', slug: 'f23', cozum: ["Önce basıncın 1,0–1,4 bar arasında olduğunu kontrol edin, düşükse tamamlayın.", "Peteklerin havasını alın; havası alınan peteklerden sonra basıncı tekrar kontrol edin.", "Petek vanalarının açık olduğundan emin olun.", "Reset atın. Hata geçmiyorsa pompa sıkışmış olabilir; servis gerekir."], anlam: 'Gidiş ve dönüş suyu arasındaki sıcaklık farkı çok büyük (pompa, hava)', evde: 'Kısmen' },
@@ -189,6 +215,35 @@ export const MARKALAR: Marka[] = [
       { kod: 'F.49', slug: 'f49', anlam: 'Oda termostatı ya da kumanda bağlantısında (eBUS) sorun', evde: 'Hayır' },
       { kod: 'F.75', slug: 'f75', cozum: ["Basıncı kontrol edin; düşükse 1,0–1,4 bara tamamlayın.", "Peteklerin havasını alın, ardından basıncı yeniden kontrol edin.", "Reset atın. Basınç normal ve hava alınmış olduğu hâlde hata sürüyorsa pompa ya da basınç sensörü arızalı olabilir; servis gerekir."], anlam: 'Pompa çalışırken basınç artışı algılanmıyor (düşük basınç, hava, pompa)', evde: 'Kısmen' },
       { kod: 'F.85', slug: 'f85', anlam: 'Gidiş ve dönüş sıcaklık sensörleri yanlış borulara takılmış', evde: 'Hayır' },
+      { kod: 'F.00', slug: 'f00', anlam: 'Gidiş suyu sıcaklık sensöründe kopukluk', evde: 'Hayır' },
+      { kod: 'F.01', slug: 'f01', anlam: 'Dönüş suyu sıcaklık sensöründe kopukluk', evde: 'Hayır' },
+      { kod: 'F.10', slug: 'f10', anlam: 'Gidiş suyu sıcaklık sensöründe kısa devre', evde: 'Hayır' },
+      { kod: 'F.11', slug: 'f11', anlam: 'Dönüş suyu sıcaklık sensöründe kısa devre', evde: 'Hayır' },
+      { kod: 'F.13', slug: 'f13', anlam: 'Boyler sıcaklık sensöründe kısa devre', evde: 'Hayır' },
+      { kod: 'F.20', slug: 'f20', anlam: 'Sıcaklık sınırlayıcı devreye girdi (güvenlik kapatması)', evde: 'Hayır' },
+      { kod: 'F.46', slug: 'f46', anlam: 'Soğuk su sensöründe kısa devre', evde: 'Hayır' },
+      { kod: 'F.61', slug: 'f61', anlam: 'Gaz valfi kontrol arızası', evde: 'Hayır' },
+      { kod: 'F.62', slug: 'f62', anlam: 'Gaz valfi kapanırken gecikme arızası', evde: 'Hayır' },
+      { kod: 'F.63', slug: 'f63', anlam: 'Elektronik kart hafıza (EEPROM) arızası', evde: 'Hayır' },
+      { kod: 'F.64', slug: 'f64', anlam: 'Elektronik ya da sıcaklık sensörü arızası', evde: 'Hayır' },
+      { kod: 'F.65', slug: 'f65', anlam: 'Elektronik kart sıcaklık arızası', evde: 'Hayır' },
+      { kod: 'F.67', slug: 'f67', anlam: 'Elektronik kart / alev sinyali arızası', evde: 'Hayır' },
+      { kod: 'F.68', slug: 'f68', anlam: 'Alev sinyali kararsız', evde: 'Hayır' },
+      { kod: 'F.70', slug: 'f70', anlam: 'Geçersiz cihaz kodu', evde: 'Hayır' },
+      { kod: 'F.71', slug: 'f71', anlam: 'Gidiş suyu sensörü hatalı değer okuyor', evde: 'Hayır' },
+      { kod: 'F.72', slug: 'f72', anlam: 'Dönüş suyu sensörü arızası', evde: 'Hayır' },
+      { kod: 'F.73', slug: 'f73', anlam: 'Su basıncı sensörü sinyali çok düşük', evde: 'Hayır' },
+      { kod: 'F.74', slug: 'f74', anlam: 'Su basıncı sensörü sinyali çok yüksek', evde: 'Hayır' },
+      { kod: 'F.76', slug: 'f76', anlam: 'Termik sigorta arızası', evde: 'Hayır' },
+      { kod: 'F.77', slug: 'f77', anlam: 'Baca klapesi ya da yoğuşma pompası arızası', evde: 'Hayır' },
+      { kod: 'F.78', slug: 'f78', anlam: 'Sıcak su çıkış sensörü harici kontrolle ayrılmış', evde: 'Hayır' },
+      { kod: 'F.83', slug: 'f83', anlam: 'Sıcaklık sensörlerinde ani sıcaklık dalgalanması', evde: 'Hayır' },
+      { kod: 'F.84', slug: 'f84', anlam: 'Gidiş-dönüş sensörleri arasındaki fark tutarsız', evde: 'Hayır' },
+      { kod: 'F.86', slug: 'f86', anlam: 'Harici güvenlik kapatması (ör. yerden ısıtma kontağı)', evde: 'Hayır' },
+      { kod: 'F.87', slug: 'f87', anlam: 'Ateşleme trafosu arızası', evde: 'Hayır' },
+      { kod: 'F.88', slug: 'f88', anlam: 'Gaz valfi arızası', evde: 'Hayır' },
+      { kod: 'F.89', slug: 'f89', anlam: 'Pompa arızası', evde: 'Hayır' },
+      { kod: 'F.97', slug: 'f97', anlam: 'Ana kart otomatik testi başarısız', evde: 'Hayır' },
     ],
   },
   {
@@ -204,6 +259,27 @@ export const MARKALAR: Marka[] = [
       { ad: 'Demirdöküm Nitromix montaj ve bakım kılavuzu (PDF, Türkçe)', url: 'https://www.demirdokum.com.tr/downloads/products-1/nitromix-mk-0020309469-02-2557204.pdf' },
       { ad: 'Demirdöküm Atromix kullanma kılavuzu (PDF)', url: 'https://demirdokum.com.tr/downloads/atromix-operating-instructions-eng-2954606.pdf' },
     ],
+    guncelleme: '2026-12-09',
+    semboller: {
+      baslik: 'Demirdöküm kombi ekranındaki semboller ne anlama gelir?',
+      giris: 'Nitromix Ioni gibi yeni Demirdöküm modellerinde ekrandaki sembollerin bir kısmı sabit yanar, bir kısmı yanıp söner. Yanıp sönme çoğu zaman kombinin o işi o anda yaptığını gösterir. Uyarı, acil çalışma ve bakım sembolleri ise ana ekranın yerini alır.',
+      liste: [
+        { ikon: 'alev', ad: 'Alev sembolü', anlam: 'Brülör yanıyor.' },
+        { ikon: 'basinc', ad: 'Basınç göstergesi', anlam: 'Sabit yanıyorsa tesisat basıncı izin verilen aralıkta. Yanıp sönüyorsa basınç aralığın dışında; basıncı kontrol edin.' },
+        { ikon: 'radyator', ad: 'Kalorifer sembolü', anlam: 'Kalorifer etkin. Yanıp sönüyorsa brülör kalorifer için çalışıyor.' },
+        { ikon: 'musluk', ad: 'Sıcak su sembolü', anlam: 'Sıcak su hazırlama etkin. Yanıp sönüyorsa brülör sıcak su için çalışıyor.' },
+        { ikon: 'anahtar', ad: 'Bakım / servis sembolü', anlam: 'Bakım gerekiyor ya da yetkili servisin aranması isteniyor. Kombi çoğu zaman çalışmaya devam eder.' },
+        { ikon: 'uyari', ad: 'Uyarı sembolü', anlam: 'Ürün arızası var; ekranda F. ile başlayan bir kod görünür.' },
+        { ikon: 'reset', ad: 'Reset sembolü', anlam: 'Reset işlevi. Reset tuşuna 3 saniyeden uzun basılarak kombi yeniden başlatılır.' }
+      ],
+      mesajlar: [
+        { mesaj: 'on', anlam: 'Bağlı oda termostatı ısı istiyor.' },
+        { mesaj: 'oFF', anlam: 'Isı talebi yok ya da kalorifer kapalı (yaz modu).' },
+        { mesaj: 'F.XXX', anlam: 'Arıza kodu. Örnek: F.022 düşük basınç, F.028 ateşleme hatası.' },
+        { mesaj: 'N.XXX', anlam: 'Acil durum çalışması: kombi bir arızaya rağmen sınırlı çalışıyor; servisi arayın.' }
+      ],
+      kaynak: 'Demirdöküm Nitromix Ioni Türkçe kullanma kılavuzu. Eski seri modellerde ekran farklıdır.',
+    },
     kodlar: [
       { kod: 'F.22', slug: 'f22', seri: 'Nitromix, Ademix, Atromix (Ioni: F.022)', anlam: 'Tesisatta su yok ya da basınç çok düşük', evde: 'Evet', cozum: basincDusuk('1–1,5') },
       { kod: 'F.23', slug: 'f23', seri: 'Nitromix, Ademix', anlam: 'Gidiş ve dönüş arasındaki sıcaklık farkı çok büyük (pompa, hava)', evde: 'Kısmen', cozum: havaAl('Reset tuşuna 3 saniyeden uzun basın.') },
@@ -242,6 +318,7 @@ export const MARKALAR: Marka[] = [
     kaynaklar: [
       { ad: 'Bosch Home Comfort Türkiye – Arıza kodları ve çözümleri', url: 'https://www.bosch-homecomfort.com/tr/tr/residential/servis-hizmetlerimiz/ariza-kodlari-ve-cozumleri/' },
     ],
+    guncelleme: '2026-12-09',
     kodlar: [
       { kod: 'EA', slug: 'ea', seri: 'Harfli kod kullanan modeller', anlam: 'Alev algılanmıyor, kombi yanmıyor', evde: 'Kısmen', cozum: ateslemeAdim('Reset tuşuna kısa bir kez basın.') },
       { kod: '227', slug: '227', seri: 'Condens 2300i W', anlam: 'Alev algılanmıyor', evde: 'Kısmen', cozum: ateslemeAdim('Reset tuşuna kısa bir kez basın.') },
@@ -258,6 +335,24 @@ export const MARKALAR: Marka[] = [
       { kod: 'E2', slug: 'e2', seri: 'Harfli kod kullanan modeller', anlam: 'Gidiş suyu sıcaklık sensörü arızalı', evde: 'Hayır' },
       { kod: 'A7', slug: 'a7', seri: 'Harfli kod kullanan modeller', anlam: 'Sıcak su (boyler) sıcaklık sensörü tanınmıyor', evde: 'Hayır' },
       { kod: 'FA', slug: 'fa', seri: 'Harfli kod kullanan modeller', anlam: 'Gaz kapandıktan sonra alev algılanıyor', evde: 'Hayır' },
+      { kod: '356', slug: '356', seri: 'Condens 2300i W', anlam: 'Kombinin besleme gerilimi çok düşük', evde: 'Kısmen', cozum: voltaj },
+      { kod: '2972', slug: '2972', seri: 'Condens 2300i W', anlam: 'Şebeke gerilimi çok düşük', evde: 'Kısmen', cozum: voltaj },
+      { kod: '0Y-A1', slug: '0y-a1', seri: 'Condens 7000i W', anlam: 'Tesisatla ilgili hata; su basıncı düşük olabilir', evde: 'Kısmen', cozum: basincDusuk('1,2') },
+      { kod: '9U', slug: '9u', seri: 'Condens 7000i W', anlam: 'Kod anahtarı algılanmıyor', evde: 'Hayır' },
+      { kod: 'B1', slug: 'b1', seri: 'Harfli kod kullanan modeller', anlam: 'Kod anahtarı algılanmıyor', evde: 'Hayır' },
+      { kod: 'B2 / B3', slug: 'b2-b3', seri: 'Condens 2500 W, Comfort Condense', anlam: 'Dahili hata', evde: 'Hayır' },
+      { kod: 'C7', slug: 'c7', seri: 'Class 2000 W, Class 6000 W', anlam: 'Fan çalışmıyor (voltaj düşük olabilir)', evde: 'Hayır' },
+      { kod: 'CC', slug: 'cc', seri: 'Harfli kod kullanan modeller', anlam: 'Dış hava sensörü algılanmıyor', evde: 'Hayır' },
+      { kod: 'D3 / D4', slug: 'd3-d4', seri: 'Condens 7000i W', anlam: 'Dahili hata', evde: 'Hayır' },
+      { kod: 'D5', slug: 'd5', seri: 'Exclusive, Comfort (7000i W’de dahili hata)', anlam: 'Harici sıcaklık sensörü arızalı', evde: 'Hayır' },
+      { kod: 'F0 / E0', slug: 'f0-e0', seri: 'Harfli kod kullanan modeller', anlam: 'Dahili hata', evde: 'Hayır' },
+      { kod: 'F1', slug: 'f1', seri: 'Condens 2500 W, Comfort Condense', anlam: 'Dahili hata', evde: 'Hayır' },
+      { kod: 'H11', slug: 'h11', seri: 'Condens 7000i W', anlam: 'Boyler sıcaklık sensörü tanınmıyor', evde: 'Hayır' },
+      { kod: 'Ad', slug: 'ad', seri: 'Comfort Condense', anlam: 'Boyler sıcaklık sensörü tanınmıyor', evde: 'Hayır' },
+      { kod: 'A9', slug: 'a9', seri: 'Exclusive, Comfort', anlam: 'Kullanım suyu sensörü kontrol edilmeli', evde: 'Hayır' },
+      { kod: 'AC', slug: 'ac', seri: 'Exclusive, Comfort', anlam: 'Modül algılama hatası', evde: 'Hayır' },
+      { kod: 'I I', slug: 'i-i', seri: 'Class 2000 W, Class 6000 W', anlam: 'Fan devir ayarı seçilmemiş', evde: 'Hayır' },
+      { kod: 'P', slug: 'p', seri: 'Class 6000 W', anlam: 'Cihaz tipi tanımlanmamış', evde: 'Hayır' },
     ],
   },
   {
@@ -298,6 +393,24 @@ export const MARKALAR: Marka[] = [
       { ad: 'Baymak Lambert LPY Compact kullanma kılavuzu (PDF, Türkçe)', url: 'https://www.baymak.com.tr/media/5264/lambert-lpy-compact-tam-yogusmali-kombi-kullanma-kilavuzu.pdf' },
       { ad: 'Baymak Luna Avant 24 Fx kullanma kılavuzu (PDF, Türkçe)', url: 'https://www.baymak.com.tr/media/4057/baymak-luna-avant-24-fx-yogusmali-kombi-kullanma-kilavuzu.pdf' },
     ],
+    guncelleme: '2026-12-09',
+    semboller: {
+      baslik: 'Baymak kombi ekranındaki semboller ne anlama gelir?',
+      giris: 'Baymak Duotec gibi yeni modellerde ekranda petek, musluk ve alev sembolleri görünür. Bu semboller kombinin hangi modda olduğunu ve o anda ne yaptığını gösterir; tek başına arıza anlamına gelmez.',
+      liste: [
+        { ikon: 'radyator', ad: 'Petek ve musluk birlikte', anlam: 'Kış konumu: kombi hem kalorifer hem sıcak su için hazır.' },
+        { ikon: 'musluk', ad: 'Yalnızca musluk', anlam: 'Yaz konumu: kombi yalnızca sıcak su verir. Musluk yanıp sönüyorsa sıcak su çekiliyor.' },
+        { ikon: 'radyator', ad: 'Yanıp sönen petek', anlam: 'Kombi kalorifer modunda çalışıyor.' },
+        { ikon: 'alev', ad: 'Alev sembolü', anlam: 'Brülör yanıyor.' },
+        { ikon: 'uyari', ad: 'Hata kodu (E01 gibi)', anlam: 'Bir arıza oluştu. RESET tuşuna basın; geçmiyorsa servisi arayın.' }
+      ],
+      mesajlar: [
+        { mesaj: 'Sıcaklık değeri', anlam: 'Sıcak su talebi yokken ekranda kalorifer çıkış suyu sıcaklığı görünür.' },
+        { mesaj: 'E kodu', anlam: 'Kilitlenen arıza; nedeni giderip RESET tuşuna basın.' },
+        { mesaj: 'F13', anlam: 'Reset kilidi: kombinin elektriğini kapatıp açın.' }
+      ],
+      kaynak: 'Baymak Duotec Türkçe kullanma kılavuzu. Eco serisi gibi eski modellerde ekran farklıdır.',
+    },
     kodlar: [
       { kod: 'E01', slug: 'e01', seri: 'Tüm seriler (bazı eski modellerde 01E)', anlam: 'Başarısız ateşleme: brülör birkaç denemede yanmadı', evde: 'Kısmen', cozum: ateslemeAdim('RESET tuşuna basın.') },
       { kod: 'E03', slug: 'e03', seri: 'Yeni seriler: aşırı ısınma · Eski Eco: baca/hava basınç anahtarı (ekranda 03E)', anlam: 'Yeni modellerde aşırı ısınma (limit termostat); eski Eco serisinde baca ya da hava basınç anahtarı hatası', evde: 'Kısmen', cozum: [...asiriIsinma('RESET tuşuna basın.').slice(0, 3), 'Eski Eco serisi bir kombiniz varsa baca ucunun önünü de kontrol edin.', 'RESET tuşuna basın. Tekrar ediyorsa servisi arayın.'] },
@@ -314,6 +427,16 @@ export const MARKALAR: Marka[] = [
       { kod: 'E12 / E21', slug: 'e12-e21', seri: 'Duotec, Lambert, Luna Avant', anlam: 'Elektronik kart ya da yazılım (EEPROM) arızası', evde: 'Hayır' },
       { kod: 'E15 – E18', slug: 'e15-e18', seri: 'Duotec, Lambert', anlam: 'Sıcaklık sensörü hataları', evde: 'Hayır' },
       { kod: 'E33 / E35', slug: 'e33-e35', seri: 'Duotec, Lambert', anlam: 'Dönüş ya da çıkış sıcaklık sensörü arızası', evde: 'Hayır' },
+      { kod: 'F39', slug: 'f39', anlam: 'Dış hava sensörü arızası', evde: 'Hayır' },
+      { kod: 'F41', slug: 'f41', anlam: 'Otomatik doldurma çalışıyor', evde: 'Hayır' },
+      { kod: 'F42', slug: 'f42', anlam: 'Otomatik doldurma tamamlanamadı', evde: 'Hayır' },
+      { kod: 'F43', slug: 'f43', anlam: 'Otomatik doldurmadan sonra basınç yine düşük', evde: 'Hayır' },
+      { kod: 'F47', slug: 'f47', anlam: 'Su basınç anahtarı bağlı değil', evde: 'Hayır' },
+      { kod: 'F50', slug: 'f50', anlam: 'Boyler (sıcak su deposu) sensörü arızası', evde: 'Hayır' },
+      { kod: 'F51', slug: 'f51', anlam: 'PT1000 sensör arızası', evde: 'Hayır' },
+      { kod: 'F52', slug: 'f52', anlam: 'Kullanım suyu sensörü arızası', evde: 'Hayır' },
+      { kod: 'F53', slug: 'f53', anlam: 'Ana eşanjör termik sigortası arızası', evde: 'Hayır' },
+      { kod: 'F81', slug: 'f81', anlam: 'Sensör testi başarısız', evde: 'Hayır' },
     ],
   },
   {
@@ -404,6 +527,27 @@ export const MARKALAR: Marka[] = [
       { ad: 'Arçelik destek – Kombi F37 hata uyarısı veriyor', url: 'https://www.arcelik.com.tr/destek/isitma-sogutma/kombi/kombi-f37-hata-uyarisi-veriyor' },
       { ad: 'Arçelik DGK kombi kullanma kılavuzu (PDF, Türkçe)', url: 'https://download.arcelik.com.tr/Download.UsageManuals/28231_tr_TR_R13931Warranty-Information---File.pdf' },
     ],
+    guncelleme: '2026-12-09',
+    semboller: {
+      baslik: 'Arçelik kombi ekranındaki semboller ne anlama gelir?',
+      giris: 'Arçelik DGK serisi gibi dijital ekranlı modellerde hata kodlarının yanında küçük semboller de görünür. Bazı semboller belirli bir arıza koduyla birlikte yanar.',
+      liste: [
+        { ikon: 'basinc', ad: 'Sistem doldurma sembolü', anlam: 'A04 koduyla birlikte görünür: tesisat basıncı düşük, su eklemek gerekir.' },
+        { ikon: 'alev', ad: 'Alev / alev arızası sembolü', anlam: 'Alev varken brülörün yandığını gösterir; A01 koduyla birlikte görünüyorsa alev oluşmamıştır.' },
+        { ikon: 'uyari', ad: 'Arıza uyarısı', anlam: 'Bir çalışma arızasını alarm koduyla birlikte gösterir.' },
+        { ikon: 'radyator', ad: 'Isıtma', anlam: 'Kalorifer çalışıyor.' },
+        { ikon: 'musluk', ad: 'Sıcak su', anlam: 'Sıcak su çalışıyor.' },
+        { ikon: 'kar', ad: 'Antifriz', anlam: 'Donma koruma döngüsü çalışıyor.' }
+      ],
+      mesajlar: [
+        { mesaj: 'OFF', anlam: 'Kombi kapalı.' },
+        { mesaj: '-', anlam: 'Bekleme.' },
+        { mesaj: 'P', anlam: 'Ön ısıtma (hızlı sıcak su) işlevi açık.' },
+        { mesaj: 'ADJ', anlam: 'Servis ayarı (kalibrasyon) yapılıyor.' },
+        { mesaj: 'A01–A07', anlam: 'Arıza kodları; tabloya bakın.' }
+      ],
+      kaynak: 'Arçelik DGK 20/30 EK LCD Türkçe kullanma kılavuzu. Diğer modellerde ekran farklı olabilir.',
+    },
     kodlar: [
       { kod: 'E01', slug: 'e01', anlam: 'Alev yok: ateşleme oluyor ama yanma gerçekleşmiyor', evde: 'Kısmen', cozum: ateslemeAdim('Kombiyi kapatıp açın ya da reset tuşuna basın.') },
       { kod: 'E10', slug: 'e10', anlam: 'Su basıncı 1 barın altına düştü', evde: 'Evet', cozum: basincDusuk('1–1,5') },
@@ -438,6 +582,25 @@ export const MARKALAR: Marka[] = [
       { ad: 'Alarko Super Fit kombi kullanma kılavuzu (PDF)', url: 'https://www.alarko-carrier.com.tr/Data/Files/Dokumanlar/kullanim-kilavuzu/en-kullanim-kilavuzu/alarko-super-fit-kombi-kk-en.pdf' },
       { ad: 'Alarko Smart Fit kombi kullanma kılavuzu (PDF)', url: 'https://www.alarko-carrier.com.tr/Data/Files/Dokumanlar/kullanim-kilavuzu/en-kullanim-kilavuzu/SmartFit-Kombi-KK-2024-en.pdf' },
     ],
+    guncelleme: '2026-12-09',
+    semboller: {
+      baslik: 'Alarko kombi ekranındaki semboller ne anlama gelir?',
+      giris: 'Alarko Super Fit gibi ekranlı modellerde durum, ekrandaki küçük sembollerle gösterilir. Sembolün yanıp sönmesi o işin o anda yapıldığını gösterir.',
+      liste: [
+        { ikon: 'musluk', ad: 'Musluk sembolü', anlam: 'Sıcak su modu açık. Yanıp sönüyorsa sıcak su kullanılıyor.' },
+        { ikon: 'radyator', ad: 'Petek sembolü', anlam: 'Kalorifer modu açık. Yanıp sönüyorsa kalorifer çalışıyor ve pompa dönüyor.' },
+        { ikon: 'alev', ad: 'Alev sembolü', anlam: 'Sistemde alev var, brülör yanıyor.' },
+        { ikon: 'anahtar', ad: 'Servis menüsü sembolü', anlam: 'Parametre ve servis bilgi menüsü kullanılıyor.' },
+        { ikon: 'reset', ad: 'Reset sembolü', anlam: 'Reset işlevini gösterir.' }
+      ],
+      mesajlar: [
+        { mesaj: 'OFF', anlam: 'Kombi kapalı. Donma koruması yine de çalışır.' },
+        { mesaj: 'PnP run', anlam: 'Elektrik verildikten ya da kesintiden sonra yaklaşık 3 dakika süren hava alma işlemi.' },
+        { mesaj: '- - -', anlam: 'Şebeke elektriği hatası; servisi arayın.' },
+        { mesaj: 'Sürekli yanıp sönen petek', anlam: 'Termostat köprülü kullanılıyorsa pompa sürekli çalışır ve petek sembolü sürekli yanıp söner.' }
+      ],
+      kaynak: 'Alarko Super Fit kullanma kılavuzu. Kılavuza göre yüksek basıncın ayrı bir hata kodu yoktur.',
+    },
     kodlar: [
       { kod: 'E01', slug: 'e01', anlam: 'Alev yok: iyonizasyon akımı algılanmıyor (gaz uzun süre kapalı kaldıktan sonra sık görülür)', evde: 'Kısmen', cozum: ateslemeAdim('Kombiyi açma-kapama tuşuyla kapatıp açın, ateşlemeyi bekleyin; E01 dönerse bir kez daha deneyin.') },
       { kod: 'E04', slug: 'e04', anlam: 'Kalorifer devresinde su basıncı düşük', evde: 'Evet', cozum: basincDusuk('1,2', 'Basınç düzelince kombi kendiliğinden yeniden çalışır.') },
@@ -464,6 +627,23 @@ export const MARKALAR: Marka[] = [
     kaynaklar: [
       { ad: 'Airfel Maestro Optimum kullanım kılavuzu (PDF, Türkçe)', url: 'https://airfel.com/uploads/files/maestro-optimum-kullanim1.pdf' },
     ],
+    guncelleme: '2026-12-09',
+    semboller: {
+      baslik: 'Airfel kombi ekranındaki semboller ne anlama gelir?',
+      giris: 'Airfel Maestro gibi ekranlı modellerde ekran önceliğe göre bilgi gösterir: önce arıza, sonra test, sıcak su, kalorifer ve bekleme. Sembolün yanıp sönmesi o işin o anda yapıldığını gösterir.',
+      liste: [
+        { ikon: 'musluk', ad: 'Sıcak su sembolü', anlam: 'Sıcak su çalışması başlayınca yanıp söner. Yaz modunda talep yokken sabit yanar.' },
+        { ikon: 'radyator', ad: 'Kalorifer sembolü', anlam: 'Isıtma talebi varken yanıp söner.' },
+        { ikon: 'alev', ad: 'Alev sembolü', anlam: 'Brülör yanıyor.' },
+        { ikon: 'reset', ad: 'Reset gerekli sembolü', anlam: 'Kalıcı bir arızadan sonra kombinin yeniden başlaması için Reset tuşuna basılması gerekiyor.' }
+      ],
+      mesajlar: [
+        { mesaj: 'AP', anlam: 'Hava alma işlevi çalışıyor (yaklaşık 8 dakika, fan ve pompa döner). Elektrik kesintisinden sonra kendiliğinden başlar.' },
+        { mesaj: 'Err', anlam: 'Arıza var; yanında arıza kodu görünür.' },
+        { mesaj: 'U4-67', anlam: 'Art arda reset kilidi: elektriği kesip yeniden verin, sonra reset atın.' }
+      ],
+      kaynak: 'Airfel Maestro Türkçe kullanma kılavuzu.',
+    },
     kodlar: [
       { kod: '11-64', slug: '11-64', anlam: 'Alev oluşmadı: 3. başarısız ateşlemeden sonra görünür (“hata kodu 11”)', evde: 'Kısmen', cozum: ateslemeAdim('Reset (K2) tuşuna basın.') },
       { kod: 'HJ-09', slug: 'hj-09', anlam: 'Sistem basıncı düşük', evde: 'Evet', cozum: basincDusuk('1–1,5', 'Basınç en az 0,8 bara çıkınca kombi çalışmaya devam eder.') },
@@ -481,6 +661,13 @@ export const MARKALAR: Marka[] = [
       { kod: '80-01 / 81-01', slug: '80-81', anlam: 'Dönüş ya da gidiş suyu sıcaklık sensörü hatası', evde: 'Hayır' },
       { kod: '8A-46', slug: '8a-46', anlam: 'Donma koruması devreye girdi', evde: 'Hayır' },
       { kod: 'JJ-64', slug: 'jj-64', anlam: 'Baca gazı sıcaklık sensörü hatası', evde: 'Hayır' },
+      { kod: '8H-67', slug: '8h-67', anlam: 'Gidiş suyu sensörü montaj hatası', evde: 'Hayır' },
+      { kod: '8H-68', slug: '8h-68', anlam: 'Dönüş suyu sensörü montaj hatası', evde: 'Hayır' },
+      { kod: 'E1-74', slug: 'e1-74', anlam: 'Elektronik kart (ADC) hatası', evde: 'Hayır' },
+      { kod: 'J6-20', slug: 'j6-20', anlam: 'Dönüş suyu sıcaklığı yüksek', evde: 'Hayır' },
+      { kod: 'J6-64', slug: 'j6-64', anlam: 'Sensör sapma testi bekleniyor', evde: 'Hayır' },
+      { kod: 'J6-65', slug: 'j6-65', anlam: 'Sensör sapma testi başarısız', evde: 'Hayır' },
+      { kod: 'J6-66', slug: 'j6-66', anlam: 'Sensör çatlak testi başarısız', evde: 'Hayır' },
     ],
   },
   {
@@ -522,6 +709,23 @@ export const MARKALAR: Marka[] = [
     kaynaklar: [
       { ad: 'Protherm Puma Condens kullanma kılavuzu (PDF, İspanyolca baskı)', url: 'https://termicasoliva.com/wp-content/uploads/2025/01/manual-de-usuario-caldera-puma.pdf' },
     ],
+    guncelleme: '2026-12-09',
+    semboller: {
+      baslik: 'Protherm kombi ekranındaki semboller ne anlama gelir?',
+      giris: 'Protherm Puma Condens gibi modellerde ekrandaki semboller kombinin o anda ne yaptığını gösterir. Sembolün yanıp sönmesi o işin o anda yapıldığı anlamına gelir.',
+      liste: [
+        { ikon: 'alev', ad: 'Brülör sembolü', anlam: 'Brülör çalışıyor.' },
+        { ikon: 'radyator', ad: 'Kalorifer sembolü', anlam: 'Sabitse kalorifer ayarı gösteriliyor; yanıp sönüyorsa kalorifer talebi var ve kombi çalışıyor.' },
+        { ikon: 'musluk', ad: 'Sıcak su sembolü', anlam: 'Sabitse sıcak su ayarı gösteriliyor; yanıp sönüyorsa sıcak su çekiliyor.' },
+        { ikon: 'basinc', ad: 'Basınç sembolü', anlam: 'Yanıp sönerken ekranda tesisatın o anki basıncı gösterilir. Önerilen değer 1,0–1,4 bar.' },
+        { ikon: 'uyari', ad: 'Hata uyarısı', anlam: 'Bir arıza var; ekranda F. ile başlayan kod görünür.' }
+      ],
+      mesajlar: [
+        { mesaj: 'oF', anlam: 'Kalorifer kapalı.' },
+        { mesaj: 'rE', anlam: 'Reset denemesi. 5 başarısız denemeden sonra hızlı yanıp söner; yetkili servisi arayın.' }
+      ],
+      kaynak: 'Protherm Puma Condens kullanma kılavuzu.',
+    },
     kodlar: [
       { kod: 'F.28', slug: 'f28', anlam: 'Ateşleme başarısız: üç denemeden sonra kombi kilitlendi', evde: 'Kısmen', cozum: ateslemeAdim('Açma-kapama tuşunu 3 saniyeden uzun basılı tutun.') },
       { kod: 'F.22', slug: 'f22', anlam: 'Tesisat basıncı düşük, ısıtma sisteminde yeterli su yok', evde: 'Evet', cozum: basincDusuk('1,0–1,4') },
@@ -538,6 +742,30 @@ export const MARKALAR: Marka[] = [
     kaynaklar: [
       { ad: 'Ariston Clas One / Clas Net One kullanma kılavuzu (PDF, İngilizce)', url: 'https://www.appliancesdirect.co.uk/files/pdf/ClasOne38%20-%20User%20Manual.pdf' },
     ],
+    guncelleme: '2026-12-09',
+    semboller: {
+      baslik: 'Ariston kombi ekranındaki semboller ne anlama gelir?',
+      giris: 'Ariston Clas One gibi modellerde ekranda kombinin modunu ve durumunu gösteren semboller vardır. Bir arıza olduğunda hata kodu yanıp söner ve ilgili sembol görünür.',
+      liste: [
+        { ikon: 'anahtar', ad: 'Teknik servis sembolü', anlam: 'Servis gerekiyor.' },
+        { ikon: 'alev', ad: 'Alev sembolü', anlam: 'Brülör yanıyor; altındaki çizgiler kullanılan gücü gösterir.' },
+        { ikon: 'radyator', ad: 'Kalorifer sembolü', anlam: 'Kalorifer seçili ya da şu anda çalışıyor.' },
+        { ikon: 'musluk', ad: 'Sıcak su sembolü', anlam: 'Sıcak su seçili ya da şu anda çalışıyor.' },
+        { ikon: 'konfor', ad: 'Sıcak su konfor', anlam: 'Sıcak su konfor işlevi açık.' },
+        { ikon: 'kar', ad: 'Donma koruması', anlam: 'Donma koruması çalışıyor; kombi kapalıyken de görünebilir.' },
+        { ikon: 'eco', ad: 'Yüksek verimli çalışma', anlam: 'Kombi düşük kalorifer suyu sıcaklığıyla verimli çalışıyor.' },
+        { ikon: 'reset', ad: 'RESET’e basın', anlam: 'Kombi kilitlenmiş; RESET tuşuna basılması gerekiyor.' },
+        { ikon: 'uyari', ad: 'Hata sinyali', anlam: 'Ekranda bir hata kodu var.' }
+      ],
+      mesajlar: [
+        { mesaj: 'WINTER', anlam: 'Kalorifer ve sıcak su açık.' },
+        { mesaj: 'SUMMER', anlam: 'Yalnızca sıcak su.' },
+        { mesaj: 'ONLY HEATING', anlam: 'Yalnızca kalorifer.' },
+        { mesaj: 'COMFORT', anlam: 'Sıcak su konfor işlevi açık.' },
+        { mesaj: 'PURGE', anlam: 'Su doldurma işlemi sırasında görünür (MODE tuşu 5 saniye).' }
+      ],
+      kaynak: 'Ariston Clas One kullanma kılavuzu. Kılavuza göre 15 dakikada en fazla 5 kez reset yapılabilir.',
+    },
     kodlar: [
       { kod: '501', slug: '501', anlam: 'Alev algılanmadı; kombi ateşleme yaptı ama yanma gerçekleşmedi', evde: 'Kısmen', cozum: ateslemeAdim('RESET tuşuna bir kez basın.') },
       { kod: '108', slug: '108', anlam: 'Tesisat su basıncı yetersiz; su eklenmesi gerekiyor', evde: 'Evet', cozum: basincDusuk('1–1,5', 'Basınç düzelince gerekirse RESET tuşuna basın.') },
