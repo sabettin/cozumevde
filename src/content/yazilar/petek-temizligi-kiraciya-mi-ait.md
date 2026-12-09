@@ -14,6 +14,7 @@ category: tasarruf
 date: 2026-12-09T13:00
 updated: 2026-12-09
 draft: false
+image: /images/1petek temizliği.jpg
 imageAlt: Kiralık bir evde kalorifer peteği ve kira sözleşmesi
 imageType: stok
 shortAnswer: >-
