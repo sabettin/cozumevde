@@ -1,56 +1,58 @@
 ---
-title: "Petek Temizliği Gerekli mi? Evde 10 Dakikada Kendiniz Anlayın"
+title: Petek Temizliği Gerekli mi? Evde 10 Dakikada Kendiniz Anlayın
 slug: petek-temizligi-gerekli-mi
 description: >-
   Petek temizliği gerekli mi, yoksa sorun başka yerde mi? Peteğin üstü sıcak
-  altı soğuksa ne anlama gelir, evde 10 dakikalık kontrol nasıl yapılır,
-  hangi belirtide usta çağırmak gerekir, adım adım anlattık.
-seoTitle: "Petek Temizliği Gerekli mi? 10 Dakikalık Ev Testi"
+  altı soğuksa ne anlama gelir, evde 10 dakikalık kontrol nasıl yapılır, hangi
+  belirtide usta çağırmak gerekir, adım adım anlattık.
+seoTitle: Petek Temizliği Gerekli mi? 10 Dakikalık Ev Testi
 seoDescription: >-
-  Peteğin altı soğuk, üstü sıcaksa temizlik gerekir; üstü soğuksa sorun
-  havadır. Evde 10 dakikada yapılan kontrolle petek temizliğine gerek olup
-  olmadığını öğrenin.
+  Peteğin altı soğuk, üstü sıcaksa temizlik gerekir; üstü soğuksa sorun havadır.
+  Evde 10 dakikada yapılan kontrolle petek temizliğine gerek olup olmadığını
+  öğrenin.
 category: tasarruf
 date: 2026-12-09T10:00
-draft: true
-imageAlt: Kalorifer peteğinin üst ve alt kısmına elle dokunarak sıcaklık kontrolü
+updated: 2026-12-09
+draft: false
+image: /images/1petek1.jpg
+imageAlt: Kalorifer peteğinin karşıdan görüntüsü
 imageType: stok
 shortAnswer: >-
-  Her ev için her yıl gerekli değil. Kombi 20 dakika çalıştıktan sonra
-  peteğin üstü sıcak ama alt yarısı belirgin şekilde soğuksa, peteğin dibinde
-  çamur ve tortu birikmiştir ve temizlik gerekir. Peteğin üstü soğuk altı
-  sıcaksa sorun havadır, temizliğe gerek yoktur, havasını almak yeter. Bütün
-  petekler eşit ve iyi ısınıyorsa ve son temizliğin üzerinden 2-3 yıl
-  geçmediyse beklemek mantıklıdır.
+  Her ev için her yıl gerekli değil. Kombi 20 dakika çalıştıktan sonra peteğin
+  üstü sıcak ama alt yarısı belirgin şekilde soğuksa, peteğin dibinde çamur ve
+  tortu birikmiştir ve temizlik gerekir. Peteğin üstü soğuk altı sıcaksa sorun
+  havadır, temizliğe gerek yoktur, havasını almak yeter. Bütün petekler eşit ve
+  iyi ısınıyorsa ve son temizliğin üzerinden 2-3 yıl geçmediyse beklemek
+  mantıklıdır.
+featured: true
+popular: true
 faq:
   - q: Petekler iyi ısınıyorsa yine de temizlik yaptırmalı mıyım?
     a: >-
       Hemen gerekmez. Bütün petekler üstten alta eşit ısınıyor, kombi sık
-      çalışıp durmuyor ve faturada açıklanamayan bir artış yoksa son
-      temizlikten itibaren 2-3 yıl beklenebilir. Tesisat demir boruluysa ya da
-      bölgenizde su çok kireçliyse bu süre bir yıla iner.
+      çalışıp durmuyor ve faturada açıklanamayan bir artış yoksa son temizlikten
+      itibaren 2-3 yıl beklenebilir. Tesisat demir boruluysa ya da bölgenizde su
+      çok kireçliyse bu süre bir yıla iner.
   - q: Peteğin sadece bir köşesi soğuksa temizlik gerekir mi?
     a: >-
-      Alt köşelerden biri ya da alt kenar boyunca soğukluk tortuyu gösterir.
-      Üst köşe ya da üst kenar soğuksa bu havadır. Yan tarafta, giriş
-      vanasından uzak köşe soğuksa önce vananın tam açık olduğunu kontrol
-      edin.
+      Alt köşelerden biri ya da alt kenar boyunca soğukluk tortuyu gösterir. Üst
+      köşe ya da üst kenar soğuksa bu havadır. Yan tarafta, giriş vanasından
+      uzak köşe soğuksa önce vananın tam açık olduğunu kontrol edin.
   - q: Sadece bir petek ısınmıyorsa bütün tesisat temizlenmeli mi?
     a: >-
       Çoğu zaman tek petekteki sorun o peteğin vanasından ya da havasından
-      kaynaklanır. Birden fazla petekte alt kısım soğuksa tortu bütün
-      tesisata yayılmıştır ve tek peteği değil, tüm sistemi temizletmek
-      gerekir.
+      kaynaklanır. Birden fazla petekte alt kısım soğuksa tortu bütün tesisata
+      yayılmıştır ve tek peteği değil, tüm sistemi temizletmek gerekir.
   - q: Petek temizliği yaptırmazsam ne olur?
     a: >-
       Tortu birikmeye devam ettikçe petekler daha az ısı verir, siz de kombiyi
       daha yükseğe alırsınız. Bu hem gaz tüketimini artırır hem de çamurun
-      kombinin pompasına ve eşanjörüne gitmesine yol açar. İleri durumda
-      kombide hata kodları ve pahalı parça değişimleri görülebilir.
+      kombinin pompasına ve eşanjörüne gitmesine yol açar. İleri durumda kombide
+      hata kodları ve pahalı parça değişimleri görülebilir.
 ---
 "Petek temizliği yaptırsam mı?" sorusunun cevabı çoğu zaman evin içinde, ellerinizin altında. Her kış başında usta çağırmak zorunda değilsiniz; ama gerçekten gerektiği hâlde ertelemek de hem faturayı hem kombiyi yorar. Aşağıdaki 10 dakikalık kontrolle kararı kendiniz verebilirsiniz.
 
-<!-- KENDİ CÜMLEN: Kendi evinde petekleri ilk kez nasıl kontrol ettiğini ya da ne fark ettiğini 1-2 cümleyle ekle. -->
+Lakin uzun süredir petek temizliği yaptırmadıysanız ve geçmiş dönemlere göre kombiyi aynı derecede yakmanıza rağmen gerekli ısıyı alamadığınızı düşünüyorsanız peteklerinize baktırmanın vakti gelmiş olabilir. 
 
 ## Petek temizliği tam olarak neyi temizler?
 
@@ -76,12 +78,12 @@ Bu kontrolü havaların soğuk olduğu, kombinin zaten çalıştığı bir gün 
 
 Elinizle ayırt etmekte zorlanırsanız market ve yapı marketlerde satılan temassız (kızılötesi) termometre işinizi kolaylaştırır. Üst ve alt arasında **10-15 dereceden fazla** fark varsa bu belirgin bir farktır.
 
-<!-- KENDİ CÜMLEN: Kontrolü yaptığında hangi peteklerde ne gördüğünü 1-2 cümleyle ekle. -->
+Sırf kontrol amaçlı baktığım peteklerde de üst bölümünün sıcak alt bölümünün soğuk olduğuna pek çok kez rastladım. Ev sahiplerine sorduğumda da uzun zamandır petek temizliği yaptırmadıklarını veya havasını aldırmadıklarını dile getirdiler. 
 
 ## Sonuçlar ne anlama geliyor?
 
 | Ne gördünüz? | Muhtemel neden | Ne yapmalı? |
-|---|---|---|
+| ----------------------------------------------- | ------------------------------------------------- | --------------------------------------- |
 | Üst sıcak, **alt kısım soğuk** | Dipte çamur ve tortu birikmiş | Petek temizliği gerekli |
 | **Üst kısım soğuk**, alt sıcak | Peteğin içinde hava var | Havasını alın, temizliğe gerek yok |
 | Petek baştan sona **soğuk** | Vana kapalı ya da tıkalı, ya da su gelmiyor | Vanayı kontrol edin, sonra usta |
@@ -128,7 +130,7 @@ Bunların hepsi yerindeyse ve petekler hâlâ alttan soğuksa sorunun büyük ih
 - **Kiradaysanız:** Masrafı kimin ödeyeceğini [petek temizliği kiracıya mı ait](/petek-temizligi-kiraciya-mi-ait/) yazısında açıkladık.
 - **Zamanlamayı iyi seçin:** En uygun dönem ısınma sezonundan önceki eylül-ekim aylarıdır. Kışın da yapılabilir; işlem birkaç saat sürer ve ev o süre içinde ısınmaz.
 
-<!-- KENDİ CÜMLEN: Temizlik yaptırıp yaptırmama konusunda kendi kararını ya da tavsiyeni 1-2 cümleyle ekle. -->
+Her sene olmasa da birkaç sene de petek temizliği yaptırılması gerektiğini düşünüyorum. Ayrıca her kış başlangıcında peteklerin havasının alınması doğru olacaktır. Çünkü kış döneminde petekler aralıksız yanacağından dolayı ısınma verimini en üst düzeye çıkarmak doğru olacaktır.
 
 ## Kısaca
 
