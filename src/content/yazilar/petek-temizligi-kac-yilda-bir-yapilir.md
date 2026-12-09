@@ -1,53 +1,57 @@
 ---
-title: "Petek Temizliği Kaç Yılda Bir Yapılır? Evinize Göre Doğru Aralık"
+title: Petek Temizliği Kaç Yılda Bir Yapılır? Evinize Göre Doğru Aralık
 slug: petek-temizligi-kac-yilda-bir-yapilir
 description: >-
-  Petek temizliği kaç yılda bir yapılmalı? Kombili ve merkezi sistemde,
-  eski ve yeni tesisatta, kireçli su bölgelerinde önerilen aralıklar; hangi
-  ayda yaptırmak en mantıklı ve temizliği daha seyrek yaptırmanın yolları.
-seoTitle: "Petek Temizliği Kaç Yılda Bir Yapılır? (Tablo)"
+  Petek temizliği kaç yılda bir yapılmalı? Kombili ve merkezi sistemde, eski ve
+  yeni tesisatta, kireçli su bölgelerinde önerilen aralıklar; hangi ayda
+  yaptırmak en mantıklı ve temizliği daha seyrek yaptırmanın yolları.
+seoTitle: Petek Temizliği Kaç Yılda Bir Yapılır? (Tablo)
 seoDescription: >-
-  Kombili evlerde petek temizliği genelde 2-3 yılda bir yapılır. Eski
-  tesisatta her yıl, yeni plastik borulu sistemde 3-5 yılda bir yeterli
-  olabilir. Evinize uygun aralığı tablodan bulun.
+  Kombili evlerde petek temizliği genelde 2-3 yılda bir yapılır. Eski tesisatta
+  her yıl, yeni plastik borulu sistemde 3-5 yılda bir yeterli olabilir. Evinize
+  uygun aralığı tablodan bulun.
 category: bakim-onarim
 date: 2026-12-09T16:00
-draft: true
-imageAlt: Takvim ve kalorifer peteği, periyodik bakım zamanı
+updated: 2026-12-09
+draft: false
+image: /images/1ppetek temizliği.jpg
+imageAlt: Kalorifer peteği, periyodik bakım zamanı
 imageType: stok
 shortAnswer: >-
-  Kombili evlerde petek temizliği genellikle 2-3 yılda bir yapılır. Demir
-  borulu eski binalarda ve kireçli su bölgelerinde bu aralık bir yıla
-  iner; plastik borulu, yeni ve koruyucu (inhibitör) eklenmiş tesisatlarda
-  3-5 yıla kadar uzayabilir. Takvimden çok peteklerin durumuna bakmak
-  gerekir: petekler alttan soğumaya başladıysa zaman gelmiştir. En uygun
-  dönem ısınma sezonundan önceki eylül-ekim aylarıdır.
+  Kombili evlerde petek temizliği genellikle 2-3 yılda bir yapılır. Demir borulu
+  eski binalarda ve kireçli su bölgelerinde bu aralık bir yıla iner; plastik
+  borulu, yeni ve koruyucu (inhibitör) eklenmiş tesisatlarda 3-5 yıla kadar
+  uzayabilir. Takvimden çok peteklerin durumuna bakmak gerekir: petekler alttan
+  soğumaya başladıysa zaman gelmiştir. En uygun dönem ısınma sezonundan önceki
+  eylül-ekim aylarıdır.
+featured: true
+popular: true
 faq:
   - q: Her yıl petek temizliği yaptırmak zararlı mı?
     a: >-
-      Doğru kimyasalla yapıldığında zararlı değildir ama çoğu ev için
-      gereksiz bir masraftır. Her yıl temizlik sadece eski, demir borulu ve
-      tortu yapmaya yatkın tesisatlarda mantıklıdır.
+      Doğru kimyasalla yapıldığında zararlı değildir ama çoğu ev için gereksiz
+      bir masraftır. Her yıl temizlik sadece eski, demir borulu ve tortu yapmaya
+      yatkın tesisatlarda mantıklıdır.
   - q: Yeni taşındığım evde petek temizliği yaptırmalı mıyım?
     a: >-
-      Önceki temizliğin ne zaman yapıldığını bilmiyorsanız ilk kış
-      peteklerin ısınmasını kontrol edin. Petekler alttan soğuksa ya da
-      hava alma vanasından koyu su geliyorsa temizlik yaptırın; ardından
-      kendi takviminizi başlatırsınız.
+      Önceki temizliğin ne zaman yapıldığını bilmiyorsanız ilk kış peteklerin
+      ısınmasını kontrol edin. Petekler alttan soğuksa ya da hava alma
+      vanasından koyu su geliyorsa temizlik yaptırın; ardından kendi takviminizi
+      başlatırsınız.
   - q: Kışın ortasında petek temizliği yapılır mı?
     a: >-
-      Yapılır. İşlem birkaç saat sürer ve o sürede ev ısınmaz, ama
-      peteklerin yarısı ısı vermiyorsa kışı böyle geçirmekten iyidir.
-      Ustalar kış ortasında yoğun olduğu için randevu biraz gecikebilir.
+      Yapılır. İşlem birkaç saat sürer ve o sürede ev ısınmaz, ama peteklerin
+      yarısı ısı vermiyorsa kışı böyle geçirmekten iyidir. Ustalar kış ortasında
+      yoğun olduğu için randevu biraz gecikebilir.
   - q: Kombi bakımı ile petek temizliği aynı sıklıkta mı yapılmalı?
     a: >-
       Hayır. Kombi bakımı güvenlik ve verim için her yıl önerilir. Petek
-      temizliği ise tesisatın durumuna göre 2-3 yılda bir yeterlidir.
-      Temizlik yılında ikisini aynı gün yaptırmak masrafı azaltır.
+      temizliği ise tesisatın durumuna göre 2-3 yılda bir yeterlidir. Temizlik
+      yılında ikisini aynı gün yaptırmak masrafı azaltır.
 ---
 "Petek temizliği her yıl mı yapılmalı?" sorusuna ustalardan bile farklı cevaplar gelir. Bunun nedeni, doğru aralığın evden eve gerçekten değişmesi. Bir apartman dairesinde 4 yılda bir yeterli olan temizlik, eski bir müstakil evde her yıl gerekebilir. Aşağıda evinize uygun aralığı bulmanız için ölçüleri tek tek açıkladık.
 
-<!-- KENDİ CÜMLEN: Kendi evinde petek temizliğini en son ne zaman yaptırdığını ya da kaç yılda bir yaptırdığını 1-2 cümleyle ekle. -->
+Peteklerin düzenli olarak temizlenmesi geniş zamana yayıldığında faturaya olumlu olarak etki edecektir. Biriken tortu vb. şeyler peteğin tam güçle ısıtma yapmasına engel olacağından dolayı düzenli aralıklarla temizletmek uygun olacaktır.
 
 ## Genel kural: 2-3 yılda bir
 
@@ -58,7 +62,7 @@ Ama bu bir ortalama. Aralığı kısaltan ve uzatan etkenleri bilmek, hem gereks
 ## Evinize göre önerilen aralık
 
 | Evin durumu | Önerilen aralık |
-|---|---|
+| -------------------------------------------------------------------- | ------------------------------------------------------ |
 | Eski bina, demir boru, döküm ya da eski çelik petek | Her yıl kontrol, genellikle 1-2 yılda bir temizlik |
 | Ortalama daire, karışık boru, panel petek | 2-3 yılda bir |
 | Yeni tesisat, plastik (PPRC/PEX) boru, koruyucu (inhibitör) eklenmiş | 3-5 yılda bir |
@@ -99,7 +103,9 @@ Bu kontrolün ayrıntılı hâlini ve diğer belirtileri [petek temizliği gerek
 - **İkinci seçenek: nisan-mayıs.** Sezon sonunda yapılan temizlik, tortunun yaz boyunca tesisatta durmasını önler ve fiyatlar genelde daha uygundur.
 - **Kış ortası:** Mümkün ama ev birkaç saat ısınmaz, randevu bulmak zorlaşır ve fiyatlar üst sınıra yaklaşır.
 
-<!-- KENDİ CÜMLEN: Hangi ayda yaptırmanın sana daha uygun geldiğini ya da deneyimini 1-2 cümleyle ekle. -->
+Kış dönemi başlangıcında yaptırmak en uygun seçenek olacaktır. Zira ustalar işlerin henüz yoğunlaşmadığı dönemde olacaktır hem işinizin hızlıca yapılması hem de uygun fiyatla yaptırmanız açısından tercih edilebilir. 
+
+İkinci dönem ise yaz dönemi olacaktır, kombinin kapalı olduğu bu dönemde ısıtma ihtiyacı olmayacağından dolayı petek temizliği yapılabilir ve kışa hazır girilebilir. 
 
 ## Temizlik yılını kaçırmamak için basit bir yöntem
 
