@@ -21,11 +21,13 @@ const artis = (yeni: number, eski: number) => Math.round(((yeni - eski) / eski) 
 const o = ornek(ara);
 const ilde = ek(i.il, 'de'), ile = ek(i.il, 'e');
 const yil = i.aylik.reduce((a, b) => a + b, 0);
-const title = `${i.il} Aralık Ayı Doğalgaz Limiti 2026: ${tr(ara)} m³`;
-const desc = `${i.il} aralık ayı doğalgaz limiti 2026: ${tr(ara)} m³, günde ortalama ${tr(gAra)} m³. Aşarsanız ayın tamamı Kademe-2'den faturalanır. Ocak limiti, hesaplama aracı ve örnek fatura burada.`;
+const title = `${i.il} Doğalgaz Limiti ve Kademeleri Aralık 2026: ${tr(ara)} m³`;
+const desc = `${i.il} aralık ayı doğalgaz limiti (kademe sınırı) 2026: ${tr(ara)} m³, günde ortalama ${tr(gAra)} m³. Aşarsanız ayın tamamı Kademe-2'den faturalanır. Ocak limiti, hesaplama aracı ve örnek fatura burada.`;
 const faq = [
   { q: `${i.il} aralık ayı doğalgaz limiti kaç m³?`, a: `${i.il} için Aralık 2026 doğalgaz kademe limiti ${tr(ara)} Sm³, günlük limit ${tr(gAra)} Sm³. Bu miktarı aşmayan konutların Aralık tüketiminin tamamı Kademe-1 fiyatından faturalanır.` },
   { q: `${i.il} Kasım ayı doğalgaz limiti ne kadar?`, a: `${i.il} için Kasım 2026 limiti ${tr(kas)} Sm³ (günlük ${tr(gKas)} Sm³). BOTAŞ 30 Ekim 2026'da Kasım limitini ${tr(i.eski[0])} Sm³'ten ${tr(kas)} Sm³'e güncelledi.` },
+  { q: `${i.il} doğalgaz kademeleri nedir, kademe sınırı kaç m³?`, a: `${ilde} konutlarda iki kademe var. Aralık 2026'da aylık ${tr(ara)} Sm³'e kadar tüketim Kademe-1 (BOTAŞ fiyatı ${tr(KADEME_FIYAT.k1, 3)} TL/Sm³), bu sınırı aşan konutların o ayki tüketiminin tamamı Kademe-2 (${tr(KADEME_FIYAT.k2, 0)} TL/Sm³) fiyatından faturalanır. Kademe sınırı her ay değişir; Kasım'da ${tr(kas)} Sm³, Ocak'ta ${tr(i.aylik[0])} Sm³.` },
+  { q: `${i.il} doğalgaz kotası ne kadar?`, a: `Halk arasında "doğalgaz kotası" ya da "doğalgaz sınırı" denen değer, BOTAŞ'ın kademe limitidir. ${i.il} için Aralık 2026 kotası ${tr(ara)} Sm³, yani günde ortalama ${tr(gAra)} Sm³. Kota aşılınca gaz kesilmez, yalnızca o ayın tamamı daha pahalı Kademe-2'den faturalanır.` },
   { q: `${ilde} limiti aşarsam ne olur?`, a: `O ayın tüketiminin tamamı Kademe-2 fiyatından faturalanır. Örneğin Aralık'ta ${o.ust} Sm³ kullanan bir hanenin BOTAŞ payı Kademe-1'de yaklaşık ${tr(o.ustK1, 0)} TL iken, limit aşıldığı için yaklaşık ${tr(o.ustBedel, 0)} TL olur.` },
   { q: `${i.il} Ocak ayı doğalgaz limiti ne kadar olacak?`, a: `BOTAŞ'ın Nisan 2026 tablosunda ${i.il} için Ocak limiti ${tr(i.aylik[0])} Sm³ (günlük ${tr(gOca)} Sm³). BOTAŞ, Kasım ve Aralık için yaptığı gibi Ocak limitini de güncelleyebilir; güncelleme açıklanırsa bu sayfa yenilenir.` },
 ];
@@ -38,11 +40,11 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title={`${i.il} Aralık Ayı Doğalgaz Limiti 2026 Kaç m³?`} seoTitle={title} description={desc} image={`/og/dogalgaz/${i.slug}.png`} schema={schema}>
+<Base title={`${i.il} Aralık Ayı Doğalgaz Limiti ve Kademeleri 2026`} seoTitle={title} description={desc} image={`/og/dogalgaz/${i.slug}.png`} schema={schema}>
 <div class="dg">
 <nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href="/dogalgaz-limitleri/">Doğalgaz limitleri</a><span>›</span><span>{i.il}</span></nav>
-<h1>{i.il} Aralık Ayı Doğalgaz Limiti 2026 Kaç m³?</h1>
-<p class="lead">{ilde} konutlar için doğalgaz kademe limiti Aralık 2026'da <strong>{tr(ara)} Sm³</strong>, Kasım 2026'da <strong>{tr(kas)} Sm³</strong>. Aşağıda 12 aylık tabloyu, günlük limitleri ve faturanızla limit hesaplamayı bulabilirsiniz.</p>
+<h1>{i.il} Aralık Ayı Doğalgaz Limiti ve Kademeleri 2026</h1>
+<p class="lead">{ilde} konutlar için doğalgaz kademe limiti (halk arasında doğalgaz kotası) Aralık 2026'da <strong>{tr(ara)} Sm³</strong>, Kasım 2026'da <strong>{tr(kas)} Sm³</strong>. Aşağıda 12 aylık tabloyu, günlük limitleri ve faturanızla limit hesaplamayı bulabilirsiniz.</p>
 <p class="meta">Son güncelleme: <time datetime={guncel.toISOString()}>{trDate(guncel)}</time> · Kaynak: BOTAŞ</p>
 
 <div class="dg-kartlar">

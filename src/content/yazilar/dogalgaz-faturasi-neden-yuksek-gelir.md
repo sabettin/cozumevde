@@ -72,7 +72,7 @@ Geçen ayla ya da geçen kışla kıyaslarken faturadaki **tutara** değil, **t�
 
 BOTAŞ'ın vergisiz konut fiyatı Kademe-1 için metreküp başına 10,625 TL, Kademe-2 için 18 TL olarak açıklandı; yani Kademe-2 yaklaşık %69 daha pahalı. Vergiler ve dağıtım bedeli eklendiğinde faturaya yansıyan fiyat ile göre değişir; basındaki hesaplamalarda bu fark metreküp başına yaklaşık 17,9 TL'ye karşı 26,7 TL olarak verildi. Fiyatlar dönem dönem güncellenebileceği için kesin değer için faturanıza bakın. Uygulanan kademe genellikle faturada belirtilir.
 
-BOTAŞ, kasım ve aralık 2026 limitlerini yükseltti. Örnek olarak aralık ayı limitleri İstanbul'da 259,35 m³, Ankara'da 420 m³, İzmir'de 196,23 m³. Limitler aydan aya ve ilden ile değiştiği için kendi ilinizin güncel değerini BOTAŞ'ın yayımladığı tablodan ya da dağıtım şirketinizden kontrol edin. Kademede kalmanın yolları için [Doğalgaz Kademe Sınırını Aşmamak İçin Ne Yapmalı?](/dogalgaz-kademe-sinirini-asmamak-icin-ne-yapmali/) yazımıza bakın.
+BOTAŞ, kasım ve aralık 2026 limitlerini yükseltti. Örnek olarak aralık ayı limitleri [İstanbul'da 259,35 m³](/dogalgaz-limitleri/istanbul/), [Ankara'da 420 m³](/dogalgaz-limitleri/ankara/), [İzmir'de 196,23 m³](/dogalgaz-limitleri/izmir/). Limitler aydan aya ve ilden ile değiştiği için kendi ilinizin güncel değerini [81 ilin doğalgaz limitleri tablosundan](/dogalgaz-limitleri/) kontrol edin. Kademede kalmanın yolları için [Doğalgaz Kademe Sınırını Aşmamak İçin Ne Yapmalı?](/dogalgaz-kademe-sinirini-asmamak-icin-ne-yapmali/) yazımıza bakın.
 
 ### 2. Okuma dönemi iki aya yayıldı
 

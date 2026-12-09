@@ -111,7 +111,7 @@ Modern kombilerin çoğunda **donma koruması** bulunur. Ortam çok soğuduğund
 
 ## Kademe sınırına etkisi
 
-Kademeli tarifede ilinizin aylık limitini aşarsanız o dönemin tamamı daha pahalı fiyattan faturalanır. Limite yakın tüketen evlerde her gece 2-3 derece kısmak, ay sonunda Kademe-1'de kalmanın en kolay yollarından biridir. Ayrıntılar: [Doğalgaz Kademe Sınırını Aşmamak İçin Ne Yapmalı?](/dogalgaz-kademe-sinirini-asmamak-icin-ne-yapmali/) ve [Doğalgaz Faturası Neden Yüksek Gelir?](/dogalgaz-faturasi-neden-yuksek-gelir/)
+Kademeli tarifede [ilinizin aylık limitini](/dogalgaz-limitleri/) aşarsanız o dönemin tamamı daha pahalı fiyattan faturalanır. Limite yakın tüketen evlerde her gece 2-3 derece kısmak, ay sonunda Kademe-1'de kalmanın en kolay yollarından biridir. Ayrıntılar: [Doğalgaz Kademe Sınırını Aşmamak İçin Ne Yapmalı?](/dogalgaz-kademe-sinirini-asmamak-icin-ne-yapmali/) ve [Doğalgaz Faturası Neden Yüksek Gelir?](/dogalgaz-faturasi-neden-yuksek-gelir/)
 
 ## Gündüz evde kimse yoksa
 

@@ -53,7 +53,7 @@ Bu bilgi, doğalgazla elektrikli ısıtmayı karşılaştırırken işe yarar. K
 
 | Kademe | Ne zaman uygulanır? |
 |---|---|
-| Kademe-1 | Aylık tüketim, ilinizin o ayki limitinin altındaysa |
+| Kademe-1 | Aylık tüketim, [ilinizin o ayki limitinin](/dogalgaz-limitleri/) altındaysa |
 | Kademe-2 | Limit aşılırsa, o ayın **tüm** tüketimine |
 
 Örneğin Nisan 2026 tarifesiyle Ankara'da Kademe-1 metreküp fiyatı yaklaşık 16,8 TL, Kademe-2 yaklaşık 25,7 TL olarak açıklandı. Nihai fiyat dağıtım bölgesine göre değişir ve tarifeler güncellenebilir; kendi hesabınız için **faturanızdaki birim fiyatı** kullanın.

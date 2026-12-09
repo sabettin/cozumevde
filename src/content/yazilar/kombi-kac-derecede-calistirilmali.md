@@ -131,6 +131,6 @@ Termostatı olan odadaki peteğin vanasını kısmayın; aksi halde o oda hiç �
 
 ## Kademeye dikkat
 
-Kademeli tarifede ilinizin aylık limitini aşarsanız o dönemin tamamı daha pahalı fiyattan faturalanır. Kış ortasında doğru kombi ayarı, faturanın kademeye takılıp takılmayacağını belirleyebilir. Ayrıntılar için [Doğalgaz Faturası Neden Yüksek Gelir?](/dogalgaz-faturasi-neden-yuksek-gelir/) ve [Doğalgaz Kademe Sınırını Aşmamak İçin Ne Yapmalı?](/dogalgaz-kademe-sinirini-asmamak-icin-ne-yapmali/) yazılarımıza bakın.
+Kademeli tarifede [ilinizin aylık limitini](/dogalgaz-limitleri/) aşarsanız o dönemin tamamı daha pahalı fiyattan faturalanır. Kış ortasında doğru kombi ayarı, faturanın kademeye takılıp takılmayacağını belirleyebilir. Ayrıntılar için [Doğalgaz Faturası Neden Yüksek Gelir?](/dogalgaz-faturasi-neden-yuksek-gelir/) ve [Doğalgaz Kademe Sınırını Aşmamak İçin Ne Yapmalı?](/dogalgaz-kademe-sinirini-asmamak-icin-ne-yapmali/) yazılarımıza bakın.
 
 **Kısa özet:** Yoğuşmalı kombide petek suyu 45-55 °C, salon 20-21 °C, yatak odası 18-20 °C, sıcak su 40-45 °C. Gece kapatmak yerine 2-4 derece düşürün ve yılda bir bakım yaptırın.
