@@ -16,7 +16,7 @@ const faq = [
   ...(enCok.length ? [{ q: `${m.marka} kombide en çok görülen hata kodları ne demek?`, a: enCok.map((k) => `${k.kod.replace(/\./g, '')}: ${k.anlam}.`).join(' ') }] : []),
   { q: `${m.marka} kombi basıncı kaç bar olmalı?`, a: m.basinc },
   { q: `${m.marka} kombi nasıl resetlenir?`, a: m.reset },
-  ...(m.semboller ? [{ q: `${m.marka} kombi ekranındaki semboller ne anlama gelir?`, a: m.semboller.liste.map((x) => `${x.ad}: ${x.anlam}`).join(' ') }] : []),
+  ...(m.semboller ? [{ q: `${m.marka} kombi ekranındaki semboller ne anlama gelir?`, a: (m.semboller.liste.length ? m.semboller.liste.map((x) => `${x.ad}: ${x.anlam}`) : (m.semboller.mesajlar ?? []).map((x) => `${x.mesaj}: ${x.anlam}`)).join(' ') }] : []),
   ...(m.kodlar.some((k) => k.diger) ? [{ q: `${m.marka} kombide aynı hata neden farklı kodla görünüyor?`, a: m.kodNotu ?? '' }] : []),
 ];
 const schema = [
@@ -53,14 +53,14 @@ const schema = [
 {m.semboller && <section class="sec" id="semboller">
 <h2>{m.semboller.baslik}</h2>
 <p>{m.semboller.giris}</p>
-<div class="k-sembol">
+{m.semboller.liste.length > 0 && <div class="k-sembol">
 {m.semboller.liste.map((x) => <div class="k-sembol-kart"><KombiIkon ad={x.ikon} /><div><b>{x.ad}</b><p>{x.anlam}</p></div></div>)}
-</div>
+</div>}
 {m.semboller.mesajlar && <div class="dg-tablo"><table>
 <thead><tr><th>Ekranda</th><th>Ne demek?</th></tr></thead>
 <tbody>{m.semboller.mesajlar.map((x) => <tr><td><b>{x.mesaj}</b></td><td style="white-space:normal">{x.anlam}</td></tr>)}</tbody>
 </table></div>}
-<p class="meta">Kaynak: {m.semboller.kaynak} İkonlar temsilîdir; kombinizdeki çizim biraz farklı olabilir.</p>
+<p class="meta">Kaynak: {m.semboller.kaynak}{m.semboller.liste.length > 0 && ' İkonlar temsilîdir; kombinizdeki çizim biraz farklı olabilir.'}</p>
 </section>}
 
 <div class="prose">
