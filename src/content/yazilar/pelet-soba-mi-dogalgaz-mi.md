@@ -10,8 +10,8 @@ seoDescription: >-
   Aralık 2026 fiyatlarıyla pelet, doğalgaz Kademe-1 ve Kademe-2'den pahalı.
   Aylık maliyet karşılaştırması ve peletin ne zaman mantıklı olduğu.
 category: tasarruf
-date: 2026-12-10T15:00
-draft: true
+date: '2026-12-10T15:00'
+draft: false
 imageAlt: Pelet sobası ve kombi peteği karşılaştırması
 imageType: stok
 shortAnswer: >-

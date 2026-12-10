@@ -11,8 +11,8 @@ seoDescription: >-
   sobaları: nasıl çalışır, elektrik ister mi, kaç odayı ısıtır, hangisi size
   uygun.
 category: bakim-onarim
-date: 2026-12-10T12:00
-draft: true
+date: '2026-12-10T12:00'
+draft: false
 imageAlt: Farklı tipte pelet sobaları yan yana
 imageType: stok
 shortAnswer: >-

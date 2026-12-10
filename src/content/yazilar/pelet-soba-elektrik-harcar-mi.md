@@ -10,8 +10,8 @@ seoDescription: >-
   Otomatik pelet sobası çalışırken 20-100 W, ateşlemede 150-450 W çeker.
   Günde 12 saat yanan soba ayda ~23 kWh, yani ~75 TL elektrik harcar.
 category: tasarruf
-date: 2026-12-10T18:00
-draft: true
+date: '2026-12-10T18:00'
+draft: false
 imageAlt: Pelet sobasının arkasındaki elektrik fişi ve kablosu
 imageType: stok
 shortAnswer: >-
