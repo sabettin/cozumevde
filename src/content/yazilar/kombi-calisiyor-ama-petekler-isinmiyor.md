@@ -6,7 +6,7 @@ description: >-
   ve filtreyi kontrol edin. Hangi belirti neyi gösterir, ne zaman servis gerekir?
 category: bakim-onarim
 date: 2026-12-03T20:20
-updated: 2026-12-04
+updated: 2026-12-11
 draft: false
 image: /images/pexels-patrycja-grobelny-57039264-12034871.jpg
 imageAlt: Beyaz duvara monte, termostatik vanalı eski tip döküm kalorifer peteği
@@ -85,6 +85,10 @@ Peteğin üst kısmı soğuk, alt kısmı sıcaksa içinde hava birikmiştir. Ha
 6. İşlem bitince basıncı tekrar kontrol edin, gerekirse 1,5 bara tamamlayın.
 
 ## Tek petek ısınmıyorsa: vana ve petek dengeleme
+
+![Peteğe gidiş ve dönüş suyunu taşıyan üst ve alt vanalar](/images/petek-giris-cikis-vanalari-kendi.jpg)
+
+*Peteğe gidiş ve dönüş suyunu taşıyan üst ve alt vanalar; tek petek ısınmıyorsa ilk bakılacak yer bu iki vananın açık olup olmadığıdır. (Fotoğraf: Çözüm Evde)*
 
 ### Petek vanası kapalı ya da pimi sıkışmış
 

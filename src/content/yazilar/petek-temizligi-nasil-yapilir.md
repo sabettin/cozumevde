@@ -56,6 +56,10 @@ Bunların dışında **kombiden ya da peteklerden gelen gurultu ve tıkırtı**,
 
 ## Evde petek dış temizliği nasıl yapılır?
 
+![Peteğin üst ızgarası](/images/petek-ust-izgara-kendi.jpg)
+
+*Peteğin üst ızgarası; araya biriken toz ısının odaya yayılmasını zorlaştırır, dış temizlikte bu aralıklar da temizlenmeli. (Fotoğraf: Çözüm Evde)*
+
 Petek dilimlerinin arasındaki toz ısının odaya yayılmasını azaltır ve ısındıkça yanık kokusu yapar. Bu temizliği her sezon başında yapın.
 
 1. Kombiyi ya da peteğin vanasını kapatın, peteğin **soğumasını** bekleyin.

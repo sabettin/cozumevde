@@ -87,6 +87,10 @@ Tüm bunlara rağmen kombide düzelme olmuyorsa temizlik yaptırdığınız yerl
 
 ## 3. Petek vanası kapalı ya da yarı açık kalmış
 
+![Panel petek ve yan taraftaki vanalar](/images/petek-vanalari-ve-baglanti-kendi.jpg)
+
+*Panel petek ve yan taraftaki vanalar; temizlikten sonra vanaların tamamen açık bırakıldığından emin olun. (Fotoğraf: Çözüm Evde)*
+
 **Belirti:** Tek bir petek **baştan sona soğuk.**
 
 **Neden:** Temizlik sırasında petekler tek tek kapatılıp açılır. İş sonunda bir vananın kapalı ya da yarı açık unutulması sık rastlanan bir durumdur. Termostatik vanalarda iğne takılı kalmış da olabilir.

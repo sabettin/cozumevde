@@ -12,7 +12,7 @@ seoDescription: >-
   öğrenin.
 category: tasarruf
 date: 2026-12-09T10:00
-updated: 2026-12-09
+updated: 2026-12-11
 draft: false
 image: /images/1petek1.jpg
 imageAlt: Kalorifer peteğinin karşıdan görüntüsü
@@ -67,6 +67,10 @@ Bu ağır parçalar suyun yavaş aktığı yere, yani **peteğin alt kısmına**
 Dış yüzeydeki tozu temizlemek de ısı verimini biraz artırır ama "petek temizliği" denildiğinde kastedilen iç temizliktir. İkisinin nasıl yapıldığını [petek temizliği nasıl yapılır](/petek-temizligi-nasil-yapilir/) rehberinde ayrıca anlattık.
 
 ## Evde 10 dakikalık kontrol: Adım adım
+
+![Peteğin alt kısmı](/images/petek-alt-kose-kendi.jpg)
+
+*Peteğin alt kısmı; kontrol sırasında elinizi peteğin üstüne ve altına koyup sıcaklık farkına bakın. (Fotoğraf: Çözüm Evde)*
 
 Bu kontrolü havaların soğuk olduğu, kombinin zaten çalıştığı bir gün yapın.
 

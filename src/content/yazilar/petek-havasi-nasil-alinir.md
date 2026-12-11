@@ -6,7 +6,7 @@ description: >-
   adımları, gereken malzemeler, basınç ayarı ve sık yapılan hatalar.
 category: bakim-onarim
 date: 2026-12-05T18:00
-updated: 2026-12-04
+updated: 2026-12-11
 draft: false
 image: /images/4.jpg
 imageAlt: Petek
@@ -48,6 +48,10 @@ Petekleriniz üst kısımdan soğuk, alt kısımdan sıcaksa ya da peteklerden �
 - Bez ya da havlu
 
 ## Adım adım petek havası alma
+
+![Peteğin üst köşesindeki hava alma tapası (purjör)](/images/petek-hava-alma-tapasi-kendi.jpg)
+
+*Peteğin üst köşesindeki hava alma tapası (purjör); hava, tapanın yuvasına uygun bir anahtar ya da tornavidayla yavaşça açılarak alınır. (Fotoğraf: Çözüm Evde)*
 
 1. **Kombiyi kapatın.** Pompanın durmasını ve peteklerin ılımasını bekleyin. Sıcak petekte işlem yapmak yanma riski taşır.
 2. **Hava alma vidasını bulun.** Genellikle peteğin üst köşesinde, vananın tersindeki tarafta küçük bir vida ya da kare başlı bir tapadır.
