@@ -5,7 +5,7 @@ description: >-
   Taşınırken ya da tablo değiştirirken kalan çivi ve dübel deliklerini macun ile
   kapatma, zımparalama ve rötuş boyama adımları.
 category: bakim-onarim
-date: '2026-12-21T15:00'
+date: '2026-12-22T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-polina-tankilevitch-5583051.jpg

@@ -5,7 +5,7 @@ description: >-
   Banyo kazaları özellikle yaşlılar ve çocuklar için risklidir. Kaymaz paspas,
   tutunma barı, aydınlatma ve düzenle banyoyu güvenli hale getirin.
 category: bakim-onarim
-date: '2026-12-12T15:00'
+date: '2026-12-13T15:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-hugoteconecta-641939723-37567709.jpg

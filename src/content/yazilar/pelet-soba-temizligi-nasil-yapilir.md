@@ -11,7 +11,7 @@ seoDescription: >-
   haftada bir, duman borusu ayda bir temizlenir; yıllık servis bakımı şart.
 category: bakim-onarim
 date: 2026-12-11T18:00
-draft: true
+draft: false
 imageAlt: Pelet sobasının yanma potasından kül boşaltılması
 imageType: stok
 shortAnswer: >-

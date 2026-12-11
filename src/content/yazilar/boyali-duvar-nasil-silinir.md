@@ -5,7 +5,7 @@ description: >-
   Boyalı duvarlardaki el izi, çocuk karalaması, yağ ve kir lekelerini boyaya
   zarar vermeden temizleme yöntemleri. Boya türüne göre dikkat edilecekler.
 category: temizlik
-date: '2026-12-12T18:00'
+date: '2026-12-13T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-polina-tankilevitch-5583116.jpg

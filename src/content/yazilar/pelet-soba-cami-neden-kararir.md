@@ -12,7 +12,7 @@ seoDescription: >-
   yolları.
 category: bakim-onarim
 date: 2026-12-11T15:00
-draft: true
+draft: false
 imageAlt: İsten kararmış pelet sobası camı ve temizlenmiş yarısı
 imageType: stok
 shortAnswer: >-

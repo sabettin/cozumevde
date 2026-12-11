@@ -11,7 +11,7 @@ seoDescription: >-
   ısıtır. Metrekareye göre doğru soba gücünü hesaplayın.
 category: bakim-onarim
 date: 2026-12-11T12:00
-draft: true
+draft: false
 imageAlt: Salonda yanan pelet sobası ve geniş oturma alanı
 imageType: stok
 shortAnswer: >-
