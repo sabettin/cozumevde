@@ -1,41 +1,43 @@
 ---
-title: "Pelet Soba Neden Duman Yapar? Tütme, İs ve Duman Sorununun 8 Sebebi"
+title: Pelet Soba Neden Duman Yapar? Tütme, İs ve Duman Sorununun 8 Sebebi
 slug: pelet-soba-neden-duman-yapar
 description: >-
-  Pelet soba neden duman yapar, neden tüter ve is yapar? Ateşlemede çıkan
-  beyaz duman, siyah duman, odaya duman gelmesi ve sönerken duman çıkması için
+  Pelet soba neden duman yapar, neden tüter ve is yapar? Ateşlemede çıkan beyaz
+  duman, siyah duman, odaya duman gelmesi ve sönerken duman çıkması için
   sebepler ve çözümler.
-seoTitle: "Pelet Soba Neden Duman Yapar? 8 Sebep ve Çözümü"
+seoTitle: Pelet Soba Neden Duman Yapar? 8 Sebep ve Çözümü
 seoDescription: >-
-  Pelet soba tütüyor, is yapıyor ya da odaya duman veriyorsa sebep genelde
-  nemli pelet, kirli pota veya tıkalı bacadır. Duman rengine göre teşhis ve
-  çözüm.
+  Pelet soba tütüyor, is yapıyor ya da odaya duman veriyorsa sebep genelde nemli
+  pelet, kirli pota veya tıkalı bacadır. Duman rengine göre teşhis ve çözüm.
 category: bakim-onarim
 date: 2026-12-12T12:00
-draft: true
-imageType: stok
+updated: 2026-12-11
+draft: false
 image: /images/pelet-soba-neden-duman-yapar.jpg
-imageAlt: "Pelet sobanın kül birikmiş yanma potası ve içindeki pelet"
-imageCredit: "Hustvedt / Wikimedia Commons (CC BY-SA 3.0)"
+imageAlt: Pelet sobanın kül birikmiş yanma potası ve içindeki pelet
+imageType: stok
+imageCredit: Hustvedt / Wikimedia Commons (CC BY-SA 3.0)
 shortAnswer: >-
   Pelet soba ateşleme sırasında ilk 5-10 dakika biraz beyaz duman çıkarabilir,
-  bu normaldir. Bunun dışında duman, is ya da tütme varsa sebep çoğunlukla
-  nemli veya kalitesiz pelet, külle tıkanmış yanma potası, kirli ya da tıkalı
-  baca, bozuk kapak contası veya yanlış yakıt-hava ayarıdır. Odaya duman
-  geliyorsa sobayı kumandadan kapatın, odayı havalandırın ve baca kontrol
-  edilmeden yeniden yakmayın.
+  bu normaldir. Bunun dışında duman, is ya da tütme varsa sebep çoğunlukla nemli
+  veya kalitesiz pelet, külle tıkanmış yanma potası, kirli ya da tıkalı baca,
+  bozuk kapak contası veya yanlış yakıt-hava ayarıdır. Odaya duman geliyorsa
+  sobayı kumandadan kapatın, odayı havalandırın ve baca kontrol edilmeden
+  yeniden yakmayın.
+featured: true
+popular: true
 faq:
   - q: Pelet soba ilk yakarken duman yapar mı?
     a: >-
       Evet. Ateşleme sırasında pelet tutuşana kadar ilk 5-10 dakika bacadan
-      beyaz-gri duman çıkması normaldir. Alev oluşunca duman azalır ve
-      neredeyse görünmez hale gelir.
+      beyaz-gri duman çıkması normaldir. Alev oluşunca duman azalır ve neredeyse
+      görünmez hale gelir.
   - q: Pelet soba sönerken neden duman çıkarır?
     a: >-
-      Kapatma sürecinde yakıt beslemesi durur, potada kalan pelet alevsiz
-      için için yanar ve bir süre duman çıkarır. Fan çalıştığı sürece bu duman
-      bacaya gider. Fişi çekerseniz fan durur ve duman odaya dönebilir; bu
-      yüzden soba her zaman kumandadan kapatılmalı.
+      Kapatma sürecinde yakıt beslemesi durur, potada kalan pelet alevsiz için
+      için yanar ve bir süre duman çıkarır. Fan çalıştığı sürece bu duman bacaya
+      gider. Fişi çekerseniz fan durur ve duman odaya dönebilir; bu yüzden soba
+      her zaman kumandadan kapatılmalı.
   - q: Pelet soba dumansız mıdır?
     a: >-
       Tamamen dumansız değildir. Kaliteli pelet ve temiz bir sobayla, alev
@@ -44,9 +46,9 @@ faq:
   - q: Pelet soba dumanı zararlı mı?
     a: >-
       Evet. Her duman gibi pelet dumanı da karbonmonoksit ve ince partikül
-      içerir. Duman bacaya gittiği sürece sorun yoktur; odaya duman ya da
-      yanık kokusu geliyorsa soba kullanılmamalı ve odada karbonmonoksit
-      dedektörü bulunmalıdır.
+      içerir. Duman bacaya gittiği sürece sorun yoktur; odaya duman ya da yanık
+      kokusu geliyorsa soba kullanılmamalı ve odada karbonmonoksit dedektörü
+      bulunmalıdır.
 ---
 Pelet sobası satılırken en çok öne çıkan özelliği temiz yanmasıdır. Bu yüzden bacadan sürekli duman çıktığını, camın isle kaplandığını ya da odaya duman kokusu geldiğini fark etmek insanı tedirgin ediyor. İyi haber şu ki pelet sobasında dumanın sebepleri belli ve çoğu evde, birkaç dakikada kontrol edilebiliyor.
 
