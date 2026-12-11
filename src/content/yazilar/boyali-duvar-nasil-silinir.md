@@ -28,71 +28,49 @@ faq:
       önleyici astar sürüp yeniden boyamak gerekir.
 imageCredit: "Polina Tankilevitch / Pexels"
 ---
-Duvarlar özellikle kapı çevresi, ışık anahtarları ve çocuk odalarında hızla kirlenir. Doğru yöntemle silindiğinde boyayı bozmadan çoğu lekeyi çıkarabilirsiniz. Önemli olan, duvarınızdaki boyanın silinebilir olup olmadığını bilmektir.
+Boyalı duvardaki lekeyi çıkarmadan önce bilmeniz gereken tek şey, duvarın **silinebilir** boyayla mı yoksa **tam mat** boyayla mı boyandığıdır. Silinebilir boyada nemli bez ve biraz deterjan çoğu lekeyi çıkarır. Tam mat boyada ise sert ovmak, lekeden daha kötü görünen parlak bir iz bırakır.
 
-## Boya türünü tanıyın
+## Boyanızı 10 saniyede anlayın
 
-- **Silinebilir (yarı mat, saten, ipek mat) boyalar:** Nemli bezle silmeye dayanıklıdır.
-- **Tam mat boyalar:** Silindiğinde parlama, renk açılması ya da boyanın kalkması görülebilir. Bu boyalarda çok nazik olun.
+Duvara ışığa karşı yandan bakın. Hafif bir parlaklık görüyorsanız boya büyük ihtimalle yarı mat, saten ya da ipek mattır ve silinmeye dayanıklıdır. Hiç parlaklık yoksa tam mattır. Emin değilseniz, dolap arkası gibi görünmeyen bir köşede nemli bezle küçük bir deneme yapın.
 
-Emin değilseniz önce görünmeyen bir köşede (dolap arkası gibi) deneyin.
+## Genel silme yöntemi
 
-## Genel temizlik
+1. Önce kuru bezle ya da süpürgenin fırça başlığıyla tozu alın. Tozlu duvar ıslanınca çamurlaşır.
+2. Ilık suya birkaç damla bulaşık deterjanı ekleyin.
+3. Mikrofiber bezi **iyice sıkın**; damlamamalı.
+4. Duvarı **aşağıdan yukarı** silin. Yukarıdan başlarsanız akan kirli su alt kısımda çizgiler bırakır.
+5. Temiz suya batırıp sıktığınız ikinci bir bezle durulayın, sonra kuru bezle kurulayın.
 
-- Önce kuru bir bez ya da süpürgenin fırça başlığıyla tozu alın.
-- Ilık suya birkaç damla sıvı bulaşık deterjanı ekleyin.
-- Yumuşak bir sünger ya da mikrofiberi iyice sıkın; duvarı ıslatmayın.
-- Aşağıdan yukarı doğru silin; yukarıdan aşağı akan kirli su iz bırakabilir.
-- Temiz nemli bezle durulayıp kuru bezle kurulayın.
+İki kova kullanmak (biri deterjanlı, biri temiz su) kiri duvarda gezdirmenizi önler.
 
-## Leke türlerine göre
+## Lekeye göre ne kullanmalı?
 
-- **El izi ve kir:** Deterjanlı su genellikle yeterlidir.
-- **Kurşun kalem:** Beyaz, yumuşak bir silgi çoğu zaman işe yarar.
-- **Mum boya:** Hafif nemli bir beze biraz karbonat alıp nazikçe ovun.
-- **Keçeli kalem ve tükenmez:** Alkole batırılmış pamukla dikkatlice tamponlayın; boyaya zarar verebileceğinden önce test edin.
-- **Yağ lekesi (mutfak):** Deterjanlı su ile tekrar tekrar silin.
+| Leke | Yöntem | Not |
+| --- | --- | --- |
+| El izi, genel kir | Deterjanlı su | Çoğu zaman yeterli |
+| Kurşun kalem | Beyaz, yumuşak silgi | Renkli silgi iz bırakır |
+| Mum boya | Nemli beze biraz karbonat | Nazikçe, dairesel |
+| Tükenmez, keçeli kalem | Alkollü pamukla tamponlama | Önce deneme yapın, ovmayın |
+| Mutfakta yağ | Deterjanlı suyla birkaç tekrar | Sıcak su yağı daha iyi çözer |
 
-## Melamin sünger (sihirli sünger)
+**Melamin sünger** ("sihirli sünger") çok etkilidir ama aslında çok ince bir zımpara gibi çalışır. Silinebilir boyada küçük alanlarda kullanılabilir; tam mat boyada parlama ve renk açılması yapar.
 
-Çok etkilidir ama hafif aşındırıcıdır. Mat boyalarda parlama ve renk açılması yapabilir. Nazikçe ve küçük alanlarda kullanın.
+Çamaşır suyu, aşındırıcı toz ve tel sünger boyalı duvarda kullanılmaz. Çamaşır suyu boyanın rengini değiştirebilir.
 
-## Kaçınılması gerekenler
+## Silmekle çıkmayan lekeler
 
-- Aşındırıcı tozlar ve tel sünger
-- Çamaşır suyu ve güçlü kimyasallar (renk değişimine neden olabilir)
-- Aşırı su
+Su lekesi, sigara sararması ve keçeli kalem gibi bazı lekeler boyanın içine işler. Üstüne doğrudan boya sürerseniz birkaç gün içinde yeni boyanın altından tekrar görünür. Bu lekeler için önce **leke kapatıcı astar** sürülür, sonra boyanır. Duvar boyamadan önceki diğer hazırlıklar için [duvar boyamadan önce yapılması gerekenler](/duvar-boyamadan-once-yapilmasi-gereken-hazirliklar/) yazısına bakabilirsiniz.
 
-## Çıkmayan lekeler
+## En çok kirlenen yerler
 
-Bazı lekeler (su lekeleri, sigara sararması, keçeli kalem) silmekle çıkmaz ve boyanın içinden tekrar görünebilir. Bu durumda leke önleyici astar sürüp ardından boyamak gerekir.
+Bütün duvarı yılda bir-iki kez silmek yeterli. Ama bazı yerler her hafta ilgi ister:
 
-## Gerekli malzemeler
+- **Işık anahtarlarının çevresi.** Bezi anahtarın üzerine bastırmayın; su içine sızmasın.
+- **Kapı kenarları ve kolların çevresi.**
+- **Ocak arkası.** Aspiratörü pişirme boyunca çalıştırmak yağın duvara yapışmasını azaltır.
+- **Çocuk odası.** Duvarın bir bölümünü yazı tahtası boyası ya da silinebilir kâğıtla çocuğa ayırmak, diğer duvarların karalanmasını azaltır.
 
-- Yumuşak sünger ya da mikrofiber bezler
-- İki kova (biri deterjanlı, biri temiz su)
-- Sıvı bulaşık deterjanı
-- Beyaz silgi
-- Karbonat
-- Pamuk ve alkol (inatçı lekeler için)
+## Yeniden boyatacaksanız
 
-## Işık anahtarları ve kapı kenarları
-
-Duvarlarda en çok kirlenen yerler, gün içinde sürekli dokunulan noktalardır. Işık anahtarlarının çevresi, kapı kolları ve kapı kenarları kısa sürede el izleriyle kararır. Bu bölgeleri haftalık temizlik sırasında deterjanlı ve iyice sıkılmış bir bezle silmek, kirin birikmesini önler. Işık anahtarını silerken bezi doğrudan anahtarın üzerine bastırmayın ve suyun anahtarın içine girmemesine dikkat edin.
-
-## Mutfak ve banyo duvarları
-
-Mutfak duvarları yağ ve buhar, banyo duvarları ise nem ve sabun kalıntısı nedeniyle daha sık temizlik ister. Bu alanlarda silinebilir ve neme dayanıklı boya kullanmak temizliği büyük ölçüde kolaylaştırır. Ocak yakınındaki duvarlarda yağ birikmesini önlemek için aspiratörü düzenli kullanmak ve sıçramaları hemen silmek önemlidir.
-
-## Çocuk odaları
-
-Çocuk odalarında kalem, boya ve el izleri kaçınılmazdır. Duvarları yeni boyatıyorsanız silinebilir boya tercih etmek ileride işinizi çok kolaylaştırır. Çocukların resim yapabileceği bir duvar alanını yazı tahtası boyası ya da silinebilir duvar kâğıdıyla ayırmak, diğer duvarların korunmasına yardımcı olur.
-
-## Duvarları ne sıklıkla silmeli?
-
-Genel bir duvar temizliği yılda bir iki kez yeterlidir. Kirlenmeye yatkın noktalar ise haftalık ya da ihtiyaç oldukça silinmelidir.
-
-## Sık yapılan hatalar
-
-- **Mat boyayı sert ovmak:** Boya parlar ya da kalkar.
-- **Çok ıslak bez kullanmak:** Su izleri kalır.
+Mutfak, banyo, koridor ve çocuk odası için silinebilir boya seçin. Tam mat boya kusurları iyi gizler ama bu odalarda her lekede tekrar boya gerektirir. Duvardaki çivi ve dübel deliklerini boyadan önce kapatmak için [duvardaki çivi ve dübel delikleri nasıl kapatılır](/duvardaki-civi-ve-dubel-delikleri-nasil-kapatilir/) yazısına göz atın.

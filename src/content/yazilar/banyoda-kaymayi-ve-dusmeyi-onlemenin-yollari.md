@@ -34,59 +34,53 @@ faq:
       daha pratiktir.
 imageCredit: "Hugoteconecta / Pexels"
 ---
-Banyo, ev kazalarının en sık yaşandığı yerlerden biridir. Islak ve kaygan zemin, sert yüzeyler ve dar alan düşme riskini artırır. Özellikle evde yaşlı ya da küçük çocuk varsa birkaç önlem büyük fark yaratır.
+Banyodaki düşmelerin çoğu iki anda olur: duştan ya da küvetten çıkarken ve gece karanlıkta tuvalete giderken. Önlemleri bu iki ana göre planlamak, banyoyu baştan aşağı değiştirmekten daha etkilidir. Evde yaşlı biri varsa aşağıdakilerin hepsi, yoksa ilk ikisi bile büyük fark yaratır.
 
-## Zemin
+## Duştan çıkış: en riskli an
 
-- **Kaymaz paspas:** Küvet ya da duş teknesinin içine vantuzlu kaymaz paspas koyun. Altında su birikmemesi için düzenli olarak kaldırıp kurutun.
-- **Banyo çıkışında emici paspas:** Altı kaymaz tabanlı olmalıdır.
-- **Kaydırmaz bantlar:** Duş teknesine yapıştırılabilen şeffaf kaydırmaz bantlar paspas alternatifidir.
-- **Döküntüleri hemen silin:** Şampuan ve sabun zemini çok kaygan yapar.
+Islak ayak, sabunlu zemin ve tek ayak üzerinde denge... Duştan çıkarken kaymamak için:
 
-## Tutunma barları
+- **Duş teknesinin ya da küvetin içine** vantuzlu kaymaz paspas ya da yapışkanlı şeffaf kaydırmaz bant koyun. Bant, paspas gibi altında su ve küf biriktirmez.
+- **Dışarıya** tabanı kaymaz, emici bir paspas koyun. Tabanında kauçuk ya da lateks olmayan paspas fayansın üzerinde kayar.
+- Havluyu duşun içinden uzanarak alın. Islak ayakla fayansa basmadan önce paspasa adım atın.
+- Şampuan ve sabunu yere değil, göz hizasında bir rafa koyun. Yere eğilmek dengeyi bozar.
 
-Küvet ve klozet yanına monte edilen tutunma barları, özellikle yaşlılar için en etkili önlemlerden biridir. Barlar duvara sağlam şekilde, dübel ve vidayla monte edilmelidir. Havlu askıları tutunma barı değildir ve ağırlık taşımaya uygun değildir.
+Kaymaz paspası haftada bir kaldırıp altını kurutun. Altı küflenen paspasın vantuzları zamanla tutmaz. Paspası nasıl yıkayacağınızı [banyo paspası nasıl yıkanır](/banyo-paspasi-nasil-yikanir/) yazısında anlattık.
 
-## Aydınlatma
+## Gece tuvalete gidiş
 
-- Gece banyoya gidişler için koridor ve banyoda hareket sensörlü gece lambaları kullanın.
-- Işık anahtarının kapının hemen yanında olması önemlidir.
+Uykulu ve karanlıkta yapılan yolculuk, özellikle yaşlılar için ikinci büyük risktir.
 
-## Düzen
+- Koridora ve banyoya **hareket sensörlü gece lambası** takın. Prize takılan modeller kurulum gerektirmez.
+- Yataktan banyoya giden yolda halı kenarı, kablo ya da terlik gibi takılacak bir şey bırakmayın.
+- Banyonun ışık anahtarı kapının hemen yanında değilse, kapıya yakın bir priz lambası işi çözer.
 
-- Zemindeki çöp kovası, tartı ve kutular gibi takılma riski taşıyan eşyaları azaltın.
-- Sık kullanılan ürünleri eğilmeden ya da uzanmadan ulaşılabilecek yükseklikte tutun.
+## Tutunma barı: havlu askısı değil
 
-## Yaşlılar için ek öneriler
+Küvetin ve klozetin yanına takılan tutunma barı, yaşlılar için en etkili önlemdir. İki önemli nokta var:
 
-- Duş tabureleri ayakta durma süresini kısaltır.
-- Klozet yükseltici, oturup kalkmayı kolaylaştırır.
-- Küvet yerine düz zeminli duş alanı uzun vadede daha güvenlidir.
+- Bar duvara **dübel ve vidayla**, taşıyıcı bir yüzeye monte edilmeli. Vantuzlu barlar geçici destek içindir; tüm ağırlığı taşıması beklenmemeli. Duvara montaj için [duvara raf nasıl takılır](/duvara-raf-nasil-takilir/) yazısındaki dübel seçimi bilgileri burada da geçerli.
+- **Havlu askısına asla tutunmayın.** Ağırlık taşımak için yapılmamıştır, ani bir çekişte kopar.
+
+## Yaşlılar için ek düzenlemeler
+
+| Sorun | Çözüm |
+| --- | --- |
+| Uzun süre ayakta duramıyor | Duş taburesi |
+| Klozetten kalkmakta zorlanıyor | Klozet yükseltici ve yanında bar |
+| Küvete girip çıkmak zor | Küvet basamağı ya da uzun vadede düz zeminli duş |
+| Yalnız yaşıyor | Banyo kapısını kilitlememek, telefonu yakında tutmak |
+
+Banyo kapısı içeriden kilitliyse ve dışarıdan açılamıyorsa, düşme anında yardımın ulaşması gecikir. Dışarıdan bozuk parayla açılabilen banyo kilitleri bu sorunu çözer.
 
 ## Çocuklar için
 
-- Banyo suyunu kullanmadan önce sıcaklığını kontrol edin; termostatik batarya haşlanma riskini azaltır.
-- Küçük çocukları küvette asla yalnız bırakmayın.
-- Temizlik ürünlerini ve ilaçları kilitli dolapta saklayın.
+- Küçük çocuğu küvette bir dakikalığına bile yalnız bırakmayın.
+- Suyu bileğinizin iç kısmıyla kontrol edin. Termostatik batarya, ani sıcak su çıkışını önler.
+- Temizlik ürünlerini ve ilaçları çocuğun ulaşamayacağı, kilitli bir dolapta tutun.
 
-## Zemin seçimi
+## Tadilat yapacaksanız
 
-Tadilat düşünüyorsanız banyo zemininde kaymaz yüzeyli seramikler tercih edin. Parlak ve cilalı seramikler göze hoş görünse de ıslandığında çok kaygan olur. Küçük ebatlı fayanslar daha fazla derz çizgisi içerdiği için ayağın tutunmasına yardımcı olur. Mevcut zemininizi değiştirmeden kaymazlık sağlamak için uygulanan şeffaf kaydırmaz kaplama ürünleri de bulunur; bunların uygulamasında üretici talimatlarına uyun.
+Parlak, cilalı seramikler ıslakken buz gibi kayar. Banyo zemininde mat ve kaymaz yüzeyli seramik seçin. Küçük ebatlı fayanslar daha çok derz içerdiği için ayağın tutunmasına yardım eder. Zemini değiştirmek istemiyorsanız, mevcut fayansa uygulanan şeffaf kaydırmaz kaplamalar da var.
 
-## Duş sonrası alışkanlıklar
-
-Düşmelerin önemli bir kısmı duştan çıkarken yaşanır. Duştan çıkmadan önce havluya duş alanının içinde uzanmak, ıslak ayakla zemine basmadan önce bir paspasa adım atmak ve acele etmemek bu riski azaltır. Duş sırasında şampuan ve sabun şişelerine eğilmek yerine göz hizasında bir raf ya da askılı organizer kullanmak da dengeyi korumayı kolaylaştırır.
-
-## Banyoda elektrik güvenliği
-
-Banyoda saç kurutma makinesi, düzleştirici ve elektrikli tıraş makinesi kullanırken cihazları suya ve ıslak zemine yakın tutmayın. Prizlerin kapaklı ve banyo için uygun olması, elektrik tesisatında kaçak akım rölesi bulunması önemlidir. Cihazları ıslak elle prize takıp çıkarmayın.
-
-## Acil durumda
-
-Evde yalnız yaşayan yaşlı bireyler için banyoda düşme sonrası yardım çağırabilecekleri bir yöntem bulunması önemlidir. Telefonu banyoya yakın bir yerde tutmak, banyo kapısını kilitlememek ya da dışarıdan açılabilen bir kilit kullanmak, olası bir düşmede yardımın daha hızlı ulaşmasını sağlar.
-
-## Sık yapılan hatalar
-
-- **Havlu askısını tutunma barı gibi kullanmak:** Askı kopabilir ve düşmeye yol açar.
-- **Kaymaz paspası hiç kaldırmamak:** Altı küflenir ve zamanla vantuzlar tutmaz.
-- **Islak zeminde terliksiz yürümek:** Kaymaz tabanlı banyo terlikleri riski azaltır.
+Banyoda saç kurutma makinesi gibi aletleri ıslak elle prize takmayın. Elektrik tesisatında kaçak akım rölesi olup olmadığını bir elektrikçiye kontrol ettirmek, banyo için ayrı bir güvenlik önlemidir.

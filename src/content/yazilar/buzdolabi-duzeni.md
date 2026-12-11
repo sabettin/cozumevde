@@ -29,72 +29,43 @@ faq:
       dayanıklı soslar saklamak daha uygundur.
 imageCredit: "Artbovich / Pexels"
 ---
-Buzdolabının her yeri aynı soğuklukta değildir. Kapak bölmesi en sıcak, alt raflar genellikle en soğuk bölgelerdir. Yiyecekleri doğru yere yerleştirmek hem tazeliği uzatır hem de gıda güvenliğini artırır.
+Buzdolabının içi tek bir sıcaklıkta değildir. Kapak, kapı her açıldığında ısınır. Arka duvar ve alt raf ise en soğuk bölgelerdir. Yiyeceği doğru rafa koymak hem daha uzun süre taze kalmasını sağlar hem de çiğ etin diğer yiyeceklere bulaşmasını önler.
 
-## Üst raflar
+## Raf raf yerleşim
 
-Sıcaklığı nispeten sabit ve daha az soğuktur. Hazır tüketilecek yiyecekler için uygundur:
+| Bölüm | Sıcaklık | Ne konmalı |
+| --- | --- | --- |
+| Kapak | En sıcak, en değişken | Su, meyve suyu, ketçap-mayonez gibi dayanıklı soslar, tereyağı |
+| Üst raf | Nispeten sabit | Peynir, zeytin, kahvaltılık, kapaklı kapta pişmiş yemek |
+| Orta raf | Soğuk | Süt, yoğurt, yumurta (kendi kutusunda), açılmış kavanozlar |
+| Alt raf | En soğuk | Çiğ et, tavuk, balık (kapalı kapta ya da tabakta) |
+| Sebzelik | Nemli | Sebze ve meyve, mümkünse ayrı çekmecelerde |
 
-- Yoğurt, peynir, kahvaltılık ürünler
-- Pişmiş yemekler ve artıklar (kapaklı kapta)
-- Hazır içecekler
+## Neden bu sıra?
 
-## Orta raflar
+**Çiğ et en altta durur** çünkü paketinden sızan su aşağı damlar. Üst rafta duran tavuğun suyu altındaki salataya ya da peynire damlarsa, o yiyecekler pişirilmeden yendiği için risk büyür. Bu, mutfakta çapraz bulaşmayı önlemenin en basit yoludur. Çiğ eti yıkamamanın nedeni de aynı; ayrıntısı [çiğ tavuk yıkanmalı mı](/cig-tavuk-pisirmeden-once-yikanmali-mi/) yazısında.
 
-- Süt ürünleri
-- Yumurta (kapakta değil, kendi kutusunda rafta saklamak sıcaklık dalgalanmasını azaltır)
-- Açılmış sos ve kavanozlar
+**Süt ve yumurta kapağa konmaz.** Buzdolabı üreticilerinin kapağa yumurtalık koyması alışkanlık yaratsa da, kapak her açılışta oda havasıyla karşılaşır. Hızla bozulan bu ürünler için raf daha güvenlidir.
 
-## Alt raf (en soğuk bölge)
+**Sebze ve meyveyi ayırın.** Elma, armut, muz ve olgun domates, etilen adlı bir gaz salar. Bu gaz yapraklı yeşilliklerin ve salatalığın daha hızlı sararmasına yol açar. İki sebzelik varsa birini meyveye ayırın. Yeşillikleri kâğıt havluya sarıp saklamak fazla nemi emer.
 
-- Çiğ et, tavuk ve balık
-- Her zaman kapalı bir kapta ya da tabakta saklayın.
+## Buzdolabına hiç girmemesi gerekenler
 
-Çiğ eti alt rafa koymanın nedeni, sızabilecek suyun diğer yiyeceklere damlamasını önlemektir. Bu, çapraz bulaşmayı önlemenin en basit yoludur.
+- **Domates:** Soğukta tadı ve dokusu bozulur.
+- **Patates, soğan, sarımsak:** Serin, karanlık ve havadar bir dolap daha uygundur. Patatesle soğanı yan yana koymayın; birbirlerinin bozulmasını hızlandırırlar.
+- **Ekmek:** Buzdolabında oda sıcaklığından daha hızlı bayatlar. Birkaç günde bitmeyecekse dilimleyip dondurun. Ayrıntısı için [ekmek bayatlamadan nasıl saklanır](/ekmek-bayatlamadan-nasil-saklanir/) yazısına bakın.
+- **Muz:** Kabuğu kararır, olgunlaşması durur.
 
-## Sebzelik
+## Sıcaklık ayarı: 1-7 arası düğme ne demek?
 
-- Sebzeler ve meyveler. Mümkünse iki ayrı çekmece kullanın; bazı meyveler (elma, armut, muz) etilen gazı salarak sebzelerin daha hızlı olgunlaşmasına neden olur.
-- Yapraklı yeşillikleri kâğıt havluya sararak saklamak fazla nemi emer.
+Çoğu buzdolabındaki 1-7 arası rakamlar derece değil, soğutma gücüdür. Hedef, buzdolabı bölmesinde **4 °C civarı**, dondurucuda **-18 °C**'dir. Gerçek sıcaklığı görmek için orta rafa bir gece termometre bırakın. Yazın ve buzdolabı çok doluyken ayarı bir kademe artırmak gerekebilir.
 
-## Kapak bölmesi (en sıcak yer)
+## Düzeni korumanın üç kuralı
 
-- Su, meyve suyu
-- Ketçap, mayonez gibi dayanıklı soslar
-- Tereyağı
+1. **Önce giren önce çıkar.** Yeni alınanı arkaya, eskiyi öne koyun.
+2. **Bir "önce bunu ye" alanı ayırın.** Son kullanma tarihi yaklaşanlar ve açılmış ürünler göz hizasında, ön tarafta dursun. Haftalık israfı en çok azaltan alışkanlık budur.
+3. **Ağzına kadar doldurmayın.** Soğuk hava raflar arasında dolaşamazsa bazı köşeler yeterince soğumaz. Arka duvara dayanan yiyecekler de donabilir.
 
-Süt kapakta sık saklansa da sıcaklık dalgalanması nedeniyle raf daha uygundur.
+Açık konserveyi kutusunda bırakmayın, kapaklı bir kaba aktarın. Açılış tarihini kapağa yazmak, kavanozun ne zamandan beri orada durduğu sorusunu bitirir.
 
-## Buzdolabına girmemesi gerekenler
-
-Domates (lezzeti azalır), patates, soğan, sarımsak ve muz genellikle oda sıcaklığında, serin ve karanlık bir yerde daha iyi saklanır. Ekmek buzdolabında daha hızlı bayatlar.
-
-## Düzen için ipuçları
-
-- Şeffaf kaplar kullanın; ne olduğunu görürsünüz.
-- "Önce giren önce çıkar" kuralı: Yeni alınanları arkaya, eskileri öne koyun.
-- Açılış tarihini kapağa yazın.
-- Buzdolabını aşırı doldurmayın; soğuk hava dolaşamaz.
-
-## Doğru sıcaklık ayarı
-
-Buzdolabı bölmesinin yaklaşık 4 derece, dondurucunun ise eksi 18 derece civarında olması önerilir. Çoğu buzdolabında sıcaklık bir düğmeyle 1 ile 7 arasında ayarlanır ve bu rakamlar doğrudan dereceyi göstermez. Gerçek sıcaklığı öğrenmek için buzdolabının orta rafına küçük bir termometre koyabilirsiniz. Yazın ve buzdolabı çok dolu olduğunda ayarı biraz yükseltmek gerekebilir.
-
-## Bölmelere göre kutular
-
-Buzdolabında küçük şeffaf kutular kullanmak, raflarda yiyeceklerin dağılmasını önler. Örneğin kahvaltılıklar için bir kutu, sosların ve kavanozların bulunduğu bir kutu, çocuklar için atıştırmalık kutusu oluşturmak hem düzeni korur hem de buzdolabının kapağını açık tutma süresini kısaltır. Kutuları dışarı çekip içindekileri görmek, raflarda arkada kalan ürünlerin unutulmasını önler.
-
-## Gıda israfını azaltmak
-
-Buzdolabının ön tarafına "önce tüketilecekler" için küçük bir alan ayırın. Son kullanma tarihi yaklaşan, açılmış ya da artık yemeklerin bulunduğu bu alan, hangi yiyeceği önce tüketmeniz gerektiğini hatırlatır. Haftalık alışverişten önce buzdolabını kontrol etmek ve elinizde olanları listeye yazmamak da gereksiz alımı önler.
-
-## Sık yapılan hatalar
-
-- **Buzdolabını ağzına kadar doldurmak:** Soğuk hava dolaşamaz, bazı bölgeler yeterince soğumaz.
-- **Arka duvara yiyecek dayamak:** Yiyecekler donabilir, arka duvarda buzlanma oluşabilir.
-- **Açık konserve kutusunu buzdolabında saklamak:** Yiyeceği kapaklı bir kaba aktarın.
-- **Çiğ eti üst raflara koymak:** Sızan su diğer yiyecekleri bulaştırır.
-
-## Dondurucu düzeni
-
-Dondurucuda da düzen önemlidir. Yiyecekleri düz poşetlerde dondurmak, kitap gibi dik dizmenizi ve yer kazanmanızı sağlar. Her poşetin üzerine içeriği ve dondurma tarihini yazın. Et, sebze, ekmek ([ekmek bayatlamadan nasıl saklanır](/ekmek-bayatlamadan-nasil-saklanir/)) ve hazır yemekler için ayrı çekmeceler ayırmak, dondurucuda unutulan yiyecek miktarını azaltır.
+Dondurucuyu düzenlerken hangi yiyeceğin ne kadar dayandığını [dondurucuda hangi gıda ne kadar saklanır](/dondurucuda-hangi-gida-ne-kadar-saklanir/) yazısında tablo hâlinde bulabilirsiniz. Buzdolabının kendisini temizlemek için de [buzdolabı temizliği](/buzdolabi-temizligi/) yazısına göz atın.

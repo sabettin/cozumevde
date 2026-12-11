@@ -16,12 +16,6 @@ draft: false
 image: /images/003pelet.jpg
 imageAlt: Soba içinde bulunan peletler.
 imageType: stok
-shortAnswer: >-
-  Pelet sobasında yanma potası her gün, kül çekmecesi 2-3 günde bir boşaltılır.
-  Isı eşanjörünün temizleme kolu haftada bir birkaç kez çekilir, duman borusunun
-  T parçası ayda bir açılıp temizlenir. Kış başında ya da her 1-1,5 ton pelette
-  bir yetkili servis sobayı söker, fanları, contaları ve bacayı temizler. Bütün
-  temizlikler soba tamamen soğukken ve fişi çekiliyken yapılır.
 featured: false
 popular: false
 faq:
@@ -44,6 +38,18 @@ faq:
 Pelet sobası odun ve kömür sobasına göre çok az kül bırakır, ama bakımsız kalırsa en hızlı arıza veren ısıtıcılardan biri olur. Yanma potası tıkanır, cam kararır, soba fazla yakar ve sonunda ateşleme hatası vermeye başlar. Düzenli birkaç dakikalık temizlik bunların hepsini önler.
 
 Bu hatalarla karşılaşmamak ve ek maliyetlerin önüne geçmek için pelet sobanın temizliğine mutlaka dikkat edilmesi gerekmektedir. Özellikle kalan küllerin alınması ve yanma potasının temizlenmesi sobanın sağlıklı bir şekilde çalışmaya devam etmesi için gereken en önemli başlıklar olarak karşımıza çıkıyor.
+
+## Kısaca: ne zaman neyi temizlemeli?
+
+| Ne zaman | Ne temizlenir |
+| ------------- | ----------------------------------------------- |
+| Her gün | Yanma potası |
+| 2-3 günde bir | Kül çekmecesi, cam |
+| Haftada bir | Yanma odası, eşanjör (temizleme kolu) |
+| Ayda bir | Duman borusu T parçası, fan bölmesi, hazne dibi |
+| Yılda bir | Servis bakımı ve baca temizliği |
+
+Aşağıda her adımı nasıl yapacağınızı ve atlarsanız ne olacağını anlattık.
 
 ## Temizlikten önce
 
@@ -76,6 +82,13 @@ Pota, peletin yandığı delikli metal kaptır. Delikleri külle ya da cürufla 
 - Duman fanının bulunduğu bölmede kapak varsa açıp külü süpürün. Fanın kanatlarına zarar vermemek için fırçayı nazik kullanın.
 - Haznenin dibinde biriken pelet tozunu temizleyin. Toz helezonu tıkayabilir.
 
+## Sık yapılan hatalar
+
+- **Potayı silip yerine yamuk takmak.** Ateşleme hatalarının en sık nedeni budur; pota yuvasına oturduğunda hafif bir "tık" sesi ya da tam düz bir duruş görmelisiniz.
+- **Külü plastik kovaya ya da poşete dökmek.** Kül saatlerce kor tutar.
+- **Eşanjör kolunu hiç kullanmamak.** Birçok kullanıcı bu kolun varlığını ilk servis bakımında öğrenir; yerini kullanım kılavuzunda bulabilirsiniz.
+- **Servis bakımını arıza çıkınca yaptırmak.** Bakım kış başında, soba hiç sorun çıkarmadan yaptırılmalı.
+
 ## Yılda bir: Servis bakımı
 
 Kış başında ya da yaklaşık her **1-1,5 ton pelette bir** yetkili servise bakım yaptırın. Serviste genellikle:
@@ -87,15 +100,5 @@ Kış başında ya da yaklaşık her **1-1,5 ton pelette bir** yetkili servise b
 - Baca bağlantısı ve baca temizlenir
 
 Baca temizliğini atlamayın: kurumla dolmuş baca hem verimi düşürür hem de dumanın odaya geri dönmesine yol açabilir. Bu riskler için [pelet soba zehirler mi](/pelet-soba-zehirler-mi/) yazısını okuyun.
-
-## Temizlik takvimi özeti
-
-| Ne zaman | Ne temizlenir |
-| ------------- | ----------------------------------------------- |
-| Her gün | Yanma potası |
-| 2-3 günde bir | Kül çekmecesi, cam |
-| Haftada bir | Yanma odası, eşanjör (temizleme kolu) |
-| Ayda bir | Duman borusu T parçası, fan bölmesi, hazne dibi |
-| Yılda bir | Servis bakımı ve baca temizliği |
 
 Düzenli temizlenen soba daha az yakar. Tüketimi etkileyen diğer nedenler için [pelet soba günde kaç kilo yakar](/pelet-soba-gunde-kac-kilo-yakar/) yazısına bakabilirsiniz.

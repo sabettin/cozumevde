@@ -12,65 +12,54 @@ image: /images/pexels-rdne-5591896.jpg
 imageType: stok
 featured: false
 popular: false
-faq:
-  - q: Süngeri bulaşık makinesinde yıkayabilir miyim?
-    a: >-
-      Yüksek sıcaklıktaki programda üst sepete koymak bakteri sayısını
-      azaltabilir, ancak süngerin ömrünü uzatmak için tek başına yeterli
-      değildir.
-  - q: Tel süngerde de aynı kurallar geçerli mi?
-    a: Evet; paslanmaya başlayan ya da parçalanan tel süngerleri değiştirin.
 imageCredit: "Rdne / Pexels"
+faq:
+  - q: Tel sünger ne zaman değiştirilir?
+    a: >-
+      Paslanmaya, ufalanmaya ya da tel parçaları dökmeye başladığında. Kopan
+      teller bulaşığa ve gidere karışabilir.
+  - q: Bulaşık bezi ne sıklıkla yıkanmalı?
+    a: >-
+      Tezgâh silme bezlerini her gün, kurulama havlularını 2-3 günde bir
+      değiştirip 60 derecede yıkamak yeterlidir.
 ---
-Bulaşık süngeri sürekli nemli, gözenekli ve yemek artığıyla temas eden bir eşyadır. Bu üç özellik onu mikroorganizmalar için ideal bir ortam yapar. Araştırmalar mutfak süngerlerinin evdeki en yoğun bakteri barındıran eşyalar arasında olduğunu göstermektedir.
+Kısa cevap: her gün kullanılan bir bulaşık süngeri **1-2 haftada bir** değiştirilmeli. Kokmaya başlamış, rengi koyulaşmış ya da ufalanıyorsa bu süreyi beklemeye gerek yok. Çiğ tavuk ya da et suyu sildiyseniz de o gün atın.
 
-## Ne sıklıkla değiştirilmeli?
+Bu sürenin gerekçesi basit: sünger her zaman nemlidir, gözeneklidir ve sürekli yemek artığıyla temas eder. Almanya'da Furtwangen Üniversitesi'nin 2017'de yaptığı ve *Scientific Reports*'ta yayımlanan çalışmada, kullanılmış mutfak süngerlerinde santimetreküp başına milyarlarca bakteri bulundu.
 
-Kesin bir kural olmamakla birlikte yaygın öneri, yoğun kullanılan bir süngerin bir iki haftada bir değiştirilmesidir. Şu durumlarda beklemeden değiştirin:
+## Süngerin değişme vakti geldiğini nasıl anlarsınız?
 
-- Süngerde kötü koku varsa
-- Renk değiştirmiş, kararmış veya parçalanmaya başlamışsa
-- Çiğ et suyu silmekte kullanıldıysa
+- **Koku:** Sıktıktan sonra ekşi ya da küf kokusu geliyorsa bakteri yükü yüksektir. Yıkamak bu kokuyu kalıcı olarak gidermez.
+- **Renk:** Sarı yüzde gri-kahverengi lekeler oluştuysa.
+- **Doku:** Sünger köpürmüyor, kenarlarından parça kopuyor ya da yeşil yüzü düzleşmişse.
+- **Kayganlık:** Duruladıktan sonra bile kaygan bir his kalıyorsa bu biyofilm tabakasıdır.
 
-## Süngeri temiz tutmanın yolları
+## Mikrodalga ve kaynatma işe yarıyor mu?
 
-- Kullandıktan sonra bol suyla çalkalayın ve iyice sıkın.
-- Islak bir yere değil, havadar bir sünger tutucuya koyun.
-- Tezgâhı ve bulaşığı aynı süngerle silmeyin.
-- Çiğ et ve tavuk kalıntısını kâğıt havluyla alın.
+Kısmen. Isıtmak bakteri sayısını azaltır ama sıfırlamaz. Yukarıdaki çalışmada, düzenli "temizlenen" süngerlerde bazı bakteri türlerinin oranının arttığı da görüldü. Yani bu yöntemler süngerin ömrünü uzatmaz, yalnızca arada biraz rahatlatır.
 
-## Sünger dezenfeksiyonu işe yarar mı?
+Mikrodalgada ısıtacaksanız sünger **sıvı damlayacak kadar ıslak** olmalı ve içinde metal tel bulunmamalı; kuru ya da metalli sünger yanar. Bulaşık makinesinin sıcak programında üst sepete koymak daha güvenli bir seçenektir.
 
-Mikrodalga ve kaynatma gibi yöntemler bakteri sayısını azaltabilir ama tamamen yok etmez; ayrıca süngerin ömrü uzadıkça yeniden kolonileşme olur. Mikrodalgada ısıtacaksanız süngerin mutlaka ıslak olması ve metal parça içermemesi gerekir; kuru sünger yanabilir. En güvenli yol, düzenli değiştirmektir.
+## Süngerin ömrünü uzatan üç alışkanlık
 
-## Alternatifler
+1. **Her kullanımdan sonra sıkın.** İçinde su kalan sünger birkaç saatte kokmaya başlar.
+2. **Altı açık bir tutucuya koyun.** Lavabonun dibinde ya da tabanı su tutan bir sabunlukta duran sünger kurumaz.
+3. **Görevleri ayırın.** Bulaşık süngeri ile tezgâh ve lavabo bezini ayrı tutun; farklı renkler seçmek karışmayı önler. Lavabo ve çöp kovasını silen süngeri bulaşığa geri götürmeyin.
 
-- **Bulaşık fırçası:** Daha hızlı kurur, bulaşık makinesinde yıkanabilir.
-- **Silikon sünger:** Gözeneksiz olduğu için daha az bakteri tutar ama yağ ve kir sökme gücü sınırlıdır.
-- **Yıkanabilir bezler:** 60 derecede yıkanabilen pamuklu ya da mikrofiber bulaşık bezleri.
+Çiğ et ve tavuk kalıntısını süngerle değil, kâğıt havluyla alın. Tavuğu pişirmeden önce yıkamanın neden önerilmediğini de [çiğ tavuk yıkanmalı mı](/cig-tavuk-pisirmeden-once-yikanmali-mi/) yazısında anlattık.
 
-## Süngerleri amaca göre ayırın
+## Hangi sünger hangi iş için?
 
-Tek bir süngerle hem bulaşık yıkayıp hem tezgâh silmek, mutfaktaki mikropları bir yüzeyden diğerine taşımanın en kolay yoludur. Basit bir ayrım yapın: bir sünger yalnızca bulaşık için, ayrı bir bez ya da sünger tezgâh ve ocak için, bir başkası da lavabo ve çöp kovası gibi kirli yüzeyler için. Farklı renkte süngerler seçmek bu ayrımı hatırlamayı kolaylaştırır. Lavabo ve çöp kovası için kullanılan süngeri asla bulaşığa geri götürmeyin.
+| Tür | Artısı | Dikkat |
+| --- | --- | --- |
+| Çift yüzlü (sarı-yeşil) | Yapışmış artığı söker | Yeşil yüz teflonu ve cam ocağı çizer |
+| "Çizmez" etiketli | Yapışmaz tava için güvenli | Ağır kirde zayıf kalır |
+| Selüloz | Hızlı kurur, az kokar | Daha çabuk yıpranır |
+| Silikon | Az bakteri tutar | Yağı iyi sökmez |
+| Bulaşık fırçası | Hızlı kurur, makinede yıkanır | Tencere içlerinde yetersiz kalabilir |
 
-## Eski süngeri hemen atmayın
+## Eski süngeri ne yapmalı?
 
-Bulaşık için ömrünü dolduran bir süngeri doğrudan çöpe atmak yerine son bir kez kaba işlerde kullanabilirsiniz. Ayakkabı tabanlarını, çöp kovasının dışını, bahçe ya da balkon eşyalarını silmek için yeterlidir. Ancak bu süngeri kesinlikle mutfağa geri götürmeyin; karışmaması için köşesini makasla kesip işaretleyebilirsiniz.
+Bulaşıktan emekli olan süngeri ayakkabı tabanı, balkon eşyası ya da çöp kovasının dışı gibi kaba işlerde son bir kez kullanabilirsiniz. Mutfağa geri dönmemesi için köşesini makasla kesip işaretleyin.
 
-## Doğru sünger nasıl seçilir?
-
-- **Çift yüzlü süngerler:** Sarı yüzü günlük bulaşık, yeşil yüzü yapışmış artıklar içindir. Yeşil yüz teflon, cam seramik ve paslanmaz çelik yüzeyleri çizebilir.
-- **Çizmez süngerler:** Yapışmaz tava ve hassas yüzeyler için üzerinde "çizmez" ibaresi olan modelleri tercih edin.
-- **Selüloz süngerler:** Daha hızlı kurur ve daha az koku yapar.
-
-## Sünger tutucu seçimi
-
-Süngerin en büyük düşmanı altında biriken sudur. Tabanında su biriktiren sabunluk tipi tutucular yerine, altı açık ve süngerin her yüzünün hava almasını sağlayan askılı ya da delikli tutucular kullanın. Süngeri lavabonun içinde, ıslak bir köşede bırakmak kuruma süresini uzatır ve kötü koku oluşumunu hızlandırır.
-
-## Bulaşık bezleri de unutulmamalı
-
-Süngerle aynı ortamda çalışan bulaşık bezleri ve kurulama havluları da benzer şekilde mikrop barındırır. Kurulama havlularını her iki üç günde bir, tezgâh silme bezlerini ise her gün değiştirip 60 derecede yıkamak mutfak hijyenini önemli ölçüde artırır. Elleri kurulamak için kullanılan havluyla bulaşık kurulama havlusunu ayırmak da çapraz bulaşmayı azaltır.
-
-## Bir süngerin maliyeti, bir hastalığın yanında küçüktür
-
-Sünger değiştirmek çoğu zaman "daha kullanılabilir" diye ertelenir. Oysa bir sünger paketi ucuzdur ve mutfakta gıda kaynaklı rahatsızlıkların önüne geçmenin en kolay yollarından biridir. Takvime ya da sünger paketinin üzerine değiştirme tarihini yazmak, bu küçük işi alışkanlığa dönüştürür.
+Yeni süngeri açtığınız günü paketin üzerine yazmak, ne zaman değiştireceğinizi hatırlamanın en kolay yoludur.

@@ -12,86 +12,60 @@ image: /images/pexels-artbovich-7005271.jpg
 imageType: stok
 featured: false
 popular: false
+imageCredit: "Artbovich / Pexels"
 faq:
   - q: Karbonat ve sirke gideri açar mı?
     a: >-
-      Hafif tıkanıklıklarda ve koku gidermede yardımcı olabilir; saç kümesini
-      çözmez.
-  - q: Ne zaman tesisatçı çağırmalı?
+      Köpürme gösterişli görünse de saç kümesini çözmez. Hafif kokuda ve
+      sabun birikintisinde biraz yardımcı olabilir; tıkanıklık için gider teli
+      ya da sifon temizliği daha etkilidir.
+  - q: Gidere kaynar su dökmek zararlı mı?
     a: >-
-      Birden çok gider aynı anda tıkanıyorsa ya da su geri geliyorsa ana hatta
-      sorun olabilir.
-  - q: Gider teli nereden alınır?
-    a: >-
-      Plastik gider telleri hırdavatçılarda, yapı marketlerde ve marketlerin
-      temizlik reyonlarında uygun fiyata satılır. Tek kullanımlık olarak
-      düşünülebilir; kullandıktan sonra saçlarla birlikte atmak en hijyenik
-      yoldur.
-  - q: Gider tıkanınca kaynar su dökmek işe yarar mı?
-    a: >-
-      Kaynar su sabun ve yağ birikintisini yumuşatabilir, ancak saç
-      tıkanıklığını tek başına açmaz. Ayrıca plastik borularda ve contalarda
-      hasara yol açabilir. Musluktan gelen en sıcak suyu kullanmak daha
-      güvenlidir.
-imageCredit: "Artbovich / Pexels"
+      Plastik borularda ve contalarda yumuşamaya yol açabilir. Musluktan gelen
+      en sıcak su sabun kalıntısını gevşetmek için yeterlidir.
 ---
-Banyo giderlerini tıkayan en yaygın neden saçtır. Saç, sabun kalıntısıyla birleşerek borunun içinde yoğun bir tıkaç oluşturur. Kimyasal gider açıcılara başvurmadan önce mekanik yöntemleri denemek hem daha güvenli hem de genellikle daha etkilidir.
+Duşta su bileklerinize kadar birikiyorsa ya da lavabo dakikalarca boşalmıyorsa, suçlu neredeyse her zaman giderin ilk 10-15 santimine sıkışmış saç ve sabun kalıntısıdır. Bu tıkaç kimyasal açıcıyla çoğu zaman tam çözülmez; elle ya da basit bir aletle çekip çıkarmak daha hızlı sonuç verir.
 
-## 1. Süzgeci çıkarıp temizleyin
+## Önce tıkanıklığın yerini anlayın
 
-Duş giderlerinin çoğunda üstteki süzgeç vidayla ya da çevrilerek çıkar. Altındaki saç kümelerini eldivenle ya da bir maşayla çekip alın. Birçok tıkanıklık bu kadar yakın bir noktadadır.
+| Belirti | Tıkanıklık muhtemelen | Evde açılır mı? |
+| --- | --- | --- |
+| Yalnızca bir gider yavaş | Süzgeç ya da sifon | Evet |
+| Duş ve lavabo birlikte yavaş | İki giderin birleştiği boru | Bazen |
+| Bir gideri kullanınca diğerinden su ya da guruldama geliyor | Ortak hat | Genellikle tesisatçı |
+| Klozet de etkileniyor, su geri yükseliyor | Ana hat | Tesisatçı |
 
-## 2. Plastik gider teli
+İlk iki durumda aşağıdaki sırayı izleyin. En kolay adımdan başlayın; çoğu tıkanıklık ilk ya da ikinci adımda açılır.
 
-Yan taraflarında dişler bulunan ucuz plastik gider telleri, gidere sokulup çekildiğinde saçları yakalar. Yavaşça çevirerek içeri itin ve çekin. Birkaç tekrarda çoğu tıkanıklık açılır.
+## Duş gideri: süzgeçten başlayın
 
-## 3. Pompa (vantuz)
+Duş süzgeci ya çevrilerek ya da ortasındaki tek vidayla çıkar. Kapağı kaldırdığınızda altta gri, lifli bir kütle görürseniz sorun buradadır. Eldiven takıp bir maşayla ya da bükülmüş bir tel askıyla çekip çıkarın. Kütleyi giderin içine itmemeye dikkat edin.
 
-- Gider çevresine biraz su doldurun; vantuzun ağzı su altında olmalı.
-- Lavabolarda taşma deliğini ıslak bir bezle kapatın; aksi halde basınç kaçar.
-- Vantuzu gidere oturtup kuvvetlice birkaç kez bastırıp çekin.
+Süzgeç temiz ama su hâlâ yavaşsa, sıra **plastik gider teline** gelir. Kenarları dişli bu ince şeritler hırdavatçıda ve marketlerin temizlik reyonunda satılır. Teli yavaşça döndürerek itin, sonra çekin. İlk çekişte çıkan şey çoğu kişiyi şaşırtır; 3-4 tekrar genellikle yeterlidir.
 
-## 4. Sifonu açın (lavabolar)
+## Lavabo: sifonu açmaktan çekinmeyin
 
-Lavabo altındaki sifonun alt kapağını ya da somununu açarak içindeki birikintiyi boşaltın. Altına kova koymayı unutmayın.
+Lavabo altındaki plastik sifon elle sökülebilir. Altına bir kova ve bez koyun, sifonun alt kapağını ya da iki somununu çevirerek açın. İçindeki birikintiyi boşaltıp yıkayın, contaların yerinden kaymadığından emin olarak geri takın. Sonra suyu açıp birkaç dakika sızıntı var mı diye bakın.
 
-## 5. Sıcak su
+Lavabonun gider tıpası da saç tutar. Tıpa çoğu modelde arkadaki çubuğu gevşetince yukarı doğru çıkar.
 
-Mekanik temizlikten sonra giderden bol sıcak su akıtmak kalan sabun kalıntısını yumuşatır. Plastik borularda kaynar su kullanmayın.
+## Küvette dikkat: taşma deliği
 
-## Kimyasal gider açıcılar hakkında
+Küvet tıpası bir mekanizmaya bağlıdır ve saç bu mekanizmanın etrafına dolanır. Tıpayı açık konuma getirip çevirerek çıkarın. Taşma deliğinin kapağını söktüğünüzde arkasında da saç birikmiş olabilir.
 
-Güçlü bazik ya da asidik ürünler cilde ve gözlere ciddi zarar verebilir, boru contalarını yıpratabilir. Asla başka bir ürünle karıştırmayın ve kullandıktan sonra vantuz kullanmayın; sıçrama riski vardır.
+## Vantuz ne zaman işe yarar?
 
-## Önlemek için
+Vantuz saçı çekip çıkarmaz ama yerinden oynatır; gider teliyle birlikte kullanıldığında etkilidir. İşe yaraması için iki şart var:
 
-- Giderlere saç tutucu süzgeç takın.
-- Duştan sonra süzgeçteki saçları alın.
-- Ayda bir gidere sıcak su dökün.
+- Vantuzun ağzı **su altında** olmalı; gidere biraz su doldurun.
+- Lavabo ve küvette **taşma deliğini** ıslak bezle kapatın. Kapatmazsanız basınç oradan kaçar ve vantuz hiçbir şey yapmaz.
 
-## Gerekli malzemeler
+## Kimyasal gider açıcıdan neden uzak durmalı?
 
-- Eldiven
-- Plastik gider teli
-- Vantuz
-- Kova ve eski bezler
-- Tornavida (süzgeç vidalıysa)
+Bu ürünler yağ ve sabunu çözer ama sıkı bir saç kümesini çoğu zaman delip geçer; tıkanıklık kısa sürede geri gelir. Üstelik açılmayan bir giderde bekleyen ürün, siz sonra vantuz ya da tel kullanırken yüzünüze sıçrayabilir. Bir ürünü denediyseniz o giderde mekanik yöntem kullanmadan önce bol suyla iyice durulayın, başka bir ürünle **asla** karıştırmayın. Neden tehlikeli olduğu için [çamaşır suyu ile asla karıştırılmaması gereken ürünler](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) yazısına bakın.
 
-## Tıkanıklık nerede?
+## Bir daha tıkanmaması için
 
-Suyun yalnızca bir giderde yavaş aktığını görüyorsanız tıkanıklık büyük ihtimalle o giderin süzgecinde ya da sifonundadır ve evde kolayca açılabilir. Duş ve lavabo aynı anda yavaşladıysa, ya da bir gideri kullandığınızda diğerinden ses ve su geliyorsa, tıkanıklık iki giderin birleştiği daha derin bir noktadadır. Bu durumda gider teli ve vantuz yetersiz kalabilir.
+Tek bir alışkanlık bu sorunun çoğunu çözer: gidere **saç tutucu süzgeç** takmak. Birkaç liralık silikon ya da metal tutucular duş giderinin üstüne oturur; her duştan sonra üstündeki saçı alıp çöpe atmak yeterlidir. Uzun saçlı biri varsa duştan önce saçı taramak da tarağa kalan saçın gidere gitmesini önler.
 
-## Küvet giderleri
-
-Küvetlerde gider tıpası genellikle bir mekanizmaya bağlıdır ve saç bu mekanizmanın etrafına dolanır. Tıpayı açık konuma getirip çevirerek ya da üstündeki vidayı sökerek çıkarabilirsiniz. Küvetin taşma deliğindeki kapak da vidayla sökülür ve arkasında birikmiş saç olabilir. Vantuzla çalışırken taşma deliğini ıslak bir bezle kapatmayı unutmayın.
-
-## Tıkanıklığı önleyen alışkanlıklar
-
-- Saçınızı duşa girmeden önce tarayın; dökülecek saçların büyük kısmı tarakta kalır.
-- Uzun saçlı kişilerin bulunduğu evlerde gider süzgecini her duştan sonra kontrol edin.
-- Duşta saç boyası, kil maskesi ve yağlı bakım ürünleri kullandıktan sonra gidere bol sıcak su akıtın.
-- Ayda bir gider süzgecini söküp temizleyin.
-
-## Tesisatçı ne zaman gerekli?
-
-Mekanik yöntemlerle açılmayan, sık sık tekrarlayan ya da birden fazla gideri etkileyen tıkanıklıklar ana hatta sorun olduğuna işaret eder. Giderden kötü koku gelmesi ve suyun geri yükselmesi de profesyonel destek gerektiren durumlardır. Tesisatçılar uzun ve güçlü spiral makineleriyle bu tıkanıklıkları kalıcı olarak açabilir.
+Gider açıldığı halde kötü koku sürüyorsa nedeni başka olabilir; [banyoda kötü koku](/banyoda-kotu-koku/) yazısında kokuları türüne göre ayırdık.

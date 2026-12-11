@@ -12,90 +12,62 @@ image: /images/pexels-collab-media-173741945-23985794.jpg
 imageType: stok
 featured: false
 popular: false
-faq:
-  - q: Koku yalnızca bazı günler geliyor, neden?
-    a: >-
-      Rüzgâr ve hava basıncı değişimleri kanalizasyon havalandırma borusundaki
-      akışı etkileyebilir. Sifonlar doluysa kokunun içeri girmemesi gerekir.
-  - q: Yumurta kokusu geliyorsa?
-    a: >-
-      Kanalizasyon gazı olabilir. Doğalgaz kokusundan şüpheleniyorsanız hemen
-      ortamı havalandırın ve 187 Doğalgaz Acil hattını arayın.
-  - q: Banyodaki koku için oda spreyi kullanmak doğru mu?
-    a: >-
-      Oda spreyi kokuyu yalnızca kısa süreliğine örter ve kaynağı ortadan
-      kaldırmaz. Kaynağı bulup temizledikten sonra hafif bir koku isterseniz
-      karbonat ya da kurutulmuş lavanta gibi doğal yöntemleri tercih
-      edebilirsiniz.
 imageCredit: "Collab Media / Pexels"
+faq:
+  - q: Banyodaki koku neden bazı günler artıyor?
+    a: >-
+      Rüzgâr ve hava basıncındaki değişimler binanın havalandırma borusundaki
+      hava akışını etkiler. Sifonlar doluysa koku içeri girmemelidir; bu
+      durumda az kullanılan giderleri kontrol edin.
+  - q: Kapı kapalıyken koku daha mı kötü oluyor?
+    a: >-
+      Evet. Penceresiz banyoda aspiratör çalışmıyorsa kapının altındaki
+      boşluk tek hava girişidir. Kapı kapalı kalınca nem ve koku içeride
+      birikir.
 ---
-Banyo yeni temizlendiği halde kötü kokuyorsa sorun genellikle görünmeyen bir yerdedir. Kokunun türüne ve geldiği yere göre nedeni tespit edebilirsiniz.
+Banyo yeni temizlendiği halde kokuyorsa, koku büyük ihtimalle göremediğiniz bir yerden geliyor: suyu çekilmiş bir sifon, klozetin iç kenarı ya da zemindeki derzler. Kaynağı bulmanın en hızlı yolu kokunun **türüne** bakmak.
 
-## 1. Kurumuş sifon
+## Kokuyu tanıyın, kaynağı bulun
 
-Az kullanılan lavabo, duş ya da yer süzgecinde sifon suyu buharlaşınca kanalizasyon kokusu gelir. Çözüm: Birkaç dakika su akıtın. Yer süzgeçlerine haftada bir su dökün.
+| Koku | En olası kaynak | İlk yapılacak |
+| --- | --- | --- |
+| Kanalizasyon | Kurumuş sifon, gider, klozet contası | Bütün giderlere su akıtın |
+| Ekşi, rutubetli | Nemli havlu, paspas, küf | Tekstilleri yıkayın, havalandırın |
+| Keskin amonyak | Klozet dışı, taban, zemin derzleri | Deterjanlı suyla ovun |
+| Çürük yumurta | Kanalizasyon gazı | Tesisatı kontrol ettirin |
 
-## 2. Tıkanık ya da kirli gider
+Koku **gaz kokusuna** benziyorsa beklemeyin: elektrik düğmelerine dokunmadan pencereleri açın, vanayı kapatın, binadan çıkın ve 187 Doğalgaz Acil hattını arayın.
 
-Saç ve sabun kalıntısı giderde çürüyerek koku yapar. Süzgeci temizleyin, sifonu açın.
+## Kanalizasyon kokusu: önce sifonlara bakın
 
-## 3. Klozet ile zemin arası
+Her giderin altında su tutan bir dirsek vardır. Bu su, kanalizasyon havasının eve girmesini engelleyen tıpadır. Misafir banyosunun lavabosu ya da hiç kullanılmayan yer süzgeci gibi az kullanılan giderlerde bu su birkaç haftada buharlaşır ve koku doğrudan içeri gelir.
 
-Klozetin zeminle birleştiği yerdeki conta ya da silikon bozulmuşsa idrar sızıntısı ve kanalizasyon kokusu oluşabilir. Klozet tabanında sararmış silikon varsa yenilenmelidir. Conta sorunu için tesisatçı gerekir.
+Yapılacak iş çok basit: evdeki **bütün** giderlere bir-iki dakika su akıtın. Yer süzgeçlerine bir kova su dökün. Koku bir saat içinde azalıyorsa sorun buydu. Uzun süre evden uzak kalacaksanız giderlere bir kaşık sıvı yağ dökmek buharlaşmayı yavaşlatır.
 
-## 4. Klozet kenarı altı
+Su akıttığınız halde koku bir giderden gelmeye devam ediyorsa gider kirlidir. Süzgeci ve sifonu temizlemek için [banyo gideri saçla tıkandığında](/banyo-gideri-sacla-tikandiginda-kimyasalsiz-cozum/) yazısındaki adımları izleyin. Lavaboya özel nedenler için de [lavabo gideri kötü kokuyor](/lavabo-gideri-kotu-kokuyor/) yazısına bakın.
 
-Klozetin iç kenarının altında, sifon suyunun çıktığı deliklerde kir ve kireç birikir. Ayna ile kontrol edip fırçayla temizleyin.
+## Amonyak kokusu: klozetin görünmeyen yerleri
 
-## 5. Nem ve küf
+Klozetin içini her gün temizlesek bile üç bölge gözden kaçar:
 
-Rutubet kokusu genellikle küften kaynaklanır. Silikon kenarlar, tavan köşeleri ve dolap içlerini kontrol edin. Havalandırmayı artırın.
+- **İç kenarın altı:** Sifon suyunun çıktığı delikler kir ve kireç tutar. Telefonun kamerasını ya da küçük bir aynayı içeri tutunca kahverengi bir şerit görürsünüz. Eski bir diş fırçasıyla temizleyin.
+- **Gövdenin dışı ve arkası:** İdrar sıçramaları özellikle klozetin ön tarafına ve zemine iner.
+- **Taban ve çevresindeki derzler:** Gözenekli derz idrarı emer. Deterjanlı suyla ovun; derz sararmışsa seyreltilmiş çamaşır suyuyla silin ve iyice durulayın.
 
-## 6. Nemli havlular ve paspaslar
+Klozetin zemine birleştiği silikon kararmış ya da kalkmışsa altına sızıntı oluyor olabilir. Silikonu yenilemek koku sorununu çoğu zaman bitirir. Klozetin içindeki sarı lekeler için [klozetteki sarı lekeler nasıl çıkar](/klozetteki-sari-leke-nasil-cikar/) yazısına bakabilirsiniz.
 
-Kurumayan tekstiller kısa sürede ekşi bir koku yayar. Havluları açık şekilde asın ve düzenli yıkayın.
+## Ekşi ve rutubet kokusu: tekstil ve havalandırma
 
-## 7. Havalandırma eksikliği
+Banyoda kuruyamayan her şey kokar: katlanıp asılmış havlular, ıslak paspas, kirli çamaşır sepetindeki nemli kıyafetler. Havluları açık şekilde asın, paspası haftada bir yıkayın, ıslak çamaşırı sepete atmadan önce kurumaya bırakın.
 
-Çalışmayan ya da tozla tıkanmış aspiratör kokuyu banyoda hapseder. Aspiratör ızgarasını temizleyin ve çekişini kontrol edin; ince bir kâğıt tuvalet kâğıdı ızgaraya tutulduğunda emilmiyorsa aspiratör yeterince çalışmıyor demektir.
+Aspiratör çalışıyor mu diye anlamak için ızgarasına bir yaprak tuvalet kâğıdı tutun. Kâğıt ızgaraya yapışmıyorsa aspiratör çekmiyordur. Önce ızgaradaki tozu temizleyin; fark etmezse motor ya da kanal sorunludur. Penceresiz banyolarda bu kokunun asıl nedeni çoğu zaman budur.
 
-## Geçici çözümler
+## Ne zaman tesisatçı çağırmalı?
 
-Bir kase karbonat, kurutulmuş lavanta ya da kahve telvesi kokuyu yumuşatabilir. Ancak kaynağı bulmadan kalıcı çözüm olmaz.
+- Bütün giderlere su akıttığınız ve temizlediğiniz halde kanalizasyon kokusu sürüyorsa
+- Koku, üst katta su kullanıldığında artıyorsa
+- Klozetin dibinde ya da zeminde nem, sararma veya kabarma varsa
 
-## Kokunun türüne göre ipucu
+Bu belirtiler gevşek bir gider bağlantısına, bozulmuş klozet contasına ya da binanın havalandırma borusundaki bir soruna işaret eder. Bunlar ev aletleriyle çözülemez.
 
-- **Kanalizasyon kokusu:** Kurumuş sifon, gevşek gider bağlantısı ya da bozulmuş klozet contası.
-- **Ekşi ve rutubet kokusu:** Nemli havlu, paspas ve küf.
-- **Keskin amonyak kokusu:** Klozet çevresinde, tabanında ya da zemin derzlerinde biriken idrar.
-- **Çürük yumurta kokusu:** Kanalizasyon gazı; acil olarak tesisat kontrolü gerektirebilir.
-
-Kokunun hangi saatlerde ve hangi durumda arttığını not etmek, kaynağını bulmayı kolaylaştırır.
-
-## Klozet çevresi ve zemin derzleri
-
-Klozetin dış gövdesi, arka kısmı ve zemine birleştiği bölge, en çok gözden kaçan koku kaynaklarıdır. Özellikle erkeklerin bulunduğu evlerde idrar sıçramaları klozetin dış yüzeyinde ve çevresindeki zemin derzlerinde birikir. Bu bölgeleri haftada bir deterjanlı suyla ve gerekiyorsa seyreltilmiş çamaşır suyuyla silin. Derzler sararmış ve kokuyorsa derz temizliği yapmak kokuyu belirgin şekilde azaltır.
-
-## Çamaşır sepeti
-
-Banyoda duran kirli çamaşır sepeti de koku kaynağı olabilir. Islak havlu ve kıyafetler kirli sepetinde nemli kalarak kısa sürede kokar. Islak çamaşırları sepete atmadan önce kurumaya bırakın ve havalandırma delikli bir sepet tercih edin.
-
-## Banyo çöp kovası
-
-Banyo çöp kovası küçük olduğu için çoğu zaman daha geç boşaltılır. Kapaklı bir kova kullanın, torbayı haftada en az iki kez değiştirin ve kovayı ayda bir yıkayın.
-
-## Ne zaman tesisatçı gerekir?
-
-Temizliğe ve havalandırmaya rağmen kanalizasyon kokusu devam ediyorsa, koku özellikle başka dairelerde su kullanıldığında artıyorsa ya da zeminde nem ve sararma görülüyorsa sorun tesisatta olabilir. Bu durumda bir tesisatçının gider bağlantılarını ve havalandırma borusunu kontrol etmesi gerekir.
-
-## Gerekli malzemeler
-
-- Sıvı deterjan ve sünger
-- Çamaşır suyu ve eldiven
-- Eski bir diş fırçası
-- El aynası ya da telefon kamerası (klozet kenarı altını görmek için)
-- Plastik gider teli
-
-Bu malzemelerle kokunun kaynaklarının büyük çoğunluğunu tek seferde kontrol edip temizleyebilirsiniz.
-
-Koku lavabodan geliyorsa [lavabo gideri kokuyor: ne yapmalı](/lavabo-gideri-kotu-kokuyor/), klozette sararma da varsa [klozetteki sarı lekeler nasıl çıkar](/klozetteki-sari-leke-nasil-cikar/) yazılarımıza bakabilirsiniz.
+Oda spreyi ya da kokulu taşlar kokuyu yalnızca birkaç saat örter. Kaynağı bulduktan sonra bir kase karbonat koymak kalan kokuyu emmeye yardımcı olabilir.
