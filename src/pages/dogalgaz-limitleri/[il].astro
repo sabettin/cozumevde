@@ -24,8 +24,8 @@ const yil = i.aylik.reduce((a, b) => a + b, 0);
 const dag = DAGITIM[i.slug];
 const ilin = ek(i.il, 'in');
 const tAlt = o.alt * TUKETICI_FIYAT.k1, tUst = o.ust * TUKETICI_FIYAT.k2;
-const title = `${i.il} Doğalgaz Limiti ve Kademeleri Aralık 2026: ${tr(ara)} m³`;
-const desc = `${i.il} aralık ayı doğalgaz limiti (kademe sınırı) 2026: ${tr(ara)} m³, günde ortalama ${tr(gAra)} m³. Aşarsanız ayın tamamı Kademe-2'den faturalanır. Ocak limiti, hesaplama aracı ve örnek fatura burada.`;
+const title = `${i.il} Doğalgaz Limiti ve Kademeleri Aralık 2026 | Limiti Aştım mı? Hesapla`;
+const desc = `${i.il} Aralık 2026 doğalgaz limiti ${tr(ara)} m³ (günde ${tr(gAra)} m³). Faturanızdaki m³'ü girin; kademeyi aşıp aşmadığınızı ve ne kadar fazla ödeyeceğinizi anında görün.`;
 const faq = [
   { q: `${i.il} aralık ayı doğalgaz limiti kaç m³?`, a: `${i.il} için Aralık 2026 doğalgaz kademe limiti ${tr(ara)} Sm³, günlük limit ${tr(gAra)} Sm³. Bu miktarı aşmayan konutların Aralık tüketiminin tamamı Kademe-1 fiyatından faturalanır.` },
   { q: `${i.il} Kasım ayı doğalgaz limiti ne kadar?`, a: `${i.il} için Kasım 2026 limiti ${tr(kas)} Sm³ (günlük ${tr(gKas)} Sm³). BOTAŞ 30 Ekim 2026'da Kasım limitini ${tr(i.eski[0])} Sm³'ten ${tr(kas)} Sm³'e güncelledi.` },
