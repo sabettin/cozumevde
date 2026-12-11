@@ -28,56 +28,49 @@ faq:
       bir süre sonra kapanmasını sağlamak daha güvenlidir.
 imageCredit: "Drmkhawarnazir / Pexels"
 ---
-Elektrikli ısıtıcılar ani ısınma ihtiyacında pratik bir çözümdür. Ancak yüksek güç çektikleri için hem faturayı hızla artırabilir hem de yanlış kullanıldığında yangın riski oluşturabilirler.
+Elektrikli ısıtıcı, bir odayı kısa sürede ısıtmak için pratik bir çözümdür. Ama evin bütün ısınmasını üstlenirse fatura hızla yükselir. Yanlış prize takıldığında ya da perdeye yakın durduğunda da kış aylarındaki ev yangınlarının bilinen nedenlerinden biri olur. Güvenli ve ekonomik kullanımın özeti şu: **doğrudan duvar prizine takın, çevresinde bir metre boşluk bırakın, yalnızca bulunduğunuz odayı ısıtın ve termostatlı model kullanın.**
+
+## Ne kadar elektrik harcar?
+
+Hesap basit: **cihazın gücü (kW) × çalıştığı saat = harcanan kWh.**
+
+| Isıtıcı gücü | 1 saatte | Günde 5 saat | Ayda (30 gün) |
+| --- | --- | --- | --- |
+| 1000 W | 1 kWh | 5 kWh | 150 kWh |
+| 2000 W | 2 kWh | 10 kWh | 300 kWh |
+| 2500 W | 2,5 kWh | 12,5 kWh | 375 kWh |
+
+Bulduğunuz kWh'yi faturanızdaki birim fiyatla çarptığınızda aylık maliyeti görürsünüz. Termostatlı bir cihaz oda ısındıktan sonra aralıklı çalıştığı için gerçek tüketim bu tablonun altında kalır. Termostatsız bir cihaz ise açık kaldığı her dakika tam güç çeker.
+
+Karşılaştırma için: ısıtıcıyı ana ısınma kaynağı yerine kombinin desteği olarak kullanmak çoğu evde daha ucuzdur. Doğalgazda kademe sınırınızı merak ediyorsanız [doğalgaz limitleri](/dogalgaz-limitleri/) sayfasına bakabilirsiniz.
+
+## Faturayı düşüren alışkanlıklar
+
+- **Yalnızca bulunduğunuz odayı ısıtın** ve kapısını kapalı tutun. Isıtıcı koridoru ısıtmak için yapılmamıştır.
+- **Termostatı 20 °C civarına ayarlayın.** Daha yükseği belirgin fark yaratmaz, tüketimi artırır.
+- **Pencere aralıklarını kapatın.** Hava kaçıran bir odada ısıtıcı hiç durmadan tam güç çalışır. Kalın perde ve kapı altı fitili ucuz ama etkili önlemlerdir.
+- **Kısa ve hedefli kullanın.** Sabah giyinirken ya da akşam birkaç saat oturduğunuz odada.
 
 ## Güvenlik kuralları
 
-- **Duvar prizine doğrudan takın:** Uzatma kablosu ya da çoklu priz kullanmayın. Yüksek akım kabloları aşırı ısıtabilir.
-- **Yanıcı malzemelerden uzak tutun:** Perde, yatak, koltuk, kâğıt ve giysilerden en az bir metre mesafe bırakın.
-- **Üzerine çamaşır sermeyin.**
-- **Gözetimsiz bırakmayın:** Uyurken ya da evden çıkarken kapatın.
-- **Devrilme emniyeti:** Devrildiğinde otomatik kapanan ve aşırı ısınma korumalı modelleri tercih edin.
-- **Çocuk ve evcil hayvanlar:** Yüzeyi ısınan modellerde yanık riskine dikkat edin.
-- **Banyoda kullanmayın:** Banyo için özel olarak üretilmiş ve uygun koruma sınıfına sahip modeller dışında elektrikli ısıtıcılar nemli ortama uygun değildir.
-- **Kabloyu kontrol edin:** Isınan, eriyen ya da hasarlı kablo ve fişleri kullanmayın.
+1. **Doğrudan duvar prizine takın.** Uzatma kablosu ve çoklu priz, ısıtıcının çektiği yüksek akımda ısınır ve erir. Bu, ısıtıcı kaynaklı yangınların en yaygın nedenidir.
+2. **Bir metre kuralı.** Perde, yatak, koltuk, kâğıt ve giysiden en az bir metre uzakta tutun.
+3. **Üzerine çamaşır sermeyin.** Hem yangın hem elektrik çarpması riski taşır.
+4. **Uyurken ve evden çıkarken kapatın.**
+5. **Banyoda kullanmayın.** Banyo için üretilmiş, uygun koruma sınıfına sahip modeller dışındaki ısıtıcılar nemli ortama uygun değildir.
+6. **Fiş ya da kablo ısınıyorsa** cihazı hemen kapatın. Isınan fiş, prizde gevşek temas ya da aşırı yük olduğunu gösterir.
 
-## Ekonomik kullanım
+## Doğru yer
 
-- **Yalnızca kullandığınız odayı ısıtın** ve kapıyı kapalı tutun.
-- **Termostatlı model kullanın:** İstenen sıcaklığa ulaşınca kendini kapatan ısıtıcılar gereksiz tüketimi önler.
-- **Kısa süreli ve hedefli kullanım:** Ana ısınma kaynağı yerine destek olarak kullanmak daha ekonomiktir.
-- **Yalıtımı iyileştirin:** Pencere aralıkları açık bir odada ısıtıcı sürekli tam güçte çalışır.
+Isıtıcıyı düz ve sağlam bir zemine, yürüme yolunun dışına koyun. Kalın halı cihazın dengesini bozar ve alttan hava almasını engeller. Çocuk ve evcil hayvan varsa yüzeyi az ısınan modeller ve devrilince kapanan cihazlar tercih edilmeli.
 
-## Isıtıcı türleri
+## Hangi ısıtıcı ne için?
 
-- **Fanlı ısıtıcılar:** Hızlı ısıtır ama gürültülüdür; küçük alanlar için uygundur.
-- **Yağlı radyatörler:** Yavaş ısınır ama ısıyı uzun süre korur; daha sessizdir.
-- **Konvektör ve infrared ısıtıcılar:** Farklı ısı dağılım biçimleri sunar.
+- **Fanlı ısıtıcı:** Çok hızlı ısıtır ama gürültülüdür ve ısı kapatınca hemen gider. Kısa süreli kullanım ve küçük odalar için.
+- **Yağlı radyatör:** Geç ısınır ama ısıyı uzun süre tutar, sessizdir. Yatak odası ve uzun oturmalar için.
+- **Konvektör:** Odanın havasını dolaştırarak ısıtır; orta yol.
+- **İnfrared:** Havayı değil, karşısındaki kişiyi ve yüzeyleri ısıtır. Masa başında oturan biri için uygundur.
 
-Hepsinde tüketim, cihazın gücüne (watt) ve çalışma süresine bağlıdır.
+Hangisini seçerseniz seçin; **termostat, devrilme emniyeti, aşırı ısınma koruması ve CE işareti** olmalı.
 
-## Tüketim nasıl hesaplanır?
-
-Bir elektrikli ısıtıcının ne kadar elektrik harcadığını bulmak için cihazın gücünü (kilowatt) çalıştığı saat sayısıyla çarpın. Örneğin 2000 watt yani 2 kilowatt gücündeki bir ısıtıcı tam güçte bir saat çalıştığında 2 kWh elektrik tüketir. Bu değeri faturanızdaki birim fiyatla çarparak saatlik maliyeti bulabilirsiniz. Termostatlı modellerde cihaz oda ısındıkça devreye girip çıktığı için gerçek tüketim tam güçteki hesaplamadan daha düşük olur.
-
-## Doğru konumlandırma
-
-Isıtıcıyı odanın ortasına, insanların yürüme yolunun dışına ve düz, sağlam bir zemine yerleştirin. Halı ve kilim gibi yumuşak zeminler cihazın dengesini bozabilir ve alttaki hava girişlerini kapatabilir. Fanlı ısıtıcılarda hava girişinin ve çıkışının önünün açık olması hem verim hem de aşırı ısınmayı önlemek açısından önemlidir. Isıtıcıyı pencere önüne koymak, ısının bir kısmının soğuk camdan kaybolmasına yol açar.
-
-## Satın alırken dikkat edilecekler
-
-- Termostat ve birden fazla güç kademesi bulunsun.
-- Devrilme emniyeti ve aşırı ısınma koruması olsun.
-- Kablo ve fiş sağlam ve kalın görünümlü olsun.
-- Ürünün CE işareti ve Türkçe kullanım kılavuzu bulunsun.
-- Çocuklu evlerde yüzeyi fazla ısınmayan modeller tercih edilsin.
-
-## Bakım
-
-Fanlı ısıtıcıların hava girişlerinde toz birikir. Biriken toz hem kötü koku yapar hem de cihazın aşırı ısınmasına neden olabilir. Sezon başında cihazı fişten çekip soğukken hava girişlerini süpürgenin fırça başlığıyla temizleyin. Sezon sonunda ise cihazı tozdan korumak için kutusunda ya da bir torba içinde saklayın.
-
-## Sık yapılan hatalar
-
-- **Isıtıcıyı tüm gün çalıştırmak:** Fatura hızla yükselir.
-- **Çoklu prize takmak:** Kablo ısınır ve yangın riski oluşur.
-- **Islak çamaşır kurutmak için kullanmak:** Hem yangın hem de elektrik çarpması riski taşır.
+Sezon başında fanlı ısıtıcının hava girişindeki tozu, cihaz fişten çekiliyken süpürgenin fırça başlığıyla alın. Biriken toz ilk çalıştırmada yanık kokusu yapar ve cihazın aşırı ısınmasına yol açabilir.

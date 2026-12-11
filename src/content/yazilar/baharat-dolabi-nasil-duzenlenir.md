@@ -30,71 +30,46 @@ faq:
       sıcaklığında saklamak daha pratiktir.
 imageCredit: "Polina Tankilevitch / Pexels"
 ---
-Baharat dolabı genellikle aynı baharattan üç paket, adı silinmiş kavanozlar ve ne zaman alındığı bilinmeyen poşetlerle dolar. Düzenli bir baharat alanı hem yemek yapmayı kolaylaştırır hem de baharatların tazeliğini korur.
+Baharat dolabını bir kez düzenlemek bir saat sürer. Düzenin ayakta kalması ise iki şeye bağlı: baharatın **ocaktan uzakta** durması ve her kavanozda **adın ve dolum tarihinin** yazması. Gerisi zevk meselesi.
 
-## Baharatın düşmanları
+## Baharatı ne bozar?
 
-Işık, ısı, nem ve hava baharatların aromasını kaybettirir. Bu yüzden:
+Baharat gerçek anlamda bozulmaz ama aromasını kaybeder. Aromanın dört düşmanı var: **ısı, ışık, nem ve hava.** Bu yüzden:
 
-- Ocak üstündeki ya da fırın yanındaki raflar uygun değildir.
+- **Ocağın üstündeki ve fırının yanındaki raf en kötü yerdir.** Pratik görünür ama her yemekte buhar ve ısı alır.
 - Güneş alan açık raflardan kaçının.
-- Kavanozları ıslak kaşıkla açmayın; nem topaklanmaya ve küfe neden olabilir.
-- Buhar yükselen tencerenin üzerine baharatı doğrudan kavanozdan dökmeyin.
+- Kaynayan tencerenin üzerine baharatı doğrudan kavanozdan dökmeyin. Buhar kavanozun içine girer, baharat topaklanır. Önce kaşığa ya da avucunuza alın.
+- Kavanoza ıslak kaşık sokmayın.
 
-## Saklama kabı
+## Bir saatte baharat düzeni
 
-Kapağı sıkı kapanan cam kavanozlar en iyisidir. Koyu renkli cam ışığı daha iyi engeller. Aynı boyutta kavanozlar dolapta düzenli görünür.
+1. **Hepsini çıkarın.** Dolabın tamamını tezgâha boşaltın.
+2. **Koklama testi.** Bir tutamı avucunuzda ovuşturup koklayın. Güçlü bir koku geliyorsa tazedir. Zayıf geliyorsa ya da rengi solmuşsa yemeğe tat vermeyecektir. Topaklanmış, küflü ya da böceklenmiş olanları atın.
+3. **Tekrarları birleştirin.** Aynı baharattan üç açık paket varsa en eskisinden başlayarak tek kavanoza toplayın.
+4. **Kavanozlara aktarın.** Küçük bir huni işi çok kolaylaştırır.
+5. **Etiketleyin.** Ad ve dolum tarihi. Çekmecede yatay duracaksa etiketi kapağın üstüne de yapıştırın.
+6. **Bir sistem seçip yerleştirin.**
 
-## Etiketleme
+## Hangi kap?
 
-Kavanoza baharatın adını ve dolum tarihini yazın. Kapağın üstüne de etiket koyarsanız çekmecede yukarıdan bakarak bulabilirsiniz.
+Kapağı sıkı kapanan cam kavanoz en iyisidir. Koyu renkli cam ışığı daha iyi keser. Hepsinin aynı boyda olması dolapta yer kazandırır ve düzenli görünür. Poşette bırakılan baharat hem havayla temas eder hem de dolapta kaybolur.
 
-## Düzenleme yöntemleri
+Etiketsiz kavanoz kullanmayın: kırmızı toz biberle paprika, kimyonla kişniş birbirine çok benzer.
 
-- **Alfabetik sıralama:** Çok baharat kullananlar için pratiktir.
-- **Kullanım sıklığına göre:** Sık kullanılanlar öne.
-- **Mutfağa göre:** Tatlı baharatları (tarçın, karanfil, vanilya) bir arada, et baharatları bir arada.
+## Hangi sıralama?
 
-Kademeli baharat rafları, arkadaki kavanozları görmeyi kolaylaştırır. Çekmece içinde yatay dizmek de iyi bir seçenektir.
+| Yöntem | Kimin için? |
+| --- | --- |
+| Kullanım sıklığı | Sınırlı sayıda baharatla yemek yapanlar; pul biber, karabiber, kimyon öne |
+| Mutfak türü | Tatlı baharatlar (tarçın, karanfil, vanilya) bir yerde, et baharatları bir yerde |
+| Alfabetik | 30'dan fazla baharatı olanlar |
 
-## Ne zaman yenilenmeli?
+Raf derinse **kademeli baharat rafı** arkadaki kavanozları görünür kılar. Çekmece varsa kavanozları yatay dizmek en kolay okunan yöntemdir. Küçük mutfaklarda dolap kapağının iç yüzüne ince bir raf takmak ya da manyetik kapaklı kutuları buzdolabının yan yüzüne dizmek ek yer açar.
 
-Baharatlar genellikle bozulmaz ama aromasını kaybeder. Kokladığınızda zayıf geliyorsa ya da rengi solmuşsa yenileme zamanıdır. Bütün baharatlar (karabiber tanesi, kimyon tohumu) toz baharatlara göre aromasını daha uzun korur.
+## Tazeliği uzatmak
 
-## Az az alın
+- **Az az alın.** Aktardan ya da açık satan yerden birkaç ayda bitireceğiniz kadar alın. Büyük paket ucuz görünür ama yarısı aroması gitmiş hâlde atılır.
+- **Bütün baharatı tercih edin.** Karabiber tanesi, kimyon tohumu ve bütün karanfil, toz hâllerinden çok daha uzun süre aromasını korur. Kullanırken öğütmek fark yaratır.
+- **Sık kullandığınız karışımları** (köfte, tavuk baharatı) önceden hazırlayıp ayrı kavanozda saklayın. Karışımın içeriğini ve tarihini etikete yazın.
 
-Aktarlardan ya da açık satan yerlerden ihtiyacınız kadar almak, uzun süre bekleyip aroma kaybeden baharatları önler.
-
-## Gerekli malzemeler
-
-- Aynı boyutta, kapağı sıkı kapanan cam kavanozlar
-- Etiket ve kalem
-- Kademeli baharat rafı ya da çekmece içi baharat düzenleyici
-- Küçük huni (kavanoza aktarmak için)
-
-## Adım adım baharat düzeni
-
-1. Tüm baharatları dolaptan çıkarın.
-2. Aroması kaybolmuş, topaklanmış ya da böceklenmiş olanları ayırın.
-3. Aynı baharattan birden fazla paket varsa birleştirin.
-4. Baharatları temiz ve kuru kavanozlara aktarın.
-5. Kavanozlara adını ve dolum tarihini yazın.
-6. Seçtiğiniz sıralama yöntemine göre yerleştirin.
-
-## Baharatın tazeliğini anlamak
-
-Baharatın hâlâ işe yarayıp yaramadığını anlamak için avucunuza biraz alıp parmaklarınızla ovuşturun ve koklayın. Güçlü ve belirgin bir koku geliyorsa baharat hâlâ tazedir. Koku zayıfsa ya da hiç gelmiyorsa, baharat yemeğe beklenen lezzeti vermez ve yenilenmelidir. Toz baharatlar genellikle bütün baharatlardan daha çabuk aroma kaybeder.
-
-## Baharat karışımları
-
-Sık kullandığınız baharat karışımlarını, örneğin köfte baharatı ya da tavuk baharatı, önceden hazırlayıp ayrı kavanozlarda saklamak yemek hazırlığını hızlandırır. Karışımları da etiketleyin ve içindeki baharatları etiketin arkasına yazın.
-
-## Sık yapılan hatalar
-
-- **Baharatları ocağın üstünde saklamak:** Isı ve buhar aromayı hızla kaçırır.
-- **Etiketsiz kavanoz kullanmak:** Kırmızı toz biberle paprika ya da kimyonla kişniş kolayca karışır.
-- **Çok büyük paketler almak:** Baharat aroması kaybolmadan bitmez.
-
-## Küçük mutfaklarda baharat
-
-Dolabı küçük olan mutfaklarda baharatları çekmece içinde yatay dizmek ya da dolap kapağının iç yüzüne ince bir baharat rafı monte etmek ek yer sağlar. Manyetik kapaklı baharat kutuları buzdolabının yan yüzüne ya da metal bir panele tutturularak tezgâh ve dolap alanından tasarruf ettirir; ancak bu kutuları ocak ve buhar kaynaklarından uzak tutmayı unutmayın.
+Mutfağın geri kalanını da düzenliyorsanız [buzdolabı düzeni](/buzdolabi-duzeni/) yazısındaki "önce giren önce çıkar" kuralı baharat dolabında da işe yarar: yeni kavanozu arkaya, eskisini öne koyun.

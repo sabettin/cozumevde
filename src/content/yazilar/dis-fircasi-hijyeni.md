@@ -27,56 +27,46 @@ faq:
       etlerini korur hem de fırçanın daha uzun süre kullanılmasını sağlar.
 imageCredit: "Nic Scrollstoppingphotos / Pexels"
 ---
-Diş fırçası her gün ağzımıza giren ama banyoda nemli ortamda bekleyen bir eşyadır. Birkaç basit kurala dikkat etmek fırçanın temiz kalmasına yardımcı olur.
+Diş fırçasının temiz kalması için gereken üç şey var: **kullandıktan sonra iyice durulamak, başı yukarıda açıkta kurumasına izin vermek ve 3-4 ayda bir değiştirmek.** Amerikan Diş Hekimleri Birliği (ADA) de değiştirme süresi için bu aralığı önerir; kıllar daha önce açılıp yana yattıysa beklemeye gerek yok.
 
-## Kullandıktan sonra
+## Kapak takmak neden kötü fikir?
 
-- Fırçayı musluk altında iyice durulayın, kıllar arasında diş macunu ve yiyecek artığı kalmasın.
-- Fazla suyu silkeleyin.
-- Dik şekilde, başı yukarıda kurumaya bırakın.
+İçgüdüsel olarak kapaklı fırça daha temiz görünür. Ama ıslak bir fırçayı kapalı tutmak, kılların arasında nemin saatlerce kalması demektir. Nem, mikroorganizmaların çoğalması için ideal ortamdır. Açıkta duran fırça birkaç saat içinde kurur.
 
-## Nerede saklanmalı?
+Seyahat kapakları yalnızca taşırken kullanılmalı. Otele vardığınızda fırçayı çıkarıp kurumaya bırakın.
 
-- **Açık havada kurusun:** Sürekli kapalı kutuda ya da kapakla saklanan ıslak fırça kuruyamaz; nem mikroorganizmaların çoğalmasını kolaylaştırır. Seyahat kapaklarını yalnızca taşıma sırasında kullanın.
-- **Klozetten uzak:** Sifon çekildiğinde havaya küçük damlacıklar yayılabilir. Fırçaları klozetten mümkün olduğunca uzak tutun ve sifonu kapak kapalıyken çekin.
-- **Fırçalar birbirine değmesin:** Aile üyelerinin fırçalarının başları birbirine temas etmemelidir.
+## Banyoda nereye konmalı?
 
-## Bardağı da temizleyin
+- **Klozetten olabildiğince uzağa.** Sifon çekildiğinde havaya ince damlacıklar yayılır. Sifonu kapak kapalıyken çekmek bu yayılmayı belirgin şekilde azaltır.
+- **Başlar birbirine değmeyecek şekilde.** Aynı bardakta başları birbirine dayanmış dört fırça, evdeki ortak bir soğuğun dolaşmasını kolaylaştırır. Her fırçaya ayrı bölme veren bir tutucu ya da duvara monte askı daha iyidir.
+- **Dik, başı yukarıda.** Su sapın altına akar, kıllar kurur.
 
-Diş fırçası bardağının dibinde su ve diş macunu birikerek yapışkan bir tabaka oluşur. Haftada bir yıkayın; bulaşık makinesine uygun bir bardak pratik olur.
+## Herkesin unuttuğu yer: bardak
+
+Diş fırçası bardağının dibinde su ve diş macunu birikir, birkaç günde yapışkan ve kaygan bir tabaka oluşur. Haftada bir yıkayın. Bulaşık makinesine girebilen bir bardak ya da tutucu bu işi kolaylaştırır.
 
 ## Ne zaman değiştirilmeli?
 
-Diş hekimleri genellikle diş fırçasının üç ayda bir ya da kıllar açılıp yıprandığında, hangisi önce olursa, değiştirilmesini önerir. Yıpranmış kıllar dişleri etkili temizleyemez. Ağır bir enfeksiyon geçirdikten sonra da fırçayı değiştirmek düşünülebilir.
+| Durum | Ne yapmalı? |
+| --- | --- |
+| 3-4 ay doldu | Değiştirin |
+| Kıllar yana yatmış, açılmış | Süreyi beklemeden değiştirin |
+| Çocuğun fırçası | Isırıldığı için daha sık kontrol edin |
+| Grip, boğaz enfeksiyonu sonrası | Birçok kişi değiştirmeyi tercih ediyor |
+| Fırça yere ya da klozete yakın bir yere düştü | Değiştirin |
+
+Yıpranmış kıllar diş yüzeyine ve diş eti çizgisine iyi ulaşamaz. Fırça temiz olsa bile işini yapmaz. Hastalık sırasında hasta olan kişinin fırçasını diğerlerinden ayrı tutmak da iyi bir önlemdir.
 
 ## Elektrikli diş fırçası
 
-Başlıklar da aynı sürelerde değiştirilmelidir. Sapın başlıkla birleştiği yerde su ve macun birikir; başlığı çıkarıp bu bölgeyi düzenli olarak temizleyin.
-
-## Paylaşım
-
-Diş fırçası kesinlikle paylaşılmamalıdır; tükürük yoluyla mikroorganizmalar bulaşabilir.
-
-## Diş fırçası tutucusu seçimi
-
-Fırçaların aynı bardağın içinde, başları birbirine dayanmış şekilde durması pek çok evde yaygındır. Daha hijyenik bir seçenek, her fırça için ayrı bir bölmesi olan ve fırçaları dik tutarken başlarını birbirinden ayıran tutuculardır. Tutucunun altında suyun birikmeyeceği delikler olmalı ve kolayca sökülüp yıkanabilmelidir. Duvara monte edilen tutucular tezgâhta yer kaplamaz ve su sıçramalarından da uzak durur.
-
-## Seyahatte diş fırçası
-
-Seyahat kapakları ve kutuları fırçayı çantada korumak için kullanışlıdır, ancak ıslak fırçayı saatlerce kapalı tutmak mikroorganizmaların çoğalmasını kolaylaştırır. Fırçayı kapağa koymadan önce iyice silkeleyin ve mümkünse bir havluyla hafifçe kurulayın. Gideceğiniz yere vardığınızda fırçayı hemen kutusundan çıkarıp açık havada kurumaya bırakın. Havalandırma delikli seyahat kutuları bu konuda daha iyi bir seçimdir.
-
-## Hastalık sonrası
-
-Grip, boğaz enfeksiyonu ya da ağız yarası gibi rahatsızlıklardan sonra fırçayı değiştirmek, birçok kişinin tercih ettiği bir önlemdir. Hastalık sırasında aile üyelerinin fırçalarının birbirine temas etmemesine özellikle dikkat etmek, mikropların yayılma riskini azaltır.
+Başlıklar aynı sürelerde değişir. Elektrikli fırçada asıl kir, başlığın sapa takıldığı yerde birikir: su ve macun bu bölgede kalır ve görmediğiniz için kararır. Haftada bir başlığı çıkarıp hem başlığın iç kısmını hem sapın ucunu durulayın.
 
 ## Diş macunu tüpü
 
-Diş macunu tüpünün ağzı da fırça kadar önemlidir. Fırçayı tüpün ağzına değdirerek macun sıkmak, fırçadaki mikropların tüpe geçmesine neden olabilir. Macunu fırçaya değdirmeden sıkın ve tüpün kapağını her kullanımdan sonra kapatın. Tüpün ağzında kuruyan macunu ara sıra ılık suyla temizleyin.
+Fırçayı tüpün ağzına değdirerek macun sıkmak, fırçadaki mikropları tüpe taşır. Macunu fırçaya değdirmeden sıkın. Ailede herkes aynı tüpü kullanıyorsa bu daha da önemli.
 
-## Çocukların diş fırçası
+## Paylaşmayın
 
-Çocuk fırçaları daha sık ısırılıp yıprandığı için genellikle daha sık değiştirilmesi gerekir. Kıllar yana yatmaya başladığında yenilemek, çocuğun dişlerini etkili şekilde fırçalayabilmesini sağlar.
+Diş fırçası, aile içinde bile paylaşılmamalı. Tükürük yoluyla mikroorganizmalar bulaşır; bunlar arasında diş çürüğüne yol açan bakteriler de var.
 
-## Fırça başlığının şekli
-
-Küçük başlıklı fırçalar azı dişlerinin arkasına daha kolay ulaşır. Kılların uçları yuvarlatılmış ve yumuşak olan fırçalar diş etlerini tahriş etmez. Hangi fırçayı kullanırsanız kullanın, düzenli değiştirmek ve iyi kurutmak hijyenin temelidir.
+Banyonun genel hijyeni ve kokusu için [banyoda kötü koku](/banyoda-kotu-koku/) yazısına göz atabilirsiniz.

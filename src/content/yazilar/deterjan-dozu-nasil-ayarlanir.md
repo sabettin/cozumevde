@@ -34,61 +34,48 @@ faq:
       Kullandığınız ürünün ambalajındaki talimata uyun.
 imageCredit: "Rdne / Pexels"
 ---
-"Biraz fazla koyayım da iyice temizlensin" düşüncesi çamaşırda en yaygın hatalardan biridir. Fazla deterjan durulanamaz, kumaşta kalır ve hem kir tutar hem de cilt hassasiyetine yol açabilir. Az deterjan ise kiri tam çıkaramaz.
+Çamaşırdaki sertlik, beyaz kalıntı ve makinedeki kötü kokunun en sık nedeni **fazla** deterjandır. Makine fazla deterjanı durulayamaz, kalanı kumaşın liflerine yerleşir ve kir tutar. Doğru doz üç şeye bağlıdır: suyunuzun sertliği, çamaşırın ne kadar kirli olduğu ve makineye ne kadar çamaşır koyduğunuz. Bu üçü ambalajın arkasındaki tabloda yazar; çoğu kişi bu tabloya hiç bakmaz.
 
-## Ambalajdaki dozaj tablosu
+## Ambalajdaki tabloyu okumak
 
-Deterjan ambalajlarının çoğunda üç değişkene göre doz önerisi bulunur:
+Deterjan ambalajları genellikle 4-5 kg'lık bir yük için doz önerir ve bunu iki değişkene göre böler:
 
-- **Su sertliği:** Yumuşak, orta, sert
-- **Kir derecesi:** Az kirli, normal, çok kirli
-- **Makine kapasitesi:** Genellikle 4–5 kg yük için
+- **Su sertliği:** yumuşak, orta, sert
+- **Kir derecesi:** az kirli, normal, çok kirli
 
-Bölgenizin su sertliğini belediye ya da su idaresinin internet sitesinden öğrenebilirsiniz.
+Bölgenizin su sertliğini belediyenizin ya da su idaresinin internet sitesinden öğrenebilirsiniz. Su sertse, içindeki kalsiyum ve magnezyum deterjanın bir kısmını etkisiz bıraktığı için biraz daha fazla deterjan gerekir. Su yumuşaksa önerilen dozun altı çoğu zaman yeterlidir. Kalan deterjan durulamada köpük yapar.
 
-## Fazla deterjanın belirtileri
+## Doz doğru mu? Çamaşırınız söyler
 
-- Çamaşırlarda beyaz kalıntı ya da lekeler
-- Kumaşın sert ve kaygan hissedilmesi
-- Durulama sırasında hâlâ köpük görülmesi
-- Makinede kötü koku
-- Ciltte kaşıntı
+| Fazla deterjan | Az deterjan |
+| --- | --- |
+| Kumaşta beyaz iz ya da lekeler | Yaka ve kol ağzında kir kalıyor |
+| Çamaşır sert ve kaygan | Ter kokusu tam gitmiyor |
+| Son durulamada hâlâ köpük var | Beyazlar zamanla grileşiyor |
+| Makine ve conta kokuyor | |
+| Ciltte kaşıntı | |
 
-## Az deterjanın belirtileri
+Sol sütundaki belirtiler varsa dozu azaltın ve bir sonraki yıkamada farkı görün. Çoğu ev bu değişiklikle hem daha az deterjan harcar hem de daha yumuşak çamaşır elde eder.
 
-- Kirli görünen yakalar ve kol ağızları
-- Ter kokusunun tam gitmemesi
-- Beyazların grileşmesi
+## Yükü tartmadan anlamak
 
-## Pratik öneriler
+Çoğu kişi çamaşırını tartmaz. Pratik bir ölçü: tamburu çamaşırla doldurduğunuzda üstte elinizi yumruk yapıp sokabileceğiniz kadar boşluk kalmalı. Bu, makinenin tam kapasitesidir. Tamburun yarısı doluysa yarım yük yıkıyorsunuz demektir; **dozu da yarıya indirin.**
 
-- Az kirli günlük çamaşırlar için önerilen dozun alt sınırı genellikle yeterlidir.
-- Yarım yük yıkıyorsanız dozu da azaltın.
-- Konsantre deterjanlarda kepçe daha küçüktür; alışkanlıkla fazla koymayın.
-- Kapsül deterjanlarda yükü yarıya indirmek mümkün değildir; az çamaşırda sıvı ya da toz deterjan tercih edin.
+## Deterjan türüne göre
 
-## Yumuşatıcı dozu
+- **Toz:** Beyazlar ve çok kirli çamaşırlarda etkilidir. Soğuk yıkamalarda çekmecede çözünmeden kalabilir; bu durumda tamburun içine koyun.
+- **Sıvı:** Düşük sıcaklıkta kolayca çözünür, renkli ve koyu renkliler için uygundur. Yağ lekesine yıkamadan önce doğrudan sürülebilir.
+- **Kapsül:** Pratik ama doz ayarlanamaz. Az çamaşırda fazla, çok kirli tam yükte yetersiz kalabilir. Yarım yüklerde sıvı ya da toz tercih edin.
+- **Konsantre:** Kepçesi daha küçüktür. Eski alışkanlıkla dolu kepçe koymak, iki kat deterjan demektir.
 
-Yumuşatıcı da fazla kullanıldığında kumaşta tabaka oluşturur ve havluların emiciliğini azaltır. Sporcu kıyafetleri ve mikrofiberlerde yumuşatıcı kullanmayın.
+## Yumuşatıcı da aşırıya kaçar
 
-## Su sertliği neden önemli?
+Fazla yumuşatıcı kumaşta ince bir tabaka bırakır. Havlular bu yüzden suyu emmez olur. Spor kıyafetleri ve mikrofiberlerde yumuşatıcı hiç kullanmayın; terin ve suyun kumaştan geçmesini engeller.
 
-Sert sudaki kalsiyum ve magnezyum, deterjanın bir kısmını etkisiz hâle getirir. Bu yüzden sert su bölgelerinde aynı temizliği elde etmek için biraz daha fazla deterjan gerekir. Yumuşak su bölgelerinde ise az deterjan yeterlidir ve fazlası kolayca köpürüp durulanamaz. Su sertliğini bilmiyorsanız, musluk ve duş başlıklarında hızla oluşan beyaz kireç birikintisi suyunuzun sert olduğunun basit bir işaretidir.
+## Elde yıkamada
 
-## Çamaşır tartısı olmadan yük nasıl anlaşılır?
+Bir leğen suya bir-iki çay kaşığı sıvı deterjan yeterlidir. Toz deterjan elde iyi çözünmeyebilir ve eli tahriş eder.
 
-Makinenin kapasitesini kilogram olarak bilmek, hangi dozu kullanacağınızı belirlemek için önemlidir; ancak çoğu kişi çamaşırını tartmaz. Pratik bir ölçü olarak, tambur doluyken üstte elinizi rahatça sokabileceğiniz bir boşluk kalıyorsa tam yük yapmışsınız demektir. Tamburun yarısı doluysa yarım yük, üçte biri doluysa az yük kabul edilebilir. Hassas kumaşlarda ise makine kapasitesinin genellikle yarısı kadar yükleme yapılması önerilir.
+## Tasarruf ve makine sağlığı
 
-## Deterjan türüne göre kullanım
-
-- **Toz deterjan:** Beyazlar ve çok kirli çamaşırlar için etkilidir. Granüllerin çözünmesi için soğuk yıkamalarda çekmeceye değil, tamburun içine koymak gerekebilir.
-- **Sıvı deterjan:** Düşük sıcaklıkta kolay çözünür, renkliler ve koyu renkler için uygundur. Yağ lekelerinde ön işlem için doğrudan lekeye sürülebilir.
-- **Kapsül:** Pratiktir ama doz ayarlanamaz. Çok küçük yüklerde fazla, çok kirli büyük yüklerde ise yetersiz kalabilir.
-
-## Deterjan tasarrufu
-
-Doğru dozda deterjan kullanmak yalnızca daha temiz çamaşır değil, aynı zamanda daha az masraf demektir. Ölçü kabının yanınızda olmasını sağlayın ve "göz kararı" doldurma alışkanlığından vazgeçin. Birkaç hafta içinde deterjan paketlerinin daha uzun dayandığını fark edeceksiniz.
-
-## Elde yıkamada doz
-
-Elde yıkama yaparken leğen dolusu suya genellikle bir iki çay kaşığı sıvı deterjan yeterlidir. Toz deterjan elde yıkamada iyi çözünmeyebilir ve ellerinizi tahriş edebilir; sıvı deterjan ya da elde yıkama için üretilmiş ürünler tercih edin. Durulama suyunda hâlâ köpük görüyorsanız bir sonraki seferde dozu azaltın.
+Ölçü kabını deterjanın yanında tutun ve "göz kararı" doldurmayı bırakın. Doğru doz yalnızca deterjan parasını azaltmaz; makinenin contasında ve haznesinde biriken kalıntıyı da önler. Çamaşırdaki etiket simgelerini okumak için [çamaşır etiketindeki simgeler](/camasir-etiketindeki-simgeler-ne-anlama-geliyor/), inatçı lekeler için de [çim ve toprak lekesi nasıl çıkar](/cim-ve-toprak-lekesi-nasil-cikar/) yazılarına bakabilirsiniz.
