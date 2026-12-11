@@ -35,48 +35,45 @@ faq:
       kapatmak hem tasarruf sağlar hem de çayın acılaşmasını önler.
 imageCredit: "Anna Pou / Pexels"
 ---
-Sabah kahvaltılarının bir numaralı ortağı olan çayı kaynatırken hangi yöntemlere başvurursak daha karlı çıkarız? Doğru yöntemle beraber yıl boyunca faturalarda ciddi farklar oluşması mümkün olabilir. 
+Sabah kahvaltılarının bir numaralı ortağı olan çayı kaynatırken hangi yöntemlere başvurursak daha karlı çıkarız? Kısa cevap: **suyu kaynatmak için kettle, demlemek için kısık ocak.** Kettle'da rezistans suyun içindedir ve ısının neredeyse tamamı suya geçer. Ocakta ise ısının önemli bir kısmı çaydanlığın kenarlarından havaya kaçar.
 
-## Kettle (elektrikli su ısıtıcısı)
+## Hangisi ne kadar verimli?
 
-Elektrikli su ısıtıcılarında rezistans suyla doğrudan temas eder ve ısı kaybı düşüktür. Bu yüzden küçük miktarda suyu kaynatmak için genellikle verimli bir yöntemdir ve hızlıdır.
+| Yöntem | Isının suya geçen yaklaşık payı | Not |
+| --- | --- | --- |
+| Kettle | %80-90 | Az suyu hızla kaynatır |
+| İndüksiyon ocak | %80-90 | Isı doğrudan çaydanlığın tabanında oluşur |
+| Rezistanslı elektrik ocak | %70 civarı | Önce ocak yüzeyi ısınır |
+| Doğalgazlı ocak | %40 civarı | Alevin bir kısmı kenarlardan kaçar |
 
-## Ocak
+Bu oranlar enerji kurumlarının verdiği yaklaşık değerlerdir. Doğalgaz verimsiz görünse de birim fiyatı elektrikten ucuz olduğu için faturaya yansıyan fark bölgedeki fiyatlara göre değişir. Ama her durumda aynı miktarda su için kettle daha hızlıdır ve suyu uzun süre ocakta tutmayı ortadan kaldırır.
 
-- **İndüksiyon ocak:** Isıyı doğrudan tencerenin tabanında üretir; verimliliği yüksektir.
-- **Elektrikli rezistanslı ve döküm ocaklar:** Isının bir kısmı ocak yüzeyini ısıtmaya gider ve kaybolur.
-- **Doğalgazlı ocak:** Alevin bir kısmı çaydanlığın kenarlarından kaçar. Ekonomik olup olmadığı bölgedeki gaz ve elektrik fiyatlarına bağlıdır.
+## En pratik yöntem: ikisini birlikte kullanmak
 
-## Tasarruf önerileri
+1. Gereken suyu kettle'da kaynatın.
+2. Kaynamış suyu çaydanlığın alt kısmına aktarın, demliğe çayı koyun.
+3. Ocağı **en kısık** ayara getirin ve demlemeyi orada yapın.
 
-- **Sadece ihtiyacınız kadar su kaynatın:** Kettle'ı her seferinde ağzına kadar doldurmak gereksiz enerji tüketimidir. Ancak minimum su seviyesinin altına inmeyin.
-- **Kireci temizleyin:** Kireç tabakası ısı iletimini azaltır ve kaynama süresini uzatır. Sık sık temizliğini yaparak kireç oluşmasına fırsat vermeyin.
-- **Kapağı kapalı tutun:** Çaydanlık ya da tencerede su kapaksız kaynatıldığında daha uzun sürer.
-- **Uygun boy ocak gözü:** Küçük çaydanlığı büyük gözde ya da yüksek alevde ısıtmak ısının kenarlardan kaçmasına neden olur. Alev çaydanlığın tabanını aşmamalıdır.
-- **Çayı demledikten sonra kısık ateşte uzun süre bekletmeyin:** Çay hem acılaşır hem de gereksiz enerji tüketilir. Demlendikten sonra termos ya da demlik altı ısıtıcılar daha az tüketebilir.
+Böylece ocak suyu kaynatmak için uzun süre çalışmaz; yalnızca demi sıcak tutar.
 
-## Elektrikli çay makineleri
+## Ne kadar su?
 
-Çay makineleri, suyu kaynatıp demi sıcak tutan pratik cihazlardır. Demi sıcak tutma fonksiyonu uzun süre açık kalırsa sürekli tüketim yapar; ihtiyaç kalmayınca kapatın.
+Kettle'ı her seferinde ağzına kadar doldurmak, içilmeyecek suyu ısıtmak demektir. İki kişi için iki litre su kaynatmanıza gerek yok. İçeceğiniz bardak sayısını tahmin edin, demlik için gereken suyu da ekleyin ve o kadarını kaynatın. Kettle'ın iç yüzündeki **minimum çizginin** altına ise inmeyin; rezistans kuru çalışır.
 
-## Kaç bardak su kaynatmalı?
+Kaynamış suyu soğuyunca tekrar tekrar kaynatmak da hem enerji harcar hem suyun tadını düzleştirir.
 
-Çay demlemek için genellikle çaydanlığın alt kısmına konacak su ve demliğe konacak su birlikte düşünülür. Kaç kişinin kaç bardak çay içeceğini tahmin edip suyu buna göre koymak, her seferinde dolu çaydanlık kaynatmaktan çok daha tasarrufludur. Çaydanlığınızın kaç bardak su aldığını bir kez ölçerek öğrenmek, bu tahmini kolaylaştırır.
+## Kireç faturayı artırır
 
-## Kettle ve çaydanlık birlikte
+Kettle'ın ve çaydanlığın dibindeki kireç tabakası, ısının suya geçmesini zorlaştırır ve kaynama süresini uzatır. Sık sık temizliğini yaparak kireç oluşmasına fırsat vermeyin. Ayda bir, yarısına kadar su ve 1-2 yemek kaşığı limon tuzu koyup kaynatmak ve ardından iyice çalkalamak yeterlidir. Ayrıntılı adımlar için [çaydanlık kireci nasıl çözülür](/caydanlik-kireci-nasil-cozulur/) yazısına bakın.
 
-Pratik bir yöntem, suyu kettle'da hızlıca kaynatıp ardından çaydanlığın alt kısmına aktarmak ve demlemeyi kısık ateşte yapmaktır. Böylece suyu ocakta uzun süre kaynatma gerekmez ve demleme için gereken ısı daha az enerjiyle sağlanır.
+## Ocakta dikkat edilecekler
 
-## Tavşan kanı çay için doğru demleme
+- **Kapağı kapalı tutun.** Kapaksız çaydanlıkta su daha geç kaynar.
+- **Gözü çaydanlığa göre seçin.** Küçük çaydanlığı büyük gözde ya da yüksek alevde ısıtmak, ısının kenarlardan kaçmasına neden olur. Alev, çaydanlığın tabanından taşmamalı.
+- **Demlendikten sonra ocakta bekletmeyin.** Çay 10-15 dakikada demlenir. Saatlerce kısık ateşte bekleyen çay hem acılaşır hem de bütün gün gaz yakar. Uzun süre içilecekse demi bir termosa ya da demlik altlığına alın.
 
-Çayı lezzetli demlemek de tasarrufun bir parçasıdır. Çay demlendikten sonra çok uzun süre ocakta bekletildiğinde acılaşır ve dökülür, bu da hem çay hem de enerji israfıdır. Demi taze ve kısık ateşte yaklaşık 10-15 dakika demlemek, ardından ocağı kapatıp demliği sıcak tutacak bir örtü ya da termos kullanmak hem lezzeti korur hem de enerji tüketimini azaltır.
+## Çay makineleri
 
-## Kireçli su
+Suyu kaynatıp demi sıcak tutan elektrikli çay makineleri pratiktir. Ama "sıcak tutma" konumunda saatlerce kalırsa sürekli elektrik çeker. Çay bitince ya da uzun süre içilmeyecekse kapatın.
 
-Çaydanlıkta ve kettle'da biriken kireç, ısının suya geçmesini zorlaştırır ve kaynama süresini uzatır. Ayda bir limon tuzu ya da sirke ile yapılacak kısa bir temizlik, hem çayın tadını iyileştirir hem de her kaynatmada harcanan enerjiyi azaltır.
-
-## Sık yapılan hatalar
-
-- **Kettle'ı her seferinde ağzına kadar doldurmak:** Fazla su boşuna ısıtılır.
-- **Çayı saatlerce ocakta tutmak:** Enerji israfı ve acı çay.
-- **Kaynayan suyu tekrar tekrar kaynatmak:** Hem enerji harcanır hem de suyun tadı değişir.
+Evde başka enerji kalemlerini de azaltmak isterseniz, doğalgazda limitinizi [doğalgaz limitleri](/dogalgaz-limitleri/) sayfasından, elektrikli ısıtıcının tüketimini de [elektrikli ısıtıcı](/elektrikli-isitici-guvenli-ve-ekonomik-nasil-kullanilir/) yazısından hesaplayabilirsiniz.

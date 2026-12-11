@@ -29,60 +29,51 @@ faq:
       etkisi zamanla azaldığı için birkaç ayda bir tekrarlanmalıdır.
 imageCredit: "Curtis Adams / Pexels"
 ---
-Duşakabin camındaki beyaz, buğulu görüntü sert sudaki mineraller ile sabun kalıntısının birleşmesinden oluşur. Her duştan sonra biraz daha birikir ve zamanla camı mat gösterir.
+Duşakabin camındaki beyaz, buğulu tabaka iki şeyin karışımıdır: sert sudaki kireç ve sabun kalıntısı. Kireç asitte çözünür. Bu yüzden çözüm camı ovmak değil, **sirke ya da limon tuzuyla yumuşatıp sonra silmektir.** Kuru camı sert süngerle ovmak ise kireç tanecikleriyle camı çizer ve bu çizikler kalıcıdır.
+
+## Ne kadar kalın?
+
+| Görünüm | Yöntem |
+| --- | --- |
+| Hafif buğu, su damlası izleri | Sirkeli su spreyi, 15 dk |
+| Belirgin beyaz tabaka | Sirkeye batırılmış kâğıt havluları cama yapıştırıp 30-60 dk |
+| Kabuklaşmış, eski kireç | Limon tuzlu su, ardından karbonatla nazik ovma |
 
 ## Sirke yöntemi
 
-- Bir sprey şişesine yarı yarıya beyaz sirke ve su koyun.
-- Camın tamamına bolca püskürtün.
-- 15–30 dakika bekletin. Kalın birikintilerde sirkeye batırılmış kâğıt havluları cama yapıştırarak bekletebilirsiniz.
-- Yumuşak süngerle silin, bol suyla durulayın.
-- Cam çekçekle kurulayın ve kuru mikrofiberle bitirin.
+1. Sprey şişesine yarı yarıya beyaz sirke ve su koyun. Sirkeyi hafifçe ılıtmak etkisini artırır.
+2. Camın tamamına bolca püskürtün. Kalın birikintilerde sirkeye batırılmış kâğıt havluları cama yapıştırın; dikey yüzeyde sprey hemen akar, havlu ise sirkeyi yerinde tutar.
+3. 15-30 dakika bekletin.
+4. Yumuşak süngerle silin, bol suyla durulayın.
+5. Cam çekçekle yukarıdan aşağı çekin, kuru mikrofiberle bitirin.
 
-## İnatçı kireç için limon tuzu
+## İnatçı kireçte limon tuzu ve karbonat
 
-Bir bardak ılık suya bir yemek kaşığı limon tuzu ekleyip aynı şekilde uygulayın. Limon tuzu sirkeden daha etkili olabilir ve daha az koku bırakır.
+Bir bardak ılık suya bir yemek kaşığı limon tuzu karıştırıp aynı şekilde uygulayın. Limon tuzu sirkeden daha güçlüdür ve koku bırakmaz.
 
-## Karbonat ile çift adım
+Kireç yumuşadıktan sonra nemli süngere biraz karbonat alıp camı **ıslakken** nazikçe ovun. Karbonat sabun kalıntısını söker. Sonra bol suyla durulayın.
 
-Sirkeyle yumuşattıktan sonra nemli süngere biraz karbonat alıp camı nazikçe ovmak sabun kalıntısını alır. Sonra bol suyla durulayın.
+## Dikkat: çevredeki yüzeyler
 
-## Dikkat edilecekler
+- **Mermer ve doğal taş zemin:** Asit, mermer ve traverten üzerinde mat izler bırakır. Zemini önceden suyla ıslatın ya da havluyla örtün.
+- **Krom ve alüminyum profiller:** Asidi üzerlerinde uzun süre bekletmeyin, hemen durulayın.
+- **Kolay temizlenir kaplamalı cam:** Bazı camlarda su iten özel bir kaplama vardır. Bu kaplama sert ürünlerle aşınabilir; üreticinin önerdiği ürünü kullanın.
+- **Çamaşır suyu:** Aynı gün kullanacaksanız önce asidi bol suyla durulayın ve banyoyu havalandırın. Nedeni [çamaşır suyu ile karıştırılmaması gereken ürünler](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) yazısında.
 
-- Profil ve menteşelerdeki krom ya da alüminyum kaplamada asidik ürünleri uzun süre bekletmeyin.
-- Cam üzerinde özel kaplama (kolay temizlenir kaplama) varsa üreticinin önerdiği ürünleri kullanın.
-- Mermer ya da doğal taş zemine sirkeli su damlatmayın.
+## Raylar, profiller ve contalar
 
-## Lekenin geri gelmesini önlemek
+Alt raylar ve köşe profilleri kirecin ve suyun en çok biriktiği yerlerdir. Sıkışan su zamanla siyah küf yapar. Rayın içine sirkeli su döküp 15 dakika bekletin, eski bir diş fırçasıyla ovun ve durulayın.
 
-- **Her duştan sonra çekçek:** 30 saniyelik bu alışkanlık kireci büyük ölçüde önler.
-- **Kapıyı aralık bırakın:** Cam hızlı kurur.
-- **Sıvı sabun:** Katı sabunlar daha fazla kalıntı bırakabilir.
-- **Su yumuşatma:** Çok sert su bölgelerinde duş filtresi düşünülebilir.
+Kapı kenarlarındaki plastik ve lastik contaları deterjanlı suyla silin. Sertleşmiş, sararmış ya da yırtılmış contalar su sızdırır; yenisi yapı marketlerde ölçüye göre bulunur.
 
-## Gerekli malzemeler
+## Bir daha birikmemesi için
 
-- Beyaz sirke ya da limon tuzu
-- Sprey şişe
-- Yumuşak sünger ve iki mikrofiber bez
-- Cam çekçek
-- Karbonat
-- Eldiven
+En etkili önlem 30 saniye sürer: **her duştan sonra camı çekçekle silmek.** Su camda kurumadığı için kireç de kalmaz. Bunu her gün yapamıyorsanız, haftada bir sirkeli su püskürtüp silmek kalın tabaka oluşmasını önler.
 
-## Profil ve rayların temizliği
+Diğer alışkanlıklar:
 
-Duşakabinin alt rayları ve köşe profilleri, kirecin ve sabun kalıntısının en kalın biriktiği yerlerdir. Bu bölgelerde sıkışan su zamanla siyah küf lekelerine de dönüşür. Rayları önce eski bir diş fırçasıyla kuru olarak fırçalayıp kaba kiri alın. Ardından sirkeli suyu püskürtüp birkaç dakika bekletin ve diş fırçasıyla ovun. Köşelerdeki siyah lekeler küf kaynaklıysa sirke yerine seyreltilmiş çamaşır suyuyla silebilirsiniz; ancak iki ürünü aynı gün kullanmayın, araya bol suyla durulama koyun. Raylardaki tahliye deliklerinin açık olduğundan emin olun; tıkalı delikler suyun birikmesine neden olur.
+- Duştan sonra kabin kapısını aralık bırakın, cam hızlı kurusun.
+- Katı sabun yerine sıvı sabun kullanın; daha az kalıntı bırakır.
+- Çok sert sulu bölgelerde duş filtresi düşünülebilir.
 
-## Duşakabin contaları
-
-Kapıların kenarlarındaki plastik ve lastik contalar da kireç ve küf tutar. Bu contaları yumuşak bir sünger ve deterjanlı suyla silin. Sertleşmiş, sararmış ya da çatlamış contalar su sızdırmaya başlar; duşakabin markasından ya da yapı marketlerden uygun ölçüde yenisini alıp değiştirmek kolay ve ucuz bir işlemdir.
-
-## Haftalık rutin
-
-Her duştan sonra çekçek kullanmak kireci büyük ölçüde engeller, ancak bunu her zaman yapmak mümkün olmayabilir. Bu durumda haftada bir camlara sirkeli su püskürtüp 10 dakika bekletmek ve süngerle silmek, kirecin kalın bir tabakaya dönüşmesini önler. Aylık olarak da raylar ve contalar için daha ayrıntılı temizlik yapın.
-
-## Sık yapılan hatalar
-
-- **Kuru camı ovmak:** Kireç tanecikleri camı çizebilir. Camı önce ıslatın.
-- **Sert sünger kullanmak:** Camda kalıcı çizikler oluşur.
-- **Asidi doğal taş zemine damlatmak:** Mermer ve travertende mat izler bırakır; zemini önceden suyla ıslatın ya da bir havluyla örtün.
+Aynı kireç duş başlığının deliklerini de tıkar. Onu açmak için [duş başlığı kireci nasıl açılır](/dus-basligi-kireci-nasil-acilir/) yazısına bakın.

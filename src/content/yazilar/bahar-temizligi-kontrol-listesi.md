@@ -19,77 +19,69 @@ faq:
   a: Havaların ısındığı, pencerelerin rahatça açılabildiği ve kaloriferlerin kapandığı ilkbahar ayları idealdir. Bu dönemde yapılan havalandırma ve tekstil yıkamaları kış boyunca biriken toz ve nemi gidermeye yardımcı olur.
 imageCredit: "Karola G / Pexels"
 ---
-Kış aylarında kapalı pencereler, kalorifer ve uzun süre evde geçen günler nedeniyle evde toz, nem ve kir birikir. Bahar temizliği, rutin temizlikte ulaşılmayan yerleri ele almak için iyi bir fırsattır. İşi tek günde bitirmeye çalışmak yerine birkaç güne yaymak daha sürdürülebilirdir.
+Bahar temizliği, haftalık temizlikte ulaşılmayan yerlerin yılda bir elden geçirilmesidir: aspiratör filtresi, yatak altı, perdeler, klima filtresi, dolapların içi. Kış boyunca kapalı pencereler ve çalışan kaloriferle bu yerlerde toz, yağ ve nem birikir. Bu listeyi tek bir hafta sonuna sığdırmaya çalışmayın; **odalara bölüp üç-dört hafta sonuna yaymak** hem daha az yorar hem de yarım kalmaz.
 
-## Genel hazırlık
+## Başlamadan önce: ayıklayın
 
-- Ayıklama ile başlayın; gereksiz eşyalardan kurtulmak temizliği kolaylaştırır.
-- Malzemelerinizi hazırlayın: mikrofiber bezler, cam silecek, merdiven, eldiven, temel temizlik ürünleri.
+Temizliğin yarısı, temizlenecek eşyanın azalmasıyla kendiliğinden biter. Her odaya bir "bağış", bir "çöp" kutusu götürün. Sağlam kıyafet, oyuncak ve eşyaları bağışlayabilir ya da ikinci el satabilirsiniz. Elektronik atıkları ve pilleri belediyenin toplama noktalarına bırakın.
+
+## Dört haftalık plan
+
+| Hafta | Oda | Süre |
+| --- | --- | --- |
+| 1 | Mutfak | 4-5 saat |
+| 2 | Banyo ve balkon | 3-4 saat |
+| 3 | Yatak odaları | 3-4 saat |
+| 4 | Salon ve tüm ev | 4-5 saat |
 
 ## Mutfak
 
-- Buzdolabını boşaltıp içini temizleyin; arka ızgaranın tozunu alın.
-- Fırın, mikrodalga ve aspiratör filtrelerini temizleyin ([aspiratör filtresi nasıl temizlenir](/aspirator-filtresi-nasil-temizlenir/)).
-- Dolapların içini boşaltıp silin; son kullanma tarihlerini kontrol edin.
-- Dolap kapaklarındaki yağ tabakasını temizleyin.
-- Bulaşık makinesinin filtresini ve kollarını temizleyin.
+- [ ] Buzdolabını boşaltıp içini temizleyin, contayı kontrol edin ([buzdolabı temizliği](/buzdolabi-temizligi/))
+- [ ] Aspiratör filtresini yağdan arındırın ([aspiratör filtresi nasıl temizlenir](/aspirator-filtresi-nasil-temizlenir/))
+- [ ] Fırının ve mikrodalganın içini temizleyin
+- [ ] Bulaşık makinesinin filtresini ve kollarını temizleyin ([bulaşık makinesi temizliği](/bulasik-makinesi-temizligi/))
+- [ ] Dolapların içini boşaltın, silin, son kullanma tarihlerine bakın
+- [ ] Dolap kapaklarının üstündeki yağlı toz tabakasını alın
 
 ## Banyo
 
-- Derz aralarını ve silikonları temizleyin; küflü silikonları yenileyin.
-- Duş başlığı ve musluklardaki kireci alın.
-- Duş perdesini yıkayın.
-- Banyo dolabını ayıklayın; tarihi geçmiş ürünleri atın.
-- Aspiratör ızgarasını temizleyin.
+- [ ] Derzleri temizleyin; kararmış silikonu yenileyin
+- [ ] Duş başlığı ve musluklardaki kireci çözün ([duş başlığı kireci](/dus-basligi-kireci-nasil-acilir/))
+- [ ] Duş perdesini ve paspası yıkayın
+- [ ] Banyo dolabını ayıklayın, tarihi geçmiş ürünleri atın
+- [ ] Aspiratör ızgarasının tozunu alın
 
 ## Yatak odaları
 
-- Yatakları süpürüp havalandırın; yatağı ters çevirin ya da yönünü değiştirin.
-- Yastıkları ve yorganları yıkayın ya da yıkatın.
-- Kışlık kıyafetleri temizleyip kaldırın, yazlıkları çıkarın.
-- Yatak altını süpürün.
+- [ ] Yatağı süpürün, havalandırın, ters çevirin ya da yönünü değiştirin
+- [ ] Yastık ve yorganları yıkayın ya da yıkatın
+- [ ] Kışlıkları temizleyip kaldırın, yazlıkları çıkarın
+- [ ] Yatak altını ve gardırop üstünü süpürün
 
-## Salon ve oturma alanları
+## Salon
 
-- Perdeleri yıkayın.
-- Koltukları süpürün, kılıfları yıkayın.
-- Halıları yıkatın ya da derinlemesine temizleyin.
-- Lamba ve avizelerin tozunu alın.
-- Kitaplık ve rafların tozunu alın.
-
-## Tüm ev
-
-- Camları içten ve dıştan (güvenli şekilde) silin.
-- Pencere kenarları ve pervazları temizleyin.
-- Kapıları, kapı kollarını ve ışık anahtarlarını silin.
-- Süpürgelikleri silin.
-- Klima filtrelerini temizleyin ve sezon öncesi bakım randevusu alın.
-- Duman ve karbonmonoksit dedektörlerinin pillerini kontrol edin.
+- [ ] Perdeleri yıkayın
+- [ ] Koltukları süpürün, kılıfları yıkayın
+- [ ] Halıları yıkatın
+- [ ] Avize, abajur ve kitaplık raflarının tozunu alın
 
 ## Balkon
 
-- Zemini ve korkulukları yıkayın.
-- Süzgeçleri temizleyin.
-- Saksıları kontrol edin, toprakları yenileyin.
-- Balkon mobilyalarını temizleyin.
+- [ ] Zemini ve korkulukları yıkayın
+- [ ] Süzgecin tıkalı olmadığını kontrol edin
+- [ ] Saksı topraklarını yenileyin, balkon mobilyalarını silin
 
-## Bahar temizliğini günlere yaymak
+## Tüm ev
 
-Bahar temizliğini tek bir hafta sonuna sığdırmaya çalışmak hem yorucu hem de çoğu zaman yarım kalan bir iş demektir. Listeyi odalara göre bölüp her hafta sonuna bir iki oda vermek ya da hafta içi akşamlarına küçük görevler dağıtmak çok daha sürdürülebilirdir. Örneğin ilk hafta mutfak ve banyo, ikinci hafta yatak odaları, üçüncü hafta salon ve balkon şeklinde bir plan, bir ay içinde tüm evi elden geçirmenizi sağlar. Her tamamlanan maddeyi listeden işaretlemek motivasyonu artırır.
+- [ ] Camları, pervazları ve pencere raylarını silin
+- [ ] Kapıları, kolları, ışık anahtarlarını ve süpürgelikleri silin ([boyalı duvar nasıl silinir](/boyali-duvar-nasil-silinir/))
+- [ ] Klima filtrelerini temizleyin, yaz öncesi bakım randevusu alın
+- [ ] Duman ve karbonmonoksit dedektörlerinin pillerini test edin
 
-## Ev halkıyla iş bölümü
+## Güvenlik
 
-Bahar temizliği yalnızca bir kişinin üstlenmesi gereken bir iş değildir. Görevleri ev halkının yaşına ve becerisine göre paylaştırmak işi hem hızlandırır hem de herkesin evin düzenine katkı vermesini sağlar. Çocuklar kendi odalarını ayıklayıp oyuncaklarını düzenleyebilir, gençler cam silme ve balkon temizliği gibi işleri üstlenebilir.
+Cam silerken ve dolap üstlerine uzanırken sağlam bir merdiven kullanın, dengeyi bozacak kadar uzanmayın. Dış camlar için pencereden sarkmayın; mıknatıslı cam silecekleri bu iş için yapılmıştır. Temizlik ürünlerini birbirine karıştırmayın; özellikle banyoda kireç sökücü ile çamaşır suyunu art arda kullanmak tehlikelidir ([çamaşır suyu ile karıştırılmaması gerekenler](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/)).
 
-## Güvenlik önlemleri
+## İş bölümü
 
-Cam silerken ve yüksek dolapların üstünü temizlerken sağlam bir merdiven kullanın ve dengeyi kaybedecek şekilde uzanmayın. Dış camları silerken pencereden sarkmayın; güvenli olmayan durumlarda profesyonel destek alın. Temizlik ürünlerini karıştırmayın ve çalışırken ortamı havalandırın.
-
-## Ayıklananları değerlendirin
-
-Bahar temizliği sırasında ayırdığınız sağlam kıyafet, oyuncak ve ev eşyalarını bağışlayabilir ya da ikinci el olarak satabilirsiniz. Elektronik atıkları ve pilleri ilgili toplama noktalarına, tarihi geçmiş ilaçları ise eczanelere ya da ilaç atık kutularına teslim edin.
-
-## Sık yapılan hatalar
-
-- **Ayıklamadan temizliğe başlamak:** Gereksiz eşyalar işinizi uzatır.
-- **Her şeyi aynı gün bitirmeye çalışmak:** Yorgunluk ve yarım kalan işler.
+Görevleri ev halkının yaşına göre paylaştırın. Çocuklar kendi oyuncaklarını ayıklayabilir, gençler camları ve balkonu üstlenebilir. Listeyi buzdolabına asıp bitenlerin işaretlenmesi, kimin neyi yaptığını görünür kılar.

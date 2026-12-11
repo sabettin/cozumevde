@@ -33,62 +33,51 @@ faq:
       kalabileceği için önce çözdürmek daha iyi sonuç verir.
 imageCredit: "Shliftik / Pexels"
 ---
-Donmuş eti tezgâhın üzerinde bırakıp çözdürmek yaygın ama riskli bir alışkanlıktır. Etin dış yüzeyi oda sıcaklığına ulaştığında, iç kısım hâlâ donmuşken bile bakteriler çoğalmaya başlayabilir. Güvenli çözdürmenin üç yolu vardır.
+Donmuş eti çözdürmenin üç güvenli yolu var: **buzdolabında, soğuk suda ve mikrodalgada.** Tezgâhın üzerinde bırakmak bunlardan biri değil. Etin dış yüzeyi birkaç saat içinde oda sıcaklığına ulaşır, iç kısım ise hâlâ donuktur. Bu sırada yüzeydeki bakteriler, 4 °C ile 60 °C arasındaki "tehlikeli bölge"de hızla çoğalır.
 
-## 1. Buzdolabında çözdürme (en güvenli)
+## Hangi yöntem ne zaman?
 
-- Donmuş eti bir tabak ya da kap içinde buzdolabının alt rafına koyun; sızan suyun diğer yiyeceklere damlamasını önler.
-- Küçük parçalar ve kıyma genellikle bir gecede, büyük parçalar ve bütün tavuk bir iki gün içinde çözülür.
-- Buzdolabında çözdürülen et, pişirmeden önce bir süre daha buzdolabında bekletilebilir.
+| Yöntem | Süre | Sonra |
+| --- | --- | --- |
+| Buzdolabı | Kıyma: 1 gece, bütün tavuk: 1-2 gün | 1-2 gün daha bekleyebilir |
+| Soğuk su | Küçük paket: 1-2 saat | Hemen pişirin |
+| Mikrodalga | Dakikalar | Hemen pişirin |
 
-Planlama gerektirir ama en güvenli yöntemdir.
+## 1. Buzdolabında: en güvenlisi
 
-## 2. Soğuk suda çözdürme (daha hızlı)
+Eti kenarlı bir tabağa ya da tepsiye koyup buzdolabının **en alt rafına** yerleştirin. Çözülürken sızan su diğer yiyeceklere damlamasın. Buzdolabının sıcaklığı tehlikeli bölgenin altında kaldığı için et çözüldükten sonra da 1-2 gün güvenle bekleyebilir. Bu, planlama esnekliği sağlar: yarın pişiremezseniz ertesi gün pişirirsiniz.
 
-- Eti sızdırmaz bir poşete koyun; su doğrudan etle temas etmemelidir.
-- Poşeti soğuk suya batırın.
-- Suyu yaklaşık her 30 dakikada bir değiştirin ki soğuk kalsın.
-- Küçük paketler bir iki saatte çözülebilir.
-- Bu yöntemle çözdürülen eti hemen pişirin.
+Tek dezavantajı zaman. Bunu çözmenin yolu bir alışkanlık: **ertesi gün pişireceğiniz eti akşamdan buzdolabına indirmek.**
 
-Sıcak su kullanmayın; etin dış kısmı güvensiz sıcaklıklara ulaşır.
+## 2. Soğuk suda: unuttuysanız
 
-## 3. Mikrodalgada çözdürme (en hızlı)
+1. Eti **sızdırmaz** bir poşete koyun; su etle doğrudan temas etmesin.
+2. Poşeti bir kap soğuk suya batırın.
+3. Suyu **30 dakikada bir** değiştirin. Su ısındıkça yöntem güvenliğini kaybeder.
+4. Çözülen eti hemen pişirin.
 
-- Mikrodalganın çözdürme (defrost) ayarını kullanın.
-- Eti ara ara çevirin.
-- Mikrodalgada çözdürme bazı kısımların pişmeye başlamasına neden olabileceği için eti hemen pişirin.
+Sıcak su kullanmayın. Et daha hızlı çözülür ama dış kısmı tam da tehlikeli bölgede saatler geçirir.
 
-## Donmuş halde pişirme
+## 3. Mikrodalgada: en hızlısı
 
-Bazı yiyecekler (köfte, ince dilimler, donmuş balık filetoları) doğrudan donmuş halde pişirilebilir. Pişme süresi uzar; iç kısmın tamamen piştiğinden emin olun.
+Mikrodalganın çözdürme (defrost) ayarını kullanın ve eti ara ara çevirin. Mikrodalga eti eşit çözmez; kenarlar pişmeye başlarken orta donuk kalabilir. Bu yüzden mikrodalgada çözülen et **hemen** pişirilmeli.
 
-## Çapraz bulaşmayı önleyin
+## Donmuş hâlde pişirmek
 
-- Çözülen etin suyunu lavaboya, tezgâha ya da diğer yiyeceklere bulaştırmayın.
-- Eti tuttuktan sonra ellerinizi sabunla yıkayın.
-- Kullanılan tabak ve tezgâhı temizleyin.
+Köfte, ince dilim et ve balık filetosu doğrudan donmuş hâlde pişirilebilir. Pişme süresi yaklaşık bir buçuk katına çıkar. İçinin tamamen piştiğinden emin olun; tavuk için iç sıcaklık 74 °C olmalı.
 
-## Ne kadar süre önceden planlamalı?
+## Ürüne göre ipuçları
 
-Buzdolabında çözdürme en güvenli yöntem olduğu için, ertesi gün pişireceğiniz eti bir akşam önceden dondurucudan buzdolabına almayı alışkanlık hâline getirin. Haftalık yemek planı yapıyorsanız çözdürme gününü de plana eklemek bu işi kolaylaştırır. Unutulan durumlar için soğuk su yöntemi iyi bir yedek plandır. 
+**Kıyma:** Dondururken poşet içinde ince ve düz bir tabaka hâlinde yayarsanız soğuk suda yarım saatte çözülür. Bu ve diğer dondurma ipuçları için [dondurucuda hangi gıda ne kadar saklanır](/dondurucuda-hangi-gida-ne-kadar-saklanir/) yazısına bakın.
 
-## Balık ve deniz ürünleri
+**Balık filetosu:** İnce olduğu için buzdolabında birkaç saatte çözülür.
 
-Balık filetoları ince olduğu için buzdolabında genellikle birkaç saat içinde çözülür. Acele ediyorsanız sızdırmaz bir poşet içinde soğuk suda çözdürebilirsiniz. Karides gibi küçük deniz ürünleri ise bir süzgeç içinde soğuk akan su altında kısa sürede çözülür. Çözülen balık ve deniz ürünlerini bekletmeden pişirmek, lezzet ve güvenlik açısından en doğrusudur.
+**Bütün tavuk ve büyük parçalar:** Buzdolabında 1-2 gün sürebilir. Kenarlı bir tepside, en alt rafta çözdürün. Çözüldükten sonra özellikle tavuk ürünlerinin hızlı bir şekilde tüketilmesine ve dışarıda bırakılmamasına azami ölçüde dikkat gösterin.
 
-## Bütün tavuk ve büyük parçalar
+## Tekrar dondurulabilir mi?
 
-Bütün tavuk ve büyük et parçaları buzdolabında bir iki gün sürebilir. Bu ürünleri buzdolabının en alt rafında, kenarları olan bir tepsi içinde çözdürün. Çözüldükten sonra iç kısmın da tamamen yumuşadığını kontrol edin; içi hâlâ donmuş tavuk eşit pişmez ve iç kısmı yeterince pişmeden dışı kuruyabilir. 
+**Buzdolabında** çözülmüş çiğ et, pişirmeden tekrar dondurulabilir; biraz kalite kaybı olur. **Soğuk suda ya da mikrodalgada** çözülmüş et ise önce pişirilmeli, sonra dondurulabilir.
 
-Çözüldükten sonra özellikle tavuk ürünlerinin hızlı bir şekilde tüketilmesine ve dışarıda bırakılmamasına azami ölçüde dikkat gösterin.
+## Çözülen etin suyu
 
-## Kıymayı hızlı çözdürmek
-
-Kıymayı dondururken poşet içinde ince ve düz bir tabaka hâlinde yaymak, çözülmesini çok hızlandırır. Bu şekilde dondurulmuş kıyma soğuk suda kısa sürede çözülür ve ihtiyaç duyduğunuz miktarı kırarak ayırmak da kolaylaşır.
-
-## Sık yapılan hatalar
-
-- **Eti tezgâhta saatlerce bırakmak:** Bakteri çoğalması için uygun ortam oluşur.
-- **Sıcak suda çözdürmek:** Etin dış kısmı güvensiz sıcaklığa ulaşır.
-- **Çözülen etin suyunu temizlememek:** Çapraz bulaşmaya yol açar.
+Çözülen etten sızan su, çiğ etin kendisi kadar bakteri taşıyabilir. Tezgâha, lavaboya ve diğer yiyeceklere bulaşmamasına dikkat edin; eti tuttuktan sonra ellerinizi sabunla yıkayın. Tavuğu neden yıkamamanız gerektiğini de [çiğ tavuk yıkanmalı mı](/cig-tavuk-pisirmeden-once-yikanmali-mi/) yazısında anlattık.

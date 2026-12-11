@@ -31,59 +31,51 @@ faq:
       zımparalandıktan sonra boyanır.
 imageCredit: "Polina Tankilevitch / Pexels"
 ---
-Tablo, ayna ya da raf söktükten sonra duvarda kalan delikler göze batar. Kiralık evden çıkarken de bu deliklerin kapatılması beklenebilir. Küçük delikleri kapatmak, doğru malzemeyle oldukça kolaydır.
+Duvardaki çivi ve dübel deliklerini kapatmak için bir tüp hazır duvar macunu, küçük bir spatula ve ince zımpara yeterlidir. İş, macunun kuruma süresi dahil yarım gün sürer ve iz bırakmaz. Ama bir şartı var: macunlanan yeri duvarın **aynı boyasıyla** rötuşlamak. Boyanmayan macun, deliğin kendisinden daha belirgin bir beyaz nokta olarak kalır.
 
-## Gerekli malzemeler
+## Delik türüne göre yöntem
 
-- Hazır duvar macunu (tamir macunu)
-- Küçük bir spatula
-- İnce zımpara kâğıdı (yüksek numaralı)
-- Nemli bez
-- Duvar boyası (aynı renk) ve küçük fırça veya rulo
+| Delik | Ne kullanılır? | Kaç kat? |
+| --- | --- | --- |
+| Çivi, raptiye | Hazır duvar macunu | 1 |
+| Dübel deliği (dübel çıktıysa) | Hazır duvar macunu | 2 |
+| 1-2 cm'den büyük, alçıpan | File yama + macun | 2-3 |
+| Fayans | Beyaz silikon ya da derz dolgusu | 1 |
+| Ahşap kapı, dolap | Renkli ahşap macunu | 1 |
 
-## Küçük çivi delikleri
+## Önce dübeli çıkarın
 
-- Deliğin etrafındaki gevşek sıva ve boya parçalarını temizleyin.
-- Spatula ile az miktarda macunu deliğe bastırarak doldurun.
-- Spatulayı duvara paralel tutarak fazlasını sıyırın.
-- Kurumasını bekleyin; süre ürün ambalajında yazar.
-- Hafifçe zımparalayıp tozunu nemli bezle alın.
+Plastik dübeli içinde bırakıp üstünü macunlamak çoğu zaman iz bırakır, çünkü dübelin ağzı duvardan biraz taşar. Çıkarmak için:
 
-## Dübel delikleri
+1. Dübele bir vida takın, iki-üç tur çevirin.
+2. Vidanın başını penseyle tutup çekin. Dübel vidayla birlikte gelir.
+3. Çıkmıyorsa dübelin ağzını bir maket bıçağıyla kesin ve kalan kısmı bir çiviyle duvarın birkaç milimetre içine itin.
 
-- Dübeli çıkarmayı deneyin; çıkmıyorsa bir vida takıp pense ile çekebilirsiniz. Hâlâ çıkmıyorsa duvar yüzeyinin biraz içine doğru bastırıp üzerini kapatın.
-- Daha derin delikler macunun çökmesine neden olabilir. Macunu iki kat halinde uygulayın; ilk kat kuruduktan sonra ikinci katı sürün.
+## Macunlama
 
-## Büyük delikler
+1. Deliğin çevresindeki gevşek sıva ve boya parçalarını temizleyin.
+2. Spatulaya az miktarda macun alıp deliğe **bastırarak** doldurun.
+3. Spatulayı duvara neredeyse paralel tutarak fazlasını sıyırın. Yüzey duvarla aynı hizada olmalı.
+4. Ambalajda yazan süre kadar kurumasını bekleyin.
 
-Bir iki santimetreden büyük deliklerde ya da alçıpan duvarlarda delik onarım yamaları (file yama) kullanmak gerekir. Yamayı deliğin üzerine yapıştırıp üzerini macunla kaplayın.
+Dübel delikleri derindir ve macun kururken içine doğru çöker. Bu yüzden bu deliklerde macunu **iki kat** sürün: ilk kat deliği doldursun, kuruduktan sonra ikinci kat yüzeyi düzlesin. Tek seferde kalın sürülen macun hem geç kurur hem çatlar.
 
-## Rötuş boyama
+## Zımpara ve toz
 
-Macunlanan noktalar boyanmadığında farklı görünür.
+Macun kuruyunca ince (yüksek numaralı) zımparayla hafifçe düzleyin. Parmağınızı üzerinde gezdirdiğinizde kenar hissetmemelisiniz. Sonra tozu nemli bezle alın. Tozun üstüne sürülen boya pürüzlü görünür.
 
-- Aynı boyanın kalanını kullanın; boya kutusu yoksa bir boya bayisinde renk eşleştirme yaptırabilirsiniz.
-- Küçük bir fırça ya da süngerle, macunlu alanın biraz dışına taşarak ve kenarları inceltilerek boyayın.
-- Zamanla solmuş duvarlarda rötuş fark edilebilir; bu durumda tüm duvarı kenardan kenara boyamak en iyi sonucu verir.
+## Büyük delikler ve alçıpan
 
-## Macun seçimi
+1-2 santimden büyük deliklerde ya da alçıpanda macun tek başına tutunamaz, düşer. Bu durumda yapı marketlerde satılan **file yamayı** deliğin üzerine yapıştırın, üzerini macunla iki-üç ince katta kapatın ve her katı kuruttuktan sonra zımparalayın.
 
-Hazır duvar macunları genellikle küçük tüplerde ya da kutularda satılır ve hemen kullanıma hazırdır. Bazı macunlar kuruduğunda çok az çeker ve tek katta bile iyi sonuç verir. Rengi kuruyunca değişen macunlar, ne zaman zımparalayıp boyayabileceğinizi anlamanızı kolaylaştırır. Toz hâlinde satılan alçı esaslı macunlar daha ekonomiktir, ancak suyla karıştırılıp hızlıca kullanılması gerekir. Küçük işler için hazır macun çoğu evde daha pratiktir.
+## Rötuş boya
 
-## Seramik ve fayanstaki delikler
-
-Banyo ve mutfaktaki fayanslarda açılan dübel deliklerini kapatmak için duvar macunu uygun değildir. Bu delikler için beyaz ya da fayans rengine yakın silikon veya derz dolgu malzemesi kullanılabilir. Daha estetik bir sonuç için fayans rötuş kalemleri ve özel tamir kitleri de bulunur. Islak alanlardaki deliklerin kapatılması, suyun duvarın içine sızmasını da önler.
-
-## Ahşap yüzeylerdeki delikler
-
-Kapı, dolap ve ahşap mobilyalardaki vida ve çivi delikleri için ahşap macunu kullanılır. Ahşap macunları farklı ahşap tonlarında satılır; yüzeyin rengine en yakın olanı seçin. Kuruduktan sonra hafifçe zımparalayıp gerekiyorsa vernik ya da cila ile kapatın.
+- Evde aynı boyanın kalanı varsa onu kullanın. Yoksa duvardan küçük bir boya parçasını bir boya bayisine götürüp renk eşleştirme yaptırabilirsiniz.
+- Küçük bir fırça ya da süngerle, macunlu alanın biraz dışına taşarak boyayın ve kenarları inceltin.
+- Duvar zamanla solduysa rötuş yeni ve parlak görünebilir. Bu durumda duvarı köşeden köşeye tek seferde boyamak en temiz sonucu verir. Hazırlık adımları için [duvar boyamadan önce yapılması gerekenler](/duvar-boyamadan-once-yapilmasi-gereken-hazirliklar/) yazısına bakın.
 
 ## Kiralık evden çıkarken
 
-Kiralık evden çıkmadan önce delikleri kapatmak, depozito konusunda sorun yaşama ihtimalini azaltabilir. Hangi tamirlerin beklendiği kira sözleşmesine ve ev sahibiyle yapılan anlaşmaya göre değişir; emin değilseniz ev sahibinizle önceden konuşun.
+Delikleri kapatmak depozito konusunda tartışma çıkma ihtimalini azaltır. Hangi onarımların beklendiği kira sözleşmesine ve ev sahibiyle yaptığınız anlaşmaya bağlıdır; çıkmadan önce konuşmak en iyisi.
 
-## Sık yapılan hatalar
-
-- **Macunu fazla kalın sürmek:** Zımparalama işi uzar.
-- **Kurumadan boyamak:** Boya çatlayabilir ve leke yapar.
-- **Toz almadan boyamak:** Yüzey pürüzlü görünür.
+Yeni bir raf takacaksanız, delikleri doğru dübelle açmak bir dahaki onarımı kolaylaştırır. Ayrıntısı [duvara raf nasıl takılır](/duvara-raf-nasil-takilir/) yazısında.
