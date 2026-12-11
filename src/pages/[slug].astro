@@ -3,7 +3,6 @@ import { ILLER as DG_ILLER } from '../data/dogalgaz-limit';
 import { MARKALAR } from '../data/kombi-hata';
 import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import PeletOyun from '../components/PeletOyun.astro';
 import { getPosts, postSlug, postUrl, readMin, trDate, type Post } from '../data/posts';
 import { SITE, catBySlug } from '../data/site';
 import authorData from '../data/yazar.json';
@@ -85,7 +84,6 @@ const altOf = (p: any) => (p.imageAlt && p.imageAlt.trim().split(/\s+/).length >
 </figure>
 )}
 {d.shortAnswer && <div class="short"><strong>Kısa cevap</strong><p>{d.shortAnswer}</p></div>}
-{kind === 'post' && String(entry.data.slug || entry.id).startsWith('pelet-soba') && <PeletOyun />}
 {d.video && (
 <figure class="vid">
 <video controls playsinline preload="none" poster={d.video.replace(/\.mp4$/, '.webp')} width="1080" height="1920">
