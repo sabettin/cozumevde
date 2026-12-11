@@ -18,6 +18,13 @@ const max = Math.max(...i.aylik);
 const sira = [...ILLER].sort((a, b) => b.aylik[11] - a.aylik[11]).findIndex((x) => x.slug === i.slug) + 1;
 const benzer = [...ILLER].filter((x) => x.slug !== i.slug).sort((a, b) => Math.abs(a.aylik[11] - ara) - Math.abs(b.aylik[11] - ara)).slice(0, 5);
 const artis = (yeni: number, eski: number) => Math.round(((yeni - eski) / eski) * 100);
+const ort = ILLER.reduce((a, b) => a + b.aylik[11], 0) / ILLER.length;
+const oran = Math.round((ara / ort) * 100);
+const kis = i.aylik[0] + i.aylik[1] + i.aylik[11], yaz = i.aylik[5] + i.aylik[6] + i.aylik[7];
+const kat = yaz > 0 ? Math.round((kis / yaz) * 10) / 10 : 0;
+const enAy = AYLAR[i.aylik.indexOf(max)];
+const araArtis = artis(ara, i.eski[1]);
+const grup = oran < 60 ? 'dusuk' : oran > 140 ? 'yuksek' : 'orta';
 const o = ornek(ara);
 const ilde = ek(i.il, 'de'), ile = ek(i.il, 'e');
 const yil = i.aylik.reduce((a, b) => a + b, 0);
@@ -76,6 +83,16 @@ const schema = [
 </div>
 
 <div class="short"><strong>Kısa cevap</strong><p>{ilde} Aralık ayında {tr(ara)} Sm³'e (günde ortalama {tr(gAra)} Sm³) kadar tüketen konutlar Kademe-1, bu miktarı aşanlar ise ayın tüm tüketimi için Kademe-2 fiyatı öder. Aralık limiti en yüksekten en düşüğe sıralandığında {i.il} 81 il arasında {sira}. sırada. BOTAŞ 30 Ekim 2026'da Kasım limitini {tr(i.eski[0])} Sm³'ten {tr(kas)} Sm³'e yükseltti (%{artis(kas, i.eski[0])} artış). {ara !== i.eski[1] ? <>Aralık limiti de {tr(i.eski[1])} Sm³'ten {tr(ara)} Sm³'e çıktı (%{artis(ara, i.eski[1])} artış).</> : <>Aralık limiti ise değişmedi.</>}</p></div>
+
+<section class="prose">
+<h2>{i.il} doğalgaz limiti Türkiye ortalamasına göre</h2>
+<p>81 ilin Aralık 2026 limitlerinin ortalaması {tr(ort)} Sm³. {ilin} limiti bu ortalamanın {oran >= 100 ? <><strong>%{oran - 100} üzerinde</strong></> : <><strong>%{100 - oran} altında</strong></>}{oran >= 100 ? '; ' : ', '}yılın en yüksek limiti {enAy} ayında ({tr(max)} Sm³). BOTAŞ'ın 30 Ekim güncellemesiyle {ilin} Aralık limiti {tr(i.eski[1])} Sm³'ten {tr(ara)} Sm³'e çıktı{araArtis > 0 ? <>, yani yaklaşık %{araArtis} arttı</> : null}.</p>
+<p>{kat > 0 ? <>{ilde} kış aylarının (Aralık, Ocak, Şubat) limit toplamı, yaz aylarının (Haziran–Ağustos) toplamının yaklaşık <strong>{tr(kat, 1)} katı</strong>. </> : null}{grup === 'dusuk'
+  ? <>Limit düşük olduğu için {ilde} ısınmaya ayrılan pay dar; ani bir soğuk dalgasında birkaç gün yüksek tüketim bile ayın limitini aşmaya yetebilir. Sayacı haftada bir okumak, ay ortasında aşımı fark etmenin en kolay yolu.</>
+  : grup === 'yuksek'
+  ? <>Limit yüksek olsa da {ilde} kışlar uzun ve sert geçtiği için tüketim de yüksek seyreder. Aşım riski en çok ısı yalıtımı zayıf, çatı ya da zemin katta olan ve kombisi sürekli yüksek derecede çalışan evlerde artar.</>
+  : <>{ilde} limit, ortalama bir dairenin ısınma ihtiyacını karşılayacak düzeyde. Aşım genelde geniş, yalıtımı zayıf ya da kombisi gün boyu yüksek derecede çalışan evlerde görülür.</>}</p>
+</section>
 
 <section class="sec">
 <h2>{i.il} aylık doğalgaz limitleri</h2>
