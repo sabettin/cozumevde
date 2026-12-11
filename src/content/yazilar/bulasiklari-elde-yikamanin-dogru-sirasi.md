@@ -34,63 +34,46 @@ faq:
       dikkat edin ve her gün değiştirin.
 imageCredit: "Kampus / Pexels"
 ---
-Bulaşık makinesi olmayan ya da az bulaşık için makine çalıştırmak istemeyen evlerde elde yıkama hâlâ yaygındır. Doğru sıralama, hem daha az su ve deterjan harcamanızı hem de daha temiz bir sonuç almanızı sağlar.
+Elde bulaşık yıkarken sıra şöyle olmalı: **önce bardaklar, sonra çatal-kaşık, sonra tabaklar, en son tencere ve tavalar.** Yani az yağlıdan çok yağlıya doğru gidilir. Böylece deterjanlı su en temizken en hassas eşyalar yıkanır, yağlı tencereler suyu kirletmeden önce iş büyük ölçüde biter.
 
-## Hazırlık
+## Başlamadan önce: 2 dakikalık hazırlık
 
-- Bulaşıkların üzerindeki yemek artıklarını çöpe kazıyın.
-- Kurumuş ve yapışkan kapları sıcak suyla doldurup bekletin.
-- Bulaşıkları türüne göre gruplayın.
+- Tabaklardaki artıkları çöpe sıyırın. Çok yağlı kapların içini bir kâğıt havluyla silin. Bu, suyun çabuk yağlanmasını ve gidere yağ gitmesini önler.
+- Dibi tutmuş tencereyi **şimdi** sıcak su ve bir damla deterjanla doldurun. Sıra ona gelene kadar kir kendiliğinden yumuşar.
+- Bulaşıkları türüne göre gruplayın: bardaklar bir yana, tabaklar bir yana.
 
-## Akan su yerine leğen ya da tıkaçlı lavabo
+## Akan su yerine leğen
 
-Musluğu sürekli açık bırakmak suyun büyük bölümünü boşa harcar. Lavabonun bir gözünü ya da bir leğeni sıcak deterjanlı suyla doldurun; durulamayı diğer gözde yapın.
+Musluk açıkken bulaşık yıkamak, suyun çoğunu hiçbir işe yaramadan gidere gönderir. Bunun yerine lavabonun bir gözünü ya da bir leğeni sıcak, deterjanlı suyla doldurun. Diğer göz durulama içindir. Tek gözlü lavaboda durulamayı biriktirip toplu yapın; musluğu yalnızca o sırada açın.
 
-## Doğru yıkama sırası
+Makine mi elde yıkama mı daha ekonomik diye merak ediyorsanız [bulaşık makinesi mi elde yıkama mı](/bulasik-makinesi-mi-elde-yikama-mi/) yazısında hesabını yaptık.
 
-- **Bardaklar ve cam eşyalar:** En az yağlı olanlardır ve deterjanlı su en temizken parlak çıkar.
-- **Çatal, kaşık, bıçak:** Bıçakları ayrı ve dikkatle yıkayın, suyun içinde bırakmayın.
-- **Tabaklar ve kaseler:** Önce az kirli olanlar.
-- **Servis tabakları ve kaplar**
-- **Tencere ve tavalar:** En yağlı ve kirli olanlar en sona.
+## Yıkama sırası ve nedenleri
 
-Su çok yağlanır ya da soğursa değiştirin.
+| Sıra | Ne | Neden bu sırada? |
+| --- | --- | --- |
+| 1 | Bardak, cam | Yağa en hassas olanlar; temiz suda iz kalmadan parlar |
+| 2 | Çatal, kaşık, bıçak | Ağza giren yüzeyler temiz suda yıkanmalı |
+| 3 | Tabak, kase | Önce az kirli olanlar |
+| 4 | Servis kapları | Daha yağlı |
+| 5 | Tencere, tava | En yağlı; suyu en çok kirleten |
+
+Su bulanıp yağ tutmaya başladıysa ya da soğuduysa değiştirin. Soğuk ve yağlı suda yıkanan tabak temiz görünse de elinizde kaygan bir his bırakır.
+
+**Bıçakları leğenin içine bırakmayın.** Köpüklü suda görünmezler ve elinizi kesersiniz. Tek tek elinizde yıkayıp hemen kenara alın.
+
+## Çiğ et ve tavuk değmiş kaplar
+
+Çiğ et kesilen kesme tahtası, bıçak ve kabı en sona bırakın ya da ayrı, sıcak deterjanlı suda yıkayın. Bu kapları yıkadığınız süngeri o gün başka iş için kullanmayın. Süngerin ne zaman değişmesi gerektiğini [bulaşık süngeri ne zaman değiştirilmeli](/bulasik-sungeri-ne-zaman-degistirilmeli/) yazısında anlattık.
 
 ## Durulama ve kurutma
 
-Durulamayı sıcak suda yapmak hem kalıntıyı alır hem de kurumayı hızlandırır. Bulaşıkları bulaşıklıkta kendi kendine kurumaya bırakmak, nemli bir kurulama bezini paylaşmaktan daha hijyeniktir.
+Durulamayı sıcak suyla yapın. Sıcak su deterjan kalıntısını daha iyi alır ve bulaşık daha çabuk kurur. Bulaşıkları bulaşıklıkta kendiliğinden kurumaya bırakmak, gün boyu kullanılan nemli bir kurulama beziyle silmekten daha hijyeniktir. Bez kullanacaksanız her gün temizini alın.
 
-## Ellerinizi koruyun
+Bulaşıklığın altında biriken suyu boşaltmayı unutmayın; bekleyen su birkaç günde kokar.
 
-Sıcak su ve deterjan cildi kurutur. Bulaşık eldiveni kullanın.
+## Dibi tutmuş tencere
 
-## Gerekli malzemeler
+Bekletme yetmediyse tencereye biraz su ve bir yemek kaşığı karbonat koyup 5 dakika kaynatın. Kir tahta kaşıkla kolayca kalkar. Teflon ve kaplamalı tavalarda tel ya da sert yüzlü sünger kullanmayın; kaplamayı çizer. Döküm tavanın bakımı ise farklıdır; ayrıntısı [döküm tava bakımı](/dokum-tava-bakimi/) yazısında.
 
-- Sıvı bulaşık deterjanı
-- Sünger ve bulaşık fırçası
-- Leğen ya da tıkaçlı lavabo
-- Bulaşıklık
-- Bulaşık eldiveni
-
-## Yapışık tencere ve tavalar
-
-Dibi tutmuş tencereleri hemen ovmaya çalışmak hem yorucudur hem de tencereyi çizebilir. Tencereye bir miktar sıcak su ve bir damla deterjan koyup yıkamanın başında bekletmeye bırakın; sıra ona gelene kadar kir yumuşar. Çok yapışmış artıklarda tencereye su ve bir yemek kaşığı karbonat koyup birkaç dakika kaynatmak da etkilidir. Teflon ve kaplamalı tavalarda sert sünger değil, yumuşak sünger ya da fırça kullanın.
-
-## Elde yıkamada su tasarrufu
-
-Akan su altında bulaşık yıkamak dakikada birkaç litre suyun boşa gitmesine neden olabilir. Leğen yöntemiyle hem su hem de suyu ısıtmak için harcanan enerji azalır. Durulamayı da akan suyun altında tek tek yapmak yerine, bulaşıkları gruplar hâlinde biriktirip musluğu kısa süre açarak yapmak su tüketimini daha da düşürür.
-
-## Hijyen için dikkat edilecekler
-
-- Çiğ et ve tavuk temas etmiş kapları ve bıçakları en sona bırakın ya da ayrı suda yıkayın.
-- Süngeri her yıkamadan sonra iyice durulayıp sıkın ve havadar bir yere koyun.
-- Kurulama bezi kullanıyorsanız her gün değiştirin.
-- Bulaşıklığın altında biriken suyu düzenli olarak boşaltın; bekleyen su koku ve küf yapar.
-
-## Yağlı bulaşıklar için ipucu
-
-Çok yağlı kapları yıkamadan önce içindeki yağı bir kâğıt havluyla silmek, hem deterjanlı suyun çabuk yağlanmasını önler hem de gidere giden yağ miktarını azaltır. Böylece daha az deterjanla daha fazla bulaşık yıkayabilirsiniz.
-
-## Bulaşığı biriktirmeyin
-
-Bulaşıkların lavaboda günlerce beklemesi hem kötü koku ve sinek yapar hem de yemek artıklarının kurumasıyla yıkamayı zorlaştırır. Her öğünden sonra kısa bir yıkama yapmak ya da en azından bulaşıkları durulayıp suya yatırmak, akşamları uzun bir bulaşık seansıyla uğraşmanızı önler. Küçük ama düzenli yıkamalar toplamda daha az su ve deterjan harcatır.
+Son olarak: sıcak su ve deterjan eli kurutur. Bulaşık eldiveni hem cildi korur hem de daha sıcak suyla yıkamanıza izin verir.

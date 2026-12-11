@@ -23,59 +23,52 @@ faq:
       koku oluşmamasını sağlar.
 imageCredit: "Wendelinjacober / Pexels"
 ---
-Bulaşık makinesi kendini yıkıyor gibi görünse de içinde yemek artıkları, yağ ve kireç birikir. Sonuç: kötü koku, bulaşıkların üzerinde kalıntı ve zamanla verim kaybı. Ayda bir yapılan kısa bir bakım bu sorunların çoğunu önler.
+Bulaşık makinesi kokuyorsa, tabaklarda kum gibi kalıntı bırakıyorsa ya da bardaklar beyaz lekeli çıkıyorsa, sorunun kaynağı genellikle üç yerden biridir: **filtre**, **püskürtme kolları** ve **kapı contası**. Üçünü temizlemek yarım saatten kısa sürer ve ayda bir yapılması yeterlidir.
 
-## 1. Filtreyi temizleyin
+## Belirtiye göre nereden başlamalı?
 
-Filtre genellikle makinenin tabanında, alt sepet çıkarılınca görünen yuvarlak parçadır. Çevirerek çıkarın, sıcak su ve sıvı bulaşık deterjanıyla yumuşak bir fırça kullanarak temizleyin. Filtreyi yerine tam oturduğundan emin olarak takın. Yanlış takılan filtre pompaya zarar verebilir.
+| Sorun | İlk bakılacak yer |
+| --- | --- |
+| Kötü koku | Filtre ve kapı contası |
+| Tabaklarda yemek parçacıkları | Filtre, sonra kolların delikleri |
+| Bardaklarda beyaz leke | Tuz haznesi ve sertlik ayarı |
+| Makinenin dibinde su kalıyor | Filtre (tahliyeyi tıkıyor olabilir) |
+| Üst sepet temiz yıkanmıyor | Üst püskürtme kolu |
 
-## 2. Püskürtme kollarını kontrol edin
+Temizlikten önce makineyi kapatın; mümkünse fişini çekin.
 
-Kollardaki küçük deliklerde kireç ya da yemek parçası birikebilir. Kolları çıkarıp (modelinize göre çevirerek ya da klipsle) delikleri kürdan ile açın, musluk altında çalkalayın.
+## 1. Filtre: en çok ihmal edilen parça
 
-## 3. Kapı contası ve kenarlar
+Alt sepeti çıkarınca tabanda yuvarlak, silindir biçimli bir parça görürsünüz. Çoğu modelde saat yönünün tersine çevrilip yukarı çekilerek çıkar. İçinde yağla karışmış yemek artıkları, limon çekirdeği ya da kırık cam parçası olabilir; dikkatli tutun.
 
-Kapı contası ve kapının alt kenarı yıkama sırasında tam olarak temizlenmez. Sıcak deterjanlı nemli bezle silin. Küf görürseniz seyreltilmiş çamaşır suyuyla silebilirsiniz; sonrasında iyice durulayın.
+Sıcak su ve bulaşık deterjanıyla, eski bir diş fırçası kullanarak ovun. Yerine takarken sonuna kadar çevirip **tam oturduğundan** emin olun. Gevşek kalan filtre, artıkların pompaya kaçmasına yol açar.
+
+Haftada bir filtreye göz atıp görünen artıkları almak, aylık temizliği çok kolaylaştırır.
+
+## 2. Püskürtme kolları
+
+Kolları elinizle çevirin; serbestçe dönmeleri gerekir. Üzerlerindeki küçük deliklerde kireç ya da yemek parçası birikir. Kolu çıkarın (modele göre çevirerek ya da klipsini kaldırarak), deliklere kürdan sokup açın, musluk altında çalkalayın.
+
+Kolun dönüşünü engelleyen bir şey olmasın: alt sepette ayağa dikilmiş uzun bir tepsi ya da kepçe sapı, kolu durdurur ve o yıkamada makine neredeyse hiçbir şey yıkamaz.
+
+## 3. Kapı contası ve alt kenar
+
+Yıkama suyu kapının alt kenarına ve contanın kıvrımlarına ulaşmaz. Koku çoğu zaman buradan gelir. Sıcak deterjanlı, iyice sıkılmış bir bezle contanın içini ve kapı kenarını silin. Siyah küf noktaları varsa seyreltilmiş çamaşır suyuyla silip bol suyla durulayın.
 
 ## 4. Boş makinede bakım yıkaması
 
-Makine üreticisinin önerdiği bakım ürünü (makine temizleyici) ile boş makinede en sıcak programı çalıştırın. Bu, yağ ve kireç birikimini azaltır. Sirke kullanımı konusunda üreticiler farklı öneriler verir; bazı contalara zarar verebilir. Kılavuzu esas alın.
+Bakım ürünüyle (bulaşık makinesi temizleyicisi) boş makinede en sıcak programı çalıştırın. Bu, gözle görünmeyen yağ ve kireci çözer. Sirke hakkında üreticiler aynı fikirde değil; bazıları contalara zarar verebileceğini belirtiyor. Makinenizin kılavuzu neyi öneriyorsa onu kullanın.
 
-## 5. Tuz ve parlatıcı
+## Bardaklarda beyaz leke
 
-Makinenizde tuz haznesi varsa, sert su bölgelerinde düzenli olarak bulaşık makinesi tuzu doldurun. Bu tuz yumuşatma sistemini çalıştırır ve kireçlenmeyi önler. Sofra tuzu kullanmayın; katkı maddeleri sisteme zarar verebilir.
+Önce tuz haznesine bakın. Sert sulu bölgelerde bulaşık makinesi tuzu bittiğinde su yumuşatma sistemi çalışmaz ve kireç bardakta kalır. **Sofra tuzu kullanmayın**; içindeki katkılar sisteme zarar verir. Tuz doluysa, makinenin su sertliği ayarını kılavuza göre bölgenizin suyuna uyarlayın. Parlatıcı da kurumadan kalan su izlerini azaltır.
 
-## İyi yıkamıyorsa kontrol listesi
+Lekeyi sirkeli bir bezle silin. Çıkıyorsa kireçtir. Çıkmıyorsa camda kalıcı matlaşma oluşmuştur; bunu durdurmak için daha düşük sıcaklıkta yıkayın ve deterjanı azaltın.
 
-- Filtre tıkalı mı?
-- Kolların dönüşünü engelleyen uzun bir tabak var mı?
-- Deterjan haznesi kapağı açılabiliyor mu?
-- Tabaklar fazla sıkışık mı dizilmiş?
-- Tuz ve parlatıcı bitmiş mi?
+## Bakımı kolaylaştıran alışkanlıklar
 
-## Kötü kokunun kaynağı
+- Bulaşığı makineye koymadan önce artıkları çöpe sıyırın; ama durulamanıza gerek yok.
+- Makine dolana kadar kirli bulaşık içeride bekleyecekse, kısa ön durulama programı kokuyu önler.
+- Elde yıkama deterjanını **asla** makineye koymayın; aşırı köpük makineden taşar.
 
-Bulaşık makinesinden gelen koku genellikle üç yerden kaynaklanır: tıkanmış filtre, kapı contasında biriken yemek artıkları ve makinede günlerce bekleyen kirli bulaşıklar. Makineyi dolana kadar beklerken kirli bulaşıklar içerde kalacaksa, çoğu makinede bulunan kısa "ön durulama" programını çalıştırmak koku oluşumunu azaltır. Ayrıca makinenin bağlı olduğu tahliye hortumu bükülmüşse ya da lavabo gideri tıkalıysa kirli su makineye geri dönebilir ve koku yapabilir.
-
-## Dış yüzey ve kontrol paneli
-
-Makinenin dış kapağı parmak izi ve yemek lekesi toplar. Paslanmaz çelik kapaklarda nemli mikrofiber bezle, yüzeydeki çizgilerin yönünde silin. Kontrol panelini silerken bezi iyice sıkın ve doğrudan sprey sıkmayın; düğmelerin arasına giren sıvı elektronik arızaya yol açabilir.
-
-## Bakım takvimi
-
-- **Her hafta:** Filtreyi kontrol edin, görünür artıkları alın.
-- **Her ay:** Filtreyi iyice yıkayın, kapı contasını silin ve boş makinede bakım yıkaması yapın.
-- **Birkaç ayda bir:** Püskürtme kollarının deliklerini kontrol edin.
-- **Sürekli:** Tuz ve parlatıcı uyarı ışıklarını takip edin.
-
-## Makinenin ömrünü uzatan alışkanlıklar
-
-Bulaşıkları makineye koymadan önce büyük yemek artıklarını çöpe sıyırın. Yalnızca bulaşık makinesine uygun deterjan kullanın; elde yıkama deterjanı aşırı köpük yaparak makineden su taşmasına neden olabilir. Makineyi tam dolu ama sıkışık olmayacak şekilde çalıştırmak hem temizlik kalitesini hem de enerji verimini artırır.
-
-## Bulaşıklarda beyaz leke kalıyorsa
-
-Bardak ve tabaklarda kalan beyaz lekeler genellikle sert su ve yetersiz tuzdan kaynaklanır. Önce tuz haznesinin dolu olduğundan emin olun. Ardından makinenin su sertliği ayarını kılavuzdan kontrol edin; bölgenizin suyuna göre ayar yapılmamışsa yumuşatma sistemi yeterince çalışmaz. Parlatıcı kullanmak da kurumadan kaynaklanan su izlerini azaltır.
-
-Lekeler sirkeli bir bezle silindiğinde çıkıyorsa kireçtir; çıkmıyorsa camda kalıcı bir matlaşma (korozyon) oluşmuş olabilir. Bu durumda daha düşük sıcaklıkta yıkama yapmak ve deterjanı azaltmak sorunun ilerlemesini yavaşlatır.
-
-Makineyi kullanmak gerçekten daha mı ekonomik, merak ediyorsanız [bulaşık makinesi mi elde yıkama mı daha tasarruflu](/bulasik-makinesi-mi-elde-yikama-mi/) yazımızda su ve elektrik hesabını karşılaştırdık.
+Su ve elektrik açısından makinenin elde yıkamaya göre farkını [bulaşık makinesi mi elde yıkama mı daha tasarruflu](/bulasik-makinesi-mi-elde-yikama-mi/) yazısında karşılaştırdık.

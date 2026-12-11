@@ -28,69 +28,62 @@ faq:
       asarak kurutun. Bu ayarlar çoğu kumaş için risksizdir.
 imageCredit: "Cristian Rojas / Pexels"
 ---
-Bir kazağın tek yıkamada çekmesi ya da beyaz gömleğin lekelenmesi çoğu zaman etiketteki küçük simgelerin göz ardı edilmesinden kaynaklanır. Uluslararası bakım simgeleri beş temel şekle dayanır. Bu şekilleri öğrendiğinizde tüm etiketleri okuyabilirsiniz.
+Çamaşır etiketlerindeki bütün simgeler beş temel şekilden oluşur: **leğen** yıkamayı, **üçgen** ağartmayı, **kare** kurutmayı, **ütü** ütülemeyi, **daire** de kuru temizlemeyi anlatır. Bu şekillerin üzerine eklenen işaretlerin anlamı da her yerde aynıdır: noktalar sıcaklığı gösterir, alttaki çizgiler hassasiyeti, çarpı ise yasağı. Bu üç kuralı öğrendiğinizde etiketlerin neredeyse tamamını okuyabilirsiniz.
 
-## 1. Leğen: Yıkama
+## Leğen: nasıl yıkanır?
 
-- **İçinde sayı olan leğen:** Maksimum yıkama sıcaklığı (30, 40, 60 gibi).
-- **Noktalar:** Sıcaklığı gösterir. Bir nokta yaklaşık 30, iki nokta 40, üç nokta 50, dört nokta 60 derece.
-- **Altında bir çizgi:** Hassas (sentetik) program, düşük sıkma.
-- **Altında iki çizgi:** Çok hassas program (yün gibi).
-- **İçinde el:** Sadece elde yıkama.
-- **Üzeri çarpı:** Yıkanmaz.
+| Simge | Anlamı |
+| --- | --- |
+| Leğende 30 / 40 / 60 | O sıcaklığı geçmeyin |
+| Leğende 1 nokta | 30 °C |
+| 2 nokta | 40 °C |
+| 3 nokta | 50 °C |
+| 4 nokta | 60 °C |
+| Altında 1 çizgi | Hassas program, düşük sıkma (sentetik) |
+| Altında 2 çizgi | Çok hassas program (yünlü) |
+| Leğende el | Yalnızca elde yıkama |
+| Üzeri çarpılı | Yıkanmaz |
 
-## 2. Üçgen: Ağartma
+Alttaki çizgiler makinenizdeki programlarla eşleşir: tek çizgi genellikle "Sentetik" ya da "Karışık", iki çizgi "Yünlü" ya da "Narin" programıdır. Elde yıkama simgeli kıyafetleri, makinenizde "elde yıkama" programı varsa onunla yıkayabilirsiniz.
 
-- **Boş üçgen:** Her tür ağartıcı kullanılabilir.
-- **İçinde iki eğik çizgi:** Sadece oksijenli (klorsuz) ağartıcı.
-- **Üzeri çarpı:** Ağartıcı kullanılmaz.
+## Üçgen: ağartıcı kullanılır mı?
 
-## 3. Kare: Kurutma
+- **Boş üçgen:** Çamaşır suyu dahil her ağartıcı kullanılabilir.
+- **İçinde iki eğik çizgi:** Yalnızca oksijenli (klorsuz) ağartıcı.
+- **Çarpılı üçgen:** Hiçbir ağartıcı kullanılmaz.
 
-- **Kare içinde daire:** Kurutma makinesinde kurutulabilir. Daire içindeki noktalar ısı seviyesini gösterir.
-- **Kare içinde çarpılı daire:** Kurutma makinesine konulmaz.
-- **Kare içinde dikey çizgi:** Asarak kurutun.
-- **Kare içinde yatay çizgi:** Sererek (düz) kurutun. Yün kazaklarda sıkça görülür.
-- **Köşede eğik çizgi:** Gölgede kurutun.
+Renkli kıyafette çamaşır suyu kalıcı renk açılmasına yol açar. Çamaşır suyunu güvenle kullanmak için [çamaşır suyu ile asla karıştırılmaması gereken ürünler](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) yazısına da göz atın.
 
-## 4. Ütü
+## Kare: nasıl kurutulur?
 
-- **Bir nokta:** Düşük ısı (yaklaşık 110 derece), sentetikler.
-- **İki nokta:** Orta ısı (yaklaşık 150 derece), yün ve polyester.
-- **Üç nokta:** Yüksek ısı (yaklaşık 200 derece), pamuk ve keten.
-- **Üzeri çarpı:** Ütülenmez.
+Karenin içinde **daire varsa** kurutma makinesi söz konusudur:
 
-## 5. Daire: Profesyonel temizleme
+- **Bir nokta:** Düşük ısıda kurutun. Tayt, spor giyim ve mayo gibi elastanlı kumaşlarda sık görülür.
+- **İki nokta:** Normal ısı.
+- **İçi dolu siyah daire:** Isısız, yalnızca havayla.
+- **Çarpılı daire:** Kurutma makinesine konmaz.
 
-- **İçinde harf olan daire:** Kuru temizleme yapılabilir; harf temizleyicinin kullanacağı solventi belirtir.
-- **İçinde W:** Profesyonel ıslak temizleme.
-- **Üzeri çarpı:** Kuru temizleme yapılmaz.
+Karenin içinde **daire yoksa** doğal kurutma anlatılır:
 
-## Pratik ipucu
+- **Dikey çizgi:** İpe asarak kurutun.
+- **Yatay çizgi:** Düz bir yüzeye sererek kurutun. Yün kazaklarda görürsünüz; asılırsa ağırlığından uzar.
+- **Köşede eğik çizgi:** Gölgede kurutun; güneş rengini soldurur.
 
-Etiketleri kesmeden önce telefonunuzla fotoğrafını çekin. Etiket cildi rahatsız ediyorsa dikiş yerinden dikkatlice sökün; bu bilgiler kıyafetin ömrü için değerlidir.
+## Ütü
 
-## Simgeleri kolay hatırlamanın yolu
+- **Bir nokta:** Düşük ısı (yaklaşık 110 °C). Akrilik, naylon gibi sentetikler.
+- **İki nokta:** Orta ısı (yaklaşık 150 °C). Yün, polyester, ipek.
+- **Üç nokta:** Yüksek ısı (yaklaşık 200 °C). Pamuk ve keten.
+- **Çarpılı ütü:** Ütülenmez.
 
-Beş temel şekli bir çamaşırın evdeki yolculuğu gibi düşünebilirsiniz: önce yıkanır (leğen), gerekirse ağartılır (üçgen), kurutulur (kare), ütülenir (ütü) ve en sonunda gerekirse kuru temizlemeciye gider (daire). Üzerindeki noktalar her zaman ısıyı, alttaki çizgiler hassasiyeti, çarpı işareti ise yasağı gösterir. Bu üç kuralı bildiğinizde, daha önce görmediğiniz bir etiketi bile kolayca okuyabilirsiniz.
+Sentetik kumaşı yüksek ısıda ütülemek, kumaşta parlak izlere ve erimeye yol açar. Emin değilseniz düşük ısıdan başlayın ve ters yüzden ütüleyin.
 
-## Etikete uymamanın sonuçları
+## Daire: kuru temizleme
 
-- **Yüksek sıcaklık:** Yün ve pamuklu kıyafetlerde çekme, renkli kıyafetlerde solma.
-- **Kurutma makinesi:** Çekme, tüylenme ve elastan içeren kumaşlarda esnekliğin kaybolması.
-- **Yanlış ağartıcı:** Renkli kumaşlarda kalıcı renk açılması ve lekeler.
-- **Yüksek ütü ısısı:** Sentetik kumaşlarda parlama, erime ve yanık izi.
+Bu bölüm sizden çok temizleyiciyi ilgilendirir. Dairenin içindeki **P** ya da **F** harfi kullanılacak çözücüyü, **W** harfi profesyonel ıslak temizlemeyi gösterir. Çarpılı daire, kuru temizlemeye verilmemesi gerektiği anlamına gelir.
 
-## Etiket ile uygulamayı eşleştirin
+## Bir yıkamada iki farklı etiket
 
-Etiketteki bilgiyi makinenizdeki programlarla eşleştirmek pratiği kolaylaştırır. Altında tek çizgi olan leğen simgesi genellikle makinenizdeki "Sentetik" ya da "Karışık" programına, iki çizgili simge "Yünlü" ya da "Narin" programına karşılık gelir. Elde yıkama simgesi olan kıyafetler için birçok makinede bulunan "Elde yıkama" programı kullanılabilir; ancak değerli ve hassas parçalar için yine de gerçekten elde yıkamak en güvenlisidir.
+Kirli sepetini yalnızca renge göre değil, sıcaklığa göre de ayırın. Aynı makinede 30 derece etiketli bir kazak ile 60 derecelik havlular yıkanırsa biri mutlaka zarar görür: ya kazak çeker ya havlular yeterince temizlenmez. Deterjan miktarını da yüke göre ayarlamak için [deterjan dozu nasıl ayarlanır](/deterjan-dozu-nasil-ayarlanir/) yazısına bakabilirsiniz.
 
-## Çamaşırları etikete göre ayırın
-
-Yıkamadan önce çamaşırları yalnızca renge göre değil, etiketteki sıcaklık ve program bilgisine göre de ayırın. Aynı yıkamaya 30 derece etiketli bir kazakla 60 derece etiketli havluları koymak, ikisinden birinin zarar görmesi demektir. Kirli sepetini "beyaz-yüksek ısı", "renkli-düşük ısı" ve "hassas" olarak üçe bölmek bu işi kolaylaştırır.
-
-## Kurutma makinesi noktaları
-
-Kurutma makinesi simgesinin içindeki daire de ısıyı noktalarla gösterir. Tek nokta düşük ısıda, iki nokta normal ısıda kurutma anlamına gelir. İçi tamamen dolu siyah daire ise ısısız, yalnızca havayla kurutmayı ifade eder. Elastan içeren tayt, spor giyim ve mayolarda tek nokta ya da çarpılı simgeye özellikle dikkat edin.
-
-Etikete dikkat etmeden yıkanıp küçülen bir yün giysiniz varsa [çeken kazak eski haline getirilebilir mi](/ceken-kazak-eski-haline-getirilebilir-mi/) yazımızdaki adımları deneyebilirsiniz.
+Etiket cildinizi rahatsız ediyorsa kesmeden önce telefonunuzla fotoğrafını çekin. Etikete dikkat etmeden yıkanıp küçülen bir yün giysiniz varsa [çeken kazak eski hâline getirilebilir mi](/ceken-kazak-eski-haline-getirilebilir-mi/) yazısındaki adımları deneyebilirsiniz.

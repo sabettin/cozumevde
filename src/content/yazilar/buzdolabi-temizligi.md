@@ -23,68 +23,42 @@ faq:
       derece civarında tutulması önerilir.
 imageCredit: "Introspectivedsgn / Pexels"
 ---
-Buzdolabı her gün açıp kapattığımız ama nadiren içini düşündüğümüz bir cihazdır. Dökülen sıvılar, unutulan yiyecekler ve nem; kötü koku ve bakteri üremesi için uygun ortam hazırlar. Üç ayda bir yapılan kapsamlı bir temizlik hem hijyen hem de cihazın verimi için yeterlidir.
+Buzdolabını iyice temizlemek için en iyi gün, haftalık alışverişten **önceki** gündür. İçi zaten boşalmıştır, elinizde atılacak ürünler azdır ve iş en fazla 40 dakika sürer. Bu kapsamlı temizliği üç ayda bir yapmak çoğu ev için yeterlidir. Arada yapılacak tek iş, dökülenleri hemen silmek.
 
-## 1. Boşaltın ve ayıklayın
+## Hazırlık
 
-Tüm yiyecekleri çıkarın. Son kullanma tarihi geçmiş, bozulmuş ya da ne zaman açıldığını hatırlamadığınız ürünleri atın. Bozulabilir gıdaları temizlik süresince soğuk çantaya ya da buz aküsüyle bir kaba koyun.
+- Buzdolabının fişini çekin ya da termostatı kapatın. Kapak uzun süre açık kalacağı için cihazın boşuna çalışmasına gerek yok.
+- Bozulabilir yiyecekleri soğuk çantaya ya da içine buz aküsü koyduğunuz bir kaba alın.
+- Tarihi geçmiş ve ne zaman açıldığını hatırlamadığınız her şeyi atın.
 
-## 2. Rafları ve çekmeceleri çıkarın
+## Raflar ve çekmeceler: sabırlı olun
 
-Cam rafları soğukken sıcak suya sokmayın; ani ısı farkı camı çatlatabilir. Oda sıcaklığına gelmelerini bekleyin. Ilık su ve sıvı bulaşık deterjanıyla yıkayıp iyice kurulayın.
+Cam rafları buzdolabından çıkar çıkmaz sıcak suya sokmayın. Ani sıcaklık farkı camı çatlatabilir. 15-20 dakika oda sıcaklığına gelmelerini bekleyin, bu sırada içini temizleyin. Sonra ılık su ve bulaşık deterjanıyla yıkayıp iyice kurulayın.
 
-## 3. İç yüzeyleri silin
+Sebzelik çekmecesi buzdolabının en kirli yeridir; tabanında çürüyen bir yaprak ya da soğan kabuğu olabilir. Yıkadıktan sonra tabanına bir kat kâğıt havlu sermek sebzelerin nemini emer ve bir dahaki temizliği kolaylaştırır.
 
-Bir litre ılık suya bir yemek kaşığı karbonat ekleyin. Bu karışım hem temizler hem de koku giderir. Yukarıdan aşağıya silin. Arka duvardaki su tahliye deliğini (genellikle küçük bir oluk) bir pipet ya da kulak çöpüyle açın; tıkanırsa dibe su birikir.
+## İç yüzey: deterjan değil karbonat
 
-## 4. Kapı contasını unutmayın
+Bir litre ılık suya bir yemek kaşığı karbonat karıştırın. Bu karışım hem kiri alır hem de kokuyu nötrler. Kokulu temizlik ürünleri plastiğe ve sonra yiyeceklere koku geçirebilir; buzdolabının içinde kullanmayın. Aşındırıcı sünger de iç yüzeyi çizer, çiziklerde kir birikir.
 
-Conta kıvrımlarında kırıntı ve küf birikir. Ilık deterjanlı suyla eski bir diş fırçası kullanarak temizleyin. Sağlam olmayan conta soğuğu kaçırır ve elektrik tüketimini artırır. Kapağa bir kâğıt sıkıştırıp kolayca çekilebiliyorsa conta tam kapanmıyor olabilir.
+**Arka duvardaki su oluğunu unutmayın.** Arka duvarın alt kısmında küçük bir delik ya da oluk vardır; buzdolabının ürettiği su buradan dışarı akar. Tıkanırsa sebzeliğin altında su birikir ve koku başlar. Bir pipet ya da kulak çöpüyle açın, ardından biraz karbonatlı su dökün.
 
-## 5. Kurulayıp yerleştirin
+## Kapı contası: koku ve fatura
 
-Tüm yüzeyleri kuru bezle silin, rafları yerine takın. Yiyecekleri yerleştirirken kapları da silin.
+Contanın kıvrımları kırıntı ve küf tutar. Ilık deterjanlı suyla eski bir diş fırçası kullanarak temizleyin.
 
-## Kokuyu önlemek için
+Bu sırada contanın sağlam olup olmadığını da test edin: kapağa bir kâğıt sıkıştırıp kapatın ve çekin. Kâğıt kolayca kayıyorsa conta tam kapanmıyordur. Soğuk hava kaçar, buzdolabı daha çok çalışır ve elektrik tüketimi artar. Conta yenilemesi için yetkili servise danışın.
 
-- Açık yiyecekleri kapaklı kaplarda saklayın.
-- Bir kasede karbonat bulundurun ve ayda bir yenileyin.
-- Haftada bir "buzdolabı turu" yapıp eskiyen yiyecekleri ayıklayın.
-- Döküntüleri hemen silin.
+## Dondurucu: 5 mm kuralı
 
-## Arka ızgara ve kondenser
+No-frost olmayan buzdolaplarında dondurucuda buz tabakası oluşur. Tabaka 5 milimetreyi geçtiğinde soğutma verimi düşer. Buzu çözmek için fişi çekin, kapağı açık bırakın, altına havlu serin. Buzu bıçakla kazımayın; soğutma borusunu delebilirsiniz. Neden bu kadar hızlı buz tuttuğunu merak ediyorsanız [buzluk neden buz tutuyor](/buzluk-buzlaniyor/) yazısına bakın.
 
-Eski tip buzdolaplarında arkadaki ızgarada biriken toz verimi düşürür. Fişi çektikten sonra yumuşak fırçalı süpürge başlığıyla tozu alabilirsiniz.
+## Arkadaki ızgara
 
-## Gerekli malzemeler
+Eski tip buzdolaplarında arkadaki siyah ızgara (kondenser) toz tuttuğunda ısıyı atamaz ve cihaz daha çok çalışır. Fişi çekiliyken süpürgenin yumuşak fırça başlığıyla tozunu alın. Yeni modellerde bu parça kasanın içindedir; dokunmanıza gerek yok.
 
-- Ilık su ve karbonat
-- Sıvı bulaşık deterjanı
-- Mikrofiber bezler ve eski bir diş fırçası
-- Kuru havlu
-- Soğuk çanta ya da buz aküleri
+## Geri yerleştirirken
 
-## Dondurucu bölmesi
+Kavanoz ve kapların dibini silmeden geri koymayın; kirin yarısı buradan gelir. Yerleşim için de fırsat bu: çiğ et alt rafa, hazır yiyecekler üst rafa. Raf raf düzen için [buzdolabı düzeni](/buzdolabi-duzeni/) yazısına göz atın.
 
-No-frost olmayan buzdolaplarında dondurucuda buz tabakası oluşur. Bu tabaka 5 milimetreyi geçtiğinde soğutma verimi düşer ve cihaz daha fazla elektrik harcar. Buz çözmek için fişi çekin, dondurucudaki gıdaları soğuk çantaya alın ve kapağı açık bırakın. Altına havlu sererek eriyen suyu toplayın. Buzu bıçak ya da sivri bir aletle kazımayın; soğutma borularını delebilirsiniz. Çözülme bittikten sonra iç yüzeyi karbonatlı suyla silip iyice kurulayın, ardından cihazı çalıştırın ve gıdaları ancak dondurucu yeniden soğuduktan sonra yerleştirin.
-
-## Sebzelik çekmecesi
-
-Sebzelik, buzdolabının en çabuk kirlenen bölümüdür. Çürüyen bir sebze kısa sürede tüm çekmeceye koku ve küf yayar. Çekmecenin tabanına bir kat kâğıt havlu sermek, sebzelerden çıkan nemi emer ve temizliği kolaylaştırır. Kâğıdı haftada bir değiştirmek yeterlidir.
-
-## Temizlikte kaçınılması gerekenler
-
-- **Kokulu temizlik ürünleri:** Kokular plastik yüzeye ve yiyeceklere geçebilir.
-- **Aşındırıcı süngerler:** İç yüzeyde çizikler oluşur ve bu çiziklerde kir birikir.
-- **Sıcak suyu soğuk cam raflara dökmek:** Ani ısı farkı camı çatlatabilir.
-- **Cihazı çalışırken temizlemek:** Uzun süre açık kalan kapak buzdolabını zorlar. Kapsamlı temizlikte fişi çekin.
-
-## Temizlik sonrası doğru yerleşim
-
-Kapsamlı temizlik, buzdolabının düzenini yeniden kurmak için de iyi bir fırsattır. Hazır yiyecekleri üst raflara, çiğ et ve tavuğu en alt rafa kapalı bir kapta, sebzeleri sebzeliğe yerleştirin. Bu düzen hem çapraz bulaşmayı önler hem de neyin nerede olduğunu görmenizi kolaylaştırır.
-
-## Ne sıklıkla temizlemeli?
-
-Döküntüleri hemen silmek, haftada bir raflara göz atıp eskiyen yiyecekleri ayıklamak ve üç ayda bir kapsamlı temizlik yapmak çoğu ev için yeterli bir düzendir. Yaz aylarında ve kalabalık evlerde kapsamlı temizliği daha sık yapmak gerekebilir.
-
-Temizlik sırasında buzlukta kalın bir buz tabakası fark ederseniz nedenini ve çözümünü [buzluk neden buz tutuyor](/buzluk-buzlaniyor/) yazımızda anlattık.
+Bir kasede karbonat bırakıp ayda bir yenilemek, bir sonraki temizliğe kadar kokuyu büyük ölçüde engeller.

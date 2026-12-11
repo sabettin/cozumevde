@@ -29,62 +29,53 @@ faq:
       bilmelidir.
 imageCredit: "Artbovich / Pexels"
 ---
-Deprem sırasında yaralanmaların önemli bir kısmı devrilen mobilya ve düşen eşyalardan kaynaklanır. Türkiye gibi deprem riski yüksek bir ülkede evdeki eşyaları sabitlemek, alınabilecek en etkili ve ucuz önlemlerden biridir.
+Depremde yaralanmaların önemli bir bölümüne bina değil, devrilen dolaplar, düşen televizyonlar ve kırılan camlar yol açar. Bu riski azaltmak için tadilat gerekmez. Birkaç L demiri, gergi kayışı ve doğru dübel ile bir hafta sonunda evin en tehlikeli eşyalarını sabitleyebilirsiniz.
 
-## Öncelik sırası
+## Önce neyi sabitlemeli?
 
-Önce devrildiğinde bir insanın üzerine düşebilecek ya da çıkış yolunu kapatabilecek eşyaları sabitleyin:
+Her şeyi aynı anda yapmak zorunda değilsiniz. Şu soruyu sorun: **Bu eşya devrilirse birinin üzerine düşer mi ya da kapıyı kapatır mı?** Cevap evetse listenin başına yazın.
 
-- Gardırop ve kitaplıklar
-- Yüksek raflar ve vitrinler
-- Buzdolabı
-- Televizyon
-- Şofben ve kombi gibi gaz cihazları
+1. **Yatak odasındaki gardırop ve kitaplık.** İnsanlar gece en savunmasız hâldedir.
+2. **Çocuk odasındaki her yüksek mobilya.** Çocuklar rafa tırmandığında da devrilir; bu sabitleme depremsiz günlerde de işe yarar.
+3. **Koridor ve kapı önündeki dolaplar.** Çıkış yolunu kapatabilir.
+4. **Buzdolabı ve televizyon.**
+5. **Şofben ve kombi gibi gaz cihazları.**
 
-## Sabitleme yöntemleri
+## Hangi eşya nasıl sabitlenir?
 
-- **L demiri ve gergi kayışları:** Gardırop ve kitaplıkların üst kısmını duvara sabitleyin. Duvar malzemesine (beton, tuğla, alçıpan) uygun dübel kullanın.
-- **Televizyon:** Duvara monte edin ya da ünitenin arkasına kayışla bağlayın.
-- **Raf ve dolap kapakları:** Çocuk kilidi benzeri mandallar, deprem sırasında kapakların açılıp içindekilerin dökülmesini önler.
-- **Raf kenarları:** Açık raflarda eşyaların kaymasını önlemek için kaydırmaz pedler ya da raf kenarına çıta kullanılabilir.
-- **Tablo ve aynalar:** Yatağın ve koltukların üstüne ağır tablo ve ayna asmayın; kapalı kancalar kullanın.
+| Eşya | Yöntem |
+| --- | --- |
+| Gardırop, kitaplık | Üst kenardan duvara L demiri ya da gergi kayışı |
+| Televizyon | Duvar askısı ya da ünitenin arkasına kayış |
+| Buzdolabı | Arkadan duvara kayış; tekerlekleri kilitli |
+| Üst dolap kapakları | Emniyet mandalı (çocuk kilidi tipi) |
+| Açık raflar | Kaydırmaz ped ya da raf önüne ince çıta |
+| Tablo ve ayna | Kapalı kanca; yatağın ve koltuğun üstüne asmayın |
 
-## Yatak odası düzeni
+## Duvar tipi her şeyi değiştirir
 
-Yatağın üzerine düşebilecek ağır eşya olmamalıdır. Yatağı pencere önüne ve uzun dolapların düşme mesafesine yerleştirmeyin.
+Sabitleme, duvardaki tutunma kadar güçlüdür. Beton ve tuğla duvarda uygun dübel ve vida yeterlidir. **Alçıpan duvarda** ise vidayı mutlaka içerideki metal profile denk getirmek gerekir; boşluğa takılan dübel ağır bir dolabı tutmaz. Duvarınızın tipini ve dübel seçimini [duvara raf nasıl takılır](/duvara-raf-nasil-takilir/) yazısında ayrıntılı anlattık.
 
-## Çıkış yolları
+Emin değilseniz bir ustadan destek alın. Yanlış yapılmış bir sabitleme, yapılmamış olandan daha tehlikelidir; çünkü güvende olduğunuzu düşündürür.
 
-Koridor ve kapı önlerinde devrilebilecek ya da yolu kapatabilecek eşya bulundurmayın.
+## Oda oda kontrol
 
-## Deprem çantası
+**Yatak odası:** Yatağın üzerine düşebilecek ağır bir şey olmamalı. Yatağı pencerenin dibine ve uzun dolapların devrilme mesafesine koymayın.
 
-AFAD'ın önerileri doğrultusunda her evde kolay ulaşılabilir bir deprem çantası bulunmalıdır. İçeriğinde genellikle su, uzun ömürlü yiyecek, el feneri, pilli radyo, düdük, ilk yardım malzemeleri, düzenli kullanılan ilaçlar, önemli belgelerin kopyaları ve mevsime uygun kıyafet yer alır. Güncel listeye AFAD'ın resmi internet sitesinden ulaşabilirsiniz. Çantanın içeriğini yılda bir iki kez kontrol edip yenileyin.
+**Mutfak:** Ağır tencereleri ve cam eşyaları alt dolaplara taşıyın. Üst dolap kapaklarına mandal takın; sarsıntıda açılan kapaktan tabaklar yağar.
 
-## Aile planı
+**Koridor:** Kapı önlerinde ve koridorda devrilip yolu kapatacak eşya bırakmayın.
 
-Deprem sonrası buluşma noktasını, acil durumda kimin aranacağını ve gaz, elektrik, su vanalarının yerini tüm aile bireyleriyle paylaşın.
+## Gaz ve elektrik
 
-## Mutfakta önlemler
+Evdeki herkes, doğalgaz ana vanasının ve elektrik sigorta kutusunun yerini bilmeli. Şofben ve kombinin duvara sağlam bağlı olduğunu, esnek gaz hortumunun çatlamadığını kontrol edin. Deprem sonrası gaz kokusu alırsanız düğmelere dokunmadan vanayı kapatıp dışarı çıkın.
 
-Mutfak, deprem sırasında en çok eşyanın düşüp kırıldığı yerdir. Ağır tencereleri ve cam eşyaları üst dolaplar yerine alt dolaplarda saklayın. Üst dolap kapaklarına emniyet mandalları takmak, sarsıntı sırasında kapakların açılmasını ve tabakların düşmesini önler. Buzdolabını arka kısmından duvara kayışla sabitlemek ve tekerlekli beyaz eşyaların tekerleklerini kilitlemek de önemli önlemlerdir.
+## Deprem çantası ve aile planı
 
-## Gaz ve elektrik güvenliği
+Çantanın içeriği için en güncel ve güvenilir liste [AFAD'ın resmi sitesindedir](https://www.afad.gov.tr). Su, uzun ömürlü yiyecek, el feneri, düdük, ilk yardım malzemesi, düzenli kullanılan ilaçlar ve önemli belgelerin kopyaları temel içeriktir. Yiyecek ve ilaçların son kullanma tarihlerini yılda bir kontrol edin.
 
-Doğalgaz kullanılan evlerde ana vananın ve sayaç vanasının yerini bilmek, deprem sonrası gaz kaçağına karşı alınacak ilk önlemdir. Şofben ve kombi gibi gaz cihazlarının duvara sağlam şekilde bağlı olduğundan, esnek bağlantı hortumlarının iyi durumda olduğundan emin olun. Elektrik panosunun yerini de evdeki herkes bilmelidir.
+Aileyle bir buluşma noktası belirleyin ve telefonlar çalışmazsa kimin kimi arayacağını konuşun. AFAD'ın önerdiği **"çök, kapan, tutun"** hareketini çocuklarla birkaç kez prova etmek, gerçek anda panikle koşmalarını önler.
 
-## Malzeme seçimi
+## Yılda bir kontrol
 
-Sabitleme malzemelerini yapı marketlerden temin edebilirsiniz. Duvarın beton mu, tuğla mı yoksa alçıpan mı olduğunu bilmek doğru dübel seçimi için önemlidir. Alçıpan duvarlarda ağır mobilyaları sabitlerken mutlaka duvarın taşıyıcı profillerine denk getirin. Emin değilseniz bir ustadan destek almak, yanlış sabitlemenin yaratacağı sahte güven duygusundan çok daha iyidir.
-
-## Çocuk odası
-
-Çocuk odasında kitaplık, gardırop ve oyuncak rafları mutlaka duvara sabitlenmelidir. Çocuklar rafları tırmanmak için kullanabileceğinden bu sabitleme yalnızca deprem için değil, günlük güvenlik için de gereklidir. Yatağın yakınına ağır eşya ve cam çerçeveler asmayın.
-
-## Düzenli kontrol
-
-Sabitleme kayışlarını ve bağlantıları yılda bir kontrol edin. Mobilyaların yeri değiştiğinde sabitlemeyi yeniden yapmayı unutmayın.
-
-## Deprem anında ne yapmalı?
-
-Sabitleme önlemleri kadar deprem anında doğru davranışı bilmek de önemlidir. AFAD'ın önerdiği "çök, kapan, tutun" hareketi, sarsıntı sırasında sağlam bir mobilyanın yanında çömelerek başı ve enseyi korumayı ve sarsıntı bitene kadar bu pozisyonda kalmayı içerir. Bu hareketi aile bireyleriyle, özellikle çocuklarla önceden pratik yapmak deprem anında panik yaşanmasını azaltır.
+Kayışlar zamanla gevşer, dübeller oynar. Yılda bir bağlantıları kontrol edin. Mobilyaların yerini değiştirdiyseniz sabitlemeyi yeniden yapın.

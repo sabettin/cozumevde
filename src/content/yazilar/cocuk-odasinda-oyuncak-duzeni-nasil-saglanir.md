@@ -29,69 +29,53 @@ faq:
       kolaylaştırır.
 imageCredit: "Artbovich / Pexels"
 ---
-Çocuk odasında düzen, çocuğun kendisinin de sürdürebileceği kadar basit olmalıdır. Karmaşık sistemler kısa sürede bozulur. Amaç her şeyin bir "evi" olması ve çocuğun bu evi tanımasıdır.
+Çocuk odasında işe yarayan düzen, çocuğun **tek başına** toplayabildiği düzendir. Annenin ya da babanın her akşam kurduğu sistem bir hafta dayanır. Kutuların çocuğun boyunda, kapaksız ve resimli olması, iki yaşından itibaren çocuğun kendi oyuncağını yerine koymasını sağlar.
 
-## 1. Ayıklayın
+## Önce azaltın
 
-Kırık, eksik parçalı ve yaşına uygun olmayan oyuncakları ayırın. Sağlam olanları bağışlayabilirsiniz. Çocuğunuzu yaşına uygun şekilde bu sürece dahil etmek, eşyalarla ilişkisini olumlu yönde etkileyebilir.
+Oyuncak düzeninin en büyük düşmanı oyuncak sayısıdır. Kırık, parçası eksik ve yaşına artık uymayan oyuncakları ayırın. Sağlam olanları bağışlayabilirsiniz. Okul öncesi yaştaki çocukları bu işe katmak, neyi sevdiğini ve neyi bıraktığını seçmesini sağlar. Çocuk yokken yapılan büyük ayıklamalar ise genellikle gözyaşıyla sonuçlanır.
 
-## 2. Kategoriye göre kutular
+## Büyük sandık değil, küçük kutular
 
-- Yapı oyuncakları
+Tek bir büyük oyuncak sandığı en kolay çözüm gibi görünür ama her şey dibe çöker. Çocuk aradığını bulmak için sandığı yere boşaltır. Bunun yerine her kategoriye ayrı ve küçük bir kutu verin:
+
+- Yapı oyuncakları (lego, bloklar)
 - Arabalar
 - Bebekler ve figürler
-- Sanat malzemeleri
-- Yapbozlar
 - Peluşlar
+- Yapbozlar (her biri ayrı fermuarlı torbada)
+- Boya ve sanat malzemeleri
 
-Büyük tek bir oyuncak sandığı her şeyin karışmasına neden olur. Daha küçük ve kategorili kutular toplamayı kolaylaştırır.
+## Okuma bilmeyen çocuk için resimli etiket
 
-## 3. Resimli etiketler
-
-Okuma bilmeyen çocuklar için kutuların üzerine içindeki oyuncağın resmini yapıştırın. Böylece çocuk neyin nereye gideceğini kendisi bilir.
-
-## 4. Çocuk boyunda depolama
-
-Alçak raflar ve kapaksız kutular, çocuğun oyuncağı kendisi almasını ve geri koymasını sağlar. Ağır kutuları alt raflara yerleştirin.
-
-## 5. Oyuncak rotasyonu
-
-Tüm oyuncakları aynı anda ortada tutmak yerine bir kısmını kaldırıp birkaç haftada bir değiştirin. Geri gelen oyuncaklar yeniymiş gibi ilgi çeker ve oda daha sade kalır.
-
-## 6. Toplama alışkanlığı
-
-- Günün belli bir saatinde kısa bir toplama zamanı belirleyin.
-- Toplama işini bir oyuna dönüştürün (kim daha hızlı, renklere göre toplama).
-- Birlikte toplayın ve çabasını takdir edin.
-
-## Güvenlik
-
-- Ağır mobilyaları ve rafları devrilmeye karşı duvara sabitleyin.
-- Küçük parçalı oyuncakları üç yaş altı kardeşlerin ulaşamayacağı yerde saklayın.
-- Oyuncak sandıklarının kapakları çocuğun parmağını sıkıştırmayacak, yavaş kapanan tipte olmalıdır.
-
-## Gerekli malzemeler
-
-- Farklı boyutlarda kapaksız kutular ve sepetler
-- Alçak açık raf ya da kitaplık
-- Resimli etiketler
-- Fermuarlı torbalar (yapboz ve küçük parçalar için)
-- Duvara monte askılar
+Kutunun önüne, içindeki oyuncağın fotoğrafını ya da resmini yapıştırın. Araba kutusunda araba resmi, peluş kutusunda ayıcık. Böylece "topla" demek yerine "arabalar evine gitsin" diyebilirsiniz ve çocuk neyin nereye gideceğini kendisi bilir.
 
 ## Yaşa göre düzen
 
-- **0-3 yaş:** Az sayıda oyuncak, büyük sepetler ve kolay ulaşılabilir alçak raflar yeterlidir. Küçük parçalı oyuncaklar bu yaş grubunun erişiminden uzak tutulmalıdır.
-- **3-6 yaş:** Resimli etiketli kategorili kutular ve toplama oyunları bu dönemde düzen alışkanlığı kazandırmak için en etkili yöntemdir.
-- **6 yaş ve üzeri:** Çocuğun kendi düzen sistemini kurmasına izin vermek sorumluluk duygusunu geliştirir. Lego ve koleksiyon parçaları için bölmeli kutular bu yaşta önem kazanır.
+| Yaş | Ne işe yarar? |
+| --- | --- |
+| 0-3 | Az oyuncak, büyük sepetler, yere yakın tek raf. Küçük parçalı oyuncaklar ulaşamayacağı yerde. |
+| 3-6 | Resimli etiketli kategorili kutular, toplamayı oyuna çevirmek |
+| 6+ | Kendi sistemini kurmasına izin vermek; lego ve koleksiyon için bölmeli kutular |
 
-## Kitaplar için ayrı bir köşe
+## Oyuncak rotasyonu
 
-Kitapları oyuncaklarla aynı kutuya koymak hem kitapların yıpranmasına hem de göz önünde olmadıkları için unutulmalarına neden olur. Kapaklarının ön tarafı görünecek şekilde dizilen ince duvar rafları, çocukların kitabı kapağından tanıyıp seçmesini kolaylaştırır. Kitap köşesine küçük bir minder ya da puf koymak okuma alışkanlığını da destekler.
+Oyuncakların bir kısmını bir kutuya koyup dolaba kaldırın, birkaç haftada bir değiştirin. Geri gelen oyuncak yeniymiş gibi ilgi görür, odada da daha az eşya kalır. Doğum günü ve bayramlardan sonra yeni oyuncak geldiğinde, eskilerden bir kısmını rotasyon kutusuna almak dengeyi korur.
 
-## Sanat malzemeleri
+## Toplama alışkanlığı
 
-Boya kalemleri, oyun hamuru, makas ve yapıştırıcılar karmaşanın en büyük kaynaklarından biridir. Bu malzemeleri tek bir kulplu kutuda ya da bölmeli bir taşıma sepetinde toplamak, çocuğun masaya istediğini götürüp işi bitince geri koymasını kolaylaştırır. Boyalı ve yapışkan malzemeleri küçük çocukların ulaşamayacağı bir rafta tutup kullanım sırasında yetişkin gözetiminde vermek daha güvenlidir.
+- Her gün aynı saatte, örneğin akşam yemeğinden önce, 5 dakikalık bir toplama zamanı belirleyin.
+- Oyuna çevirin: önce bütün kırmızılar, şarkı bitmeden arabalar evine.
+- İlk aylarda birlikte toplayın. Çocuğun yalnız toplamasını beklemek için önce nasıl yapıldığını görmesi gerekir.
 
-## Hediyeler ve yeni oyuncaklar
+## Kitaplar ve boyalar ayrı
 
-Doğum günü ve bayramlardan sonra odada oyuncak sayısı birden artar. Yeni oyuncaklar geldiğinde eski oyuncaklardan bir kısmını rotasyon kutusuna kaldırmak ya da çocukla birlikte bağışlamak düzeni korur.
+**Kitapları** oyuncak kutusuna atmayın; hem yıpranır hem unutulur. Kapağı önden görünen ince duvar rafları, çocuğun kitabı resminden tanıyıp seçmesini sağlar.
+
+**Boya, oyun hamuru ve makas** odayı en çok dağıtan malzemelerdir. Hepsini kulplu tek bir kutuda toplayın. Çocuk kutuyu masaya götürsün, işi bitince geri getirsin.
+
+## Güvenlik
+
+Kitaplık ve gardırop gibi yüksek mobilyaları mutlaka duvara sabitleyin. Çocuklar rafları merdiven gibi kullanır ve sabitlenmemiş bir kitaplık üzerlerine devrilebilir. Nasıl yapılacağını [depreme karşı eşyaları sabitleme](/depreme-karsi-evdeki-esyalari-sabitleme-rehberi/) yazısında anlattık.
+
+Oyuncak sandığı kullanıyorsanız kapağı yavaş kapanan tipte olmalı; ağır kapak parmak sıkıştırır. Üç yaşından küçük kardeş varsa küçük parçalı oyuncakları onun ulaşamayacağı yükseklikte tutun.
