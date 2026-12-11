@@ -1,26 +1,30 @@
 ---
-title: "Pelet Soba Kaç m² Isıtır? Metrekareye Göre Kaç kW Soba Gerekir"
+title: Pelet Soba Kaç m² Isıtır? Metrekareye Göre Kaç kW Soba Gerekir
 slug: pelet-soba-kac-m2-isitir
 description: >-
   Pelet soba kaç metrekare ısıtır? 5, 6, 8, 10, 12 ve 15 kW pelet sobaların
-  yalıtıma göre ısıtabileceği alan, metrekareye göre soba gücü hesabı ve
-  sobanın ısısının diğer odalara neden ulaşmadığı.
-seoTitle: "Pelet Soba Kaç m² Isıtır? Metrekareye Göre kW Hesabı"
+  yalıtıma göre ısıtabileceği alan, metrekareye göre soba gücü hesabı ve sobanın
+  ısısının diğer odalara neden ulaşmadığı.
+seoTitle: Pelet Soba Kaç m² Isıtır? Metrekareye Göre kW Hesabı
 seoDescription: >-
   8 kW pelet soba yalıtımı orta bir evde ~90 m², iyi yalıtımlı evde ~130 m²
   ısıtır. Metrekareye göre doğru soba gücünü hesaplayın.
 category: bakim-onarim
 date: 2026-12-11T12:00
+updated: 2026-12-11
 draft: false
-imageAlt: Salonda yanan pelet sobası ve geniş oturma alanı
+image: /images/001pelet.jpg
+imageAlt: Kabın içindeki peletler.
 imageType: stok
 shortAnswer: >-
   Pelet sobasının ısıtabileceği alan, evin yalıtımına bağlı. Kabaca, iyi
   yalıtımlı evde metrekare başına 60 W, orta yalıtımlı evde 90 W, yalıtımsız
   evde 120 W ısı gerekir. Buna göre 8 kW'lık bir soba orta yalıtımlı evde
-  yaklaşık 90 m², iyi yalıtımlı evde 130 m² ısıtabilir. Ancak bu, ısının
-  evin içinde dolaşabildiği açık planlı alanlar için geçerli; kapısı kapalı
-  odalara sobanın ısısı pek ulaşmaz.
+  yaklaşık 90 m², iyi yalıtımlı evde 130 m² ısıtabilir. Ancak bu, ısının evin
+  içinde dolaşabildiği açık planlı alanlar için geçerli; kapısı kapalı odalara
+  sobanın ısısı pek ulaşmaz.
+featured: true
+popular: true
 faq:
   - q: 8 kW pelet soba kaç m² ısıtır?
     a: >-
@@ -33,23 +37,23 @@ faq:
       kanallı ya da kalorifer kazanlı model düşünülmeli.
   - q: Büyük soba almak zararlı mı?
     a: >-
-      Gereğinden büyük soba sürekli kısık kademede çalışır. Kısık kademede
-      yanma daha kirli olur, cam daha çabuk kararır ve pota daha sık tıkanır.
-      Biraz pay bırakmak iyidir, ama iki kat büyük soba almak gereksizdir.
+      Gereğinden büyük soba sürekli kısık kademede çalışır. Kısık kademede yanma
+      daha kirli olur, cam daha çabuk kararır ve pota daha sık tıkanır. Biraz
+      pay bırakmak iyidir, ama iki kat büyük soba almak gereksizdir.
 ---
 Pelet sobası alırken en sık yapılan hata, gücü göz kararı seçmek. Küçük soba sürekli tam güçte çalışıp evi ısıtamaz. Büyük soba ise hep kısıkta yanar, camı kararır ve verimi düşer. Doğru gücü bulmak için iki şeyi bilmeniz yeterli: ısıtılacak alan ve evin yalıtımı.
 
-<!-- KENDİ CÜMLEN: Kendi evinin büyüklüğü ve sobanın gücüyle ilgili 1-2 cümle ekle. -->
+Ev büyükse eğer küçük soba evinizi yeterince ısıtamaz ayrıca sürekli çalışacağı için de pelet ve elektrik masrafını artırır. Soba seçiminde evinizin durumunu asla göz ardı etmemeniz gerekmektedir.
 
 ## Metrekare başına ne kadar ısı gerekir?
 
 Tavan yüksekliği 2,5-2,7 metre olan bir evde kabaca:
 
 | Evin durumu | m² başına ısı ihtiyacı |
-|---|---|
-| İyi yalıtımlı (mantolamalı, ısıcamlı) | ~60 W |
-| Orta (ısıcam var, mantolama yok) | ~90 W |
-| Yalıtımsız, eski bina, köy evi | ~120 W |
+| ------------------------------------- | ---------------------- |
+| İyi yalıtımlı (mantolamalı, ısıcamlı) | \~60 W |
+| Orta (ısıcam var, mantolama yok) | \~90 W |
+| Yalıtımsız, eski bina, köy evi | \~120 W |
 
 Formül basit: **Gereken güç (kW) = metrekare × m² başına ısı ÷ 1000.**
 
@@ -58,13 +62,13 @@ Formül basit: **Gereken güç (kW) = metrekare × m² başına ısı ÷ 1000.**
 ## Soba gücüne göre ısıtılabilecek alan
 
 | Soba gücü | İyi yalıtım | Orta yalıtım | Yalıtımsız |
-|---|---|---|---|
-| 5 kW | ~80 m² | ~55 m² | ~40 m² |
-| 6 kW | ~100 m² | ~65 m² | ~50 m² |
-| 8 kW | ~130 m² | ~90 m² | ~65 m² |
-| 10 kW | ~165 m² | ~110 m² | ~85 m² |
-| 12 kW | ~200 m² | ~135 m² | ~100 m² |
-| 15 kW | ~250 m² | ~165 m² | ~125 m² |
+| --------- | ----------- | ------------ | ---------- |
+| 5 kW | \~80 m² | \~55 m² | \~40 m² |
+| 6 kW | \~100 m² | \~65 m² | \~50 m² |
+| 8 kW | \~130 m² | \~90 m² | \~65 m² |
+| 10 kW | \~165 m² | \~110 m² | \~85 m² |
+| 12 kW | \~200 m² | \~135 m² | \~100 m² |
+| 15 kW | \~250 m² | \~165 m² | \~125 m² |
 
 Bu değerler sobanın tam gücüyle hesaplandı. Pratikte biraz pay bırakmak iyidir: sobanın en soğuk günlerde bile gücünün %70-80'iyle evi ısıtabilmesi hem yakıt tüketimini hem sobanın ömrünü olumlu etkiler.
 
@@ -83,6 +87,8 @@ Pelet sobası bir kombi gibi her odaya ayrı ısı göndermez. Isıyı bulunduğ
 ## Üreticinin yazdığı alana güvenmeli mi?
 
 Kataloglarda genellikle "100 m²'ye kadar" ya da "250 m³ hacim" gibi ifadeler yazar. Bunlar çoğunlukla iyi yalıtımlı ve ılıman iklimdeki bir evi esas alır. Kendi evinizin yalıtımına ve iline göre yukarıdaki tabloyla karşılaştırın. Satıcının verdiği alan sizin hesabınızdan büyükse, sizin hesabınıza güvenin.
+
+Evinizi tam güçte dahi çalışsa ısıtamayacak olan küçük soba veya ihtiyacınızı fazlasıyla aşan büyük soba tercih etmemeniz tavsiye edilmektedir. Evinizin büyüklüğüne ve ısınma ihtiyacınıza göre soba seçiminizi yapabilirsiniz.
 
 ## Doğru güç, doğru tüketim
 
