@@ -28,62 +28,61 @@ faq:
       yırtılmışsa ya da belirgin dondurucu yanığı varsa kalite düşük olacaktır.
 imageCredit: "Kevin Malik / Pexels"
 ---
-Dondurucu, gıda israfını azaltmanın en etkili araçlarından biridir. -18 derecede gıdalardaki mikroorganizmaların gelişimi durur. Ancak zaman geçtikçe lezzet, renk ve doku bozulabilir. Bu yüzden saklama süreleri genellikle güvenlik değil kalite açısından önerilir.
+-18 °C'de donmuş gıda güvenlik açısından süresiz dayanır; mikroorganizmalar bu sıcaklıkta çoğalmaz. Ama tat, renk ve doku zamanla bozulur. Aşağıdaki süreler, ABD gıda güvenliği kurumlarının (USDA ve FoodSafety.gov) gıdanın **en iyi kalitede** kalacağı dönem için önerdiği sürelerdir. Bu süreyi geçen gıda zararlı olmaz ama tatsızlaşır ve kurur.
 
-## Yaklaşık saklama süreleri (kalite açısından)
+## Saklama süreleri tablosu
 
-Aşağıdaki süreler genel kaynaklarda verilen yaklaşık değerlerdir; ürün ambalajındaki öneriler önceliklidir.
+| Gıda | Önerilen süre |
+| --- | --- |
+| Parça et, biftek, pirzola | 4-12 ay |
+| Kıyma | 3-4 ay |
+| Sucuk, sosis (çiğ) | 1-2 ay |
+| Bütün tavuk | 12 ay |
+| Tavuk parçaları | 9 ay |
+| Pişmiş tavuk | 2-6 ay |
+| Yağlı balık (somon, uskumru, hamsi) | 2-3 ay |
+| Yağsız balık (levrek, mezgit) | 6-8 ay |
+| Pişmiş yemek, çorba | 2-3 ay |
+| Ekmek | 3 ay |
+| Haşlanıp dondurulmuş sebze | 8-12 ay |
+| Meyve | 8-12 ay |
 
-- **Çiğ kırmızı et (biftek, parça et):** Birkaç ay ile bir yıl arası
-- **Kıyma:** Birkaç ay
-- **Çiğ tavuk (bütün ya da parça):** Birkaç ay ile bir yıl arası
-- **Yağlı balıklar (somon, uskumru):** Birkaç ay; yağsız balıklara göre daha kısa
-- **Yağsız balıklar:** Birkaç ay daha uzun dayanabilir
-- **Pişmiş yemekler ve çorbalar:** Birkaç ay
-- **Ekmek:** Birkaç ay
-- **Haşlanmış (blanşe edilmiş) sebzeler:** Uzun süre, genellikle bir yıla yakın
-- **Meyveler:** Uzun süre
+Ambalajında farklı bir süre yazan hazır ürünlerde üreticinin önerisi geçerlidir.
 
-## Doğru paketleme
+**Yağlı balık neden daha kısa?** Balıktaki yağ, dondurucuda bile yavaşça oksitlenir ve acılaşır. Kıymanın parça etten kısa dayanması da benzer nedenle: kıyma havayla çok daha geniş bir yüzeyden temas eder.
 
-- Gıdayı hava almayacak şekilde paketleyin; dondurucu poşetinin havasını alın.
-- Hava ile temas, "dondurucu yanığı" denen kuru, beyazımsı lekelere neden olur. Bu lekeler güvenlik sorunu değildir ama tadı ve dokuyu bozar.
-- Porsiyon porsiyon dondurun; böylece sadece ihtiyacınız kadarını çözersiniz.
-- Sıvıları dondururken kabın tepesinde genleşme payı bırakın.
+## Dondurucu yanığı
 
-## Etiketleme
+Etin ya da ekmeğin yüzeyinde gördüğünüz kuru, beyazımsı-gri lekeler "dondurucu yanığı"dır. Gıdanın havayla temas edip nemini kaybetmesinden olur. Güvenlik sorunu değildir; o bölgeyi kesip atabilirsiniz. Ama önlemek kolay:
 
-Her paketin üzerine içeriği ve dondurma tarihini yazın. "Önce giren önce çıkar" kuralını uygulayın.
+- Poşetin **havasını iyice alın.** Poşeti kapatmadan önce suya batırmak havayı dışarı iter.
+- Sıvıları dondururken kabın tepesinde **genleşme payı** bırakın; yoksa kap çatlar.
+- Kıymayı poşette **ince ve düz** bir tabaka hâlinde dondurun. Hem hızlı donar hem hızlı çözülür.
 
 ## Dondurulmaya uygun olmayanlar
 
-- Su oranı yüksek sebzeler (marul, salatalık) çözüldükten sonra yumuşar.
-- Bütün yumurta (kabuklu) çatlar.
-- Mayonez ve bazı kremalı soslar ayrışabilir.
-- Haşlanmış patates dokusunu kaybedebilir.
+- **Marul, salatalık** gibi suyu yüksek sebzeler: çözülünce lapa olur.
+- **Kabuklu yumurta**: içi genleşip kabuğu çatlatır.
+- **Mayonez ve bazı kremalı soslar**: ayrışır.
+- **Haşlanmış patates**: dokusu unlu ve süngerimsi olur.
 
-## Çözdürülen gıdayı tekrar dondurmak
+## Porsiyonla, etiketle, dik diz
 
-Buzdolabında çözdürülmüş çiğ gıdalar genellikle kalite kaybıyla tekrar dondurulabilir; ancak oda sıcaklığında çözdürülmüş ya da uzun süre dışarıda kalmış gıdaları tekrar dondurmayın. Çiğ eti pişirdikten sonra dondurmak güvenli bir seçenektir.
+- Bir öğünde kullanacağınız kadar porsiyonlayın. 2 kg'lık eti tek blok dondurursanız 300 gram için hepsini çözmek zorunda kalırsınız.
+- Her paketin üzerine **içeriği ve tarihi** yazın. Üç ay sonra donmuş kıyma ile donmuş köfteyi ayırt etmek imkânsızdır.
+- Paketleri üst üste yığmak yerine **kitap gibi dik dizin.** Çekmeceleri et, sebze, ekmek ve hazır yemek diye ayırın.
+- "Önce giren önce çıkar": yeni paket arkaya, eskisi öne.
 
-## Dondurucu sıcaklığı
+## Sıcak yemek doğrudan girmez
 
-Dondurucunun -18 derece ya da altında olduğunu kontrol edin. Elektrik kesintisinde kapağı açmamak içerideki soğuğu daha uzun korur.
+Sıcak yemeği dondurucuya koymak, yanındaki paketleri kısmen çözer. Yemeği önce oda sıcaklığına, sonra buzdolabında soğutun, ardından dondurun. Yemeği bekletirken iki saati geçirmeyin.
 
-## Dondurmadan önce hazırlık
+## Çözdürme ve tekrar dondurma
 
-Gıdayı dondurmadan önce kullanıma hazır hâle getirmek, çözdükten sonra işinizi kolaylaştırır. Eti porsiyonlara ayırıp gerekiyorsa doğrayın, kıymayı poşet içinde ince ve düz bir tabaka hâlinde yayın; böylece hem daha hızlı donar hem de daha hızlı çözülür. Sebzeleri yıkayıp doğradıktan sonra kısa süre haşlayıp soğuk suya alarak (blanşe ederek) dondurmak renk ve dokularını korur. Meyveleri ise tepsi üzerinde tek tek dondurup ardından poşete aktarmak, birbirine yapışmalarını önler.
+Buzdolabında çözdürülmüş çiğ gıda, bir miktar kalite kaybıyla tekrar dondurulabilir. Tezgâhta ya da oda sıcaklığında çözdürülmüş gıda ise tekrar dondurulmamalı. Güvenli çözdürme yöntemleri için [donmuş et nasıl güvenle çözdürülür](/donmus-et-nasil-guvenle-cozdurulur/) yazısına bakın.
 
-## Dondurucuyu düzenli tutmak
+## Elektrik kesilirse
 
-Dondurucu çekmecelerini et, sebze, hazır yemek ve hamur işi gibi kategorilere ayırın. Paketleri üst üste yığmak yerine kitap gibi dik dizmek, neyin nerede olduğunu görmenizi sağlar. Dondurucunun kapağına ya da yanına içindekilerin bir listesini asmak, unutulan ve süresi geçen gıdaların önüne geçer.
+Kapağı açmayın. USDA'ya göre dolu ve kapalı bir dondurucu yaklaşık **48 saat**, yarı dolu bir dondurucu yaklaşık **24 saat** gıdayı güvenli tutar. Elektrik gelince üzerinde hâlâ buz kristali olan ya da 4 °C'nin altında kalmış gıdalar tekrar dondurulabilir.
 
-## Elektrik kesintisi olursa
-
-Elektrik kesildiğinde dondurucunun kapağını açmamak en önemli önlemdir. Dolu ve kapağı kapalı bir dondurucu içindeki gıdaları bir süre donmuş tutabilir. Elektrik geldikten sonra gıdaları kontrol edin; hâlâ buz kristalleri içeren ve soğuk olan gıdalar genellikle tekrar dondurulabilir. Tamamen çözülmüş ve uzun süre ılık kalmış et, tavuk ve balık gibi ürünleri ise atmak daha güvenlidir.
-
-## Sık yapılan hatalar
-
-- **Sıcak yemeği doğrudan dondurucuya koymak:** Diğer gıdalar kısmen çözülebilir.
-- **Etiketsiz paketler:** Ne olduğu ve ne zaman dondurulduğu unutulur.
-- **Dondurucuyu ağzına kadar doldurmak:** Hava dolaşımı bozulur.
+Dondurucunun gerçekten -18 °C'de olduğunu bir termometreyle kontrol edin. Buzlukta kalın buz tabakası oluşuyorsa nedeni ve çözümü [buzluk neden buz tutuyor](/buzluk-buzlaniyor/) yazısında.

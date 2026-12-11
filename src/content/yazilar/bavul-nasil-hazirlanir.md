@@ -33,59 +33,55 @@ faq:
       rahat yöntemdir.
 imageCredit: "Vlada Karpovich / Pexels"
 ---
-Bavul hazırlamak, son akşama kalınca hem stresli hem de eksik bir sürece dönüşür. Basit bir sistemle daha az eşyayla, ihtiyacınız olan her şeyi götürebilirsiniz.
+Bavul hazırlamanın en sık hatası, son akşam dolabın önünde "belki lazım olur" diye karar vermektir. Sonuç, yarısı giyilmeyen kıyafetlerle dolu ağır bir bavul ve evde unutulmuş şarj aletidir. Bunun panzehiri basit: **birkaç gün önceden liste yapmak ve kıyafet sayısını gün sayısına göre hesaplamak.**
 
-## 1. Liste yapın
+## Kaç parça kıyafet?
 
-Seyahatten birkaç gün önce bir liste hazırlayın. Kategorilere ayırın: kıyafet, kişisel bakım, elektronik, belgeler, ilaçlar. Her seyahatte kullanabileceğiniz bir şablon liste oluşturmak zaman kazandırır.
+| Parça | Kaç tane? | 5 günlük örnek |
+| --- | --- | --- |
+| İç çamaşırı, çorap | Gün sayısı kadar (+1) | 6 |
+| Tişört, üst | Gün sayısının yarısından biraz fazla | 3-4 |
+| Pantolon, etek | 2-3 | 2 |
+| Ayakkabı | Biri üstünüzde, en fazla bir yedek | 2 |
+| Kalın kat (mont, hırka) | Üstünüzde giyin | 1 |
 
-## 2. Hava durumu ve program
+Bu hesabın çalışması için parçaların **birbirine uyması** gerekir. Nötr renkli iki pantolon, dört farklı üstle sekiz kombin demektir. Her güne ayrı kombin düşünmek yerine kombinlenebilir parçalar seçin.
 
-Gideceğiniz yerin hava durumunu ve programınızı (iş toplantısı, yürüyüş, deniz) göz önünde bulundurun.
+Gideceğiniz yerin hava durumuna ve programa (iş toplantısı, yürüyüş, deniz) bakarak listeyi son hâline getirin.
 
-## 3. Kombinlenebilir kıyafetler
+## Liste şablonu
 
-Birbirine uyan nötr renkli parçalar seçin. Böylece az sayıda parçayla farklı kombinler oluşturabilirsiniz. Her gün için ayrı kıyafet yerine kombinasyon düşünün.
+Telefonunuza bir kez kaydedip her seyahatte kullanabileceğiniz bir şablon:
 
-## 4. Rulo mu, katlama mı?
+- **Belgeler:** Kimlik, pasaport, biletler, rezervasyonlar
+- **Sağlık:** Düzenli ilaçlar, ağrı kesici, yara bandı
+- **Elektronik:** Telefon şarjı, powerbank, kulaklık, yurt dışında priz adaptörü
+- **Bakım:** Diş fırçası ve macun, şampuan, deodorant, güneş kremi
+- **Kıyafet:** Yukarıdaki tabloya göre
 
-- **Rulo:** Tişört, eşofman, iç çamaşırı gibi esnek kumaşlarda yer kazandırır ve kırışıklığı azaltır.
-- **Katlama:** Gömlek ve kumaş pantolon gibi kırışmaya yatkın parçalarda daha iyidir.
-- **Düzenleyici çantalar (packing cube):** Kategorileri ayırır ve bavul içinde düzen sağlar.
+## Bavula yerleştirme
 
-## 5. Yerleştirme sırası
+1. **Ağır eşyalar alta**, tekerleklerin olduğu tarafa: ayakkabılar, kitap, bakım çantası. Bavul devrilmeden durur.
+2. **Ayakkabıların içine** çorap ve küçük eşyaları koyun; boşluk kalmasın. Ayakkabıları birer bez torbaya koymak, tabanın kıyafete değmesini önler.
+3. **Esnek kumaşları rulo yapın:** tişört, eşofman, iç çamaşırı. Yer kazandırır ve kırışmaz.
+4. **Kırışan parçaları katlayın ve en üste koyun:** gömlek, kumaş pantolon.
+5. **Sıvıları** kapağı bantlanmış şekilde sızdırmaz bir poşete koyun.
 
-- Ağır eşyalar (ayakkabı, çanta) tekerlek tarafına, alta
-- Ayakkabıların içine çorap ve küçük eşyalar
-- Kırışmaya yatkın kıyafetler üste
-- Sıvıları sızdırmaz bir poşette
+Düzenleyici çantalar (packing cube) her şeyi kategorilere ayırır ve otelde bavulu boşaltmadan istediğinizi bulmanızı sağlar.
 
-## 6. Uçuş kuralları
+Kişisel bakım ürünlerinizi küçük şişelerle ayrı bir çantada hazır tutarsanız, sık seyahat edenler için bu çanta hep hazır bekler. Diş fırçanızı seyahat kapağında taşıyın ama varınca çıkarıp kurumaya bırakın; nedeni [diş fırçası hijyeni](/dis-fircasi-hijyeni/) yazısında.
 
-Kabin bagajındaki sıvılar için havayolu ve havalimanı kuralları geçerlidir; yaygın uygulama sıvıların belirli bir hacmi aşmayan kaplarda ve şeffaf bir poşette taşınmasıdır. Kurallar havalimanına göre değişebildiğinden seyahat öncesi havayolu şirketinizin güncel bilgilerini kontrol edin. Lityum piller ve powerbank'ler genellikle kabin bagajında taşınmalıdır.
+## Kabin çantasında mutlaka olmalı
 
-## 7. Yanınızda olması gerekenler
+- Kimlik, pasaport, biletler
+- **Düzenli kullandığınız ilaçlar.** Bagaj kaybolursa ilaçsız kalmayın.
+- Telefon, şarj aleti, powerbank (powerbank'ler havayollarında genellikle bagaja verilemez)
+- Bir günlük yedek kıyafet
 
-Kimlik, pasaport, biletler, düzenli kullandığınız ilaçlar ve şarj aleti el çantanızda olmalıdır. Kayıp bagaj ihtimaline karşı bir günlük kıyafet de kabin çantasına konabilir.
+## Sıvı kuralları
 
-## Kişisel bakım çantası
+Kabin bagajındaki sıvılar için havalimanı kuralları geçerlidir. Avrupa ve Türkiye'deki birçok havalimanında yaygın uygulama, her biri 100 ml'yi geçmeyen kapların 1 litrelik şeffaf bir poşette taşınmasıdır. Bazı havalimanları yeni tarayıcılarla bu kuralı değiştirdiği için uçmadan önce havayolunuzun ve havalimanının güncel kurallarını kontrol edin.
 
-Seyahat boyu şişelere doldurduğunuz şampuan, krem ve diş macunu gibi ürünleri ayrı ve sızdırmaz bir makyaj çantasında toplayın. Sık seyahat ediyorsanız bu çantayı her zaman hazır tutmak, seyahat öncesi hazırlığı dakikalara indirir. Şişelerin kapaklarının altına küçük bir parça streç film koyup kapatmak sızıntı riskini azaltır.
+## Dönüşü de düşünün
 
-## Kıyafet sayısını belirlemek
-
-Pratik bir kural olarak seyahat süresine göre iç çamaşırı ve çorapları gün sayısı kadar, tişört ve üst giyimi gün sayısının yarısından biraz fazla, alt giyimi ise iki üç parça olarak planlayabilirsiniz. Bir hafta ve daha uzun seyahatlerde, konakladığınız yerde çamaşır yıkama imkânı varsa kıyafet sayısını bir haftalık ihtiyaçla sınırlamak bavulu çok hafifletir.
-
-## Elektronik eşyalar
-
-Şarj aletleri, kablolar, kulaklık ve adaptörleri küçük bir kese ya da kalem kutusunda toplamak, bavulda kaybolmalarını önler. Yurt dışına gidiyorsanız gideceğiniz ülkenin priz tipine uygun bir adaptör almayı unutmayın. Elektronik eşyaları kıyafetlerin arasına, ortaya yakın yerleştirmek darbelere karşı korur.
-
-## Dönüş yolculuğu
-
-Kirli kıyafetler için bavulda katlanmış bir çamaşır torbası bulundurun. Dönüşte aldığınız hediyelikler için bavulda boş alan bırakmak ya da katlanabilir bir yedek çanta götürmek, son dakika sıkıntısını önler.
-
-## Sık yapılan hatalar
-
-- **"Belki lazım olur" diye fazla kıyafet almak:** Bavul ağırlaşır, çoğu giyilmez.
-- **İlaçları bavula koymak:** Bagaj kaybolursa ilaçsız kalırsınız.
-- **Son dakikaya bırakmak:** Önemli bir eşyayı unutma ihtimali artar.
+Bavula katlanmış bir çamaşır torbası koyun; kirli kıyafetler temizlerden ayrı kalsın. Alışveriş yapma ihtimaliniz varsa bavulda biraz boş yer bırakın ya da katlanabilir bir yedek çanta alın.

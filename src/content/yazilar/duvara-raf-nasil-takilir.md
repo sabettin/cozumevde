@@ -28,70 +28,46 @@ faq:
       hafif eşyalar için yapışkanlı raf ve askıları tercih edebilirsiniz.
 imageCredit: "Cottonbro / Pexels"
 ---
-Duvara raf takmak basit bir iş gibi görünse de yanlış dübel ya da yanlış yer seçimi, rafın düşmesine ya da duvar içindeki bir kablo veya boruya zarar verilmesine neden olabilir.
+Duvara raf takarken rafın yıllarca yerinde durup durmayacağını belirleyen şey vida değil, **dübelin duvar tipine uygun olmasıdır.** Betona uygun bir dübel alçıpanda boşta döner, gazbetonda ise yük altında yavaş yavaş dışarı çıkar. Bu yüzden ilk iş, duvarınızın ne olduğunu anlamaktır. İkinci iş de delmeden önce duvarın içinde kablo ya da boru olmadığından emin olmaktır.
 
-## Delmeden önce: Kablo ve boru kontrolü
+## Delmeden önce: kablo ve boru
 
-- Elektrik kabloları genellikle prizler ve anahtarlardan dikey ve yatay olarak geçer. Prizlerin hemen üstünde, altında ve yanlarında delmekten kaçının.
-- Mutfak ve banyolarda su boruları bulunabilir.
-- Duvar tarayıcı (dedektör) cihazları kablo ve boruları tespit etmeye yardımcı olur.
-- Emin değilseniz bir ustaya danışın.
+- Elektrik kabloları prizlerden ve anahtarlardan genellikle **dikey ve yatay düz çizgiler** hâlinde geçer. Bir prizin hemen üstünü, altını ve iki yanını delmeyin.
+- Mutfakta ve banyoda, musluk ve batarya hizalarında su borusu olabilir.
+- Duvar tarayıcı (dedektör) kablo ve boruları bulmaya yardımcı olur; yapı marketlerde uygun fiyata satılır.
+- Emin değilseniz bir ustaya danışın. Boruya isabet eden bir matkap, raftan çok daha pahalıya patlar.
 
-## Duvar tipini belirleyin
+## Duvar tipinizi anlayın
 
-- **Beton:** Çok sert; matkapla delerken zorlanırsınız, toz gri ve ince olur.
-- **Tuğla (dolu ya da delikli):** Kırmızımsı toz çıkar. Delikli tuğlada matkap birden boşluğa düşebilir.
-- **Alçıpan (kartonpiyer):** Hafifçe vurduğunuzda boş ses verir; delerken beyaz toz çıkar ve matkap kolay ilerler.
-- **Gazbeton:** Hafif ve yumuşaktır; beyazımsı gri toz çıkar.
+| Duvar | Nasıl anlaşılır? | Uygun dübel |
+| --- | --- | --- |
+| Beton | Çok sert, matkap zorlanır, ince gri toz | Standart plastik dübel; ağır yükte uzun ya da çelik |
+| Dolu tuğla | Kırmızımsı toz | Standart plastik dübel |
+| Delikli tuğla | Kırmızı toz, matkap birden boşluğa düşer | Uzun, genişleyen dübel ya da kimyasal dübel |
+| Alçıpan | Vurunca boş ses, beyaz toz, matkap kolay ilerler | Kelebek, metal alçıpan ya da yaylı dübel |
+| Gazbeton | Hafif ve yumuşak, beyazımsı-gri toz | Gazbetona özel spiral dübel |
 
-## Dübel seçimi
+Ağır bir rafı alçıpana takacaksanız, alçıpanın arkasındaki **metal profili** bulun ve vidayı oraya denk getirin. Profiller genellikle 40-60 cm aralıklarla dikey olarak geçer.
 
-- **Beton ve dolu tuğla:** Standart plastik dübeller genellikle yeterlidir. Ağır yükler için uzun ya da çelik dübeller.
-- **Delikli tuğla:** Uzun ve genişleyen yapıda dübeller ya da kimyasal dübel tercih edilir.
-- **Alçıpan:** Alçıpana özel kelebek dübel, metal alçıpan dübeli ya da yaylı dübeller kullanılır. Ağır raflar için alçıpanın arkasındaki metal profili bulmak daha güvenlidir.
-- **Gazbeton:** Gazbetona özel spiral dübeller.
+Dübel paketinin üzerinde taşıma kapasitesi ve uygun duvar tipi yazar. Rafın ağırlığına, üzerine konacakların ağırlığını da ekleyerek seçin.
 
-Dübel paketlerinde taşıma kapasitesi ve uygun duvar tipleri yazar; rafın ve üzerine konacak eşyaların toplam ağırlığını göz önünde bulundurun.
+## Montaj
 
-## Montaj adımları
+1. Rafın yerini **su terazisiyle** işaretleyin. Göz kararı takılan raf eğri durur, üstündeki eşyalar kayar.
+2. Dübel çapına uygun matkap ucunu seçin. Beton ve tuğla için **darbeli matkap ve taş ucu** gerekir.
+3. Deliği dübel boyundan biraz derin açın. Çok geniş açarsanız dübel boşta döner.
+4. Deliğin içindeki tozu üfleyerek ya da süpürgeyle alın.
+5. Dübeli yerleştirin, gerekirse çekiçle hafifçe vurarak duvarla aynı hizaya getirin.
+6. Braketleri vidalayın, terazi ile bir kez daha kontrol edin, rafı yerleştirin.
 
-- Rafın yerini su terazisiyle işaretleyin.
-- Dübel çapına uygun matkap ucu seçin; beton ve tuğla için darbeli matkap ve taş ucu gerekir.
-- Dübel boyundan biraz derin delin.
-- Deliğin tozunu alın.
-- Dübeli takın; gerekirse çekiçle hafifçe vurun.
-- Raf braketlerini vidalayın, terazi ile kontrol edin.
-- Rafı yerleştirin.
+Delerken koruyucu gözlük ve toz maskesi takın. Merdiveni sağlam ve düz bir zemine kurun.
 
-## Güvenlik
+## Raf da yük taşır
 
-Koruyucu gözlük takın ve toz maskesi kullanın. Merdiven kullanıyorsanız sağlam bir zemine kurun.
+Dübeller ne kadar sağlam olursa olsun, ince sunta raf uzun bir açıklıkta zamanla ortadan sarkar. Kitap gibi ağır eşyalar için daha kalın raf ya da daha sık braket kullanın. Braketlerin arası genellikle 60-80 cm'yi geçmemeli.
 
-## Gerekli malzemeler
+## Kiracıysanız
 
-- Matkap ve duvar tipine uygun matkap uçları
-- Duvar tipine ve yüke uygun dübel ve vidalar
-- Su terazisi ve metre
-- Kurşun kalem
-- Tornavida ya da vidalama makinesi
-- Koruyucu gözlük ve toz maskesi
-- Duvar tarayıcı (varsa)
+Delik açmadan önce ev sahibinden izin alın. İzin yoksa yapışkanlı raflar, ayaklı raf üniteleri ya da gergi çubuklu sistemler işinizi görebilir. Taşınırken delikleri kapatmak için [duvardaki çivi ve dübel delikleri nasıl kapatılır](/duvardaki-civi-ve-dubel-delikleri-nasil-kapatilir/) yazısına bakın.
 
-## Raf yüksekliği ve yerleşim
-
-Rafın yüksekliğini kullanım amacına göre belirleyin. Mutfakta tezgâh üstü raflar genellikle tezgâhın biraz üstünde, başınızı çarpmayacağınız ve rahatça uzanabileceğiniz bir yükseklikte olmalıdır. Salonda kitap ve dekor rafları ise göz hizası civarında daha dengeli görünür. Birden fazla raf takıyorsanız aralarındaki mesafeyi koyacağınız eşyaların yüksekliğine göre planlayın ve önce kâğıt şablonlarla duvarda deneyin.
-
-## Raf ağırlığını doğru hesaplayın
-
-Rafın taşıyabileceği yük, yalnızca dübellere değil, raf malzemesine ve braketlere de bağlıdır. İnce sunta raflar uzun açıklıklarda zamanla ortadan sarkabilir. Kitap gibi ağır eşyalar için kalın raf tahtası, sağlam metal braketler ve braketler arasında kısa mesafe kullanmak gerekir. Braketleri mümkün olduğunca rafın uçlarına yakın değil, raf uzunluğunun yaklaşık beşte biri kadar içeride konumlandırmak sarkmayı azaltır.
-
-## Kiracılar için
-
-Kiralık evlerde duvara delik açmadan önce ev sahibinden izin almak sorun yaşamamanız için önemlidir. Delik açılamıyorsa yapışkanlı raflar, ayaklı raf üniteleri ve gergi çubuklu raf sistemleri gibi alternatifleri değerlendirebilirsiniz. Ancak yapışkanlı ürünlerin taşıma kapasitesi sınırlıdır; ağır eşyalar için kullanmayın.
-
-## Sık yapılan hatalar
-
-- **Duvar tipini bilmeden dübel seçmek:** Raf zamanla sallanır ya da düşer.
-- **Prizin hemen üstünü delmek:** Kablo hasarı ve elektrik çarpması riski oluşur.
-- **Su terazisi kullanmamak:** Raf eğri durur, eşyalar kayar.
-- **Deliği çok geniş açmak:** Dübel boşta döner.
+Aynı dübel bilgisi, kitaplık ve gardırop gibi mobilyaları duvara sabitlerken de geçerli. Ayrıntısı [depreme karşı evdeki eşyaları sabitleme](/depreme-karsi-evdeki-esyalari-sabitleme-rehberi/) yazısında.

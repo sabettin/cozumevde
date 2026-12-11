@@ -40,64 +40,49 @@ faq:
       birkaç hafta içinde akışı etkileyecek seviyeye ulaşabilir.
 imageCredit: "Karola G / Pexels"
 ---
-Duş başlığından gelen su incelmiş, yana fışkırıyor ya da bazı deliklerden hiç gelmiyorsa delikler kireçle tıkanmıştır. Bu sorun birkaç saatlik bekletmeyle kolayca çözülür.
+Duş başlığından gelen su incelmişse, yana fışkırıyorsa ya da bazı deliklerden hiç gelmiyorsa delikler kireçle tıkanmıştır. Kireç asitte çözünür. Bu yüzden çözüm, başlığı birkaç saat **sirke ya da limon tuzlu suda** bekletmek ve ardından delikleri açmaktır. Kazımak ya da telle dürtmek ise kaplamayı ve kauçuk uçları bozar.
 
-## Sökmeden temizlik
+## Başlık sökülmüyorsa: poşet yöntemi
 
-- Bir buzdolabı poşetine duş başlığını tamamen içine alacak kadar beyaz sirke ya da limon tuzlu su doldurun.
-- Poşeti duş başlığına geçirip lastik bant ya da bir bağla sabitleyin.
-- Birkaç saat, kalın kireçte bir gece bekletin.
-- Poşeti çıkarın, duşu birkaç dakika sıcak suyla çalıştırarak çözülen kireci atın.
+Tavana sabit yağmurlama başlıklar ve sökülmesi zor başlıklar için en pratik yol budur.
 
-## Sökerek temizlik
+1. Bir buzdolabı poşetini, başlığı tamamen içine alacak kadar beyaz sirke ya da limon tuzlu ılık suyla doldurun.
+2. Poşeti başlığa geçirip lastik bantla ya da bir bağla sabitleyin. Başlığın bütün yüzü sıvının içinde kalmalı.
+3. İnce kireçte 1-2 saat, kalın kireçte bir gece bekletin.
+4. Poşeti çıkarın ve duşu birkaç dakika sıcak suyla çalıştırın. Çözülen kireç parçaları deliklerden atılır.
 
-- Duş başlığını hortumdan çevirerek çıkarın. Sıkıysa yumuşak bir bez sarıp penseyle çevirin.
-- Bir kasede sirke ya da limon tuzlu suda bekletin.
-- Kauçuk uçlu deliklere sahip başlıklarda delikleri parmakla ovarak kireci kırın.
-- Sert uçlu başlıklarda bir iğne ya da kürdanla delikleri açın.
-- Diş fırçasıyla yüzeyi fırçalayın, durulayın.
-- Takarken contanın yerinde olduğundan emin olun.
+Büyük yağmurlama başlıklarında poşet ağır gelirse altını bir mandalla ya da bantla destekleyin.
 
-## Duş hortumu
+## Başlık sökülüyorsa: kasede bekletme
 
-Hortumun içi de kireçlenebilir. Ara sıra hortumu çıkarıp sirkeli su geçirmek ve durulamak akışı iyileştirebilir.
+El duşları hortumdan çevrilerek çıkar. Sıkıysa başlığa yumuşak bir bez sarıp penseyle çevirin; bez kaplamayı korur.
 
-## Ne sıklıkla?
-
-Sert su bölgelerinde ayda bir, diğer bölgelerde iki üç ayda bir yapılması yeterlidir. Kauçuk uçlu başlıkları her hafta kısa bir parmak ovmasıyla temizlemek bile kireci azaltır.
-
-## Kaplamaya dikkat
-
-Altın, mat siyah veya özel kaplamalı başlıklarda sirkeyi uzun süre bekletmek renk değişimine neden olabilir. Üreticinin önerisini kontrol edin.
-
-## Gerekli malzemeler
-
-- Beyaz sirke ya da limon tuzu
-- Buzdolabı poşeti ve lastik bant
-- Eski bir diş fırçası
-- İğne ya da kürdan
-- Yumuşak bir bez ve pense (sökme gerekiyorsa)
-
-## Kireçlenmiş başlığın belirtileri
-
-- Su akışı belirgin şekilde zayıfladı.
-- Su bazı deliklerden yana doğru fışkırıyor.
-- Başlığın yüzeyinde beyaz noktalar ve kabuklanma var.
-- Duş sırasında ses yapıyor ya da su düzensiz akıyor.
-
-Bu belirtiler kireç birikiminin arttığını gösterir. Kireç ne kadar erken temizlenirse işlem o kadar kolay olur.
+1. Başlığı bir kasede sirke ya da limon tuzlu suda bekletin.
+2. **Kauçuk uçlu** deliklerde, parmağınızla uçları ovun. Kireç kırılıp dökülür.
+3. **Sert uçlu** deliklerde iğne ya da kürdanla delikleri tek tek açın.
+4. Yüzeyi eski bir diş fırçasıyla fırçalayın ve durulayın.
+5. Takarken **contanın yerinde olduğundan** emin olun. Contasız takılan başlık bağlantıdan su sızdırır.
 
 ## Limon tuzu mu, sirke mi?
 
-İkisi de kireci çözer, ancak limon tuzu daha güçlüdür ve kokusu yoktur. Kalın kireç tabakalarında ve kısa sürede sonuç almak istediğinizde limon tuzunu tercih edin. Sirke ise daha yumuşak etki eder ve kaplamalı başlıklarda daha güvenli bir seçenek olabilir. Bir litre ılık suya bir iki yemek kaşığı limon tuzu yeterlidir.
+| | Limon tuzu | Beyaz sirke |
+| --- | --- | --- |
+| Güç | Daha güçlü, kalın kireçte hızlı | Daha yumuşak |
+| Koku | Kokusuz | Belirgin koku |
+| Kullanım | 1 litre ılık suya 2-3 yemek kaşığı | Seyreltmeden |
 
-## El duşu ve tavan duşu
+Limon tuzu ve sirke asittir. Kireç temizliğinden sonra aynı gün banyoda çamaşır suyu kullanacaksanız önce bol suyla durulayın ve banyoyu havalandırın. Neden önemli olduğunu [çamaşır suyu ile karıştırılmaması gereken ürünler](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/) yazısında anlattık.
 
-El duşları kolayca sökülüp kaseye yatırılabildiği için temizliği daha kolaydır. Tavana sabitlenmiş yağmurlama duş başlıklarında ise poşet yöntemi en pratik çözümdür. Büyük başlıklarda poşeti sabitlemek için iki lastik bant kullanmak ve poşetin altını bir mandalla desteklemek, ağırlıktan dolayı düşmesini engeller.
+## Kaplamalı başlıklarda dikkat
 
-## Sık yapılan hatalar
+Altın, bakır, mat siyah ya da özel kaplamalı başlıklarda asidi uzun süre bekletmek renk değişimine yol açabilir. Bu başlıklarda üreticinin önerisini kontrol edin, bekletme süresini kısa tutun ya da yalnızca delikli yüze uygulayın.
 
-- **Delikleri sert bir telle açmaya çalışmak:** Kauçuk uçlar yırtılabilir.
-- **Kireci çözmeden kazımak:** Kaplama çizilir.
-- **Contayı takmayı unutmak:** Başlık bağlantıdan su sızdırır.
-- **Temizlikten sonra suyu çalıştırmamak:** Çözülen kireç parçaları deliklerde kalır.
+## Hortumu da unutmayın
+
+Su akışı başlık temizlendikten sonra da zayıfsa sorun hortumda ya da bataryanın filtresinde olabilir. Hortumu söküp içinden sirkeli su geçirin ve durulayın. Hortumun bataryaya bağlandığı yerdeki küçük süzgeci de kontrol edin.
+
+## Ne sıklıkla?
+
+Sert sulu bölgelerde ayda bir, diğerlerinde iki-üç ayda bir yeterlidir. Kauçuk uçlu başlıklarda, haftada bir duş sırasında parmağınızı deliklerin üzerinde gezdirmek bile kirecin birikmesini büyük ölçüde önler.
+
+Başlıkla aynı suyun değdiği duşakabin camındaki beyaz lekeler için [duşakabin camındaki kireç lekesi nasıl çıkar](/dusakabin-camindaki-kirec-lekesi-nasil-cikar/) yazısına bakabilirsiniz.
