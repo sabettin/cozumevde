@@ -1,26 +1,29 @@
 ---
-title: "Pelet Soba Temizliği Nasıl Yapılır? Günlük, Haftalık ve Yıllık Bakım"
+title: Pelet Soba Temizliği Nasıl Yapılır? Günlük, Haftalık ve Yıllık Bakım
 slug: pelet-soba-temizligi-nasil-yapilir
 description: >-
   Pelet soba temizliği nasıl yapılır? Yanma potası, kül çekmecesi, cam, ısı
-  eşanjörü, duman borusu ve baca için günlük, haftalık, aylık ve yıllık
-  temizlik takvimi; servis bakımında neler yapılır.
-seoTitle: "Pelet Soba Temizliği Nasıl Yapılır? Bakım Takvimi"
+  eşanjörü, duman borusu ve baca için günlük, haftalık, aylık ve yıllık temizlik
+  takvimi; servis bakımında neler yapılır.
+seoTitle: Pelet Soba Temizliği Nasıl Yapılır? Bakım Takvimi
 seoDescription: >-
   Pelet sobasında yanma potası her gün, kül çekmecesi 2-3 günde bir, eşanjör
   haftada bir, duman borusu ayda bir temizlenir; yıllık servis bakımı şart.
 category: bakim-onarim
 date: 2026-12-11T18:00
+updated: 2026-12-11
 draft: false
-imageAlt: Pelet sobasının yanma potasından kül boşaltılması
+image: /images/003pelet.jpg
+imageAlt: Soba içinde bulunan peletler.
 imageType: stok
 shortAnswer: >-
-  Pelet sobasında yanma potası her gün, kül çekmecesi 2-3 günde bir
-  boşaltılır. Isı eşanjörünün temizleme kolu haftada bir birkaç kez çekilir,
-  duman borusunun T parçası ayda bir açılıp temizlenir. Kış başında ya da her
-  1-1,5 ton pelette bir yetkili servis sobayı söker, fanları, contaları ve
-  bacayı temizler. Bütün temizlikler soba tamamen soğukken ve fişi çekiliyken
-  yapılır.
+  Pelet sobasında yanma potası her gün, kül çekmecesi 2-3 günde bir boşaltılır.
+  Isı eşanjörünün temizleme kolu haftada bir birkaç kez çekilir, duman borusunun
+  T parçası ayda bir açılıp temizlenir. Kış başında ya da her 1-1,5 ton pelette
+  bir yetkili servis sobayı söker, fanları, contaları ve bacayı temizler. Bütün
+  temizlikler soba tamamen soğukken ve fişi çekiliyken yapılır.
+featured: false
+popular: false
 faq:
   - q: Pelet soba külü nereye atılır?
     a: >-
@@ -40,7 +43,7 @@ faq:
 ---
 Pelet sobası odun ve kömür sobasına göre çok az kül bırakır, ama bakımsız kalırsa en hızlı arıza veren ısıtıcılardan biri olur. Yanma potası tıkanır, cam kararır, soba fazla yakar ve sonunda ateşleme hatası vermeye başlar. Düzenli birkaç dakikalık temizlik bunların hepsini önler.
 
-<!-- KENDİ CÜMLEN: Sobanı ne sıklıkla temizlediğini 1-2 cümleyle ekle. -->
+Bu hatalarla karşılaşmamak ve ek maliyetlerin önüne geçmek için pelet sobanın temizliğine mutlaka dikkat edilmesi gerekmektedir. Özellikle kalan küllerin alınması ve yanma potasının temizlenmesi sobanın sağlıklı bir şekilde çalışmaya devam etmesi için gereken en önemli başlıklar olarak karşımıza çıkıyor.
 
 ## Temizlikten önce
 
@@ -88,7 +91,7 @@ Baca temizliğini atlamayın: kurumla dolmuş baca hem verimi düşürür hem de
 ## Temizlik takvimi özeti
 
 | Ne zaman | Ne temizlenir |
-|---|---|
+| ------------- | ----------------------------------------------- |
 | Her gün | Yanma potası |
 | 2-3 günde bir | Kül çekmecesi, cam |
 | Haftada bir | Yanma odası, eşanjör (temizleme kolu) |
