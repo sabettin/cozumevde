@@ -1,36 +1,38 @@
 ---
-title: "Pelet Soba Zehirler mi? Karbonmonoksit Riski ve Alınacak Önlemler"
+title: Pelet Soba Zehirler mi? Karbonmonoksit Riski ve Alınacak Önlemler
 slug: pelet-soba-zehirler-mi
 description: >-
   Pelet soba zehirler mi? Pelet sobasında karbonmonoksit oluşma nedenleri,
   elektrik kesintisi ve tıkalı bacanın riski, zehirlenme belirtileri, ne
   yapılmalı ve karbonmonoksit dedektörü seçimi.
-seoTitle: "Pelet Soba Zehirler mi? Karbonmonoksit Riski ve Önlemler"
+seoTitle: Pelet Soba Zehirler mi? Karbonmonoksit Riski ve Önlemler
 seoDescription: >-
   Pelet sobası da karbonmonoksit üretir; tıkalı baca, elektrik kesintisi ve
-  bozuk conta riski artırır. Belirtiler, acil durumda yapılacaklar ve
-  dedektör.
+  bozuk conta riski artırır. Belirtiler, acil durumda yapılacaklar ve dedektör.
 category: bakim-onarim
 date: 2026-12-12T18:00
-draft: true
-imageType: stok
+updated: 2026-12-11
+draft: false
 image: /images/pelet-soba-zehirler-mi.jpg
-imageAlt: "Oda içine kurulmuş siyah pelet soba"
-imageCredit: "Siriusplot / Wikimedia Commons (CC BY-SA 3.0)"
+imageAlt: Oda içine kurulmuş siyah pelet soba
+imageType: stok
+imageCredit: Siriusplot / Wikimedia Commons (CC BY-SA 3.0)
 shortAnswer: >-
   Doğru kurulmuş ve bakımlı bir pelet sobası güvenlidir, ama her yanma gibi
-  pelet de karbonmonoksit üretir. Baca tıkalıysa, baca bağlantısı
-  sızdırıyorsa, kapak contası bozuksa ya da elektrik kesilip fan durursa bu
-  gaz odaya sızabilir. Pelet sobası olan her evde karbonmonoksit dedektörü
-  bulunmalı. Baş ağrısı, baş dönmesi, bulantı ve uyku hali hissederseniz
-  hemen pencereleri açın, dışarı çıkın ve 112'yi arayın.
+  pelet de karbonmonoksit üretir. Baca tıkalıysa, baca bağlantısı sızdırıyorsa,
+  kapak contası bozuksa ya da elektrik kesilip fan durursa bu gaz odaya
+  sızabilir. Pelet sobası olan her evde karbonmonoksit dedektörü bulunmalı. Baş
+  ağrısı, baş dönmesi, bulantı ve uyku hali hissederseniz hemen pencereleri
+  açın, dışarı çıkın ve 112'yi arayın.
+featured: true
+popular: true
 faq:
   - q: Pelet soba kokusu zararlı mı?
     a: >-
       İlk birkaç yakmada boyanın kurumasından kaynaklanan koku normaldir ve
       geçer. Sonrasında odada duman ya da yanık kokusu varsa soba ya da baca
       bağlantısı sızdırıyor demektir; sobayı kapatıp odayı havalandırın ve
-      servise gösterin. Karbonmonoksitin ise kokusu yoktur.
+      servise gösterin. 
   - q: Pelet soba yatak odasında kullanılır mı?
     a: >-
       Üreticilerin çoğu pelet sobasının yatak odasında ya da küçük, kapalı
@@ -44,7 +46,7 @@ faq:
 ---
 Pelet sobası, temiz yanan ve otomatik çalışan bir ısıtıcı olarak satılıyor ve doğru kullanıldığında gerçekten öyle. Ama "pelet zehirlemez" diye bir şey yok: pelet de yanarken karbonmonoksit üretir. Kış aylarında soba, kombi ve şofben kaynaklı zehirlenmelerin arttığını biliyoruz. Riskin nereden geldiğini bilmek, önlemi almayı kolaylaştırır.
 
-<!-- KENDİ CÜMLEN: Evinde aldığın güvenlik önlemiyle ilgili 1-2 cümle ekle. -->
+Evinde pelet soba kullanan kişilerden duyduğumuz mutlaka dedektör takılması yönünde. Özellikle gece soba açık bırakılıp yatılacaksa olası zehirlenmelerin önüne geçebilmek adına dedektör olması tavsiye edilmektedir.
 
 ## Pelet sobası nasıl zehirleyebilir?
 
