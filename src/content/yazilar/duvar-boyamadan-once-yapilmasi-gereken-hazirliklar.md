@@ -23,73 +23,56 @@ faq:
       önemlidir.
 imageCredit: "Polina Tankilevitch / Pexels"
 ---
-Duvar boyamada sonucun kalitesini belirleyen şey, boyanın kendisinden çok hazırlık aşamasıdır. İyi hazırlanmamış bir duvara sürülen pahalı boya bile kısa sürede kabarabilir, lekeli görünebilir ya da dökülebilir.
+Bir duvarın boyadan sonra nasıl görüneceğini boyanın markası değil, boyamadan önceki birkaç saat belirler. İyi hazırlanmamış duvara sürülen pahalı boya da kabarır, eski lekeleri gösterir ya da yamalı durur. Hazırlık dört adımdan oluşur: **odayı korumak, duvarı onarmak, gerekiyorsa astarlamak ve kenarları bantlamak.**
 
-## 1. Odayı boşaltın ve koruyun
+## Hazırlık listesi
 
-- Mobilyaları odanın ortasına toplayıp naylon örtüyle kapatın.
-- Zemini kalın örtü ya da kartonla koruyun.
-- Priz ve anahtar kapaklarını sökün ya da maskeleme bandıyla kapatın. Kapakları sökecekseniz önce ilgili sigortayı kapatın.
+| Adım | Ne yapılır? | Atlanırsa |
+| --- | --- | --- |
+| Koruma | Mobilya ortaya, zemin örtüsü, priz kapakları | Damlalar zemine ve eşyaya |
+| Temizlik | Yağlı ve kirli yerler deterjanla silinir | Boya tutmaz, soyulur |
+| Onarım | Kazıma, macun, zımpara, toz alma | Delikler ve pürüzler boyadan görünür |
+| Astar | Yeni sıva, macunlu yerler, lekeler | Renk eşit tutmaz, lekeler geri gelir |
+| Bantlama | Kasa, süpürgelik, tavan birleşimi | Dalgalı kenarlar |
 
-## 2. Duvarı inceleyin
+## Odayı koruyun
 
-- Çatlak, delik ve kabarmaları belirleyin.
-- Nem lekesi ya da küf varsa önce nedenini çözün ve küfü temizleyin.
-- Yağlı ve kirli bölgeleri (mutfak, anahtar çevreleri) deterjanlı suyla silin.
+Mobilyaları odanın ortasına toplayın ve naylonla örtün. Zemine ince naylon yerine kalın örtü ya da karton serin; naylon kayar ve üstündeki boya ayakkabıyla evin her yerine taşınır. Priz ve anahtar kapaklarını söküp kaybolmasınlar diye vidalarıyla bir poşete koyun. Sökmeden önce o odanın **sigortasını indirin**.
 
-## 3. Onarım
+## Duvarı okuyun
 
-- Gevşek boya ve sıvaları spatula ile kazıyın.
-- Delik ve çatlakları duvar macunuyla doldurun.
-- Kuruduktan sonra zımparalayın; yüzey düz ve pürüzsüz olmalıdır.
-- Zımpara tozunu nemli bezle ya da süpürgeyle alın.
+Duvara el feneriyle yandan ışık tutun. Bu açıda çatlaklar, delikler ve kabarmalar çok daha belirgin görünür.
 
-## 4. Astar
+- **Nem lekesi ya da küf** varsa durun. Boya bu sorunu gizlemez, birkaç ay sonra yeniden çıkar. Önce nemin nedenini çözün, küfü temizleyin, duvarın kurumasını bekleyin.
+- **Yağlı ve elle kirlenmiş yerler** (mutfak, ışık anahtarları, kapı çevresi) deterjanlı suyla silinmeli. Yağın üstüne sürülen boya tutunamaz. Nasıl silineceğini [boyalı duvar nasıl silinir](/boyali-duvar-nasil-silinir/) yazısında anlattık.
 
-Astar, boyanın yüzeye iyi tutunmasını sağlar ve emiciliği eşitler. Şu durumlarda astar gereklidir:
+## Onarım
 
-- Yeni sıva ya da alçıpan yüzey
-- Macunlu ve tamir edilmiş bölgeler
+1. Kabaran boya ve gevşek sıvayı spatulayla kazıyın.
+2. Delik ve çatlakları duvar macunuyla doldurun. Derin deliklerde macunu tek seferde değil, kuruttukça kat kat sürün. Çivi ve dübel delikleri için ayrıntılı adımlar [duvardaki çivi ve dübel delikleri nasıl kapatılır](/duvardaki-civi-ve-dubel-delikleri-nasil-kapatilir/) yazısında.
+3. Macun kuruyunca ince zımparayla düzleyin. Elinizi üzerinde gezdirdiğinizde kenar hissetmemelisiniz.
+4. Zımpara tozunu nemli bezle alın. Tozun üstüne sürülen boya pürüzlü görünür.
+
+## Astar ne zaman şart?
+
+Her duvar astar istemez. Şu durumlarda istiyor:
+
+- Yeni sıva ya da alçıpan
+- Macunla onarılmış bölgeler (yoksa boyadan sonra mat yamalar görünür)
 - Koyu renkten açık renge geçiş
-- Su, sigara ya da isli lekeler (leke kapatıcı astar)
+- Su lekesi, sigara sararması, is ve keçeli kalem (bunlar için **leke kapatıcı astar**)
 - Yağlı boyadan su bazlı boyaya geçiş (uygun geçiş astarı)
 
-## 5. Maskeleme
+## Bantlama
 
-Kapı kasası, pencere kenarları, süpürgelik ve tavan birleşim yerlerine maskeleme bandı (kâğıt bant) yapıştırın. Bandı boya henüz tamamen kurumadan, dışa doğru açıyla çekmek temiz kenar bırakır.
+Kapı kasası, pencere kenarı, süpürgelik ve tavan birleşimine kâğıt maskeleme bandı yapıştırın. Bandın kenarına parmağınızla bastırın; boya altına sızmasın. İpucu: bandı boya **tamamen kurumadan**, dışa doğru açıyla çekin. Kuruduktan sonra çekilen bant, boyayı da yanında koparabilir.
 
-## 6. Doğru malzeme
+## Malzeme ve ortam
 
-- Duvarlar için uygun tüylü rulo, kenarlar için kesik uçlu fırça
-- Boya teknesi ve ızgara
-- Uzatma sapı (tavan için)
-- Islak ortamlar için neme dayanıklı, silinebilir boya
+Duvar için uygun tüylü rulo, kenarlar için kesik uçlu fırça, boya teknesi ve tavan için uzatma sapı yeterli. Mutfak, banyo ve çocuk odasında silinebilir boya seçin.
 
-## 7. Hava koşulları
-
-Boya yaparken ortamı havalandırın ama doğrudan güneş ve çok soğuk ortamdan kaçının. Ürün ambalajında önerilen sıcaklık aralığına uyun.
+Boya sırasında pencereleri açık tutun ama duvara doğrudan güneş ya da soğuk hava gelmesin; ambalajdaki sıcaklık aralığına uyun. Su bazlı, düşük kokulu boyalar iç mekân için daha uygundur. Hamileler, küçük çocuklar ve astımlı kişiler boya kokusu geçene kadar o odada kalmamalı.
 
 ## Boyama sırası
 
-Önce tavan, sonra duvarlar, en son kapı ve süpürgelikler boyanır. Genellikle iki kat boya uygulanır; ikinci kat için ilk katın kuruma süresini bekleyin.
-
-## Renk seçimi
-
-Boya rengini seçerken küçük bir numune alıp duvarın birkaç farklı noktasına deneme yapın. Renkler, gün ışığında ve akşam yapay ışıkta farklı görünür; numuneye günün farklı saatlerinde bakmak doğru kararı vermenizi sağlar. Küçük odalarda açık renkler alanı daha ferah gösterirken koyu renkler tek bir vurgu duvarında daha dengeli bir etki yaratır.
-
-## Boya miktarını hesaplamak
-
-Boya ihtiyacını hesaplamak için duvarların toplam alanını metrekare cinsinden bulun; pencere ve kapı alanlarını çıkarın. Boya kutusunun üzerinde yazan metrekare başına sarfiyat değerini kat sayısıyla birlikte hesaba katın. Hesapladığınız miktara biraz fazlasını eklemek, rötuş ve beklenmeyen ihtiyaçlar için yedek boya bırakır. Kalan boyayı kapağı sıkıca kapalı şekilde saklayın ve kutunun üzerine rengi ve hangi odada kullanıldığını yazın.
-
-## Sağlık ve güvenlik
-
-Boya yaparken pencereleri açık tutarak odayı iyi havalandırın. Su bazlı ve düşük kokulu boyalar iç mekân için daha uygundur. Hamileler, küçük çocuklar ve astımlı kişilerin boyanan odada bulunmamasına özen gösterin. Merdiven kullanırken sağlam bir zemine kurun ve aşırı uzanmak yerine merdiveni taşıyın.
-
-## Fırça ve rulo bakımı
-
-Su bazlı boyalarda kullandığınız fırça ve ruloları iş bitince bol suyla, boya tamamen akana kadar yıkayın. Ertesi gün devam edecekseniz fırçayı ve ruloyu streç filme sararak kurumasını önleyebilirsiniz. Yıkanan malzemeleri tamamen kurutup saklayın; iyi bakılan fırça ve rulolar birçok kez kullanılabilir.
-
-## Sık yapılan hatalar
-
-- **Zımpara tozunu almadan boyamak:** Yüzey pürüzlü kalır.
-- **Astarı atlamak:** Boya eşit tutmaz, lekeler görünür.
+Önce tavan, sonra duvarlar, en son kapı ve süpürgelikler. Genellikle iki kat gerekir; ikinci katı ambalajdaki kuruma süresini bekledikten sonra sürün. Ertesi gün devam edecekseniz rulo ve fırçayı streç filme sarmak yıkamaktan daha pratiktir.

@@ -26,57 +26,47 @@ faq:
       mantıklıdır.
 imageCredit: "Ron Lach / Pexels"
 ---
-Temizlikte "daha güçlü olsun" diye iki ürünü aynı kovaya dökmek, evlerde en sık yapılan ve en tehlikeli hatalardan biridir. Çamaşır suyu (sodyum hipoklorit) etkili bir dezenfektandır; ancak yanlış ürünle buluştuğunda göz, boğaz ve akciğerleri tahriş eden gazlar oluşturur. Aşağıdaki listeyi mutfak dolabınızın kapağına asmaya değer.
+Çamaşır suyu (sodyum hipoklorit) asitli bir ürünle karıştığında **klor gazı**, amonyaklı bir ürünle karıştığında **kloramin gazı** açığa çıkar. İki gaz da kapalı bir banyoda birkaç nefeste öksürük, göz yanması ve nefes darlığına yol açabilir. "Daha güçlü temizlesin" diye iki ürünü aynı kovaya dökmek evlerde en sık yapılan ve en tehlikeli temizlik hatasıdır.
 
-## 1. Sirke ve asidik temizleyiciler
+## Çamaşır suyuyla karıştırılmaması gerekenler
 
-Sirke, limon tuzu ve kireç sökücülerin çoğu asidiktir. Çamaşır suyuyla birleştiğinde klor gazı açığa çıkar. Klor gazı az miktarda bile öksürük, göğüs sıkışması ve göz yanmasına neden olabilir. "Kireci de çözsün, mikrobu da öldürsün" düşüncesiyle ikisini aynı anda kullanmayın; önce birini kullanıp bol suyla durulayın, sonra diğerine geçin.
+| Ürün | Neden içinde ne var? | Oluşan tehlike |
+| --- | --- | --- |
+| Sirke, limon tuzu | Asit | Klor gazı |
+| Kireç sökücüler | Çoğu asit içerir | Klor gazı |
+| Tuz ruhu | Güçlü asit (hidroklorik asit) | Yoğun klor gazı |
+| Amonyaklı cam temizleyici | Amonyak | Kloramin gazı |
+| Kolonya, etil alkol | Alkol | Kloroform ve başka zararlı bileşikler |
 
-## 2. Tuz ruhu (hidroklorik asit)
+Listede olmayan ürünler için kural basit: **içeriğini bilmediğiniz iki temizleyiciyi asla karıştırmayın.** Ürün etiketinde "Diğer ürünlerle birlikte kullanmayın, tehlikeli gaz açığa çıkabilir" uyarısı varsa o ürün tek başına kullanılır. Etikette "amonyak", "amonyum" ya da "asit" kelimelerini görmek de bir uyarı işaretidir.
 
-Tuz ruhu çok güçlü bir asittir ve çamaşır suyuyla buluştuğunda yoğun klor gazı oluşur. Tuvalet temizliğinde bu ikisinin ardı ardına kullanılması özellikle risklidir; çünkü klozet içinde kalan artık da tepkimeye girer.
+## En riskli yer: klozet
 
-## 3. Amonyak içeren ürünler
+Tehlike çoğu zaman bilinçli karıştırmadan değil, **art arda kullanımdan** doğar. Klozete tuz ruhu dökülür, sifon çekilir ama içerideki suda asit kalır. Arkasından çamaşır suyu döküldüğünde tepkime klozetin içinde başlar. Banyo küçük ve penceresizse gaz hızla yoğunlaşır.
 
-Bazı cam temizleyicilerde amonyak bulunur. Çamaşır suyu ile amonyak birleşince kloramin gazı açığa çıkar. Ürün etiketinde "amonyak" ya da "amonyum" ifadesi görüyorsanız çamaşır suyuyla aynı yüzeyde kullanmayın.
+Hem kireç hem mikrop temizlemek istiyorsanız işi ikiye bölün:
 
-## 4. Alkol
-
-Çamaşır suyu ile alkol (kolonya, etil alkol) karışımı kloroform ve başka zararlı bileşikler oluşturabilir. Dezenfeksiyon için ikisinden yalnızca birini seçin.
-
-## 5. Başka marka çamaşır suyu ya da "çok amaçlı" temizleyiciler
-
-İçeriğini tam bilmediğiniz iki temizleyiciyi karıştırmak, kimya deneyi yapmak demektir. Etiket okumadan karışım hazırlamayın.
-
-## Güvenli kullanım için kurallar
-
-- Çamaşır suyunu yalnızca suyla seyreltin; genellikle soğuk su yeterlidir.
-- Kullanırken pencereyi açın, banyo aspiratörünü çalıştırın.
-- Eldiven kullanın; ciltte kuruma ve tahriş yapabilir.
-- Ürünleri orijinal şişesinde saklayın, pet su şişelerine aktarmayın.
-- Çocukların ve evcil hayvanların ulaşamayacağı yerde tutun.
-
-## Yanlışlıkla karıştırdıysanız ne yapmalı?
-
-Ortamı hemen terk edin, pencereleri açın ve temiz havaya çıkın. Nefes darlığı, şiddetli öksürük ya da göğüs ağrısı varsa vakit kaybetmeden 112'yi arayın. Ulusal Zehir Danışma Merkezi (UZEM) 114 numaralı hattan da danışmanlık verir.
-
-## Çamaşır suyu doğru nasıl seyreltilir?
-
-Seyreltme oranı ürünün yoğunluğuna göre markadan markaya değişir. Bu yüzden internette gördüğünüz genel bir oran yerine ambalajdaki talimatı esas alın. Daha fazla ürün daha iyi temizlik anlamına gelmez; yalnızca daha fazla koku, daha fazla tahriş ve yüzeylerde daha fazla yıpranma demektir. Karışımı soğuk ya da ılık suyla hazırlayın; sıcak su klorun daha hızlı buharlaşmasına yol açar. Seyreltilmiş karışım zamanla etkisini kaybettiği için her temizlikte yenisini hazırlayın, artanı saklamayın.
-
-## Banyoda güvenli temizlik sırası
-
-Banyoda hem kireç hem mikrop sorunu olduğu için iki ürüne birden ihtiyaç duyulabilir. Bu durumda işi iki aşamaya bölün:
-
-1. Önce kireç sökücü ya da limon tuzu gibi asidik ürünle kireci temizleyin.
-2. Yüzeyi bol suyla durulayın, klozette sifonu birkaç kez çekin.
+1. Önce asitli ürünle (kireç sökücü ya da limon tuzu) kireci temizleyin.
+2. Bol suyla durulayın; klozette sifonu birkaç kez çekin.
 3. Banyoyu en az 15-20 dakika havalandırın.
-4. Ancak bundan sonra çamaşır suyuyla dezenfekte edin. Mümkünse bu adımı ertesi güne bırakmak daha da güvenlidir.
+4. Ancak bundan sonra çamaşır suyunu kullanın. En güvenlisi bu adımı ertesi güne bırakmaktır.
+
+Duşakabin ve duş başlığındaki kireç için asitli ürün kullandıysanız aynı kural geçerli. Kireci güvenle çözmek için [duş başlığı kireci nasıl açılır](/dus-basligi-kireci-nasil-acilir/) ve [duşakabin camındaki kireç lekesi](/dusakabin-camindaki-kirec-lekesi-nasil-cikar/) yazılarına bakabilirsiniz.
+
+## Yanlışlıkla karıştırdıysanız
+
+- Ortamı **hemen** terk edin. Kovayı ya da şişeyi boşaltmaya çalışmayın.
+- Pencereleri açın, temiz havaya çıkın.
+- Nefes darlığı, geçmeyen öksürük ya da göğüs ağrısı varsa **112**'yi arayın.
+- Belirtiler hafifse ve ne yapacağınızdan emin değilseniz Ulusal Zehir Danışma Merkezi'ni (UZEM) **114**'ten arayabilirsiniz.
+
+## Güvenli kullanım alışkanlıkları
+
+- Çamaşır suyunu yalnızca **suyla** seyreltin. Oranı internetteki genel bir tariften değil, ambalajdaki talimattan alın; ürünlerin yoğunluğu markaya göre değişir. Fazlası daha iyi temizlemez, yalnızca daha çok koku ve tahriş yapar.
+- Kullanırken pencereyi açın ya da aspiratörü çalıştırın.
+- Eldiven takın; cildi kurutur ve tahriş eder.
+- Ürünü **orijinal şişesinde** saklayın. Pet su şişesine aktarılan çamaşır suyu, çocuk zehirlenmelerinin bilinen nedenlerinden biridir.
 
 ## Çamaşır suyunun zarar verdiği yüzeyler
 
-Doğru ürünle karıştırılmasa bile çamaşır suyu her yüzeye uygun değildir. Renkli kumaş, halı ve döşemede kalıcı renk açılması yapar. Ahşabı kurutur ve lekeler. Paslanmaz çelik evye ve bataryalarda uzun süre bekletildiğinde leke ve korozyon izi bırakabilir. Bu yüzden uyguladıktan sonra yüzeyi mutlaka suyla durulayın.
-
-## Etiketteki uyarıları okuyun
-
-Temizlik ürünlerinin arka yüzünde "Diğer ürünlerle birlikte kullanmayın, tehlikeli gaz açığa çıkabilir" gibi bir uyarı varsa o ürün tek başına kullanılmalıdır. Aşındırıcı ve tahriş edici olduğunu gösteren uyarı simgeleri de eldiven ve havalandırma gerektiğinin işaretidir. Alışverişte iki ürün arasında kararsız kaldığınızda, evde zaten bulunan ürünlerle karıştırılma riski en düşük olanı seçin.
+Doğru kullanılsa bile çamaşır suyu her yere uygun değildir. Renkli kumaş, halı ve döşemede kalıcı renk açılması yapar; çamaşır etiketinde çarpılı üçgen varsa kullanmayın ([çamaşır etiketindeki simgeler](/camasir-etiketindeki-simgeler-ne-anlama-geliyor/)). Ahşabı kurutur, boyalı duvarın rengini değiştirir. Paslanmaz çelik evye ve bataryada uzun süre beklerse leke ve korozyon bırakır; bu yüzeylerde kısa süre kullanıp bol suyla durulayın.

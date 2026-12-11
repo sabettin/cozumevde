@@ -33,71 +33,49 @@ faq:
       kontrol altına alınabilir.
 imageCredit: "Maria R / Pexels"
 ---
-Yaprak biti ve unlu bit, bitki özsuyunu emerek beslenen küçük zararlılardır. Bitkiyi zayıflatır, yaprakları kıvırır ve yapışkan bir salgı bırakırlar. Erken fark edildiklerinde evde basit yöntemlerle kontrol altına alınabilirler.
+Yaprak biti ve unlu bit, bitkinin özsuyunu emerek beslenen küçük zararlılardır. Evde ikisinin de ilk çaresi aynıdır: bitkiyi diğerlerinden ayırmak, zararlıları elle temizlemek ve birkaç hafta boyunca düzenli olarak kontrol etmek. Tek seferlik uygulama neredeyse hiçbir zaman yetmez, çünkü yumurtalar sonradan açılır.
 
-## Tanıma
+## Hangisiyle uğraşıyorsunuz?
 
-- **Yaprak biti:** Genellikle yeşil, siyah ya da sarı renkte, birkaç milimetrelik yumuşak gövdeli böceklerdir. Taze sürgünlerin uçlarında ve yaprak altlarında koloniler halinde bulunur.
-- **Unlu bit:** Pamuk ya da un kümesine benzeyen beyaz tüylü bir tabakayla kaplıdır. Yaprak koltuklarında, gövde ile yaprak sapının birleştiği yerlerde ve bazen köklerde görülür.
-- **Ortak belirti:** Yapraklarda yapışkan bir tabaka (balçık salgısı) ve bazen bu salgı üzerinde gelişen siyah küf (fumajin).
+| | Yaprak biti | Unlu bit |
+| --- | --- | --- |
+| Görünüm | Yeşil, siyah ya da sarı, birkaç mm, yumuşak gövdeli | Pamuk ya da un kümesi gibi beyaz, tüylü |
+| Nerede? | Taze sürgün uçları, yaprak altları | Yaprak koltukları, sap birleşimleri, bazen kökler |
+| Sevdiği bitkiler | Gül, hibiskus, sardunya, aromatik otlar | Kaktüs, sukulent, orkide, tropikal bitkiler |
+| İlk çare | Ilık suyla yıkamak | Alkollü kulak çubuğu |
 
-## İlk adım: Bitkiyi ayırın
+İkisinin ortak izi, yapraklarda bıraktıkları **yapışkan tabakadır**. Bu tabakanın üzerinde zamanla siyah, is gibi bir küf gelişebilir. Bitkinin üzerinde sürekli dolaşan **karıncalar** da iyi bir ipucudur: karıncalar bu şekerli salgıyla beslenir, hatta zararlıları bir bitkiden diğerine taşıyabilir.
 
-Bulaşan bitkiyi diğerlerinden uzaklaştırın; zararlılar kolayca yayılır.
+## İlk gün: ayırın ve temizleyin
 
-## Mekanik temizlik
+Bulaşan bitkiyi hemen diğer bitkilerden uzaklaştırın. Sonra zararlıya göre:
 
-- Yaprak bitlerini duşta ılık ve hafif basınçlı suyla yıkayarak uzaklaştırabilirsiniz. Toprağı bir poşetle örtün.
-- Unlu bitleri alkole batırılmış bir kulak çubuğuyla tek tek silin. Alkol, mumsu koruyucu tabakayı çözer.
+**Yaprak biti için:** Saksının toprağını bir poşetle örtün ve bitkiyi duşta ılık, hafif basınçlı suyla yıkayın. Yaprak altlarına özellikle dikkat edin. Bu yöntem kolonilerin büyük kısmını tek seferde temizler.
 
-## Sabunlu su
+**Unlu bit için:** Su yetmez, çünkü unlu biti saran mumsu tabaka onu korur. Bir kulak çubuğunu alkole batırıp her kümeyi tek tek silin. Alkol bu tabakayı çözer. Yaprak koltuklarının içine ve sapın dibine bakmayı unutmayın.
 
-- Bir litre suya bir çay kaşığı kadar sıvı arap sabunu (katkısız, kokusuz) karıştırın.
-- Yaprakların alt ve üst yüzeylerine, sapların birleşim yerlerine püskürtün.
-- Birkaç gün arayla tekrarlayın.
-- Önce birkaç yaprakta deneyin; bazı hassas bitkiler sabundan etkilenebilir.
-- Uygulamayı doğrudan güneş altında yapmayın.
+## Sonraki günler: sabunlu su
 
-## Neem yağı
+Bir litre suya bir çay kaşığı **katkısız, kokusuz sıvı arap sabunu** karıştırın. Yaprakların iki yüzüne ve sap birleşim yerlerine püskürtün. Birkaç gün arayla tekrarlayın.
 
-Bitkisel kökenli neem yağı da yaygın olarak kullanılır. Ürün etiketindeki karışım oranına uyun ve önce küçük bir alanda deneyin.
+- Önce birkaç yaprakta deneyin. Bazı hassas bitkilerin yaprakları sabundan etkilenebilir.
+- Doğrudan güneş altında uygulamayın; yapraklar yanabilir.
+- Bulaşık deterjanı kullanmayın. İçindeki katkılar yaprak için arap sabunundan daha sert olabilir.
 
-## Tekrar kontrol
+Bitkisel kökenli **neem yağı** da yaygın bir seçenektir. Karışım oranını ürün etiketinden alın ve yine önce küçük bir alanda deneyin.
 
-Bu zararlıların yumurtaları ilk uygulamadan sonra açılabilir. İki üç hafta boyunca haftada bir kontrol edip gerekirse uygulamayı tekrarlayın.
+## 3 hafta boyunca kontrol
 
-## Önlemek için
+İlk temizlikten sonra bitki temiz görünür, ama yumurtalar birkaç gün içinde açılır. Üç hafta boyunca haftada bir yaprak altlarına, sürgün uçlarına ve sap diplerine bakın, gördüğünüzde uygulamayı tekrarlayın. Küçük zararlıları görmek için telefonun kamerasında yakınlaştırma işe yarar.
 
-- Yeni bitkileri eve getirmeden önce yaprak altlarını kontrol edin.
-- Aşırı azotlu gübrelemeden kaçının; yumuşak ve hızlı büyüyen sürgünler zararlıları çeker.
-- Yaprakları düzenli olarak silip kontrol edin.
+## Balkon bitkilerinde ek not
 
-## Gerekli malzemeler
+Dış mekânda uğur böcekleri ve bazı faydalı böcekler yaprak bitiyle beslenir. Geniş etkili bir böcek ilacı bunları da öldürür ve birkaç hafta sonra zararlılar daha güçlü geri döner. Balkonda domates gibi sebze yetiştiriyorsanız bu daha da önemlidir; ayrıntısı [balkonda domates nasıl yetiştirilir](/balkonda-domates-nasil-yetistirilir/) yazısında.
 
-- Sıvı arap sabunu (katkısız)
-- Sprey şişe
-- Alkol ve kulak çubuğu
-- Yumuşak bez
-- Büyüteç (küçük zararlıları görmek için)
+## Bir daha gelmemesi için
 
-## Karıncalar ipucu verebilir
+- Yeni aldığınız bitkiyi eve getirmeden önce yaprak altlarını kontrol edin, mümkünse iki hafta ayrı tutun.
+- Aşırı azotlu gübre vermeyin. Hızlı büyüyen yumuşak sürgünler yaprak bitini çeker.
+- Yaprakları ayda bir nemli bezle silin; hem tozu alır hem zararlıyı erken fark edersiniz.
 
-Bir bitkinin üzerinde sürekli karıncaların dolaştığını görüyorsanız, yaprak altlarını mutlaka kontrol edin. Karıncalar, yaprak bitlerinin salgıladığı şekerli sıvıyla beslenir ve hatta bu zararlıları diğer bitkilere taşıyıp koruyabilir. Karınca hareketliliği çoğu zaman yaprak biti kolonisinin ilk işaretidir.
-
-## Hangi bitkiler daha çok etkilenir?
-
-Taze ve yumuşak sürgünler veren bitkiler, örneğin gül, hibiskus, sardunya ve aromatik otlar yaprak bitine daha yatkındır. Unlu bitler ise kaktüs, sukulent, orkide ve sıkı yapraklı tropikal bitkilerde sık görülür. Bu bitkileri yetiştiriyorsanız haftalık kontrolleri alışkanlık hâline getirmek, sorunu küçükken yakalamanızı sağlar.
-
-## Doğal düşmanlar
-
-Balkon ve bahçe bitkilerinde uğur böcekleri ve bazı faydalı böcekler yaprak bitleriyle beslenir. Bu nedenle dış mekân bitkilerinde geniş etkili kimyasal ilaçlar kullanmak, zararlıların doğal düşmanlarını da yok ederek sorunu uzun vadede büyütebilir. Mümkün olduğunca hedefe yönelik ve hafif yöntemleri tercih edin.
-
-## Ne zaman bitkiden vazgeçmeli?
-
-Tekrarlanan uygulamalara rağmen zararlılar yayılmaya devam ediyorsa ve bitki ciddi şekilde zayıfladıysa, diğer bitkilerinizi korumak için bu bitkiden vazgeçmek gerekebilir. Bitkiyi toprağıyla birlikte kapalı bir poşette atın ve saksıyı iyice yıkayın.
-
-## Sık yapılan hatalar
-
-- **Tek uygulamayla yetinmek:** Yumurtalar açıldıkça zararlılar geri gelir.
-- **Güçlü deterjan kullanmak:** Yapraklar yanabilir.
-- **Bitkiyi ayırmamak:** Zararlılar diğer bitkilere geçer.
+Uygulamalara rağmen bitki zayıflamaya devam ediyorsa diğer bitkileri korumak için ondan vazgeçmek gerekebilir. Bitkiyi toprağıyla birlikte kapalı bir poşette atın, saksıyı sıcak sabunlu suyla yıkayın.

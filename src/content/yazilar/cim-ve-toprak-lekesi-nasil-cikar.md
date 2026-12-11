@@ -33,60 +33,42 @@ faq:
       deterjan çok daha güvenilir sonuç verir ve kumaşı aşındırmaz.
 imageCredit: "Ann Hannes / Pexels"
 ---
-Parkta oynayan çocukların pantolon dizleri ve maç sonrası spor kıyafetleri çim ve toprak lekeleriyle eve gelir. Çim lekesi, bitkinin klorofil ve diğer pigmentlerinden oluşur ve kumaşa sıkı tutunur.
+Çim ve toprak lekeleri aynı pantolonda yan yana gelir ama farklı muamele ister. **Toprak lekesinde** acele etmeyin: çamurun kurumasını bekleyip fırçalayın. **Çim lekesinde** ise ne kadar erken müdahale ederseniz o kadar iyi; sıvı deterjan ya da enzimli leke çıkarıcı sürüp bekletin. İkisinde de yapılmaması gereken tek şey, leke çıkmadan kıyafeti kurutma makinesine atmaktır.
 
-## Toprak ve çamur lekesi
+## Çamur ve toprak: önce kurusun
 
-- Çamurlu kıyafeti ıslakken ovmayın; lekeyi yayarsınız.
-- Tamamen kurumasını bekleyin, ardından kuru çamuru fırçayla dökün.
-- Kalan lekeye sıvı deterjan sürüp ovun, 15 dakika bekletin.
-- Kumaşın izin verdiği sıcaklıkta yıkayın.
+Islak çamuru ovmak, onu kumaşın liflerine daha da iter ve lekeyi yayar. Doğru sıra:
 
-## Çim lekesi
+1. Kıyafeti olduğu gibi bırakın ve çamurun **tamamen kurumasını** bekleyin.
+2. Kuru çamuru bir fırçayla ya da kıyafeti silkeleyerek dökün. Bu adımda lekenin çoğu gider.
+3. Kalan ize sıvı çamaşır deterjanı sürün, parmaklarınızla ovun ve 15 dakika bekletin.
+4. Kumaşın etiketinin izin verdiği sıcaklıkta yıkayın.
 
-- Lekeye doğrudan sıvı çamaşır deterjanı ya da enzimli leke çıkarıcı sürün. Enzimler çim pigmentini parçalamaya yardımcı olur.
-- Yumuşak bir fırçayla nazikçe ovun ve 15–30 dakika bekletin.
-- Leke inatçıysa, renkli kumaşlarda önce test ederek alkol ile tamponlayın.
-- Beyaz kumaşlarda oksijenli ağartıcıyla bekletme yapılabilir.
-- Normal şekilde yıkayın ve kurutmadan önce kontrol edin.
+**Kırmızı toprak ve kil** farklıdır. İçindeki demir oksit kumaşta pas rengi bir leke bırakır ve normal deterjanla zor çıkar. Kuru çamuru iyice döktükten sonra lekeli bölgeyi soğuk suda deterjanla birkaç saat bekletin. Çıkmazsa pas lekesi için üretilmiş bir leke çıkarıcı gerekebilir; önce görünmeyen bir yerde deneyin.
+
+## Çim lekesi: enzim işe yarar
+
+Çim lekesi bitkinin yeşil pigmentinden oluşur ve kumaşa sıkı tutunur. Yapılacaklar:
+
+1. Lekeye doğrudan sıvı çamaşır deterjanı ya da **enzimli** leke çıkarıcı sürün. Enzimler pigmenti parçalamaya yardımcı olur; ambalajda "enzimli" ya da "biyolojik" ifadesine bakın.
+2. Eski bir diş fırçasıyla nazikçe ovun, 15-30 dakika bekletin.
+3. Leke hâlâ duruyorsa alkollü bir pamukla tamponlayın. Renkli kumaşta önce dikiş payında deneyin.
+4. Beyaz pamuklularda oksijenli ağartıcıyla bekletme yapılabilir.
+5. Normal yıkayın.
+
+## Yıkamadan sonra: kurutmadan bakın
+
+Kıyafeti makineden çıkarınca lekeli bölgeye ışığa tutarak bakın. İz kaldıysa **kurutmayın**; deterjan adımını tekrarlayıp bir kez daha yıkayın. Kurutma makinesinin ya da kaloriferin ısısı lekeyi kalıcı hâle getirir. Bu yüzden ikinci şans yalnızca kurutmadan önce vardır.
 
 ## Kaçınılması gerekenler
 
-- **Sıcak suyla ilk müdahale:** Lekedeki proteinler sabitlenebilir.
-- **Çamaşır suyu (renkli kumaşta):** Renk kaybı yapar; beyaz pamukluda bile ilk tercih olmamalıdır.
-- **Kurutma makinesi:** Leke çıkmadan kurutulursa kalıcı olur.
+- **Sıcak suyla ilk müdahale.** Lekeyi kumaşa sabitleyebilir. İlk durulamayı soğuk suyla yapın.
+- **Renkli kumaşta çamaşır suyu.** Lekeyi çıkarmadan önce rengi çıkarır. Etiketin ağartıcıya izin verip vermediğini [çamaşır etiketindeki simgeler](/camasir-etiketindeki-simgeler-ne-anlama-geliyor/) yazısından kontrol edebilirsiniz.
 
-## Kot ve kalın kumaşlar
+## Kıyafete göre küçük farklar
 
-Kotlarda sert bir fırçayla daha rahat ovabilirsiniz. Önce deterjan ve bir miktar karbonatla macun yapıp lekeye sürmek etkili olur.
+**Kot ve kalın kumaşlar:** Sert fırçayla rahatça ovabilirsiniz. Deterjanla biraz karbonatı karıştırıp macun yapmak, dizlerdeki izlerde etkilidir.
 
-## Gerekli malzemeler
+**Polyester formalar ve spor kıyafetleri:** Yüksek sıcaklıkta yıkanmazlar ve yumuşatıcı sevmezler. Maç sonrası kuruyan çamuru fırçalayın, formayı ters çevirip 30-40 derecede yıkayın.
 
-- Sıvı çamaşır deterjanı ya da enzimli leke çıkarıcı
-- Yumuşak bir fırça ya da eski diş fırçası
-- Karbonat
-- Etil alkol (renkli kumaşlarda test ederek)
-- Beyaz kumaşlar için oksijenli ağartıcı
-
-## Kırmızı toprak ve kil lekeleri
-
-Kırmızı toprak ve kil içeren çamurlar, içerdikleri demir oksit nedeniyle kumaşta pas rengine benzeyen inatçı lekeler bırakabilir. Bu lekelerde önce kuru çamuru iyice fırçalayıp atın, ardından lekeli bölgeyi sıvı deterjanla ovup soğuk suda birkaç saat bekletin. Leke açılmadıysa işlemi tekrarlayın. Beyaz kumaşlarda pas lekesi için üretilmiş leke çıkarıcılar kullanılabilir; ancak bunlar renkli kumaşlarda renk açabilir.
-
-## Çocuk kıyafetlerinde pratik çözüm
-
-Okul ve park dönüşü gelen kıyafetleri kirli sepetine atmadan önce dizleri ve dirsekleri kontrol etmeyi alışkanlık hâline getirin. Leke daha tazeyken ön işlem yapmak en kolay yoldur. Kirli sepetinin yanında bir şişe sıvı deterjan ve bir fırça bulundurmak bu işi saniyelere indirir. Çamur ve çim lekeli kıyafetleri ayrı bir torbada toplamak da diğer çamaşırlara toprak geçmesini önler.
-
-## Spor kıyafetleri
-
-Futbol forması, şort ve spor çoraplarında çim ve toprak lekesi bir arada bulunur. Bu kıyafetleri maçtan sonra kurumuş çamuru fırçalayıp ters çevirerek yıkayın. Polyester formalarda yüksek sıcaklıktan kaçının; baskılar ve kumaş zarar görebilir. Enzimli deterjan ile 30-40 derecede yıkama çoğu leke için yeterlidir.
-
-## Adım adım özet
-
-1. Çamuru kurumaya bırakın ve fırçalayarak dökün.
-2. Lekeye sıvı deterjan ya da enzimli leke çıkarıcı sürün.
-3. Yumuşak bir fırçayla ovun ve 15-30 dakika bekletin.
-4. Gerekirse renkli kumaşta test ederek alkolle tamponlayın.
-5. Kumaşın izin verdiği sıcaklıkta yıkayın.
-6. Kurutmadan önce lekenin tamamen çıktığını kontrol edin.
-
-Bu sıralamaya uyduğunuzda çim ve toprak lekelerinin büyük çoğunluğu tek yıkamada çıkar. Çıkmayan lekelerde işlemi kurutmadan tekrarlamak, lekeyi sabitlemeden ikinci bir şans tanır.
+**Çocuk kıyafetleri:** Park dönüşü kıyafetleri kirli sepetine atmadan önce dizlere ve dirseklere bakın. Sepetin yanında bir sprey leke çıkarıcı durursa, ön işlemi leke tazeyken yapmak alışkanlık hâline gelir. Yıkamada doğru deterjan miktarı için de [deterjan dozu nasıl ayarlanır](/deterjan-dozu-nasil-ayarlanir/) yazısına bakabilirsiniz.

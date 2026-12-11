@@ -23,72 +23,49 @@ faq:
       çağırın.
 imageCredit: "Artbovich / Pexels"
 ---
-Cam seramik ocaklar şık görünür ama her taşma ve yanık lekesi hemen göze çarpar. Yanlış malzemeyle temizlik ise yüzeyi çizer. Doğru araçlarla temizlemek oldukça kolaydır.
+Cam seramik ocaktaki yanık lekeleri için gereken iki şey, bir **cam ocak kazıyıcısı** ve biraz **karbonat**tır. Kazıyıcı yanmış kabuğu kaldırır, karbonat geride kalan izi çözer. Tel sünger, aşındırıcı toz ve fırın spreyi ise camı çizer ya da lekeler; bunlardan uzak durun.
 
-## Güvenlik
+## Önce lekeye bakın
 
-Ocak tamamen soğumuş olmalıdır. Tek istisna şeker içeren taşmalardır (reçel, şerbet): Şeker yüzeyde soğursa cama kalıcı zarar verebilir. Bu durumda ocağı kapatıp cam kazıyıcıyla, ellerinizi koruyarak hemen kazımanız önerilir.
+| Leke | Ne zaman temizlenir | Nasıl |
+| --- | --- | --- |
+| Günlük yağ ve damla | Ocak soğuyunca | Deterjanlı nemli bez, sonra kuru bez |
+| Yanmış, kabuklaşmış artık | Ocak soğuyunca | Kazıyıcı, sonra karbonat |
+| Beyaz halkalar | Ocak soğuyunca | Sirkeli bez |
+| **Şekerli taşma** (reçel, şerbet, sütlaç) | **Hemen, sıcakken** | Kazıyıcıyla, eldivenle |
 
-## Günlük temizlik
+Son satır istisnadır ve önemlidir: şeker cam yüzeyde soğuyup sertleşirse cama yapışır ve kalıcı çukurcuklar bırakabilir. Ocağı kapatın, fırın eldiveni takın ve kazıyıcıyla şekerli kütleyi ısıtıcı bölgenin dışına itin.
 
-Nemli bir bez ve az bulaşık deterjanıyla silin, ardından kuru mikrofiberle parlatın.
+## Yanık leke: adım adım
 
-## Yanık ve kabuklaşmış lekeler
+1. Ocağın tamamen soğuduğundan emin olun.
+2. Kazıyıcıyı yaklaşık **30 derecelik açıyla** tutun ve kabuğu kazıyın. Daha dik tutarsanız bıçak yüzeye takılır.
+3. Kalan ize karbonat serpin, üzerine biraz su ekleyip macun yapın.
+4. Sıcak suya batırıp sıktığınız bir havluyu üstüne serin ve 15 dakika bekletin.
+5. Aynı havluyla dairesel hareketlerle silin.
+6. Temiz nemli bezle durulayın, kuru mikrofiberle parlatın.
 
-- Cam kazıyıcıyı (jilet uçlu) yaklaşık 30 derecelik açıyla tutarak lekeleri kazıyın.
-- Karbonat ve az suyla macun yapın, yüzeye sürün.
-- Üzerine sıcak suya batırılıp sıkılmış bir havlu koyun, 15 dakika bekletin.
-- Havluyla dairesel hareketlerle silin.
-- Nemli bezle durulayıp kurulayın.
+Kazıyıcı, yapı marketlerde ve beyaz eşya servislerinde satılan, ucunda değiştirilebilir jilet olan küçük bir alettir. Doğru açıyla kullanıldığında camı çizmez.
 
-## Kireç ve su lekeleri
+## Beyaz halkalar neden oluşur?
 
-Beyazımsı halkalar genellikle tencerenin dibinden kalan sert su izidir. Sirkeli bezle silip ardından temiz bezle kurulayın.
+Tencerenin ıslak tabanından kalan sert su, ısıyla birlikte cama kireç halkası olarak yapışır. Sirkeli bir bezle silip kurulamak yeterlidir. Bazen bu halkalar ya da alüminyum tencerelerin bıraktığı gümüşi izler çizik gibi görünür. Cam seramik temizleyicisiyle silindiğinde çıkıyorsa çizik değildir.
 
-## Kullanmamanız gerekenler
+Gerçek ince çizikler ise kalıcıdır ama ocağın çalışmasını etkilemez.
 
-- Tel sünger ve aşındırıcı tozlar
-- Bulaşık süngerinin sert yeşil yüzü (bazı ocaklarda çizik bırakabilir)
-- Fırın spreyleri
+## Ocağı çizmemek için
 
-## Ocağı korumak
+- **Tencereyi kaydırmayın.** Kaldırarak taşıyın. Tabandaki tek bir kum tanesi camı çizebilir.
+- Tabanı düz, temiz ve **kuru** tencere kullanın. Eğri tabanlı tencere ısıyı iyi iletmez ve daha kolay taşar.
+- Tencere çapını ısıtıcı halkaya uygun seçin. Küçük tencereyi büyük halkada kullanmak hem enerjiyi boşa harcar hem kenarlarda yanık bırakır.
+- Bulaşık süngerinin yeşil yüzü bazı camlarda çizik bırakabilir; yumuşak yüzü kullanın.
 
-- Tencereleri kaydırmayın, kaldırarak taşıyın.
-- Tabanı pürüzlü ya da kirli tencere kullanmayın.
-- Tencere dipleri kuru olmalıdır.
-- Özel cam seramik bakım kremleri yüzeyde koruyucu bir film bırakır ve sonraki temizliği kolaylaştırır.
+## Taşmayı baştan önlemek
 
-## Gerekli malzemeler
+Süt, makarna, pilav ve çorba en sık taşan yemeklerdir. Tencereyi üçte ikiden fazla doldurmayın, kaynama başlayınca ateşi kısın ve kapağı hafif aralık bırakın. Cam seramikte yüzeyin kendisi ısındığı için taşan yemek anında yanar. İndüksiyon ocakta ise ısı tencerenin tabanında oluşur, cam yalnızca tencereden ısı alır; bu yüzden taşmalar orada daha zor yanar.
 
-- Cam seramik ocak kazıyıcısı
-- Karbonat
-- Sıvı bulaşık deterjanı
-- Yumuşak sünger ve iki mikrofiber bez
-- İsteğe bağlı: cam seramik bakım kremi
+## Çatlak gördüyseniz kullanmayın
 
-## Hangi tencere kullanılmalı?
+Camda bir çatlak varsa ocağı hemen kapatın ve sigortasını indirin. Çatlaktan sızan su ya da yemek suyu elektrik çarpmasına yol açabilir. Cam yüzey yalnızca yetkili servis tarafından değiştirilmelidir.
 
-Cam seramik ocakta tabanı düz, temiz ve kuru tencereler kullanılmalıdır. Tabanı eğri tencereler ısıyı verimsiz iletir ve kenarlarında taşmalara daha yatkındır. Tencere çapını ısıtıcı halkaya uygun seçmek de hem enerji tasarrufu sağlar hem de tencere dışına taşan alevsiz ısının yüzeyde yanık lekesi bırakmasını önler. Alüminyum ve bakır tabanlı tencereler yüzeyde metalik izler bırakabilir; bu izler genellikle cam seramik temizleyicisiyle çıkar.
-
-## Taşmayı önlemek için
-
-- Süt, makarna ve pilav gibi taşmaya yatkın yemekleri pişirirken ocağın başından ayrılmayın.
-- Tencereyi en fazla üçte iki oranında doldurun.
-- Kaynama başladığında ateşi kısın.
-- Kapağı hafif aralık bırakmak taşmayı azaltır.
-
-## İndüksiyon ve cam seramik farkı
-
-İki ocak da dışarıdan benzer görünür ama çalışma şekli farklıdır. Cam seramik ocakta yüzeyin kendisi ısınır, bu yüzden taşan yemek hemen yanar. İndüksiyon ocakta ise ısı doğrudan tencerenin tabanında oluşur; yüzey sadece tencereden geçen ısıyla ısınır. Bu nedenle indüksiyon ocaklarda yanık lekesi daha az oluşur, ancak temizlik malzemeleri ve kaçınılması gerekenler ikisinde de aynıdır.
-
-## Temizlik sıklığı
-
-Her kullanımdan sonra ocak soğuyunca nemli bezle hızlı bir silme yapmak, lekelerin yanıp kabuklaşmasını önler. Haftada bir karbonat ve kazıyıcıyla daha kapsamlı bir temizlik yapmak yüzeyi uzun yıllar ilk günkü gibi tutar.
-
-## Çizik ve renk değişimi
-
-Cam seramik yüzeyde oluşan ince çizikler genellikle kalıcıdır ve ocağın çalışmasını etkilemez. Bazı lekeler ise çizik gibi görünse de yüzeyde kalan metal izleri ya da kireç kalıntısıdır; cam seramik temizleyicisiyle silindiğinde kaybolur. Yüzeyde gökkuşağı renginde parlak lekeler oluştuysa bu genellikle yanmış yağ ya da kireçtir ve sirkeli bezle çıkar.
-
-## Çatlak varsa ocağı kullanmayın
-
-Ocağın camında çatlak ya da kırık fark ederseniz ocağı hemen kapatın ve sigortasını indirin. Çatlak camdan içeri giren sıvı elektrik çarpmasına yol açabilir. Cam yüzey yalnızca yetkili servis tarafından değiştirilmelidir.
+Her kullanımdan sonra ocak soğuyunca nemli bezle hızlıca silmek, haftalık kazıyıcı işini neredeyse ortadan kaldırır. Bakım kremi kullanırsanız yüzeyde ince bir film kalır ve sonraki lekeler daha kolay çıkar.

@@ -32,50 +32,40 @@ faq:
       ayarlayabilirsiniz.
 imageCredit: "Karyna Panchenko / Pexels"
 ---
-Birçok mutfakta çiğ tavuğu pişirmeden önce musluk altında yıkamak alışkanlıktır. Ancak gıda güvenliği kuruluşları bu uygulamayı önermemektedir. Bunun nedeni, yıkamanın faydadan çok risk getirmesidir.
+Hayır, çiğ tavuk pişirmeden önce yıkanmamalı. Bu konuda ABD Tarım Bakanlığı (USDA) ve İngiltere Gıda Standartları Ajansı (FSA) gibi gıda güvenliği kurumları aynı şeyi söyler: yıkamak tavuktaki bakterileri öldürmez, yalnızca mutfağa yayar. Bakterileri öldüren tek şey, tavuğu doğru sıcaklıkta pişirmektir.
 
-## Neden yıkamak önerilmez?
+Bu, birçok evde alışkanlığa ters düşer. O yüzden nedenini biraz açalım.
 
-Çiğ tavukta Salmonella ve Campylobacter gibi gıda zehirlenmesine yol açabilen bakteriler bulunabilir. Tavuğu yıkamak bu bakterileri öldürmez; aksine su sıçramalarıyla lavaboya, tezgâha, çevredeki tabaklara ve hatta üzerinizdeki kıyafetlere yayabilir. Bakterileri öldüren şey yıkama değil, tavuğun yeterince pişirilmesidir.
+## Yıkayınca ne oluyor?
 
-## Güvenli hazırlık
+Çiğ tavukta *Campylobacter* ve *Salmonella* gibi gıda zehirlenmesine yol açan bakteriler bulunabilir. Tavuğu musluk altına tuttuğunuzda su sıçrar. Bu damlacıklar lavaboya, tezgâha, yanındaki tabaklara ve bulaşıklıkta kuruyan bardaklara ulaşır. USDA'nın 2019'da yayımladığı bir gözlem çalışmasında, tavuğunu yıkayan katılımcıların yaklaşık dörtte birinin sonradan hazırladığı salataya bakteri bulaştığı görüldü.
 
-- Tavuğu paketinden doğrudan pişirme kabına ya da kesme tahtasına alın.
-- Fazla nemi kâğıt havluyla hafifçe kurulayın ve kâğıt havluyu hemen atın.
-- Çiğ tavuk için ayrı bir kesme tahtası ve bıçak kullanın.
-- Tavuğa dokunduktan sonra ellerinizi sabunla en az 20 saniye yıkayın.
-- Tavukla temas eden yüzeyleri ve araçları sıcak su ve deterjanla temizleyin.
+Yani tavuk yıkandığında daha temiz hâle gelmez. Pişirildiğinde zaten temizlenecek olan tavuk değil, mutfağın geri kalanı kirlenir.
 
-## Kan, tüy ya da yağ parçaları varsa
+## Peki kan, tüy ya da yağ parçaları?
 
-Görünür tüy, kemik kırıntısı ya da istemediğiniz yağ parçalarını bıçakla temizleyebilirsiniz. Gerçekten durulamak gerekiyorsa sıçrama yapmayacak şekilde, bir kabın içinde dikkatlice yapın ve ardından lavabo ile çevresini dezenfekte edin.
+Bunlar yıkamanın değil, bıçağın işidir. Görünür tüy, kemik kırıntısı ya da istemediğiniz yağı bıçakla kesip alın. Yüzeydeki pembe sıvı çoğunlukla kan değil, etin suyudur; pişince kaybolur.
 
-## Doğru pişirme
+Fazla nemi bir kâğıt havluyla hafifçe kurulayın ve havluyu hemen çöpe atın. Kurulanmış tavuk tavada daha iyi kızarır.
 
-Tavuk etinin en kalın yerinin iç sıcaklığı yaklaşık 74 dereceye ulaşmalıdır. Bir mutfak termometresi en güvenilir yöntemdir. Termometre yoksa, en kalın yerinden kestiğinizde etin pembe olmaması ve suyunun berrak akması iyi bir göstergedir; ancak bu yöntem termometre kadar kesin değildir.
+## Güvenli hazırlık sırası
 
-## Marine etme
+1. Tavuğu paketinden **doğrudan** pişirme kabına ya da kesme tahtasına alın.
+2. Çiğ tavuk için **ayrı bir kesme tahtası ve bıçak** kullanın. Aynı tahtada sonra salata doğramayın.
+3. Tavuğa dokunduktan sonra ellerinizi sabunla en az 20 saniye yıkayın. Yıkamadan buzdolabı kapağına, baharat kavanozuna ya da telefona dokunmayın.
+4. Tavukla temas eden tahta, bıçak ve tabağı sıcak su ve deterjanla yıkayın. Bu kapları yıkadığınız süngeri de o gün başka iş için kullanmayın; ayrıntısı [bulaşık süngeri ne zaman değiştirilmeli](/bulasik-sungeri-ne-zaman-degistirilmeli/) yazısında.
 
-Marine edilen tavuğu buzdolabında bekletin. Çiğ tavukta kullanılan marinat sosunu pişmiş tavuğa sos olarak dökmeyin; kullanılacaksa önce kaynatın.
+## Ne zaman pişmiş sayılır?
 
-## Tavuğu satın alırken
+Etin **en kalın yerinin iç sıcaklığı 74 °C**'ye ulaşmalı. Bu, bütün bakterileri öldüren sıcaklıktır. Bir mutfak termometresi bu işi tahminden kurtarır. Termometre yoksa en kalın yerinden kesin: et pembe olmamalı, suyu berrak akmalı.
 
-Gıda güvenliği markette başlar. Tavuğu alışverişin sonuna bırakın, ambalajının sağlam ve soğuk olduğundan emin olun. Sızan sıvının diğer ürünlere bulaşmaması için tavuğu ayrı bir poşete koyun. Eve döner dönmez buzdolabının en alt rafına ya da hemen kullanmayacaksanız dondurucuya yerleştirin.
+## Marine ederken
 
-## Buzdolabında saklama
+Marine edilen tavuğu tezgâhta değil, buzdolabında bekletin. Çiğ tavukta kullanılan sosu pişmiş tavuğun üzerine dökmeyin. Sos olarak kullanacaksanız önce kaynatın.
 
-Çiğ tavuğu kendi ambalajında ya da kapaklı bir kapta, buzdolabının en alt rafında saklayın. Böylece sızabilecek sıvı diğer yiyeceklere damlamaz. Çiğ tavuğu genellikle bir iki gün içinde pişirmek ya da dondurmak önerilir; ambalajdaki son tüketim tarihine mutlaka uyun.
+## Marketten masaya
 
-## Mutfakta çapraz bulaşmayı önlemek
-
-Çiğ tavukla temas eden bıçak, kesme tahtası ve tabakları pişmiş yiyecekler ya da çiğ tüketilecek salatalar için kullanmadan önce sıcak su ve deterjanla iyice yıkayın. Tavuğu hazırlarken buzdolabı kapağı, musluk ve baharat kavanozları gibi yüzeylere dokunmamaya dikkat edin; dokunduysanız bu yüzeyleri de silin. Mutfak bezlerini ve süngerleri sık sık değiştirmek de bakterilerin yayılmasını engeller.
-
-## Pişmiş tavuğu saklamak
-
-Pişmiş tavuğu oda sıcaklığında uzun süre bırakmayın. Soğuduktan sonra kapaklı bir kapta buzdolabına koyun ve birkaç gün içinde tüketin. Tekrar ısıtırken içinin de iyice ısındığından emin olun.
-
-## Sık yapılan hatalar
-
-- **Tavuğu lavaboda yıkamak:** Bakteriler mutfağa yayılır.
-- **Aynı tahtada salata doğramak:** Çapraz bulaşma olur.
-- **Pembe kalan tavuğu yemek:** Yeterince pişmemiş tavuk risklidir.
+- Tavuğu alışverişin **en sonunda** alın, paketinin sağlam ve soğuk olduğuna bakın. Sızıntı diğer ürünlere bulaşmasın diye ayrı poşete koyun.
+- Evde buzdolabının **en alt rafına**, kapalı bir kapta koyun. Nedenini [buzdolabı düzeni](/buzdolabi-duzeni/) yazısında anlattık.
+- Çiğ tavuğu 1-2 gün içinde pişirin ya da dondurun. Dondurulmuş tavuğu tezgâhta değil, buzdolabında çözdürün; yöntemler için [donmuş et nasıl güvenle çözdürülür](/donmus-et-nasil-guvenle-cozdurulur/) yazısına bakın.
+- Pişmiş tavuğu oda sıcaklığında saatlerce bırakmayın. Soğuyunca kapaklı kapta buzdolabına alın ve birkaç gün içinde tüketin. Tekrar ısıtırken içinin de iyice ısındığından emin olun.
