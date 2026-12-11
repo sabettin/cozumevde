@@ -3,7 +3,7 @@ media:
   output: /images
 content:
 - name: yazilar
-  label: 📚 Tüm yazılar (317)
+  label: 📚 Tüm yazılar (331)
   type: collection
   path: src/content/yazilar
   view:
@@ -368,7 +368,7 @@ content:
     label: Yazı
     type: rich-text
 - name: kat-duzen-depolama
-  label: 📂 Düzen & Depolama (23)
+  label: 📂 Düzen & Depolama (24)
   type: collection
   path: src/content/yazilar
   view:
@@ -490,7 +490,7 @@ content:
     label: Yazı
     type: rich-text
 - name: kat-tasarruf
-  label: 📂 Tasarruf (43)
+  label: 📂 Tasarruf (45)
   type: collection
   path: src/content/yazilar
   view:
@@ -612,7 +612,7 @@ content:
     label: Yazı
     type: rich-text
 - name: kat-bakim-onarim
-  label: 📂 Bakım & Onarım (67)
+  label: 📂 Bakım & Onarım (78)
   type: collection
   path: src/content/yazilar
   view:
