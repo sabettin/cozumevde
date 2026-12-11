@@ -1,27 +1,30 @@
 ---
-title: "Pelet Soba Camı Neden Kararır? Kararan Cam Nasıl Temizlenir"
+title: Pelet Soba Camı Neden Kararır? Kararan Cam Nasıl Temizlenir
 slug: pelet-soba-cami-neden-kararir
 description: >-
   Pelet soba camı neden kararır, isli cam nasıl temizlenir? Camı karartan 6
   neden, külle ve nemli kâğıtla temizleme yöntemi, kullanılmaması gereken
   ürünler ve camın kararmasını önlemenin yolları.
-seoTitle: "Pelet Soba Camı Neden Kararır? Nasıl Temizlenir"
+seoTitle: Pelet Soba Camı Neden Kararır? Nasıl Temizlenir
 seoDescription: >-
   Pelet soba camını nemli pelet, kirli pota, kısık kademe ve tıkalı baca
-  karartır. Soğuk camı külle nemli kâğıtla temizleyin; kararmayı önleme
-  yolları.
+  karartır. Soğuk camı külle nemli kâğıtla temizleyin; kararmayı önleme yolları.
 category: bakim-onarim
 date: 2026-12-11T15:00
+updated: 2026-12-11
 draft: false
-imageAlt: İsten kararmış pelet sobası camı ve temizlenmiş yarısı
+image: /images/002pelet.jpg
+imageAlt: Yakılmaya hazır peletler.
 imageType: stok
 shortAnswer: >-
   Pelet soba camı en çok nemli ya da kalitesiz pelet, kirli yanma potası,
-  sürekli kısık kademede çalışma ve tıkalı baca yüzünden kararır. Kararan
-  camı soba tamamen soğuduktan sonra, nemli bir kâğıt havluyu sobanın kendi
-  külüne bastırıp camı dairesel hareketlerle silerek temizleyebilirsiniz.
-  Sıcak cama asla su ya da temizleyici sürülmez. Cam birkaç saatte bir
-  kararıyorsa sorun temizlikte değil, yanmadadır.
+  sürekli kısık kademede çalışma ve tıkalı baca yüzünden kararır. Kararan camı
+  soba tamamen soğuduktan sonra, nemli bir kâğıt havluyu sobanın kendi külüne
+  bastırıp camı dairesel hareketlerle silerek temizleyebilirsiniz. Sıcak cama
+  asla su ya da temizleyici sürülmez. Cam birkaç saatte bir kararıyorsa sorun
+  temizlikte değil, yanmadadır.
+featured: true
+popular: true
 faq:
   - q: Pelet soba camı kaç günde bir temizlenir?
     a: >-
@@ -31,8 +34,8 @@ faq:
   - q: Soba camı çamaşır suyuyla temizlenir mi?
     a: >-
       Hayır. Çamaşır suyu ve tuz ruhu gibi maddeler cam kenarındaki contaya ve
-      boyaya zarar verir, ısınınca da kötü koku yapar. Kül ve nemli kâğıt ya
-      da soba camı için üretilmiş temizleyiciler kullanın.
+      boyaya zarar verir, ısınınca da kötü koku yapar. Kül ve nemli kâğıt ya da
+      soba camı için üretilmiş temizleyiciler kullanın.
   - q: Pelet soba camı neden sarı veya kahverengi oluyor?
     a: >-
       Sarı-kahverengi tabaka genellikle nemli peletin ya da düşük sıcaklıkta
@@ -42,7 +45,7 @@ faq:
 ---
 Pelet sobasının en güzel tarafı alevi izlemek. Ama birkaç gün içinde cam kahverengiye, sonra siyaha dönünce bu keyif kaçıyor. Camın kararması çoğu zaman sobanın bir şeylerin yolunda gitmediğini söyleme şekli. Önce nedeni bulmak, sonra temizlemek gerekiyor.
 
-<!-- KENDİ CÜMLEN: Kendi sobanın camıyla yaşadığın sorunu 1-2 cümleyle ekle. -->
+Gerek kullanılan yakıt, gerekse kullanım şekli camın kararmasının başlıca nedenleri arasında gelmektedir. Kalitesiz veya ısı değeri düşük olan yakıtlar kullanıyorsanız camdaki kararmanın en önemli sebepleri bunlar olabilir.
 
 ## Pelet soba camını karartan 6 neden
 
