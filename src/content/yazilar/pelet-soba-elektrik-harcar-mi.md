@@ -1,26 +1,29 @@
 ---
-title: "Pelet Soba Elektrik Harcar mı? Ayda Kaç kWh, Kaç TL Yakar"
+title: Pelet Soba Elektrik Harcar mı? Ayda Kaç kWh, Kaç TL Yakar
 slug: pelet-soba-elektrik-harcar-mi
 description: >-
   Pelet soba elektrik harcar mı? Otomatik pelet sobasının çalışırken ve
   ateşlemede çektiği güç, aylık kWh ve TL hesabı, elektrik kesintisinde ne
   olduğu ve elektrik tüketimini azaltmanın yolları.
-seoTitle: "Pelet Soba Elektrik Harcar mı? Aylık kWh ve TL Hesabı"
+seoTitle: Pelet Soba Elektrik Harcar mı? Aylık kWh ve TL Hesabı
 seoDescription: >-
-  Otomatik pelet sobası çalışırken 20-100 W, ateşlemede 150-450 W çeker.
-  Günde 12 saat yanan soba ayda ~23 kWh, yani ~75 TL elektrik harcar.
+  Otomatik pelet sobası çalışırken 20-100 W, ateşlemede 150-450 W çeker. Günde
+  12 saat yanan soba ayda ~23 kWh, yani ~75 TL elektrik harcar.
 category: tasarruf
-date: '2026-12-10T18:00'
+date: 2026-12-10T18:00
+updated: 2026-12-11
 draft: false
+image: /images/01peletsoba.jpg
 imageAlt: Pelet sobasının arkasındaki elektrik fişi ve kablosu
 imageType: stok
 shortAnswer: >-
   Otomatik pelet sobaları elektrikle çalışır ama az harcar. Çalışırken fan,
-  helezon motoru ve elektronik kart birlikte ortalama 20-100 W çeker;
-  ateşleme sırasında rezistans 5-15 dakika boyunca 150-450 W'a çıkar. Günde 12
-  saat yanan bir soba ayda yaklaşık 20-25 kWh elektrik harcar, bu da 2026
-  tarifesiyle 75 TL civarıdır. Manuel pelet sobalarının çoğu elektrik
-  kullanmaz.
+  helezon motoru ve elektronik kart birlikte ortalama 20-100 W çeker; ateşleme
+  sırasında rezistans 5-15 dakika boyunca 150-450 W'a çıkar. Günde 12 saat yanan
+  bir soba ayda yaklaşık 20-25 kWh elektrik harcar, bu da 2026 tarifesiyle 75 TL
+  civarıdır. Manuel pelet sobalarının çoğu elektrik kullanmaz.
+featured: true
+popular: true
 faq:
   - q: Pelet soba elektrik olmadan çalışır mı?
     a: >-
@@ -30,9 +33,9 @@ faq:
   - q: Pelet sobası için kaç watt UPS gerekir?
     a: >-
       UPS'in gücü sobanın en yüksek elektrik tüketimini, yani ateşleme
-      sırasındaki değeri karşılamalı. Teknik föyde yazan değerin en az iki
-      katı güçte, tam sinüs çıkışlı bir UPS seçin. Kesintide sobayı UPS
-      üzerinden kumandayla kapatmak en güvenli yoldur.
+      sırasındaki değeri karşılamalı. Teknik föyde yazan değerin en az iki katı
+      güçte, tam sinüs çıkışlı bir UPS seçin. Kesintide sobayı UPS üzerinden
+      kumandayla kapatmak en güvenli yoldur.
   - q: Pelet soba elektrik faturasını çok artırır mı?
     a: >-
       Hayır. Ayda 20-25 kWh, ortalama bir evin aylık elektrik tüketiminin
@@ -41,7 +44,7 @@ faq:
 ---
 Pelet sobası alırken akla gelen sorulardan biri de elektrik faturası. Kısa cevap: otomatik pelet sobası elektrik harcar, ama sanıldığı kadar değil. Asıl yük peletin kendisinde. Aşağıda sobanın nerede ne kadar elektrik çektiğini ve aylık hesabı bulacaksınız.
 
-<!-- KENDİ CÜMLEN: Soba sonrası elektrik faturanda gördüğün farkı 1-2 cümleyle ekle. -->
+Normal kullanımlarda elektrik faturasına ciddi bir yük bindirmemekte. Soba elektriği sürekli değil sadece ihtiyacı olduğu anlarda kullanmaktadır. 
 
 ## Pelet sobasında elektriği ne harcar?
 
@@ -77,6 +80,8 @@ Karşılaştırma için: Aynı sobanın ayda yaktığı pelet 7.000 TL civarınd
 Otomatik sobada elektrik kesilince fan ve besleme durur. Potada kalan pelet bir süre daha yanar ve dumanı bacaya itilemediği için odaya sızabilir. Bu durumda soba kapağını açmayın, pencereleri açarak odayı havalandırın. Elektrik geldiğinde soba genellikle kendi kendine temizlik ve kapanma sürecine girer.
 
 Elektriğin sık kesildiği yerlerde sobayı **kesintisiz güç kaynağına (UPS)** bağlamak iyi bir önlem. UPS'in gücü, sobanın ateşlemedeki tüketimini rahatça karşılamalı ve çıkışı tam sinüs dalga olmalı. Doğru kapatma adımları için [pelet soba nasıl söndürülür](/pelet-soba-nasil-sondurulur/) yazısına bakabilirsiniz.
+
+Eğer UPS kaynağınız yoksa ve elektriği sağlıklı alamıyorsanız özellikle geceleri sobayı dışarıya sızıntı vermeyecek şekilde ayarlamanız tavsiye edilmektedir.
 
 ## Elektriksiz pelet soba var mı?
 
