@@ -5,7 +5,7 @@ description: >-
   Seyahat için bavul hazırlarken liste yapma, kıyafet kombinleme, rulo katlama
   ve sıvı kuralları gibi yer kazandıran pratik öneriler.
 category: duzen-depolama
-date: '2026-12-21T18:00'
+date: '2026-12-25T18:00'
 updated: 2026-11-30
 draft: false
 image: /images/pexels-vlada-karpovich-7365329.jpg
