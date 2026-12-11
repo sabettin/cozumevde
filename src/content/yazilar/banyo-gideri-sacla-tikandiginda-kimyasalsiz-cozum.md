@@ -5,7 +5,7 @@ description: >-
   Duş ve lavabo giderlerinde saç tıkanıklığını pompa, gider teli ve sifon
   temizliğiyle kimyasal kullanmadan açmanın adımları.
 category: bakim-onarim
-date: 2026-12-19T18:00
+date: 2026-12-22T18:00
 updated: 2026-11-30
 draft: false
 image: /images/pexels-artbovich-7005271.jpg

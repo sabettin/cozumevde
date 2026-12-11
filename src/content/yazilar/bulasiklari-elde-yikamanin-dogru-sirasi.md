@@ -5,7 +5,7 @@ description: >-
   Elde bulaşık yıkarken su ve deterjandan tasarruf etmenin, hijyenik ve hızlı
   yıkamanın yolları. Hangi bulaşık önce yıkanmalı?
 category: mutfak
-date: 2026-12-22T18:00
+date: 2026-12-25T18:00
 updated: 2026-11-30
 draft: false
 image: /images/pexels-kampus-7964651.jpg

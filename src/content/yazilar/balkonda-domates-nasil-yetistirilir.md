@@ -3,7 +3,7 @@ title: Balkonda Domates Nasıl Yetiştirilir?
 slug: balkonda-domates-nasil-yetistirilir
 description: Balkonda saksıda domates nasıl yetiştirilir? Tür ve saksı seçimi, güneş ihtiyacı, sulama, destek, budama ve gübreleme ile bol ürün için öneriler.
 category: bitki
-date: 2027-01-02T18:00
+date: 2027-01-05T18:00
 updated: 2026-11-30
 draft: false
 image: /images/pexels-nesrine-elbehi-2162023314-37926251.jpg
