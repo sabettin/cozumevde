@@ -7,7 +7,7 @@ description: >-
   hatalar.
 category: tasarruf
 date: 2026-12-09T15:00
-updated: 2026-12-07
+updated: 2026-12-11
 draft: false
 image: /images/1petekk.jpg
 imageAlt: Kalorifer peteğinin vanasını tutan el
@@ -23,9 +23,9 @@ popular: true
 faq:
   - q: Petek temizliği kaç yılda bir yapılmalı?
     a: >-
-      Kesin bir süre yoktur; tesisatın yaşına, suyun kalitesine ve kullanıma
-      bağlıdır. Isınma sorunu ve çamur belirtileri yoksa yapılması gerekmez.
-      Kombi bakımında teknisyene tesisatın durumunu sorabilirsiniz.
+      Ortalama bir dairede 2-3 yılda bir yeterlidir. Eski, demir borulu
+      tesisatlarda bu süre 1-2 yıla iner, plastik borulu yeni tesisatlarda 3-5
+      yıla uzar. Takvimden çok peteklerin alttan soğuyup soğumadığına bakın.
   - q: Petek temizliği evde yapılabilir mi?
     a: >-
       Dış toz temizliği evde kolayca yapılır. İç temizlik için peteğin

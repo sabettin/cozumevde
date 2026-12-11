@@ -12,7 +12,7 @@ seoDescription: >-
   uygun aralığı tablodan bulun.
 category: bakim-onarim
 date: 2026-12-09T16:00
-updated: 2026-12-09
+updated: 2026-12-11
 draft: false
 image: /images/1ppetek temizliği.jpg
 imageAlt: Kalorifer peteği, periyodik bakım zamanı
@@ -70,8 +70,6 @@ Ama bu bir ortalama. Aralığı kısaltan ve uzatan etkenleri bilmek, hem gereks
 | Merkezi sistem (kalorifer kazanı) | Yönetimin bakım planına göre, genellikle 2-3 yılda bir |
 | Yerden ısıtma | 3-5 yılda bir, uzman ustayla |
 
-<!-- KENDİ CÜMLEN: Oturduğun binanın tesisatı hakkında bildiklerini ve bu tabloda nereye düştüğünü 1-2 cümleyle ekle. -->
-
 ## Aralığı kısaltan durumlar
 
 - **Demir boru ve petek.** Paslanma, suya sürekli demir oksit parçacıkları karıştırır. Tortunun en büyük kaynağıdır.
@@ -99,13 +97,15 @@ Bu kontrolün ayrıntılı hâlini ve diğer belirtileri [petek temizliği gerek
 
 ## Hangi ayda yaptırmalı?
 
-- **En uygun dönem: eylül-ekim.** Isınma sezonu başlamadan yapılan temizlik bütün kış verimli ısınma sağlar. Ustalar henüz çok yoğun değildir.
-- **İkinci seçenek: nisan-mayıs.** Sezon sonunda yapılan temizlik, tortunun yaz boyunca tesisatta durmasını önler ve fiyatlar genelde daha uygundur.
-- **Kış ortası:** Mümkün ama ev birkaç saat ısınmaz, randevu bulmak zorlaşır ve fiyatlar üst sınıra yaklaşır.
-
 Kış dönemi başlangıcında yaptırmak en uygun seçenek olacaktır. Zira ustalar işlerin henüz yoğunlaşmadığı dönemde olacaktır hem işinizin hızlıca yapılması hem de uygun fiyatla yaptırmanız açısından tercih edilebilir. 
 
 İkinci dönem ise yaz dönemi olacaktır, kombinin kapalı olduğu bu dönemde ısıtma ihtiyacı olmayacağından dolayı petek temizliği yapılabilir ve kışa hazır girilebilir. 
+
+| Dönem | Artısı | Eksisi |
+| --- | --- | --- |
+| Eylül-ekim | Bütün kış verimli ısınma, ustalar henüz yoğun değil | Sezon yaklaştıkça randevu zorlaşır |
+| Nisan-haziran | Fiyatlar genelde uygun, tortu yaz boyunca beklemez | Yaz boyu boş kalan tesisatta havayla temas |
+| Kış ortası | Acil ısınma sorununu çözer | Ev birkaç saat ısınmaz, fiyatlar üst sınıra yakın |
 
 ## Temizlik yılını kaçırmamak için basit bir yöntem
 

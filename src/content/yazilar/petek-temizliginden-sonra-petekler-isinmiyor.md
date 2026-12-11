@@ -12,7 +12,7 @@ seoDescription: >-
   çağırmanız gerektiğini öğrenin.
 category: bakim-onarim
 date: 2026-12-09T17:00
-updated: 2026-12-09
+updated: 2026-12-11
 draft: false
 image: /images/2petek.jpg
 imageAlt: Pencere önündeki petekler
@@ -44,12 +44,12 @@ faq:
       alındıkça geçer. Uğultu, tıkırtı ya da pompa sesi birkaç gün sonra da
       sürüyorsa çözülen tortunun pompaya ya da filtreye gittiği düşünülebilir;
       ustaya bildirin.
-  - q: Usta işi kötü mü yaptı, nasıl anlarım?
+  - q: Temizlikten sonra hava alma vanasından siyah su gelmesi normal mi?
     a: >-
-      Hava alınıp basınç ayarlandıktan sonra birden fazla petek hâlâ alttan
-      soğuksa tortu tam atılamamış olabilir. Bu durumda ustayı arayıp kontrol
-      isteyin; birçok usta temizlik sonrası kısa süre içinde ücretsiz kontrol
-      yapar.
+      İlk günlerde biraz bulanık ya da gri su gelebilir; çözülen tortunun
+      kalıntısıdır. Haftalar sonra hâlâ koyu siyah, çamurlu su geliyorsa
+      tesisat yeterince yıkanmamış ya da arkasından koruyucu eklenmemiş
+      olabilir; ustaya bildirin.
 ---
 Petek temizliği yaptırdınız, ama petekler beklediğiniz gibi ısınmıyor, hatta bazıları öncekinden de soğuk. Bu durum düşündüğünüzden daha yaygın ve çoğu zaman temizliğin kötü yapıldığı anlamına gelmez. Temizlik sırasında tesisat boşaltılıp yeniden doldurulduğu için sistemin dengesi bozulur ve birkaç basit ayar gerekir.
 
@@ -124,8 +124,6 @@ Tüm bunlara rağmen kombide düzelme olmuyorsa temizlik yaptırdığınız yerl
 **Neden:** Temizlik sırasında rakorlar açılıp kapatıldığı için contalar yerinden oynayabilir. Eski tesisatlarda temizlik, zaten zayıf olan noktaların sızdırmasını görünür hâle getirebilir.
 
 **Çözüm:** Sızan yerin altına bir kap koyun ve ustayı hemen arayın. Sızıntıyı uzun süre bırakmayın; sürekli eklenen taze su tesisatta yeniden paslanmaya ve tortuya yol açar.
-
-<!-- KENDİ CÜMLEN: Usta geri çağırmak konusunda kendi tavsiyeni 1-2 cümleyle ekle. -->
 
 ## Hızlı kontrol tablosu
 

@@ -6,7 +6,7 @@ description: >-
   bileyicilerle mutfak bıçağını doğru bilemenin yolları.
 category: mutfak
 date: '2026-12-09T15:00'
-updated: 2026-11-30
+updated: 2026-12-11
 draft: false
 image: /images/pexels-sash2s-17216356.jpg
 imageType: stok
@@ -21,63 +21,62 @@ faq:
     a: Bir domatesin kabuğunu bastırmadan kolayca kesiyorsa bıçak keskindir.
 imageCredit: "Sash2s / Pexels"
 ---
-Kör bir bıçak, kesmek için daha fazla güç uygulamanızı gerektirir ve bu da kaymaya, dolayısıyla kazalara yol açar. Keskin bir bıçak daha güvenlidir ve sebzeleri ezmeden keser.
+Mutfak bıçağı kesmek yerine domatesin kabuğunda kayıyorsa iki ihtimal var. Bıçağın ince ağzı kullanımla yana yatmış olabilir; bunu **masat** birkaç saniyede düzeltir. Ya da ağız gerçekten aşınmıştır ve **bileme taşıyla** yeni bir kenar açmak gerekir. Çoğu ev bıçağı aslında kör değil, sadece masatsız kalmıştır.
 
-## Bileme ile honlama (masat) farkı
+## Masat mı, bileme mi?
 
-- **Masat (bileme çeliği):** Kullanımla yana yatan ince ağzı düzeltir. Metal kaldırmaz. Sık kullanılabilir.
-- **Bileme:** Ağızdan çok ince metal kaldırarak yeni bir kesici kenar oluşturur. Daha seyrek yapılır.
+| | Masat (bileme çeliği) | Bileme taşı |
+| --- | --- | --- |
+| Ne yapar? | Yana yatan ağzı düzeltir | Çok ince metal kaldırıp yeni ağız açar |
+| Ne sıklıkla? | Her kullanımdan önce olabilir | Yılda 1-2 kez |
+| Süre | 10 saniye | 15-20 dakika |
+| Ne zaman yetmez? | Masattan sonra da kayıyorsa | Ağızda çentik ya da kırık uç varsa (profesyonele) |
 
 Kısacası masat bakım, bileme onarımdır.
 
-## Masat kullanımı
+## Önce açıyı öğrenin
 
-Masatı dikey tutup ucunu kayma yapmayan bir yüzeye dayayın. Bıçağı yaklaşık 15–20 derece açıyla masata yaslayın ve topuktan uca doğru, hafif baskıyla aşağı çekin. Her iki taraf için dönüşümlü olarak 5–6 kez tekrarlayın.
+Hem masatta hem taşta asıl önemli olan, bıçağı **sabit bir açıyla** tutmaktır. Batı tipi mutfak bıçakları genellikle her tarafta yaklaşık 20 derece, Japon tipi bıçaklar daha dar, yaklaşık 15 derece açıyla bilenir. Dar açı daha keskin ama daha hassas bir kenar verir.
 
-## Bileme taşı (su taşı)
+Açıyı hissetmenin pratik yolu: bıçağı taşa dik tutun (90 derece), yarısına indirin (45), bir yarısına daha indirin (yaklaşık 22). Bu, Batı tipi bıçak için iyi bir başlangıçtır. Hız değil, açının bütün hareket boyunca aynı kalması önemlidir.
 
-- Taşı üreticinin talimatına göre suda bekletin (genellikle köpük çıkışı bitene kadar).
-- Taşı kaymayan bir altlığa yerleştirin; kaba yüzey (düşük kum numarası) yukarıda.
-- Bıçağı yaklaşık 15–20 derece açıyla taşa yaslayın.
-- Kenarı taş boyunca, topuktan uca kayan bir hareketle ileri itin.
-- Bir tarafta ince bir çapak hissedene kadar devam edin, sonra diğer tarafa geçin.
-- İnce taraf (yüksek kum numarası) ile aynı işlemi tekrarlayın.
-- Bıçağı yıkayıp kurulayın.
+## Masat nasıl kullanılır?
 
-## Basit çekmeli bileyiciler
+1. Masatı dikey tutun, ucunu kaymayan bir yüzeye (katlanmış bir bez) dayayın.
+2. Bıçağın topuğunu masatın üst kısmına, yaklaşık 15-20 derece açıyla yaslayın.
+3. Hafif bir baskıyla, bıçağı aşağı çekerken topuktan uca doğru kaydırın.
+4. Diğer tarafa geçin. Her taraf için dönüşümlü 5-6 kez.
 
-Hızlı ve pratiktir ama bazıları çok agresif metal kaldırarak bıçağın ömrünü kısaltabilir. Kaliteli ve pahalı bıçaklarda taş tercih edilir.
+Dikey tutmak, masatı havada sallamaktan çok daha güvenlidir.
 
-## Bıçağı keskin tutmak
+## Bileme taşı nasıl kullanılır?
 
-- Cam, mermer ya da porselen yüzeyde kesmeyin; ahşap ya da plastik tahta kullanın.
-- Bulaşık makinesi yerine elde yıkayın.
-- Çekmecede başıboş bırakmak yerine bıçaklık ya da mıknatıslı şerit kullanın.
+1. Taşı üreticinin talimatına göre suda bekletin; genellikle kabarcık çıkışı bitene kadar.
+2. Islak bir bezin ya da kaymaz altlığın üzerine, **kaba yüzü** (düşük kum numarası) yukarıda yerleştirin.
+3. Bıçağı seçtiğiniz açıyla taşa yaslayın.
+4. Kenarı taş boyunca, topuktan uca kayan bir hareketle ileri itin.
+5. Bir tarafta, ağzın karşı yüzünde parmağınızla hissedilen **ince bir çapak** oluşana kadar devam edin. Çapak, o tarafın tamamlandığını gösterir.
+6. Diğer tarafa geçin ve aynısını yapın.
+7. Taşı çevirip **ince yüzde** (yüksek kum numarası) işlemi tekrarlayın; çapak bu aşamada temizlenir.
+8. Bıçağı yıkayıp kurulayın, tezgâhtaki metal tozunu silin.
 
-## Bileme açısı neden önemli?
+Parmaklarınızı her zaman ağzın gidiş yolunun dışında tutun. Bilenmiş bıçağı yıkarken süngeri sırt tarafından tutun.
 
-Bıçak ağzının açısı, keskinliği ve dayanıklılığı belirler. Batı tipi mutfak bıçakları genellikle her tarafta yaklaşık 20 derece, Japon tipi bıçaklar ise daha dar, yaklaşık 15 derece açıyla bilenir. Daha dar açı daha keskin ama daha hassas bir kenar verir. Açıyı sabit tutmak için bıçağın sırtının altına iki bozuk para koyup başlangıç açısını hissetmek ya da bileme taşıyla birlikte satılan açı kılavuzlarından yararlanmak işi kolaylaştırır.
+## Çekmeli bileyiciler
 
-## Bıçağınız ne sıklıkla bilenmeli?
+Ucuz ve hızlıdır, ama bazıları her geçişte gereğinden fazla metal kaldırır ve bıçağın ömrünü kısaltır. Sıradan bıçaklar için iş görür; kaliteli bıçaklarda taş tercih edin.
 
-Evde her gün kullanılan bir bıçağı kullanımdan önce masattan birkaç kez geçirmek, keskinliği uzun süre korur. Taşla bileme ise genellikle yılda bir iki kez yeterlidir. Masat kullanımına rağmen bıçak domatesin kabuğunu kesmeden kayıyorsa, taşla bileme zamanı gelmiş demektir.
+## Evde bilenmemesi gerekenler
 
-## Bileme sırasında güvenlik
+- **Seramik bıçaklar:** Çok sert ve kırılgandır; standart taş ve masat işe yaramaz. Elmas bileyici ya da üreticinin bileme hizmeti gerekir.
+- **Tırtıklı bıçaklar** (ekmek bıçağı): Her diş ince bir konik çubukla tek tek bilenir. Zaten çok uzun süre keskin kaldıkları için çoğu evde yıllarca gerek olmaz.
+- **Çentikli ya da ucu kırık bıçaklar:** Kaba taşta uzun çalışma gerektirir, yanlış yapılınca bıçağın formu bozulur. Profesyonel bileyiciye götürün.
 
-- Parmaklarınızı her zaman bıçak ağzının gidiş yolunun dışında tutun.
-- Taşı ıslak bir bezin ya da kaymaz altlığın üzerine yerleştirin.
-- Acele etmeyin; hız değil, sabit açı önemlidir.
-- Bilediğiniz bıçağı yıkarken süngeri sırttan ağza doğru değil, sırt tarafından tutarak gezdirin.
-- Bileme sonrası metal tozlarını tezgâhtan ve taştan temizleyin.
+## Keskinliği korumak
 
-## Profesyonel bileme
+- **Kesme tahtası:** Ahşap ya da plastik. Cam, mermer ve porselen yüzey ağzı birkaç kesişte köreltir.
+- **Bulaşık makinesi değil, elde yıkama.** Makinede diğer eşyalara çarpan ağız körelir. Lavaboda bekletmek de hem ağza zarar verir hem köpüklü suda görünmediği için el keser; ayrıntısı [bulaşıkları elde yıkamanın doğru sırası](/bulasiklari-elde-yikamanin-dogru-sirasi/) yazısında.
+- **Hemen kurulayın.** Karbon çeliği bıçaklar nemli kalırsa kısa sürede pas lekesi tutar.
+- **Çekmecede başıboş bırakmayın.** Bıçaklık ya da mıknatıslı şerit hem ağzı hem parmakları korur.
 
-Değerli bıçaklarda, çentik oluşmuş ya da ucu kırılmış bıçaklarda profesyonel bir bileyiciye başvurmak en doğrusudur. Bıçak ağzındaki çentiklerin giderilmesi için kaba taşta uzun süre çalışmak gerekir ve yanlış yapıldığında bıçağın formu bozulabilir.
-
-## Hangi bıçaklar evde bilenmemeli?
-
-Seramik bıçaklar çok sert ve kırılgan olduğu için standart taş ve masatla bilenmez; özel elmas bileyiciler ya da üreticinin bileme hizmeti gerekir. Ekmek bıçağı gibi tırtıklı bıçaklarda her bir diş tek tek ince bir bileme çubuğuyla bilendiği için bu iş sabır ister. Tırtıklı bıçaklar zaten uzun süre keskin kaldığından çoğu evde yıllarca bilemeye gerek duyulmaz.
-
-## Bıçağı yıkama ve kurulama
-
-Bıçakları kullanımdan hemen sonra elde yıkayın ve kurulayın. Lavaboda diğer bulaşıklarla birlikte bekleyen bıçaklar hem ağzını kaybeder hem de suyun içinde görünmediği için yaralanmaya yol açar. Karbon çeliği bıçaklar nemli bırakıldığında kısa sürede pas lekesi tutar; bunları özellikle hemen kurulamak gerekir.
+Keskin bir bıçak, kör bir bıçaktan daha güvenlidir: daha az kuvvet gerektirir ve sebzenin üzerinden kayıp ele gelme ihtimali azalır.

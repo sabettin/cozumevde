@@ -116,6 +116,4 @@ Aidat dökümünde bu tür bir yatırım kalemi görürseniz yönetimden ayrınt
 
 Kiracı değiştiği dönemde, ev boşken petek temizliği ve kombi bakımı yaptırmak hem yeni kiracıyla çıkabilecek tartışmayı önler hem de evi "kullanıma elverişli" teslim ettiğinizi gösterir. Yapılan işin faturasını sözleşmeye ek olarak saklamak, ileride doğabilecek anlaşmazlıklarda işinizi kolaylaştırır.
 
-<!-- KENDİ CÜMLEN: Ev sahibi ile kiracının bu konuda nasıl anlaşabileceğine dair kendi görüşünü 1-2 cümleyle ekle. -->
-
 Temizlik yöntemlerini ve sürecin nasıl işlediğini görmek için [petek temizliği nasıl yapılır](/petek-temizligi-nasil-yapilir/) rehberine bakabilirsiniz.

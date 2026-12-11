@@ -6,7 +6,7 @@ description: >-
   paspasları zarar vermeden yıkama ve kurutma rehberi.
 category: temizlik
 date: '2026-12-09T18:00'
-updated: 2026-11-30
+updated: 2026-12-11
 draft: false
 image: /images/pexels-artbovich-6580219.jpg
 imageType: stok
@@ -34,65 +34,40 @@ faq:
       seçenektir.
 imageCredit: "Artbovich / Pexels"
 ---
-Banyo paspası ıslak ayaklar, su sıçramaları ve sürekli nem nedeniyle evdeki en hızlı kirlenen tekstillerden biridir. Düzenli yıkanmadığında kötü koku ve küf oluşabilir.
+Banyo paspasını yıkamadan önce ters çevirip tabanına bakın. **Kaymaz kauçuk ya da lateks tabanlı** bir paspas 30 derecede, hassas programda yıkanır ve asla kurutma makinesine girmez; sıcak suda tabanı çatlar, ufalanır ve parçaları makinenin filtresini tıkar. **Tabansız pamuklu** paspas ise havlularla birlikte 40-60 derecede rahatça yıkanabilir.
+
+## Paspasınıza göre yıkama
+
+| Paspas | Sıcaklık | Kurutma | Dikkat |
+| --- | --- | --- | --- |
+| Pamuklu, tabansız | 40-60 °C | Etiket izin veriyorsa düşük-orta ısıda makine | Havlularla birlikte yıkanabilir |
+| Kaymaz tabanlı (kauçuk, lateks) | 30 °C, hassas | Yalnızca asarak, taban yukarı | Sıcak su ve kurutma makinesi tabanı bozar |
+| Mikrofiber | 30-40 °C | Asarak | Yumuşatıcı kullanmayın |
+| Memory foam | 30 °C, hassas | Asarak, çok uzun sürer | Tamamen kurumadan yere sermeyin |
+| Diyatomit (taş) | Yıkanmaz | — | Emiciliği azalınca ince zımparayla hafifçe zımparalanır |
+
+Paspası makineye **tek başına** koymayın. Ağır ve ıslak paspas tamburda bir tarafa yığılır, makine sıkmada sallanır. Birkaç havluyla birlikte yıkamak dengeyi sağlar. Küçük paspaslar için çamaşır filesi işe yarar.
+
+**Yumuşatıcı** kullanmayın. Liflerin üzerinde ince bir tabaka bırakır ve paspas suyu emmez olur.
 
 ## Ne sıklıkla?
 
-Tek kişilik evlerde haftada ya da iki haftada bir, kalabalık evlerde haftada bir yıkamak uygundur. Her duştan sonra paspası küvet kenarına asarak kurutmak yıkama aralığını uzatır.
+Tek ya da iki kişilik evlerde iki haftada bir, kalabalık evlerde haftada bir yeterlidir. Asıl fark yaratan, yıkamalar arasında paspasın **kuru kalmasıdır**. Her duştan sonra paspası küvet kenarına ya da bir askıya asmak, yıkama aralığını belirgin şekilde uzatır.
 
-## Pamuklu paspaslar
+## Ekşi koku geçmiyorsa
 
-- Etikete göre genellikle 40–60 derecede yıkanabilir.
-- Havlularla birlikte yıkamak pratiktir.
-- Kurutma makinesine uygun olanlar düşük-orta ısıda kurutulabilir.
+Yıkandığı hâlde rutubet kokan bir paspas, uzun süre nemli kalmıştır ve kokunun kaynağı liflerin derinindedir. Yıkamadan önce bir leğen ılık suya yarım bardak beyaz sirke ekleyin ve paspası bir saat bekletin. Sonra normal şekilde yıkayın ve mümkünse açık havada kurutun. Kaymaz tabanlı paspaslarda güneşte birkaç saat yeterli; uzun süre güneş tabanı yıpratır.
 
-## Kaymaz (lateks/kauçuk) tabanlı paspaslar
+Beyaz pamuklu paspaslarda, etiket izin veriyorsa seyreltilmiş çamaşır suyu kullanılabilir. Renkli ya da tabanlı paspaslarda oksijenli ağartıcı daha güvenlidir. Ağartıcı simgelerini [çamaşır etiketindeki simgeler](/camasir-etiketindeki-simgeler-ne-anlama-geliyor/) yazısında anlattık.
 
-- Soğuk ya da ılık suda (30 derece) ve hassas programda yıkayın.
-- Sıcak su ve yüksek ısı kauçuk tabanın çatlamasına ve ufalanmasına neden olur.
-- Kurutma makinesine koymayın; asarak, taban yüzü havaya bakacak şekilde kurutun.
-- Taban ufalanmaya başladıysa paspası değiştirmek gerekir; dökülen parçalar makinenin filtresini tıkayabilir.
+## Paspasın altını unutmayın
 
-## Mikrofiber ve memory foam paspaslar
+Kaymaz taban, zemindeki nemi hapseder. Paspasın altında kalan fayans ve derzler hiç kurumadığı için banyonun en kirli yeri olabilir; derzlerde kararma ve küf burada başlar. Bazı kauçuk tabanlar uzun süre ıslak zeminde kalırsa fayansta sarımsı iz de bırakabilir. Paspası yıkadığınız gün altındaki zemini de deterjanlı suyla silin ve tamamen kurumasını bekleyin. Bu bölgedeki koku için [banyoda kötü koku](/banyoda-kotu-koku/) yazısına bakabilirsiniz.
 
-Genellikle düşük sıcaklıkta yıkanabilir; yumuşatıcı kullanmayın. Memory foam paspaslar çok su emdiği için kurumaları uzun sürer; iyice kuruduğundan emin olun.
+## Ne zaman değiştirmeli?
 
-## Diyatomit (taş) paspaslar
+- Kaymaz tabanı ufalanmaya ya da çatlamaya başladıysa. Bu paspas artık kaymayı önlemez; yaşlı ve çocuk olan evlerde bir güvenlik riskidir.
+- Yıkamaya rağmen kokusu geçmiyorsa.
+- Tüyleri incelmiş ve suyu emmiyorsa.
 
-Bu sert paspaslar suyu hızla emer ve yıkanmaz. Yüzeyi zamanla emiciliğini kaybederse üretici tarafından önerilen ince zımparayla hafifçe zımparalanabilir.
-
-## Kokuyu önlemek
-
-- Paspası her kullanımdan sonra yerden kaldırıp kurumaya bırakın.
-- Banyoyu havalandırın.
-- Paspasın altındaki zemini de düzenli olarak silin.
-
-## Gerekli malzemeler
-
-- Sıvı çamaşır deterjanı
-- Çamaşır filesi (küçük paspaslar için)
-- Beyaz sirke (koku için)
-- Askı ya da kurutmalık
-
-## Kötü kokan paspas
-
-Yıkamaya rağmen ekşi ya da rutubet kokusu geçmeyen paspaslar genellikle uzun süre nemli kalmıştır. Böyle bir paspası yıkamadan önce bir leğende ılık suya yarım bardak beyaz sirke ekleyerek bir saat bekletin. Ardından normal şekilde yıkayın ve mümkünse açık havada, güneş alan bir yerde kurutun. Kaymaz tabanlı paspaslarda güneşte uzun süre bırakmak tabanı yıpratabileceği için birkaç saat yeterlidir.
-
-## Paspasın altındaki zemin
-
-Paspasın altında kalan zemin hiç kurumadığı için banyonun en kirli noktalarından biri olabilir. Kaymaz tabanlar zeminde nemi hapsederek derz aralarında küf ve kararmaya yol açabilir. Paspası yıkadığınız gün altındaki zemini de deterjanlı suyla silin ve tamamen kurumasını bekleyin. Paspası her gün kısa bir süre kaldırıp zeminin havalanmasını sağlamak bu sorunu önler.
-
-## Doğru paspas seçimi
-
-Banyoda sık kullanılan paspaslar için çabuk kuruyan, makinede yıkanabilen ve tabanı çatlamayan modelleri tercih edin. Pamuklu paspaslar suyu iyi emer ama geç kurur; mikrofiber paspaslar hem emici hem de hızlı kuruyan bir alternatiftir. Çocuklar ve yaşlılar için kaymaz tabanlı modeller güvenlik açısından önemlidir, ancak tabanın düzenli kontrol edilmesi gerekir.
-
-## Sık yapılan hatalar
-
-- **Kaymaz tabanlı paspası sıcak suda yıkamak:** Taban çatlar ve dökülür.
-- **Paspası kurumadan yere sermek:** Koku ve küf oluşumunu hızlandırır.
-- **Yumuşatıcı kullanmak:** Paspasın su emme özelliği azalır.
-- **Paspası diğer çamaşırlarla aşırı doldurulmuş makinede yıkamak:** Paspas yeterince temizlenmez.
-
-## Paspası ne zaman değiştirmeli?
-
-Yıkamaya rağmen kokusu geçmeyen, tüyleri incelmiş, kenarları sökülmüş ya da kaymaz tabanı dökülmeye başlamış paspaslar değiştirilmelidir. Özellikle tabanı ufalanan paspaslar kaymayı önleme özelliğini kaybettiği için güvenlik riski oluşturur.
+Yeni paspas alırken çabuk kuruyan, makinede yıkanabilen modelleri seçin. Pamuklu paspas suyu iyi emer ama geç kurur; mikrofiber hem emer hem hızlı kurur. Banyoda düşme riskini azaltmanın diğer yolları için [banyoda kaymayı ve düşmeyi önlemenin yolları](/banyoda-kaymayi-ve-dusmeyi-onlemenin-yollari/) yazısına göz atabilirsiniz.
