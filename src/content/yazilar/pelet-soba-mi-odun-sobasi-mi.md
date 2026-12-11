@@ -13,6 +13,9 @@ category: tasarruf
 date: 2026-12-18T12:00
 draft: true
 imageType: stok
+image: /images/pelet-soba-mi-odun-sobasi-mi.jpg
+imageAlt: "Avuç içinde odun pelet"
+imageCredit: "Tom Bruton / Wikimedia Commons (kamu malı)"
 shortAnswer: >-
   Pelet soba otomatik, termostatlı ve temiz çalışır ama elektrik ister ve
   yakıtı odundan pahalıdır. Odun sobası elektriksiz çalışır, odun ucuz

@@ -13,8 +13,10 @@ seoDescription: >-
 category: bakim-onarim
 date: 2026-12-12T18:00
 draft: true
-imageAlt: Pelet sobasının yakınında duvara takılı karbonmonoksit dedektörü
 imageType: stok
+image: /images/pelet-soba-zehirler-mi.jpg
+imageAlt: "Oda içine kurulmuş siyah pelet soba"
+imageCredit: "Siriusplot / Wikimedia Commons (CC BY-SA 3.0)"
 shortAnswer: >-
   Doğru kurulmuş ve bakımlı bir pelet sobası güvenlidir, ama her yanma gibi
   pelet de karbonmonoksit üretir. Baca tıkalıysa, baca bağlantısı

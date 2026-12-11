@@ -13,6 +13,9 @@ category: bakim-onarim
 date: 2026-12-19T12:00
 draft: true
 imageType: stok
+image: /images/pelet-soba-neden-su-akitir.jpg
+imageAlt: "Pelet brülöründe yanan pelet"
+imageCredit: "H. Raab / Wikimedia Commons (CC BY-SA 3.0)"
 shortAnswer: >-
   Pelet sobanın su akıtması ya da terlemesi genellikle yoğuşmadır: dumandaki
   su buharı soğuk baca borusunda yoğunlaşır ve ek yerlerinden ya da T

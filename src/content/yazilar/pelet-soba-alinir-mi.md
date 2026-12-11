@@ -13,6 +13,9 @@ category: tasarruf
 date: 2026-12-17T18:00
 draft: true
 imageType: stok
+image: /images/pelet-soba-alinir-mi.jpg
+imageAlt: "Mağazada sergilenen pelet ve odun sobaları"
+imageCredit: "李夏天 / Wikimedia Commons (CC BY-SA 4.0)"
 shortAnswer: >-
   Pelet soba; doğalgazı olmayan, odun ve kömürle uğraşmak istemeyen, salonu
   ve çevresini otomatik, termostatlı ve temiz bir şekilde ısıtmak isteyenler

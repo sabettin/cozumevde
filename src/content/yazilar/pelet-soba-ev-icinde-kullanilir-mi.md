@@ -13,6 +13,9 @@ category: bakim-onarim
 date: 2026-12-16T12:00
 draft: true
 imageType: stok
+image: /images/pelet-soba-ev-icinde-kullanilir-mi.jpg
+imageAlt: "Ev içinde çalışan dikey pelet soba"
+imageCredit: "Scheggia.agm / Wikimedia Commons (kamu malı)"
 shortAnswer: >-
   Evet. Ev tipi pelet sobası, kendi bacasına sızdırmaz şekilde bağlandığında
   ev içinde güvenle kullanılır. Yatak odasında, banyoda ve küçük, kapalı

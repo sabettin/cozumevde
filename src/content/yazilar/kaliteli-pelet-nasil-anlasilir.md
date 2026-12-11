@@ -13,6 +13,9 @@ category: bakim-onarim
 date: 2026-12-15T18:00
 draft: true
 imageType: stok
+image: /images/kaliteli-pelet-nasil-anlasilir.jpg
+imageAlt: "Yakından çekilmiş odun pelet taneleri"
+imageCredit: "D-Kuru / Wikimedia Commons (CC BY-SA 3.0 AT)"
 shortAnswer: >-
   Kaliteli pelet parlak ve pürüzsüz yüzeyli, sert, aynı çapta ve benzer
   uzunluktadır; çuvalın dibinde az toz bulunur ve odun kokusu verir. Çuvalda

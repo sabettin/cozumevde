@@ -13,6 +13,9 @@ category: bakim-onarim
 date: 2026-12-14T18:00
 draft: true
 imageType: stok
+image: /images/pelet-soba-bacasi-nasil-olmali.jpg
+imageAlt: "Paslanmaz baca borusuna bağlanmış pelet kazanı"
+imageCredit: "Geneva2106 / Wikimedia Commons (CC BY-SA 4.0)"
 shortAnswer: >-
   Pelet sobası mutlaka bacaya bağlanmalıdır; bacasız kullanılamaz. Baca
   borusu sobanın çıkış çapında (çoğunlukla 80 mm) ve sızdırmaz contalı

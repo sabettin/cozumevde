@@ -13,6 +13,9 @@ category: bakim-onarim
 date: 2026-12-16T18:00
 draft: true
 imageType: stok
+image: /images/pelet-soba-kurulumu-nasil-yapilir.jpg
+imageAlt: "Şömine boşluğuna yerleştirilmiş pelet soba"
+imageCredit: "Antonio Mette / Wikimedia Commons (CC BY-SA 4.0)"
 shortAnswer: >-
   Pelet soba kurulumu; sobanın yerinin seçilmesi, yanıcı eşyalardan ve
   duvardan yeterli uzaklıkta yanmaz bir zemine konması, kendi bacasına

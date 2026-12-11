@@ -14,6 +14,9 @@ category: bakim-onarim
 date: 2026-12-12T12:00
 draft: true
 imageType: stok
+image: /images/pelet-soba-neden-duman-yapar.jpg
+imageAlt: "Pelet sobanın kül birikmiş yanma potası ve içindeki pelet"
+imageCredit: "Hustvedt / Wikimedia Commons (CC BY-SA 3.0)"
 shortAnswer: >-
   Pelet soba ateşleme sırasında ilk 5-10 dakika biraz beyaz duman çıkarabilir,
   bu normaldir. Bunun dışında duman, is ya da tütme varsa sebep çoğunlukla

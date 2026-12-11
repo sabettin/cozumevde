@@ -13,6 +13,9 @@ category: duzen-depolama
 date: 2026-12-18T18:00
 draft: true
 imageType: stok
+image: /images/pelet-nasil-saklanir.jpg
+imageAlt: "Depoda yığılmış odun pelet"
+imageCredit: "Ralph Oesker / Wikimedia Commons (CC BY-SA 4.0)"
 shortAnswer: >-
   Pelet kuru, havadar ve kapalı bir yerde, çuvalları yırtılmadan, yerden
   yükseltilmiş bir palet üzerinde ve duvara değmeyecek şekilde saklanmalıdır.

@@ -13,6 +13,9 @@ category: bakim-onarim
 date: 2026-12-13T18:00
 draft: true
 imageType: stok
+image: /images/pelet-soba-neden-soner.jpg
+imageAlt: "Pelet soba yanma odasında küçük alev"
+imageCredit: "Christophe.Finot / Wikimedia Commons (CC BY-SA 3.0)"
 shortAnswer: >-
   Pelet soba yanarken sönüyorsa en sık sebepler külle dolan yanma potası,
   haznede biten ya da köprü yapan pelet, tıkalı baca ve aşırı ısınmada atan

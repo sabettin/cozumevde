@@ -14,6 +14,9 @@ category: bakim-onarim
 date: 2026-12-13T12:00
 draft: true
 imageType: stok
+image: /images/pelet-soba-yanmiyor-ne-yapmali.jpg
+imageAlt: "Pelet soba camının arkasında zayıf yanan köz"
+imageCredit: "Siriusplot / Wikimedia Commons (CC BY-SA 3.0)"
 shortAnswer: >-
   Pelet soba yanmıyorsa en sık sebep külle dolmuş yanma potasıdır; ardından
   boş ya da köprü yapmış hazne, nemli pelet ve arızalı ateşleme rezistansı

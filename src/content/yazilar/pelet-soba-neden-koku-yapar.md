@@ -13,6 +13,9 @@ category: bakim-onarim
 date: 2026-12-17T12:00
 draft: true
 imageType: stok
+image: /images/pelet-soba-neden-koku-yapar.jpg
+imageAlt: "Pelet soba yanma odasında yükselen alev"
+imageCredit: "Argentieri.Andrea / Wikimedia Commons (CC BY 4.0)"
 shortAnswer: >-
   Düzgün kurulmuş ve bakımlı bir pelet sobası odada koku yapmaz. Yeni sobada
   ilk birkaç yakmada boya kokusu, sezon başında ise üzerindeki tozun yanma

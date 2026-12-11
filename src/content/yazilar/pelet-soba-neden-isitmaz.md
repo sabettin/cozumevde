@@ -13,6 +13,9 @@ category: bakim-onarim
 date: 2026-12-14T12:00
 draft: true
 imageType: stok
+image: /images/pelet-soba-neden-isitmaz.jpg
+imageAlt: "Siyah gövdeli pelet soba"
+imageCredit: "Hustvedt / Wikimedia Commons (CC BY-SA 3.0)"
 shortAnswer: >-
   Pelet soba yanıyor ama ısıtmıyorsa en sık sebepler kirlenmiş eşanjör
   (ısıyı odaya veren borular), odaya göre gücü düşük soba, termostatın sobayı

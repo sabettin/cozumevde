@@ -13,6 +13,9 @@ category: bakim-onarim
 date: 2026-12-15T12:00
 draft: true
 imageType: stok
+image: /images/pelet-soba-ayari-nasil-yapilir.jpg
+imageAlt: "Pelet soba potasında yanan alev"
+imageCredit: "Christophe.Finot / Wikimedia Commons (CC BY-SA 3.0)"
 shortAnswer: >-
   Pelet sobada önce güç kademesini ve termostat sıcaklığını ayarlayın; soba
   gerisini kendisi yönetir. Alev uzun, koyu kırmızı ve isliyse yakıt fazla ya
