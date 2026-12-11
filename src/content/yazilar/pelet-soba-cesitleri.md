@@ -1,5 +1,7 @@
 ---
-title: "Pelet Soba Çeşitleri: Otomatik, Manuel, Kalorifer Kazanlı ve Kuzineli Arasındaki Farklar"
+title: >-
+  Pelet Soba Çeşitleri: Otomatik, Manuel, Kalorifer Kazanlı ve Kuzineli
+  Arasındaki Farklar
 slug: pelet-soba-cesitleri
 description: >-
   Pelet soba çeşitleri nelerdir? Otomatik ve manuel pelet sobası, kanallı,
@@ -11,29 +13,33 @@ seoDescription: >-
   sobaları: nasıl çalışır, elektrik ister mi, kaç odayı ısıtır, hangisi size
   uygun.
 category: bakim-onarim
-date: '2026-12-10T12:00'
+date: 2026-12-10T12:00
+updated: 2026-12-11
 draft: false
+image: /images/03peletsoba.jpg
 imageAlt: Farklı tipte pelet sobaları yan yana
 imageType: stok
 shortAnswer: >-
   Pelet sobaları besleme ve ateşleme şekline göre otomatik ve manuel olarak
   ikiye ayrılır. Otomatik sobalar elektrikle çalışır, kendi yanar ve söner,
-  termostatla ısıyı ayarlar. Manuel sobalar ucuzdur ve çoğu elektrik
-  istemez, ama elle yakılır. Isıyı nereye verdiğine göre de sıcak hava
-  üflemeli, kanallı (diğer odalara hava gönderen) ve kalorifer kazanlı
-  (petekleri ısıtan) modeller vardır.
+  termostatla ısıyı ayarlar. Manuel sobalar ucuzdur ve çoğu elektrik istemez,
+  ama elle yakılır. Isıyı nereye verdiğine göre de sıcak hava üflemeli, kanallı
+  (diğer odalara hava gönderen) ve kalorifer kazanlı (petekleri ısıtan) modeller
+  vardır.
+featured: true
+popular: true
 faq:
   - q: En iyi pelet soba çeşidi hangisi?
     a: >-
-      Tek bir salonu ısıtacaksanız termostatlı otomatik üflemeli soba en
-      pratik seçimdir. Birkaç odayı ısıtmak istiyorsanız kanallı, evde petek
-      tesisatı varsa kalorifer kazanlı model daha uygundur. Elektriğin sık
-      kesildiği yerlerde manuel soba avantajlıdır.
+      Tek bir salonu ısıtacaksanız termostatlı otomatik üflemeli soba en pratik
+      seçimdir. Birkaç odayı ısıtmak istiyorsanız kanallı, evde petek tesisatı
+      varsa kalorifer kazanlı model daha uygundur. Elektriğin sık kesildiği
+      yerlerde manuel soba avantajlıdır.
   - q: Manuel pelet soba elektrik ister mi?
     a: >-
       Çoğu manuel pelet sobası elektriksiz çalışır; pelet hazneden yerçekimiyle
-      potaya iner. Fanlı manuel modeller ise yalnızca sıcak hava üflemek için
-      az miktarda elektrik kullanır.
+      potaya iner. Fanlı manuel modeller ise yalnızca sıcak hava üflemek için az
+      miktarda elektrik kullanır.
   - q: Kalorifer kazanlı pelet soba petekleri ısıtır mı?
     a: >-
       Evet. Su ceketli bu modeller, içinden geçen suyu ısıtıp kalorifer
@@ -42,7 +48,7 @@ faq:
 ---
 "Pelet sobası" adı altında birbirinden çok farklı cihazlar satılıyor. Bir kısmı kombi gibi kendi yanıp sönerken, bir kısmı klasik soba gibi elle yakılıyor. Bazıları yalnızca bulunduğu odayı ısıtırken bazıları evin peteklerine sıcak su gönderiyor. Doğru sobayı seçmek için önce bu farkları bilmek gerekiyor.
 
-<!-- KENDİ CÜMLEN: Hangi tip sobayı kullandığını ya da neden seçtiğini 1-2 cümleyle ekle. -->
+Evlerden ziyade dükkanlarda gördüğümüz bu soba tek bir nokta için ciddi bir ısınma gücü sağlıyor. Aşağıda listeyi inceleyerek kendinize en uygun olan pelet soba tipini seçebilirsiniz. 
 
 ## 1. Besleme ve ateşlemeye göre
 
@@ -90,7 +96,7 @@ Isıyı gövdesinden ışıma yoluyla verir. Sessizdir, ama odayı daha yavaş �
 ## Hangi ev için hangisi?
 
 | Durum | Uygun tip |
-|---|---|
+| ------------------------------------------- | ------------------------------------ |
 | Tek bir salonu ısıtacağım, elektrik düzenli | Otomatik, üflemeli, termostatlı |
 | 2-3 odayı ısıtmak istiyorum | Kanallı otomatik soba |
 | Evde petek tesisatı var, doğalgaz yok | Kalorifer kazanlı (hidro) pelet soba |
