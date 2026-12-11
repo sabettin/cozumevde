@@ -11,7 +11,7 @@ seoDescription: >-
   kontrol edin. Ateşleme hatası, rezistans arızası ve güvenlik termostatı için
   çözümler.
 category: bakim-onarim
-date: 2026-12-12T15:00
+date: 2026-12-13T12:00
 draft: true
 imageType: stok
 shortAnswer: >-

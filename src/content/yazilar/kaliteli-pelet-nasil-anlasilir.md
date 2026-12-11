@@ -10,7 +10,7 @@ seoDescription: >-
   İyi pelet parlak, sert, aynı boyda, az tozlu ve odun kokuludur; az kül
   bırakır. ENplus A1 belgesi, nem ve kül oranı, su testi ve diğer kontroller.
 category: bakim-onarim
-date: 2026-12-13T18:00
+date: 2026-12-15T18:00
 draft: true
 imageType: stok
 shortAnswer: >-

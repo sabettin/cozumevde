@@ -10,7 +10,7 @@ seoDescription: >-
   Pelet sobadan ya da baca ek yerlerinden su gelmesi yoğuşmadır. Sebebi nemli
   pelet, yalıtımsız baca ve düşük kademede uzun çalışmadır. Çözüm yolları.
 category: bakim-onarim
-date: 2026-12-15T15:00
+date: 2026-12-19T12:00
 draft: true
 imageType: stok
 shortAnswer: >-

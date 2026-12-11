@@ -10,7 +10,7 @@ seoDescription: >-
   Ev tipi pelet sobası bacaya bağlandığında evde güvenle kullanılır; yatak
   odası ve bacasız kullanım uygun değildir. Yasal durum ve güvenlik kuralları.
 category: bakim-onarim
-date: 2026-12-13T21:00
+date: 2026-12-16T12:00
 draft: true
 imageType: stok
 shortAnswer: >-

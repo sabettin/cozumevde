@@ -10,7 +10,7 @@ seoDescription: >-
   Pelet soba yanarken sönüyorsa sebep çoğunlukla dolan pota, helezona gelmeyen
   pelet ya da tıkalı bacadır. Oda ısınınca sönmesi ise normal olabilir.
 category: bakim-onarim
-date: 2026-12-12T18:00
+date: 2026-12-13T18:00
 draft: true
 imageType: stok
 shortAnswer: >-

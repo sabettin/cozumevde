@@ -10,7 +10,7 @@ seoDescription: >-
   Pelet kuru, havadar ve yerden yüksek bir yerde, çuvalları yırtılmadan
   saklanmalıdır. Dışarıda depolama, yaz saklaması ve nem almış pelet belirtileri.
 category: duzen-depolama
-date: 2026-12-15T12:00
+date: 2026-12-18T18:00
 draft: true
 imageType: stok
 shortAnswer: >-

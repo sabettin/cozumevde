@@ -10,7 +10,7 @@ seoDescription: >-
   Pelet sobada doğru alev canlı sarı-turuncudur. Güç kademesi, termostat, yakıt
   besleme ve fan ayarıyla sobayı verimli ve isliksiz yakmanın yolu.
 category: bakim-onarim
-date: 2026-12-13T15:00
+date: 2026-12-15T12:00
 draft: true
 imageType: stok
 shortAnswer: >-

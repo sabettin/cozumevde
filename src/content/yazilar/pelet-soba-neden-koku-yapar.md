@@ -10,7 +10,7 @@ seoDescription: >-
   Yeni pelet sobanın boya kokusu normaldir ve birkaç yakmada geçer. Duman ya da
   yanık kokusu ise sızıntı işaretidir. Koku türüne göre sebep ve çözüm.
 category: bakim-onarim
-date: 2026-12-14T15:00
+date: 2026-12-17T12:00
 draft: true
 imageType: stok
 shortAnswer: >-

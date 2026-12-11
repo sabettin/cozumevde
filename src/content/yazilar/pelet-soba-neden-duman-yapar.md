@@ -11,7 +11,7 @@ seoDescription: >-
   nemli pelet, kirli pota veya tıkalı bacadır. Duman rengine göre teşhis ve
   çözüm.
 category: bakim-onarim
-date: 2026-12-11T21:00
+date: 2026-12-12T12:00
 draft: true
 imageType: stok
 shortAnswer: >-

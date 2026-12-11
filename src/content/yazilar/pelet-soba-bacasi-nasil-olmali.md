@@ -10,7 +10,7 @@ seoDescription: >-
   Pelet sobası bacasız kullanılmaz. Baca borusu çapı, yatay uzunluk, dirsek
   sayısı, T parçası, duvardan çıkış ve şapka için doğru bağlantı kuralları.
 category: bakim-onarim
-date: 2026-12-13T12:00
+date: 2026-12-14T18:00
 draft: true
 imageType: stok
 shortAnswer: >-

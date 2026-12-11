@@ -10,7 +10,7 @@ seoDescription: >-
   Pelet soba doğalgazın olmadığı evlerde mantıklı bir seçimdir ama elektrik,
   bakım ve yakıt maliyeti gerektirir. Artı ve eksileriyle tarafsız bir rehber.
 category: tasarruf
-date: 2026-12-14T18:00
+date: 2026-12-17T18:00
 draft: true
 imageType: stok
 shortAnswer: >-

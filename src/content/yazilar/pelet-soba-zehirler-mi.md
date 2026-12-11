@@ -11,7 +11,7 @@ seoDescription: >-
   bozuk conta riski artırır. Belirtiler, acil durumda yapılacaklar ve
   dedektör.
 category: bakim-onarim
-date: 2026-12-12T12:00
+date: 2026-12-12T18:00
 draft: true
 imageAlt: Pelet sobasının yakınında duvara takılı karbonmonoksit dedektörü
 imageType: stok
