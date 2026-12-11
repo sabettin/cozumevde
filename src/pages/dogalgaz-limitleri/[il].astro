@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import DogalgazHesap from '../../components/DogalgazHesap.astro';
-import { ILLER, KAYNAKLAR, KADEME_FIYAT, TUKETICI_FIYAT, DAGITIM, LIMIT_GUNCELLEME, type IlLimit } from '../../data/dogalgaz-limit';
+import { ILLER, KAYNAKLAR, KADEME_FIYAT, TUKETICI_FIYAT, DAGITIM, DAGITIM_DIGER, LIMIT_GUNCELLEME, type IlLimit } from '../../data/dogalgaz-limit';
 import { tr, gunluk, ornek, AYLAR, ek } from '../../data/dogalgaz-yardim';
 import { SITE } from '../../data/site';
 import { trDate } from '../../data/posts';
@@ -29,6 +29,8 @@ const o = ornek(ara);
 const ilde = ek(i.il, 'de'), ile = ek(i.il, 'e');
 const yil = i.aylik.reduce((a, b) => a + b, 0);
 const dag = DAGITIM[i.slug];
+const dagDiger = DAGITIM_DIGER[i.slug];
+const edevlet = `https://www.turkiye.gov.tr/${i.slug}-dogal-gaz-sirketleri`;
 const ilin = ek(i.il, 'in');
 const tAlt = o.alt * TUKETICI_FIYAT.k1, tUst = o.ust * TUKETICI_FIYAT.k2;
 const baseTitle = `${i.il} Doğalgaz Limiti ve Kademeleri Aralık 2026 | Limiti Aştım mı? Hesapla`;
@@ -118,7 +120,11 @@ const schema = [
 
 <h2>{i.il} doğalgaz metreküp fiyatı 2026 ve faturaya yansıyan tutar</h2>
 <p>Vergiler ve sistem kullanım bedeli dahil edildiğinde konutlarda faturaya yansıyan ortalama metreküp fiyatı <strong>Kademe-1'de yaklaşık {tr(TUKETICI_FIYAT.k1)} TL</strong>, <strong>Kademe-2'de yaklaşık {tr(TUKETICI_FIYAT.k2)} TL</strong>. Bu fiyatlarla {ilde} Aralık'ta {o.alt} m³ kullanan bir hanenin gaz bedeli yaklaşık <strong>{tr(tAlt, 0)} TL</strong>, limiti aşıp {o.ust} m³ kullanan hanenin ise yaklaşık <strong>{tr(tUst, 0)} TL</strong> olur.</p>
-<p>{dag ? <>{ilde} doğalgaz dağıtımını <strong>{dag}</strong> yapar. </> : null}Sistem kullanım bedeli dağıtım şirketine göre değiştiği için birim fiyat illere göre birkaç lira farklı olabilir; kendi fiyatınızı faturanızdaki birim fiyat satırından ya da dağıtım şirketinizin mobil uygulamasından görebilirsiniz. Limit ise ilçeye göre değişmez: {ilin} tüm ilçelerinde aynı kademe sınırı uygulanır.</p>
+<p>Sistem kullanım bedeli dağıtım şirketine göre değiştiği için birim fiyat illere göre birkaç lira farklı olabilir; kendi fiyatınızı faturanızdaki birim fiyat satırından ya da dağıtım şirketinizin mobil uygulamasından görebilirsiniz. Limit ise ilçeye göre değişmez: {ilin} tüm ilçelerinde aynı kademe sınırı uygulanır.</p>
+
+<h2>{i.il} doğalgaz dağıtım şirketi</h2>
+<p>{ilin} merkezinde doğalgaz dağıtımını <strong>{dag}</strong> yapar.{dagDiger ? <> İlin bazı ilçelerinde ise <strong>{dagDiger}</strong> görevlidir.</> : <> İlçelerin bir kısmında farklı bir dağıtım şirketi görevli olabilir.</>} Abonelik, sayaç okuma, fatura itirazı ve sistem kullanım bedeli bu şirketin sorumluluğundadır; kademe limitini ise il bazında BOTAŞ belirler, dağıtım şirketi değiştiremez.</p>
+<p>{ilde} hangi şirketlerin hizmet verdiğini ve abonelik, fatura sorgulama gibi işlemleri e-Devlet'in <a href={edevlet} target="_blank" rel="noopener">{i.il} doğal gaz şirketleri</a> sayfasından görebilirsiniz. Gaz kokusu ve kaçak gibi acil durumlarda tüm illerde <strong>187 Doğalgaz Acil</strong> hattı aranır.</p>
 
 <h2>Fatura dönemi iki aya yayılırsa</h2>
 <p>Sayaç okuma tarihleri genellikle ay başına denk gelmez. Örneğin 15 Kasım – 15 Aralık dönemini kapsayan bir faturada Kasım'ın 15 günü için limit {tr(gKas)} × 15 = {tr(gKas * 15)} Sm³, Aralık'ın 15 günü için {tr(gAra)} × 15 = {tr(gAra * 15)} Sm³ olarak hesaplanır. Her ay kendi limitiyle ayrı ayrı karşılaştırılır; birinde limit aşılırsa yalnızca o ayın tüketimi Kademe-2'den faturalanır.</p>
