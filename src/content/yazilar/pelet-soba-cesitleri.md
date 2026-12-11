@@ -35,20 +35,18 @@ faq:
       seçimdir. Birkaç odayı ısıtmak istiyorsanız kanallı, evde petek tesisatı
       varsa kalorifer kazanlı model daha uygundur. Elektriğin sık kesildiği
       yerlerde manuel soba avantajlıdır.
-  - q: Manuel pelet soba elektrik ister mi?
+  - q: Pelet soba bacasız kullanılır mı?
     a: >-
-      Çoğu manuel pelet sobası elektriksiz çalışır; pelet hazneden yerçekimiyle
-      potaya iner. Fanlı manuel modeller ise yalnızca sıcak hava üflemek için az
-      miktarda elektrik kullanır.
+      Hayır. Ev içinde kullanılan her pelet sobası bacaya bağlanmalıdır. Bacasız
+      kullanımda duman ve karbonmonoksit doğrudan odaya yayılır. Bacasız satılan
+      kamp tipi sobalar yalnızca açık havada kullanılır.
   - q: Kalorifer kazanlı pelet soba petekleri ısıtır mı?
     a: >-
       Evet. Su ceketli bu modeller, içinden geçen suyu ısıtıp kalorifer
       tesisatına gönderir; böylece petekli bir evin tamamını ısıtabilir. Bunun
       için tesisata bağlantı ve sirkülasyon pompası gerekir.
 ---
-"Pelet sobası" adı altında birbirinden çok farklı cihazlar satılıyor. Bir kısmı kombi gibi kendi yanıp sönerken, bir kısmı klasik soba gibi elle yakılıyor. Bazıları yalnızca bulunduğu odayı ısıtırken bazıları evin peteklerine sıcak su gönderiyor. Doğru sobayı seçmek için önce bu farkları bilmek gerekiyor.
-
-Evlerden ziyade dükkanlarda gördüğümüz bu soba tek bir nokta için ciddi bir ısınma gücü sağlıyor. Aşağıda listeyi inceleyerek kendinize en uygun olan pelet soba tipini seçebilirsiniz. 
+"Pelet sobası" adı altında birbirinden çok farklı cihazlar satılıyor. Bir kısmı kombi gibi kendi yanıp sönerken, bir kısmı klasik soba gibi elle yakılıyor. Bazıları yalnızca bulunduğu odayı ısıtırken bazıları evin peteklerine sıcak su gönderiyor. Doğru sobayı seçmek için önce bu farkları bilmek gerekiyor. Aşağıda listeyi inceleyerek kendinize en uygun olan pelet soba tipini seçebilirsiniz.
 
 ## 1. Besleme ve ateşlemeye göre
 
@@ -65,6 +63,8 @@ Pelet üstteki ya da arkadaki hazneden **yerçekimiyle** potaya iner ya da elle 
 
 - **Artısı:** Ucuzdur, çoğu elektrik istemez, kesintide de yanar.
 - **Eksisi:** Isıyı ayarlamak zordur, termostat yoktur. Gözetim ister, gece bırakmak daha risklidir.
+
+Evlerden ziyade dükkanlarda gördüğümüz bu soba tek bir nokta için ciddi bir ısınma gücü sağlıyor.
 
 Her iki tipi yakmanın adımları için [pelet soba nasıl yakılır](/pelet-soba-nasil-yakilir/) yazısına bakabilirsiniz.
 

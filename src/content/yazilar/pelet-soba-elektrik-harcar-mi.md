@@ -36,11 +36,11 @@ faq:
       sırasındaki değeri karşılamalı. Teknik föyde yazan değerin en az iki katı
       güçte, tam sinüs çıkışlı bir UPS seçin. Kesintide sobayı UPS üzerinden
       kumandayla kapatmak en güvenli yoldur.
-  - q: Pelet soba elektrik faturasını çok artırır mı?
+  - q: Pelet soba jeneratörle çalışır mı?
     a: >-
-      Hayır. Ayda 20-25 kWh, ortalama bir evin aylık elektrik tüketiminin
-      yaklaşık onda biri kadardır. Sobayı gün içinde sık sık kapatıp açmak ise
-      her ateşlemede rezistans çalıştığı için tüketimi artırır.
+      Çalışır, ama jeneratörün çıkışı temiz olmalı. Sıradan jeneratörlerdeki
+      voltaj dalgalanması sobanın elektronik kartına zarar verebilir. İnverterli
+      (tam sinüs çıkışlı) bir jeneratör ya da arada bir UPS kullanın.
 ---
 Pelet sobası alırken akla gelen sorulardan biri de elektrik faturası. Kısa cevap: otomatik pelet sobası elektrik harcar, ama sanıldığı kadar değil. Asıl yük peletin kendisinde. Aşağıda sobanın nerede ne kadar elektrik çektiğini ve aylık hesabı bulacaksınız.
 
@@ -55,7 +55,7 @@ Otomatik pelet sobasında elektrikle çalışan dört parça var:
 3. **Ortam fanı:** Isınan havayı odaya üfler. Fansız modellerde yoktur.
 4. **Helezon motoru ve elektronik kart:** Peleti potaya taşıyan küçük motor ve kumanda.
 
-Çalışma sırasında bu parçaların toplamı modele göre **20-100 W** arasındadır. Örneğin bir Avrupa üreticisinin kılavuzunda sobanın çalışırken ortalama 20 W, ateşlemede yaklaşık 150 W çektiği yazıyor. Türkiye'de satılan üflemeli modellerde çalışma değeri genellikle 50-80 W civarında. Sobanızın kesin değerini teknik föyde ya da arkadaki etikette bulabilirsiniz.
+Çalışma sırasında bu parçaların toplamı modele göre **20-100 W** arasındadır. Fansız ve küçük modeller bu aralığın alt ucunda, güçlü ortam fanı olan üflemeli modeller üst ucundadır. Sobanızın kesin değerini teknik föyde ya da arkadaki etikette bulabilirsiniz.
 
 ## Ayda kaç kWh, kaç TL?
 

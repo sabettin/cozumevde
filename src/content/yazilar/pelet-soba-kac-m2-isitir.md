@@ -26,10 +26,12 @@ shortAnswer: >-
 featured: true
 popular: true
 faq:
-  - q: 8 kW pelet soba kaç m² ısıtır?
+  - q: Tavanı yüksek evde hesap nasıl değişir?
     a: >-
-      İyi yalıtımlı bir evde yaklaşık 130 m², orta yalıtımlıda 90 m², yalıtımsız
-      evde 65-70 m² ısıtır. Soğuk illerde bu alanlar yüzde 20-30 küçülür.
+      Tablodaki değerler 2,5-2,7 metre tavan içindir. Tavan 3 metre ve üstündeyse
+      ısıtılacak hava hacmi büyür; gereken gücü yaklaşık yüzde 15-20 artırın.
+      Sıcak hava yukarıda toplandığı için tavan vantilatörünü düşük devirde
+      çalıştırmak da ısının aşağı inmesine yardım eder.
   - q: 100 m² ev için kaç kW pelet soba gerekir?
     a: >-
       Orta yalıtımlı 100 m² bir ev için yaklaşık 9 kW, iyi yalıtımlı ev için 6
@@ -47,7 +49,7 @@ Ev büyükse eğer küçük soba evinizi yeterince ısıtamaz ayrıca sürekli �
 
 ## Metrekare başına ne kadar ısı gerekir?
 
-Tavan yüksekliği 2,5-2,7 metre olan bir evde kabaca:
+Tavan yüksekliği 2,5-2,7 metre olan bir evde ısıtma ustalarının kullandığı pratik değerler şöyledir. Bunlar kesin hesap değil, başlangıç noktasıdır; büyük ve çok katlı evlerde bir tesisat mühendisinin ısı kaybı hesabı daha doğru sonuç verir.
 
 | Evin durumu | m² başına ısı ihtiyacı |
 | ------------------------------------- | ---------------------- |

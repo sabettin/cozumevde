@@ -37,12 +37,11 @@ faq:
       Kömürün cinsine ve fiyatına göre değişir. Pelet daha temiz yanar, külü çok
       daha azdır ve otomatik sobada elle uğraş gerektirmez. Maliyeti
       karşılaştırmak için kömürün ton fiyatını ve ısıl değerini bilmek gerekir.
-  - q: Doğalgaz zamlanırsa hesap değişir mi?
+  - q: Klima gerçekten en ucuz yöntem mi?
     a: >-
-      Değişir. Pelet 1 kWh ısıda yaklaşık 3,8 TL tutuyor; doğalgazın Kademe-1
-      fiyatının iki katına çıkması gerekir ki pelet öne geçsin. Fiyatlar
-      değiştiğinde hesaplama aracına güncel rakamları girerek yeniden
-      karşılaştırabilirsiniz.
+      Ilıman havada evet. İnverter klima harcadığı her 1 kWh elektrikle 3 kWh
+      civarı ısı verir. Ancak dış hava sıfırın altına indikçe bu oran düşer;
+      çok soğuk illerde ve dondurucu gecelerde avantajı azalır.
 ---
 Pelet satıcılarının sitelerinde "pelet en ekonomik yakıt" cümlesini sık görürsünüz. Avrupa için bu çoğu zaman doğru. Ama Türkiye'de doğalgaz devlet desteğiyle sunulduğu için tablo farklı. Aşağıda Aralık 2026 fiyatlarıyla, hiçbir yakıtı kayırmadan, aynı ısının kaça mal olduğunu hesapladık.
 

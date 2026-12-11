@@ -36,21 +36,29 @@ faq:
       Hayır. Çamaşır suyu ve tuz ruhu gibi maddeler cam kenarındaki contaya ve
       boyaya zarar verir, ısınınca da kötü koku yapar. Kül ve nemli kâğıt ya da
       soba camı için üretilmiş temizleyiciler kullanın.
-  - q: Pelet soba camı neden sarı veya kahverengi oluyor?
+  - q: Pelet soba camı çatladı, kullanılabilir mi?
     a: >-
-      Sarı-kahverengi tabaka genellikle nemli peletin ya da düşük sıcaklıkta
-      yanmanın bıraktığı katran ve reçine birikintisidir. Kuru pelet kullanmak
-      ve sobayı bir süre orta-yüksek kademede yakmak bu tabakanın oluşmasını
-      azaltır.
+      Hayır. Çatlak camdan duman ve karbonmonoksit odaya sızabilir, cam ısıyla
+      aniden kırılabilir. Sobayı kapatın ve camı yalnızca sobanıza uygun ısıya
+      dayanıklı seramik camla, servis aracılığıyla değiştirin.
 ---
-Pelet sobasının en güzel tarafı alevi izlemek. Ama birkaç gün içinde cam kahverengiye, sonra siyaha dönünce bu keyif kaçıyor. Camın kararması çoğu zaman sobanın bir şeylerin yolunda gitmediğini söyleme şekli. Önce nedeni bulmak, sonra temizlemek gerekiyor.
+Pelet soba camının ne kadar sürede ve hangi renge döndüğü, sorunun kaynağını büyük ölçüde söyler. Haftada bir hafif grileşen cam normaldir. Bir günde kahverengi ya da siyah olan cam ise temizlikle değil, yanmayla ilgili bir sorun olduğunu gösterir.
 
 Gerek kullanılan yakıt, gerekse kullanım şekli camın kararmasının başlıca nedenleri arasında gelmektedir. Kalitesiz veya ısı değeri düşük olan yakıtlar kullanıyorsanız camdaki kararmanın en önemli sebepleri bunlar olabilir.
 
+## Camın rengine bakın
+
+| Cam nasıl görünüyor? | En olası neden |
+| --- | --- |
+| Birkaç günde hafif gri, toz gibi | Normal; haftalık silmek yeterli |
+| Sarı-kahverengi, yapışkan tabaka | Nemli pelet ya da kısık kademede yanma |
+| Bir günde koyu siyah is | Kirli pota, tıkalı baca ya da hava ayarı |
+| Yalnızca bir köşede ya da kenarda kararma | Kapak contasından hava sızıyor |
+
 ## Pelet soba camını karartan 6 neden
 
-1. **Nemli pelet:** Kaliteli pelette nem %10'un altındadır. Rutubetli yerde bekleyen pelet nem çeker, yanarken buhar ve katran çıkarır. Cam önce sarı-kahverengi, sonra siyah olur. Elinizle kırdığınızda kolay ufalanan, parlaklığını yitirmiş pelet nem almış demektir.
-2. **Kalitesiz pelet:** Kül ve kabuk oranı yüksek pelet daha fazla is yapar. Çuvalda ENplus A1 ya da A1 sınıfı ibaresi arayın. Kaliteli peletin külü %0,7'nin altındadır.
+1. **Nemli pelet:** ENplus A1 sertifikalı pelette nem en fazla %10'dur. Rutubetli yerde bekleyen pelet nem çeker, yanarken buhar ve katran çıkarır. Cam önce sarı-kahverengi, sonra siyah olur. Elinizle kırdığınızda kolay ufalanan, parlaklığını yitirmiş pelet nem almış demektir.
+2. **Kalitesiz pelet:** Kül ve kabuk oranı yüksek pelet daha fazla is yapar. Çuvalda ENplus A1 ya da A1 sınıfı ibaresi arayın. Aynı standart, kül oranının %0,7'yi geçmemesini şart koşar.
 3. **Kirli yanma potası:** Potadaki hava delikleri külle tıkanınca yanma havası azalır, alev tembelleşir ve is yapar. Potayı her gün boşaltın.
 4. **Sürekli kısık kademe:** Düşük sıcaklıkta yanma eksik yanma demektir. Gereğinden büyük soba hep kısıkta çalışacağı için camı daha çabuk karartır. Doğru güç için [pelet soba kaç m² ısıtır](/pelet-soba-kac-m2-isitir/) yazısına bakın.
 5. **Tıkalı baca ya da duman yolu:** Bacada kurum birikirse duman yavaş çıkar ve cama vurur. Yılda en az bir kez baca temizliği gerekir.
