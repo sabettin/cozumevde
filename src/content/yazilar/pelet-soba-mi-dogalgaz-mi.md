@@ -1,25 +1,29 @@
 ---
-title: "Pelet Soba mı Doğalgaz mı? 2026 Fiyatlarıyla Gerçek Maliyet Hesabı"
+title: Pelet Soba mı Doğalgaz mı? 2026 Fiyatlarıyla Gerçek Maliyet Hesabı
 slug: pelet-soba-mi-dogalgaz-mi
 description: >-
   Pelet soba mı doğalgaz mı daha ucuz? Aralık 2026 fiyatlarıyla 1 kWh ısının
   maliyeti, aylık fatura karşılaştırması, Kademe-2'ye geçince değişen tablo ve
   peletin hangi evler için mantıklı olduğu.
-seoTitle: "Pelet Soba mı Doğalgaz mı? Hangisi Daha Ucuz (2026)"
+seoTitle: Pelet Soba mı Doğalgaz mı? Hangisi Daha Ucuz (2026)
 seoDescription: >-
   Aralık 2026 fiyatlarıyla pelet, doğalgaz Kademe-1 ve Kademe-2'den pahalı.
   Aylık maliyet karşılaştırması ve peletin ne zaman mantıklı olduğu.
 category: tasarruf
-date: '2026-12-10T15:00'
+date: 2026-12-10T15:00
+updated: 2026-12-11
 draft: false
+image: /images/02pelet soba.jpg
 imageAlt: Pelet sobası ve kombi peteği karşılaştırması
 imageType: stok
 shortAnswer: >-
   Aralık 2026 fiyatlarıyla doğalgaz peletten ucuz. Odaya verilen 1 kWh ısı,
-  tonla alınan peletle yaklaşık 3,8 TL, doğalgazda Kademe-1'de 1,9 TL,
-  limit aşılıp Kademe-2'ye geçilse bile 2,8 TL tutuyor. Yani doğalgazı olan
-  bir evde pelete geçmek faturayı düşürmez, artırır. Pelet, doğalgazın
-  olmadığı evlerde ve elektrikle ısınmaya alternatif olarak mantıklı.
+  tonla alınan peletle yaklaşık 3,8 TL, doğalgazda Kademe-1'de 1,9 TL, limit
+  aşılıp Kademe-2'ye geçilse bile 2,8 TL tutuyor. Yani doğalgazı olan bir evde
+  pelete geçmek faturayı düşürmez, artırır. Pelet, doğalgazın olmadığı evlerde
+  ve elektrikle ısınmaya alternatif olarak mantıklı.
+featured: true
+popular: true
 faq:
   - q: Doğalgazlı eve pelet soba kurulur mu?
     a: >-
@@ -30,10 +34,9 @@ faq:
       kazandırmaz.
   - q: Pelet soba kömürden ucuz mu?
     a: >-
-      Kömürün cinsine ve fiyatına göre değişir. Pelet daha temiz yanar, külü
-      çok daha azdır ve otomatik sobada elle uğraş gerektirmez. Maliyeti
-      karşılaştırmak için kömürün ton fiyatını ve ısıl değerini bilmek
-      gerekir.
+      Kömürün cinsine ve fiyatına göre değişir. Pelet daha temiz yanar, külü çok
+      daha azdır ve otomatik sobada elle uğraş gerektirmez. Maliyeti
+      karşılaştırmak için kömürün ton fiyatını ve ısıl değerini bilmek gerekir.
   - q: Doğalgaz zamlanırsa hesap değişir mi?
     a: >-
       Değişir. Pelet 1 kWh ısıda yaklaşık 3,8 TL tutuyor; doğalgazın Kademe-1
@@ -41,9 +44,9 @@ faq:
       değiştiğinde hesaplama aracına güncel rakamları girerek yeniden
       karşılaştırabilirsiniz.
 ---
-Pelet satıcılarının sitelerinde "pelet en ekonomik yakıt" cümlesini sık görürsünüz. Avrupa için bu çoğu zaman doğru. Ama Türkiye'de doğalgaz devlet desteğiyle satıldığı için tablo farklı. Aşağıda Aralık 2026 fiyatlarıyla, hiçbir yakıtı kayırmadan, aynı ısının kaça mal olduğunu hesapladık.
+Pelet satıcılarının sitelerinde "pelet en ekonomik yakıt" cümlesini sık görürsünüz. Avrupa için bu çoğu zaman doğru. Ama Türkiye'de doğalgaz devlet desteğiyle sunulduğu için tablo farklı. Aşağıda Aralık 2026 fiyatlarıyla, hiçbir yakıtı kayırmadan, aynı ısının kaça mal olduğunu hesapladık.
 
-<!-- KENDİ CÜMLEN: Doğalgaz ya da pelet faturanla ilgili 1-2 cümle ekle. -->
+Doğalgaz bu noktada tüm odaları ısıtması sayesinde diğer tüm ısınma araçlarına göre bir adım önde duruyor. Zira pelet soba veya normal soba yalnızca bulunduğu odayı ısıttığı için doğalgaz karşısında oldukça zayıf kalıyor.
 
 ## Doğru karşılaştırma nasıl yapılır?
 
@@ -55,7 +58,7 @@ Kilo ile metreküpü doğrudan karşılaştıramayız. Doğru yöntem, **odaya v
 ## Aralık 2026 fiyatlarıyla 1 kWh ısının maliyeti
 
 | Isınma yöntemi | Birim fiyat | 1 kWh ısı |
-|---|---|---|
+| ------------------ | -------------------- | ----------- |
 | Klima (inverter) | 3,24 TL/kWh elektrik | **1,08 TL** |
 | Doğalgaz, Kademe-1 | 17,88 TL/m³ | **1,88 TL** |
 | Doğalgaz, Kademe-2 | 26,73 TL/m³ | **2,81 TL** |
@@ -72,12 +75,12 @@ Tablo açık: **doğalgaz, limit aşılıp Kademe-2'ye geçilse bile peletten uc
 Bir salonu kışın günde 12 saat ısıtan, 8 kW'lık bir pelet sobasının orta kademede verdiği ısıyı (ayda yaklaşık 1.870 kWh) baz alalım:
 
 | Isınma yöntemi | Aylık maliyet |
-|---|---|
-| Klima | ~2.020 TL |
-| Doğalgaz, Kademe-1 | ~3.520 TL |
-| Doğalgaz, Kademe-2 | ~5.270 TL |
-| Elektrikli ısıtıcı | ~6.060 TL |
-| Pelet soba (tonla alım, elektrik dahil) | ~7.170 TL |
+| --------------------------------------- | ------------- |
+| Klima | \~2.020 TL |
+| Doğalgaz, Kademe-1 | \~3.520 TL |
+| Doğalgaz, Kademe-2 | \~5.270 TL |
+| Elektrikli ısıtıcı | \~6.060 TL |
+| Pelet soba (tonla alım, elektrik dahil) | \~7.170 TL |
 
 Kendi evinize göre hesaplamak için [pelet soba hesaplama aracına](/pelet-soba/) sobanızın gücünü, kaç saat yandığını ve pelet fiyatını girebilirsiniz.
 
@@ -97,6 +100,8 @@ Kademe sınırını aşınca o ayın tüketiminin tamamı pahalı tarifeden fatu
 - **Elektrikle ısınmaya mecbur olanlar:** Yıllık elektrik tüketimi 4.000 kWh'i aşan evler daha pahalı tarifeye geçiyor. Bütün evi elektrikli ısıtıcıyla ısıtmaktansa pelet çoğu zaman daha mantıklı.
 - **Odun ve kömürden geçmek isteyenler:** Pelet çok daha az kül bırakır, otomatik sobada elle yakma ve kül taşıma derdi yok denecek kadar azdır.
 - **Peleti ucuza bulabilenler:** Kereste ve orman ürünleri üreticisine yakın bölgelerde tonu 13.000 TL'nin altına düşebiliyor. Bu fiyatta pelet elektrikli ısıtıcıdan ucuza gelir.
+
+Pelet, kullanım açısından odun ve kömürden daha kolay ancak ısıtma açısından doğalgaz, klima ve elektrikli ısıtıcının oldukça gerisinde kalıyor. Eğer bir pelet soba alacaksınız bu hesapları iyi yapmanız gerekmektedir.
 
 ## Hesabı değiştirebilecek durumlar
 
