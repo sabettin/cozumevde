@@ -24,8 +24,8 @@ shortAnswer: >-
   Soba soğukken potayı boşaltıp deliklerini açın, haznede pelet olduğundan emin
   olun ve sobayı yeniden başlatın. İki denemede tutuşmazsa potada biriken peleti
   boşaltmadan üçüncü kez çalıştırmayın; servis çağırın.
-featured: false
-popular: false
+featured: true
+popular: true
 faq:
   - q: Pelet soba neden yanmaz?
     a: >-
