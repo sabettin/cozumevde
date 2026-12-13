@@ -1,16 +1,23 @@
 ---
-title: 'Buzdolabı Elektrik Tüketimi Nasıl Azaltılır? Faturayı Düşüren Ayarlar'
-seoTitle: 'Buzdolabı Elektrik Tüketimi Nasıl Azaltılır?'
+title: 'Buzdolabı Elektrik Tüketimi Nasıl Azaltılır? 9 Etkili Yol'
+seoTitle: 'Buzdolabı Elektrik Tüketimi Nasıl Azaltılır? 9 Etkili Yol'
 slug: buzdolabinin-elektrik-tuketimini-azaltmanin-yollari
 description: >-
   7/24 çalışan buzdolabının enerji tüketimini düşürmek için doğru yerleşim,
   sıcaklık ayarı, conta kontrolü ve kullanım alışkanlıkları.
+seoDescription: "Buzdolabı elektrik tüketimi nasıl azaltılır? Doğru sıcaklık ayarı, conta ve ışık testi, yerleşim, kondenser temizliği ve hangi arızada servis gerektiği."
 category: tasarruf
 date: 2026-12-02T23:00
-updated: 2026-11-30
+updated: 2026-12-10
 draft: false
 image: /images/pexels-polina-tankilevitch-5418581.jpg
+imageAlt: Buzdolabının açık kapağı ve raflarda düzenli yerleştirilmiş yiyecekler
 imageType: stok
+shortAnswer: >-
+  Soğutucuyu yaklaşık 4 °C'ye, dondurucuyu -18 °C'ye ayarlayın; buzdolabını
+  ısı kaynaklarından uzak ve arkasında boşluk kalacak şekilde yerleştirin.
+  Kapak contasını kâğıt testiyle kontrol edin, kondenser tozunu alın ve
+  dondurucudaki kalın buzu çözdürün.
 featured: true
 popular: true
 faq:
@@ -18,10 +25,6 @@ faq:
     a: >-
       Uzun tatillerde boşaltıp kapatabilir, kapağını aralık bırakarak koku ve
       küfü önleyebilirsiniz. Kısa tatillerde açık bırakmak daha pratiktir.
-  - q: Buzdolabının üstüne eşya koymak zararlı mı?
-    a: >-
-      Mikrodalga gibi ısı üreten cihazlar ya da havalandırmayı engelleyen
-      eşyalar verimi düşürebilir.
   - q: Buzdolabı kapağı açık kalırsa ne olur?
     a: >-
       Kapak uzun süre açık kalırsa içerideki sıcaklık yükselir, kompresör uzun
@@ -34,62 +37,78 @@ faq:
       karşılaştırarak yaklaşık farkı hesaplayabilirsiniz.
 imageCredit: "Polina Tankilevitch / Pexels"
 ---
-Buzdolabı evde hiç kapanmayan tek büyük cihazdır. Bu yüzden küçük verimlilik kayıpları yıl boyunca birikerek faturaya yansır. Neyse ki buzdolabını daha verimli çalıştırmak için yapılabilecek çok şey var. Bu yöntemler basit gibi görünse de uzun bir zamana yaydığımızda faturaya olumlu anlamda geri dönüş yapmaktadır. 
+Buzdolabının elektrik tüketimini azaltmanın en etkili yolları; doğru sıcaklık ayarı, ısı kaynaklarından uzak yerleşim, sağlam kapak contası, temiz kondenser ve buzlanmanın önlenmesidir. Buzdolabı evde hiç kapanmayan tek büyük cihaz olduğu için bu küçük ayarlar yıl boyunca birikerek faturaya yansır.
 
-## Doğru yerleşim
+## Buzdolabı tasarrufu için kontrol listesi
 
-- Buzdolabını fırın, bulaşık makinesi, kalorifer ve doğrudan güneş alan yerlerden uzak tutun.
-- Arka ve yan taraflarında üreticinin önerdiği kadar boşluk bırakın; ısı dağılımı için hava dolaşımı gerekir.
+| Ne yapılır? | Neden? | Ne sıklıkla? |
+|---|---|---|
+| Soğutucu ~4 °C, dondurucu -18 °C | Gereğinden soğuk ayar fazladan enerji harcar | Mevsim değişince |
+| Conta kâğıt ve ışık testi | Kaçak conta cihazı sürekli çalıştırır | 3-6 ayda bir |
+| Kondenser (arka ızgara) tozunu alma | Toz ısı atımını zorlaştırır | Yılda 1-2 kez |
+| Dondurucuyu çözdürme (No-Frost olmayan) | Kalın buz verimi düşürür | Buz kalınlaştığında |
+| Arkada ve yanlarda boşluk bırakma | Isı dağılımı için hava dolaşımı gerekir | Yerleştirirken |
+| Süper soğutma / hızlı dondurma modunu kapatma | Açık unutulursa cihaz durmadan çalışır | Her kullanımdan sonra |
 
-## Sıcaklık ayarı
+## Buzdolabının doğru yerleşimi
 
-Soğutucu bölmenin yaklaşık 4 derece, dondurucunun -18 derece civarında olması genellikle önerilir. Gereğinden soğuk ayar fazladan enerji harcar. Ayarlı göstergesi olmayan modellerde bir buzdolabı termometresiyle kontrol edebilirsiniz.
+- Buzdolabını fırın, ocak, bulaşık makinesi, kalorifer ve doğrudan güneş alan pencerelerden uzak tutun.
+- Arka ve yan taraflarında üreticinin kullanım kılavuzunda önerdiği kadar boşluk bırakın.
+- Üstüne mikrodalga gibi ısı üreten cihazlar ya da havalandırmayı kapatan eşyalar koymayın.
+- Balkon gibi çok soğuk ya da çok sıcak yerlere koymadan önce cihazın iklim sınıfını (SN, N, ST, T) kılavuzdan kontrol edin; sınıfının dışındaki ortamda hem tüketim artar hem de soğutma bozulabilir.
 
-## Conta kontrolü
+## Buzdolabı kaç derecede olmalı?
 
-Kapağa bir kâğıt sıkıştırıp kapatın. Kâğıt kolayca kayıyorsa conta tam kapanmıyordur. Contayı temizleyin; düzelmezse değiştirin. Kaçak conta, buzdolabının sürekli çalışmasına neden olur.
+Soğutucu bölmenin yaklaşık 4 °C, dondurucunun -18 °C civarında olması önerilir. Daha soğuk ayar fazladan enerji harcar. Tasarruf için soğutucuyu çok yükseğe ayarlamak da doğru değildir: 5 °C'nin üzeri gıdaların daha çabuk bozulmasına yol açabilir. Göstergesi olmayan modellerde rafın ortasına bir buzdolabı termometresi koyup birkaç saat sonra okuyun.
 
-Sürekli çalışan dolap, faturaya ek maliyet yansıtmasının yanı sıra motoruna da zarar verebilir. Motor hiç dinlenmeden çalışacağı için zaman içinde arıza verme ihtimali artacaktır. 
+Yazın mutfak ısındığında cihaz daha fazla çalışır; ayarı değiştirdiyseniz serin aylarda yeniden normale alın. Uzun süre evde olmayacaksanız varsa tatil modunu kullanın.
 
-## Kullanım alışkanlıkları
+## Kapak contası nasıl kontrol edilir?
+
+1. Kapağın arasına bir kâğıt sıkıştırıp kapatın ve çekin. Kâğıt kolayca kayıyorsa conta o noktada tam kapanmıyordur. Kapağın dört kenarında tekrarlayın.
+2. Karanlık bir odada içeriye açık bir el feneri koyup kapağı kapatın. Kenarlardan ışık sızıyorsa conta kaçırıyordur.
+3. Contayı ılık sabunlu suyla silin; kir ve yapışkan birikintiler sızdırmazlığı bozar.
+4. Temizledikten sonra hâlâ kaçak varsa contayı değiştirin.
+
+Kaçak conta buzdolabının neredeyse hiç durmadan çalışmasına neden olur. Bu hem faturayı artırır hem de kompresörün daha çabuk yıpranmasına yol açabilir. Kapak kapandıktan sonra iç ışığın sönmemesi de hem ısı hem tüketim demektir; kapağın düğmesine basarak ışığın söndüğünü kontrol edin.
+
+## Kullanım alışkanlıkları ve buzdolabının dolu olması
 
 - Kapağı açık tutma süresini kısaltın; ne alacağınızı açmadan önce düşünün.
-- Sıcak yemekleri biraz soğuduktan sonra buzdolabına koyun. Ancak gıda güvenliği için yemeği uzun süre oda sıcaklığında bırakmayın.
-- Dondurucudaki yiyecekleri bir gece önceden buzdolabına alarak çözdürün; hem güvenli çözdürme olur hem de soğutucu bölmeye soğuk katkısı sağlar.
-- Buzdolabını aşırı doldurmayın; hava dolaşımı engellenir. Tamamen boş da bırakmayın; dolu bir dondurucu soğuğu daha iyi korur.
+- Sıcak yemekleri biraz soğuduktan sonra buzdolabına koyun. Ancak gıda güvenliği için yemeği uzun süre oda sıcaklığında bırakmayın; büyük tencereleri küçük kaplara bölmek soğumayı hızlandırır.
+- Dondurucudaki yiyecekleri bir gece önceden soğutucu bölmeye alarak çözdürün; hem güvenli çözdürme olur hem de soğutucu bölmeye soğuk katkısı sağlar.
+- Sıvıları ve yemekleri kapaklı kaplarda saklayın. Nem azaldığında [buzlanma](/buzluk-buzlaniyor/) ve kompresörün çalışma süresi de azalır, kokular karışmaz. Koku sorunu varsa [buzdolabındaki koku nasıl gider](/buzdolabindaki-koku-nasil-gider/) yazımıza bakabilirsiniz.
 
-## Buzlanma
+Dolu bir buzdolabı ve dondurucu, içindeki yiyeceklerin soğukluğu sayesinde kapak açıldığında sıcaklığını daha iyi korur. Dondurucunuz boşsa birkaç şişe suyu dondurarak boşlukları doldurabilirsiniz. Yine de aşırı doldurmayın; raflar ve hava kanalları arasında havanın dolaşabileceği boşluk kalmalı.
 
-Statik (No-Frost olmayan) dondurucularda biriken kalın buz tabakası verimi düşürür. Buz kalınlaştığında dondurucuyu çözdürüp temizleyin.
+### Sık yapılan hatalar
 
-## Arka ızgara
-
-Eski model buzdolaplarında arkadaki kondenser ızgarasında biriken toz ısı atımını zorlaştırır. Yılda bir iki kez fişi çekip yumuşak fırçayla tozunu alın.
-
-## Eski buzdolabı
-
-Çok eski buzdolapları yeni ve verimli modellere göre belirgin şekilde fazla enerji tüketebilir. Değiştirmeyi düşünüyorsanız enerji etiketindeki yıllık tüketimi karşılaştırın. Enerji verimliliği yüksek olan cihazları tercih edin. 
-
-## Buzdolabının dolu olması neden önemli?
-
-Dolu bir buzdolabı ve dondurucu, içindeki yiyeceklerin soğukluğu sayesinde kapak açıldığında sıcaklığını daha iyi korur. Boş bir buzdolabında ise kapak her açıldığında içerideki soğuk hava hızla dışarı çıkar ve cihaz yeniden soğutmak için daha fazla çalışır. Dondurucunuz boşsa birkaç şişe suyu dondurarak boşlukları doldurabilirsiniz. Ancak raflar arasında havanın dolaşabileceği kadar boşluk bırakmayı unutmayın.
-
-## Mevsime göre ayar
-
-Yazın mutfak sıcaklığı arttığında buzdolabı daha fazla çalışır. Bu dönemde buzdolabını güneş alan bir pencerenin önünden uzaklaştırmak ve mutfağı serin tutmak tüketimi azaltır. Bazı buzdolaplarında tatil modu bulunur; uzun süre evde olmayacağınızda bu mod soğutucu bölmeyi düşük güçte çalıştırırken dondurucuyu korur.
-
-## Yiyecekleri doğru saklamak
-
-Sıvıları ve yemekleri buzdolabına kapaklı kaplarda koymak, buzdolabının içindeki nemi azaltır. Nem azaldığında [buzlanma](/buzluk-buzlaniyor/) ve kompresörün çalışma süresi de azalır. Açık kaplar ayrıca kokuların karışmasına neden olur.
-
-## Ne zaman servis gerekir?
-
-Buzdolabı sürekli çalışıyor ve hiç durmuyorsa, içerisi yeterince soğumuyorsa, arka kısmı aşırı ısınıyorsa ya da kompresörden anormal sesler geliyorsa yetkili servise başvurun. Gaz kaçağı ya da termostat arızası gibi sorunlar hem tüketimi artırır hem de gıdaların bozulmasına yol açar.
-
-## Sık yapılan hatalar
-
-- **Buzdolabını kalorifer yanına koymak:** Cihaz sürekli zorlanır.
+- **Buzdolabını kalorifer ya da fırın yanına koymak:** Cihaz sürekli zorlanır.
 - **Contayı hiç kontrol etmemek:** Küçük bir kaçak bile tüketimi artırır.
 - **Sıcak tencereyi doğrudan koymak:** İç sıcaklık yükselir, diğer gıdalar da etkilenir.
+- **Hızlı dondurma modunu açık unutmak:** Kompresör gereksiz yere durmadan çalışır.
 
-Buzdolabınızın şu an ne kadar harcadığını hesaplamak için [buzdolabı ne kadar elektrik yakar](/buzdolabi-ne-kadar-elektrik-yakar/), evdeki diğer cihazlarda tasarruf için [elektrik faturasını düşürmenin 15 pratik yolu](/evde-elektrik-faturasini-dusurmenin-15-pratik-yolu/) yazılarımıza bakabilirsiniz.
+## Buzlanma ve kondenser temizliği
+
+Statik (No-Frost olmayan) dondurucularda biriken kalın buz tabakası verimi düşürür. Buz kalınlaştığında fişi çekip dondurucuyu çözdürün. Buzu bıçak ya da sivri bir cisimle kazımayın; iç yüzeyin altındaki gaz borusu delinebilir.
+
+Arkadaki ya da alttaki kondenser ızgarasında biriken toz ısı atımını zorlaştırır. Yılda bir iki kez fişi çekip yumuşak bir fırçayla ya da süpürgenin fırça ucuyla tozunu alın.
+
+## Eski buzdolabı ne zaman değiştirilmeli?
+
+Çok eski buzdolapları yeni ve verimli modellere göre belirgin şekilde fazla enerji tüketebilir. Önce cihazınızın gerçekte ne kadar harcadığını öğrenin: prize takılan bir enerji ölçerle 24-48 saat ölçüm yapabilir ya da [buzdolabı ne kadar elektrik yakar](/buzdolabi-ne-kadar-elektrik-yakar/) yazımızdaki hesabı kullanabilirsiniz. Sonra yeni modelin enerji etiketindeki yıllık tüketim değeriyle karşılaştırın. Fark büyükse ve cihaz sık arıza veriyorsa değiştirmek uzun vadede daha mantıklı olabilir.
+
+## Ne zaman servis çağırmalı?
+
+Şu durumlarda yetkili servise başvurun:
+
+- Buzdolabı hiç durmadan çalışıyor ama içerisi yeterince soğumuyorsa
+- Conta sağlam ve kondenser temiz olduğu hâlde tüketim belirgin şekilde arttıysa
+- Arka ya da yan yüzeyler normalden çok ısınıyor, kompresörden takırtı veya uğultu geliyorsa
+- Soğutucu bölmenin arka duvarında sürekli su birikiyor ya da kalın buz oluşuyorsa
+
+Gaz kaçağı, termostat ya da fan arızası hem tüketimi artırır hem de gıdaların bozulmasına yol açar.
+
+> **Güvenlik uyarısı:** Kondenser temizliği ve buz çözme sırasında mutlaka fişi çekin. Yeni buzdolaplarındaki soğutucu gaz (R600a) yanıcıdır; buzdolabının içinden ya da arkasından gaz kokusu ve tıslama gelirse fişi çekmeden önce ortamı havalandırın, çevrede ateş ve kıvılcım kaynağı bulundurmayın ve servisi arayın.
+
+Evdeki diğer cihazlarda tasarruf için [elektrik faturasını düşürmenin 15 pratik yolu](/evde-elektrik-faturasini-dusurmenin-15-pratik-yolu/) yazımıza bakabilirsiniz.
