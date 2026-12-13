@@ -45,21 +45,21 @@ const aktYazilar = posts.filter((p) => p.data.category === 'aktuel').slice(0, 4)
 
 // 4) En çok okunanlar: Search Console'daki sıraya göre (src/data/populer.ts). Aktüel yazıları girmez;
 // aynı konudan (doğalgaz il sayfaları, kombi, pelet, petek ya da aynı kategori) yalnızca 1 sayfa gösterilir.
-const PIN = { title: 'Kombi Hata Kodları ve Anlamları', url: '/kombi-hata-kodlari/', label: 'Bakım & Onarım', until: '2027-01-06', grp: 'kombi' };
+const PIN = { title: 'Kombi Hata Kodları ve Anlamları', url: '/kombi-hata-kodlari/', label: 'Bakım & Onarım', until: '2027-01-06', grp: 'kombi', img: '/images/kombi.jpg' };
 const pinActive = new Date() < new Date(PIN.until + 'T00:00:00+03:00');
-type Pop = { title: string; url: string; label: string; grp: string };
+type Pop = { title: string; url: string; label: string; grp: string; img?: string | null };
 const altKonuPop = (slug: string) => (slug.match(/pelet|soba|kombi|petek|dogalgaz|elektrik/) ?? [''])[0].replace(/^soba$/, 'pelet');
 const popAday: Pop[] = [];
 for (const yol of POPULER) {
-  if (yol.startsWith('/dogalgaz-limitleri/')) { popAday.push({ title: 'İl İl Doğalgaz Kademe Limitleri (Aralık 2026)', url: '/dogalgaz-limitleri/', label: 'Tasarruf', grp: 'dogalgaz' }); continue; }
-  if (yol.startsWith('/kombi-hata-kodlari/')) { popAday.push({ title: PIN.title, url: PIN.url, label: PIN.label, grp: 'kombi' }); continue; }
+  if (yol.startsWith('/dogalgaz-limitleri/')) { popAday.push({ title: 'İl İl Doğalgaz Kademe Limitleri (Aralık 2026)', url: '/dogalgaz-limitleri/', label: 'Tasarruf', grp: 'dogalgaz', img: '/images/dogalgaz-fatura.jpg' }); continue; }
+  if (yol.startsWith('/kombi-hata-kodlari/')) { popAday.push({ title: PIN.title, url: PIN.url, label: PIN.label, grp: 'kombi', img: PIN.img }); continue; }
   const p = posts.find((x) => postUrl(x) === yol);
   if (!p || p.data.category === 'aktuel') continue;
-  popAday.push({ title: p.data.title, url: yol, label: rafAd(p), grp: altKonuPop(postSlug(p)) || p.data.category });
+  popAday.push({ title: p.data.title, url: yol, label: rafAd(p), grp: altKonuPop(postSlug(p)) || p.data.category, img: p.data.image });
 }
 // Liste kısa kalırsa yeni yazılarla tamamlanır (aktüel hariç)
-for (const p of posts) if (p.data.category !== 'aktuel') popAday.push({ title: p.data.title, url: postUrl(p), label: rafAd(p), grp: altKonuPop(postSlug(p)) || p.data.category });
-const popular: Pop[] = pinActive ? [{ title: PIN.title, url: PIN.url, label: PIN.label, grp: PIN.grp }] : [];
+for (const p of posts) if (p.data.category !== 'aktuel') popAday.push({ title: p.data.title, url: postUrl(p), label: rafAd(p), grp: altKonuPop(postSlug(p)) || p.data.category, img: p.data.image });
+const popular: Pop[] = pinActive ? [{ title: PIN.title, url: PIN.url, label: PIN.label, grp: PIN.grp, img: PIN.img }] : [];
 for (const c of popAday) { if (popular.length >= 5) break; if (popular.some((x) => x.grp === c.grp || x.url === c.url)) continue; popular.push(c); }
 
 // 5) Kategori kartları: kış rafı + her kategori (aktüel hariç). Kış yazıları yalnızca Kış Rehberi kartında görünür;
@@ -158,7 +158,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'Organization', '@i
 <section class="sec">
 <h2>En çok okunanlar</h2>
 <div class="v-pops">
-{popular.map((p, n) => <a href={p.url} class="v-pop v-lift"><b>{n + 1}</b><strong>{p.title}</strong><small>{p.label}</small></a>)}
+{popular.map((p, n) => <a href={p.url} class="v-pop v-lift"><span class="v-pop-img" style={`background:${BGS[n % BGS.length]}`}>{p.img && <img src={p.img} alt="" loading="lazy" decoding="async" data-sizes="200px">}</span><b>{n + 1}</b><strong>{p.title}</strong><small>{p.label}</small></a>)}
 </div>
 </section>
 

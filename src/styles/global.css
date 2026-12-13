@@ -343,3 +343,6 @@ picture{display:contents}
 .v-akt-row:hover{text-decoration:none}.v-akt-row:hover strong{color:var(--green)}
 .v-akt-row strong{font-size:15px;line-height:1.35}.v-akt-row small{font-size:12px;color:var(--soft)}
 @media(max-width:700px){.v-afis{width:180px}.v-akt-list{margin:0 16px}}
+
+.v-pop-img{display:block;aspect-ratio:16/9;border-radius:8px;overflow:hidden;margin:-4px -4px 4px}
+.v-pop-img img,.v-pop-img picture{display:block;width:100%;height:100%;object-fit:cover}
