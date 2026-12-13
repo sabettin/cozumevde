@@ -22,7 +22,7 @@ const yazilar = defineCollection({
     description: z.string(),
     seoTitle: z.string().optional().nullable(),
     seoDescription: z.string().optional().nullable(),
-    category: z.enum(['temizlik', 'mutfak', 'duzen-depolama', 'tasarruf', 'bakim-onarim', 'bitki']),
+    category: z.enum(['temizlik', 'mutfak', 'duzen-depolama', 'tasarruf', 'bakim-onarim', 'bitki', 'aktuel']),
     date: trDateField,
     updated: trDateField.optional().nullable(),
     image: z.string().optional().nullable(),

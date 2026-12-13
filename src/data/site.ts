@@ -45,6 +45,10 @@ export const CATEGORY_BODY: Record<string, string[]> = {
     'Sulama sıklığı bitkinin türüne, saksının büyüklüğüne, mevsime ve evin sıcaklığına göre değiştiği için kesin gün sayısı yerine toprağın nemini kontrol etmeyi öneriyoruz. Fazla sulama, ev bitkilerinin kurumasına yol açan en yaygın nedenlerden biridir.',
     'Evde çocuk ya da evcil hayvan varsa, bazı bitkilerin yutulduğunda zararlı olabileceğini unutmayın; bitki seçerken bu bilgiyi de göz önünde bulundurun.',
   ],
+  aktuel: [
+    'BİM, A101 ve ŞOK her hafta yeni aktüel kataloglar yayımlıyor; ancak katalogda ucuz görünen her ürün gerçekten iyi bir alışveriş olmayabilir. Bu kategoride haftalık katalogları inceliyor, ev, mutfak ve temizlik ürünlerini öne çıkarıyoruz.',
+    'Her yazıda katalogdaki ürünlerin teknik özelliklerine, benzer ürünlerin piyasa fiyatlarına ve kimin işine yarayıp kimin işine yaramayacağına bakıyoruz. Fiyatlar marketin yayımladığı katalogdan alınır; stoklar sınırlı olduğu ve fiyatlar değişebildiği için alışverişten önce mağazada kontrol etmenizi öneririz.',
+  ],
 };
 
 export const CATEGORIES = [
@@ -54,6 +58,7 @@ export const CATEGORIES = [
   { slug: 'tasarruf', intro: 'Elektrik, doğalgaz ve su faturalarını düşürmek, evde israfı azaltmak için hesaplı yöntemler. Cihazların ne kadar tükettiğini ve hangi küçük değişikliklerin faturaya gerçekten yansıdığını anlatıyoruz.', name: 'Tasarruf', desc: 'Fatura, alışveriş' },
   { slug: 'bakim-onarim', intro: 'Kombi, musluk, gider ve duvar gibi evdeki küçük arızaları ustaya gerek kalmadan nasıl çözebileceğinizi anlatan rehberler. Hangi durumda servis çağırmanız gerektiğini de açıkça belirtiyoruz.', name: 'Bakım & Onarım', desc: 'Musluk, kombi, boya' },
   { slug: 'bitki', intro: 'Salon bitkileri ve balkon bitkileri için sulama, ışık, toprak ve haşere sorunlarına yönelik bakım rehberleri. Bitkinin neden solduğunu anlamanıza ve doğru müdahaleyi yapmanıza yardımcı olur.', name: 'Bitki', desc: 'Salon bitkisi, balkon' },
+  { slug: 'aktuel', intro: 'BİM, A101 ve ŞOK aktüel kataloglarındaki ev, mutfak ve temizlik ürünlerinin yorumlu incelemesi. Hangi ürünün fiyatına değdiğini, hangisinin işinize yaramayacağını anlatıyoruz.', name: 'Aktüel', desc: 'BİM, A101, ŞOK' },
 ] as const;
 
 export const catBySlug = (s: string) => CATEGORIES.find((c) => c.slug === s);
