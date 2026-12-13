@@ -4,7 +4,7 @@ slug: palamut-nasil-temizlenir
 description: >-
   Palamut nasıl temizlenir? Evde bağırsak ve solungaçları çıkarma, iç zarı ve kanı temizleme, halka ya da fileto dilimleme, kokuyu ellerden ve tezgâhtan alma.
 category: mutfak
-date: 2027-01-09T12:00
+date: 2027-01-10T12:00
 draft: true
 durum: taslak
 imageAlt: Kesme tahtasında temizlenip halka dilimlenmiş palamut

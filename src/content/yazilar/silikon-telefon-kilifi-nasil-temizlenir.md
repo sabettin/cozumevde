@@ -4,7 +4,7 @@ slug: silikon-telefon-kilifi-nasil-temizlenir
 description: >-
   Silikon telefon kılıfı nasıl temizlenir? Şeffaf kılıfta sararma, renkli kılıfta kir ve yapışkanlık; sabunlu su ve karbonatla güvenli temizlik.
 category: temizlik
-date: 2027-01-07T12:00
+date: 2027-01-08T12:00
 draft: true
 durum: taslak
 imageAlt: Sararmış şeffaf telefon kılıfının sabunlu suyla yıkanması

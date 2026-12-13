@@ -4,7 +4,7 @@ slug: pas-nasil-temizlenir
 description: >-
   Pas nasıl temizlenir? Metal eşya, bıçak ve makas, kıyafet, fayans ve lavabodaki pas lekesini sirke, limon tuzu ve karbonatla çıkarma; pası önleme.
 category: temizlik
-date: 2026-12-16T12:00
+date: 2026-12-17T12:00
 draft: true
 durum: taslak
 imageAlt: Paslı metal bir aletin sirke ve fırçayla temizlenmesi

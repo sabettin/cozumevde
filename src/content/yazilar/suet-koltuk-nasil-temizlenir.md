@@ -4,7 +4,7 @@ slug: suet-koltuk-nasil-temizlenir
 description: >-
   Süet koltuk nasıl temizlenir? Süet görünümlü mikrofiber kumaşla gerçek süet farkı, etiketteki W ve S kodları, leke türüne göre temizlik ve tüyleri kabartma.
 category: temizlik
-date: 2026-12-24T12:00
+date: 2026-12-25T12:00
 draft: true
 durum: taslak
 imageAlt: Süet görünümlü koltuğun yumuşak fırçayla fırçalanması

@@ -4,7 +4,7 @@ slug: suet-ayakkabi-nasil-temizlenir
 description: >-
   Süet ayakkabı nasıl temizlenir? Kuru fırça ve silgiyle günlük temizlik, su izi, yağ ve tuz lekesi, ıslanan süeti kurtarma ve süeti koruma yolları.
 category: temizlik
-date: 2026-12-14T18:00
+date: 2026-12-15T18:00
 draft: true
 durum: taslak
 imageAlt: Süet ayakkabının süet fırçasıyla tek yönde fırçalanması

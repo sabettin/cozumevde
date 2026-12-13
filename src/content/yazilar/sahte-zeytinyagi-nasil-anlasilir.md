@@ -10,7 +10,7 @@ seoDescription: >-
   Sahte zeytinyağını anlamak için etiket, fiyat, tat ve koku kontrolü.
   Buzdolabı testi neden güvenilir değil, taklit-tağşiş listesi nasıl bakılır?
 category: mutfak
-date: 2026-12-14T12:00
+date: 2026-12-15T12:00
 draft: true
 durum: taslak
 shortAnswer: >-

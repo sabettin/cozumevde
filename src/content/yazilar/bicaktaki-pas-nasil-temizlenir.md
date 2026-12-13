@@ -4,7 +4,7 @@ slug: bicaktaki-pas-nasil-temizlenir
 description: >-
   Bıçaktaki pas nasıl temizlenir? Mutfak bıçağında pas lekesi ve noktalarını karbonat, sirke ve limonla güvenle temizleme; bıçağın neden paslandığı ve önleme.
 category: mutfak
-date: 2026-12-27T18:00
+date: 2026-12-28T18:00
 draft: true
 durum: taslak
 imageAlt: Pas noktaları olan mutfak bıçağının karbonat macunuyla temizlenmesi

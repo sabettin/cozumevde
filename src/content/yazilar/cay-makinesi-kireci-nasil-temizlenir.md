@@ -4,7 +4,7 @@ slug: cay-makinesi-kireci-nasil-temizlenir
 description: >-
   Çay makinesi (çaycı) kireci nasıl temizlenir? Alt haznedeki kireci limon tuzu ve sirkeyle temizleme, demliği yıkama, elektrikli gövdeyi ıslatmadan güvenli bakım.
 category: mutfak
-date: 2026-12-25T18:00
+date: 2026-12-26T18:00
 draft: true
 durum: taslak
 imageAlt: Elektrikli çay makinesinin kireçlenmiş alt haznesi

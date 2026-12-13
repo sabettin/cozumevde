@@ -4,7 +4,7 @@ slug: kirec-nasil-temizlenir
 description: >-
   Kireç nasıl temizlenir? Sirke, limon tuzu ve karbonatla musluk, duşakabin, klozet, çaydanlık, kettle, ütü ve makinelerde kireç çözme; güvenlik uyarıları.
 category: temizlik
-date: 2026-12-15T12:00
+date: 2026-12-16T12:00
 draft: true
 durum: taslak
 imageAlt: Kireç tutmuş musluk başlığının sirkeyle temizlenmesi

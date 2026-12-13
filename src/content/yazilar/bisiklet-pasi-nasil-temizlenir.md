@@ -4,7 +4,7 @@ slug: bisiklet-pasi-nasil-temizlenir
 description: >-
   Bisiklet pası nasıl temizlenir? Paslı zinciri temizleyip yağlama, krom jant ve gidondaki pası folyoyla alma, kadroda rötuş ve bisikleti saklama.
 category: bakim-onarim
-date: 2026-12-29T12:00
+date: 2026-12-30T12:00
 draft: true
 durum: taslak
 imageAlt: Paslı bisiklet zincirinin fırça ile temizlenmesi

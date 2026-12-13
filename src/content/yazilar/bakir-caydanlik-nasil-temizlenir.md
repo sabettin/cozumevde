@@ -4,7 +4,7 @@ slug: bakir-caydanlik-nasil-temizlenir
 description: >-
   Bakır çaydanlık ve demlik nasıl temizlenir? Kararmış dış yüzeyi limon ve tuzla parlatma, iç yüzeydeki kireci kalaya zarar vermeden alma ve günlük bakım.
 category: mutfak
-date: 2026-12-30T12:00
+date: 2026-12-31T12:00
 draft: true
 durum: taslak
 imageAlt: Parlatılmış bakır çaydanlık ve demlik takımı

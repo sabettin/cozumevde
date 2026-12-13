@@ -4,7 +4,7 @@ slug: demirdeki-pas-nasil-temizlenir
 description: >-
   Demirdeki pas nasıl temizlenir? Demir kapı, balkon korkuluğu ve bahçe demirlerinde pası tel fırça ve zımparayla alma, pas önleyici astar ve boya ile koruma adımları.
 category: bakim-onarim
-date: 2026-12-28T12:00
+date: 2026-12-29T12:00
 draft: true
 durum: taslak
 imageAlt: Paslı balkon korkuluğunun tel fırçayla temizlenmesi

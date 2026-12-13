@@ -4,7 +4,7 @@ slug: bakir-nasil-temizlenir
 description: >-
   Bakır nasıl temizlenir? Kararan bakır cezve, tencere ve süs eşyalarını limon ve tuz, sirke ve un macunu ile parlatma; kalaylı bakırda dikkat edilecekler.
 category: temizlik
-date: 2026-12-16T18:00
+date: 2026-12-17T18:00
 draft: true
 durum: taslak
 imageAlt: Kararmış bakır cezvenin limon ve tuzla parlatılması

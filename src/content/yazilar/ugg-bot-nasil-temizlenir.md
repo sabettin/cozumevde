@@ -4,7 +4,7 @@ slug: ugg-bot-nasil-temizlenir
 description: >-
   UGG ve koyun postu botlar nasıl temizlenir? Dış süet yüzeyde leke ve su izi, içteki yünün kokusu, ıslanan botu kurutma ve makinede yıkamanın neden önerilmediği.
 category: temizlik
-date: 2026-12-24T18:00
+date: 2026-12-25T18:00
 draft: true
 durum: taslak
 imageAlt: Koyun postu botun dış süet yüzeyinin fırçalanması

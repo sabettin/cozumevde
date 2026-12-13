@@ -4,7 +4,7 @@ slug: dyson-supurge-kotu-kokuyor
 description: >-
   Dyson süpürge kötü kokuyor mu? Haznede bekleyen kir, nemli filtre ve fırçadaki saçlar; kokuyu kaynağından gidermek için adımlar ve yapılmayacaklar.
 category: temizlik
-date: 2027-01-03T18:00
+date: 2027-01-04T18:00
 draft: true
 durum: taslak
 imageAlt: Dyson süpürgenin toz haznesinin çöpe boşaltılması

@@ -4,7 +4,7 @@ slug: deri-ayakkabi-nasil-temizlenir
 description: >-
   Deri ayakkabı nasıl temizlenir? Hakiki ve suni deride kir, leke ve çizik temizliği, deri kremi ve boya seçimi, deri ayakkabıyı çatlatmadan kurutma.
 category: temizlik
-date: 2026-12-20T12:00
+date: 2026-12-21T12:00
 draft: true
 durum: taslak
 imageAlt: Deri ayakkabının nemli bezle silinip kremlenmesi

@@ -4,7 +4,7 @@ slug: silikon-kalintisi-nasil-temizlenir
 description: >-
   Eski silikon kalıntısı nasıl temizlenir? Fayans, cam ve küvet kenarından silikonu maket bıçağı, kazıyıcı ve silikon sökücüyle çizmeden çıkarma.
 category: bakim-onarim
-date: 2027-01-06T18:00
+date: 2027-01-07T18:00
 draft: true
 durum: taslak
 imageAlt: Fayans kenarındaki eski silikonun plastik kazıyıcıyla sökülmesi

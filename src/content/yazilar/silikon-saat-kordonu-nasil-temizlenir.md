@@ -4,7 +4,7 @@ slug: silikon-saat-kordonu-nasil-temizlenir
 description: >-
   Silikon saat kordonu nasıl temizlenir? Akıllı saat bandında ter, kir ve koku temizliği, kordonu ayırma, kurutma ve cilt tahrişini önleyen bakım.
 category: temizlik
-date: 2027-01-08T12:00
+date: 2027-01-09T12:00
 draft: true
 durum: taslak
 imageAlt: Silikon akıllı saat kordonunun sabunlu suyla temizlenmesi

@@ -6,7 +6,7 @@ description: >-
   programlanabilir ve akıllı termostat farkı, doğru yerleşim ve tasarruflu
   ayar önerileri.
 category: tasarruf
-date: 2026-12-02
+date: "2026-12-14T12:00"
 updated: 2026-12-02
 draft: true
 durum: taslak

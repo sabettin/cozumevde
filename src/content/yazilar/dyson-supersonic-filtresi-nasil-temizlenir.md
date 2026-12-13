@@ -4,7 +4,7 @@ slug: dyson-supersonic-filtresi-nasil-temizlenir
 description: >-
   Dyson Supersonic filtresi nasıl temizlenir? Filtre uyarı ışıkları, cihaz kesik çalışıyorsa nedeni, temizlik adımları ve dikkat edilecekler.
 category: temizlik
-date: 2027-01-02T12:00
+date: 2027-01-03T12:00
 draft: true
 durum: taslak
 imageAlt: Dyson Supersonic saç kurutma makinesinin filtre kafesi

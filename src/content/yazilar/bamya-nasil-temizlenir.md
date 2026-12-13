@@ -4,7 +4,7 @@ slug: bamya-nasil-temizlenir
 description: >-
   Bamya nasıl temizlenir ve sümüklenmesi nasıl önlenir? Sapı külah şeklinde ayıklama, limonlu ya da sirkeli suda bekletme, kurulama ve kuru bamya hazırlama.
 category: mutfak
-date: 2027-01-10T18:00
+date: 2027-01-11T18:00
 draft: true
 durum: taslak
 imageAlt: Sapları külah şeklinde ayıklanmış taze bamyalar

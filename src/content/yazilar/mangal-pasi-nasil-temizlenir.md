@@ -4,7 +4,7 @@ slug: mangal-pasi-nasil-temizlenir
 description: >-
   Mangal pası nasıl temizlenir? Paslı mangal ızgarasını ve gövdesini temizleme, ızgarayı yağlayarak koruma, kışın mangalı paslanmadan saklama ve ne zaman yenilemeli.
 category: bakim-onarim
-date: 2026-12-28T18:00
+date: 2026-12-29T18:00
 draft: true
 durum: taslak
 imageAlt: Paslı mangal ızgarasının tel fırçayla temizlenmesi

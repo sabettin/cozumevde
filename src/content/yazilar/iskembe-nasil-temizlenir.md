@@ -4,7 +4,7 @@ slug: iskembe-nasil-temizlenir
 description: >-
   İşkembe nasıl temizlenir, kokusu nasıl gider? Hazır temizlenmiş işkembeyi evde yıkama, sirke ve limonla bekletme, haşlama suyunu dökme ve mutfak hijyeni.
 category: mutfak
-date: 2027-01-10T12:00
+date: 2027-01-11T12:00
 draft: true
 durum: taslak
 imageAlt: Limonlu suda bekletilen temizlenmiş işkembe

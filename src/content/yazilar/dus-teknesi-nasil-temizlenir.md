@@ -4,7 +4,7 @@ slug: dus-teknesi-nasil-temizlenir
 description: >-
   Duş teknesi nasıl temizlenir? Akrilik ve seramik teknede sararma, kir ve kireç temizliği, kaydırmaz tabanı fırçalama ve kullanılmaması gerekenler.
 category: temizlik
-date: 2027-01-05T18:00
+date: 2027-01-06T18:00
 draft: true
 durum: taslak
 imageAlt: Duş teknesinin karbonat ve süngerle temizlenmesi

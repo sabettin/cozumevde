@@ -4,7 +4,7 @@ slug: yesillenen-bakir-nasil-temizlenir
 description: >-
   Yeşillenen ve oksitlenen bakır nasıl temizlenir? Bakırdaki yeşil tabakanın nedeni, sirke ve tuzla temizleme, eski bakır eşyalarda patinayı koruma kararı ve güvenlik.
 category: temizlik
-date: 2026-12-31T18:00
+date: 2027-01-01T18:00
 draft: true
 durum: taslak
 imageAlt: Yeşil oksit tabakası oluşmuş eski bakır kap

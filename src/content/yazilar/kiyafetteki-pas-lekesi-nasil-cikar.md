@@ -4,7 +4,7 @@ slug: kiyafetteki-pas-lekesi-nasil-cikar
 description: >-
   Kıyafetteki pas lekesi nasıl çıkar? Limon tuzu, limon suyu ve sirke ile beyaz ve renkli kumaşta pas lekesi temizliği, çamaşır suyunun neden kullanılmaması gerektiği.
 category: temizlik
-date: 2026-12-29T18:00
+date: 2026-12-30T18:00
 draft: true
 durum: taslak
 imageAlt: Beyaz tişörtteki pas lekesine limon tuzu sürülmesi

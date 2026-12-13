@@ -4,7 +4,7 @@ slug: suet-ceket-nasil-temizlenir
 description: >-
   Süet ceket ve mont nasıl temizlenir? Yaka ve kol ağzındaki kir, yağmur lekesi ve kırışıklık; evde yapılabilecekler ve kuru temizleme gereken durumlar.
 category: temizlik
-date: 2026-12-23T18:00
+date: 2026-12-24T18:00
 draft: true
 durum: taslak
 imageAlt: Askıdaki süet ceketin yakasının fırçalanması

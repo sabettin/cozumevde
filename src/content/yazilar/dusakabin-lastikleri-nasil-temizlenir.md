@@ -4,7 +4,7 @@ slug: dusakabin-lastikleri-nasil-temizlenir
 description: >-
   Duşakabin lastikleri nasıl temizlenir? Kapı lastiklerindeki siyah küf ve kireci çıkararak ya da yerinde temizleme, lastiğin ne zaman değişeceği.
 category: temizlik
-date: 2027-01-04T18:00
+date: 2027-01-05T18:00
 draft: true
 durum: taslak
 imageAlt: Duşakabin kapı lastiğinin diş fırçasıyla temizlenmesi

@@ -4,7 +4,7 @@ slug: dyson-supurge-kesik-kesik-calisiyor
 description: >-
   Dyson süpürge kesik kesik çalışıyor mu? Tıkalı filtre, dolu hazne, boru ve başlıktaki tıkanıklık ile batarya kaynaklı nedenler için kontrol listesi.
 category: bakim-onarim
-date: 2027-01-03T12:00
+date: 2027-01-04T12:00
 draft: true
 durum: taslak
 imageAlt: Dyson şarjlı süpürgenin borusunda tıkanıklık kontrolü

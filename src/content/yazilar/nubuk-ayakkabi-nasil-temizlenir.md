@@ -4,7 +4,7 @@ slug: nubuk-ayakkabi-nasil-temizlenir
 description: >-
   Nubuk ayakkabı nasıl temizlenir? Nubuk ile süet farkı, kuru fırçalama, leke silgisi, su ve yağ lekesi için yöntemler, nubuku su itici spreyle koruma.
 category: temizlik
-date: 2026-12-20T18:00
+date: 2026-12-21T18:00
 draft: true
 durum: taslak
 imageAlt: Nubuk botun yumuşak fırçayla temizlenmesi

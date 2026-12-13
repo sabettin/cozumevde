@@ -4,7 +4,7 @@ slug: bardaklardaki-beyaz-leke-nasil-gecer
 description: >-
   Bardaklardaki beyaz leke nasıl geçer? Bulaşık makinesinden çıkan bardaklarda kireç ile kalıcı cam aşınmasını ayırt etme, sirkeyle temizleme ve makine ayarları.
 category: mutfak
-date: 2026-12-27T12:00
+date: 2026-12-28T12:00
 draft: true
 durum: taslak
 imageAlt: Bulaşık makinesinden çıkmış beyaz lekeli bardaklar

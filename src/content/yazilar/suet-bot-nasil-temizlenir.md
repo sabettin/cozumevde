@@ -4,7 +4,7 @@ slug: suet-bot-nasil-temizlenir
 description: >-
   Süet bot ve çizme nasıl temizlenir? Kışın çamur, kar suyu ve tuz izlerini süete zarar vermeden temizleme, ıslanan botu kurutma ve sezon sonu saklama.
 category: temizlik
-date: 2026-12-23T12:00
+date: 2026-12-24T12:00
 draft: true
 durum: taslak
 imageAlt: Çamurlu süet botun kurumayı beklerken fırçalanması

@@ -4,7 +4,7 @@ slug: taslasmis-kirec-nasil-temizlenir
 description: >-
   Taşlaşmış kireç nasıl temizlenir? Kalın kireci sirke ve streç filmle bekleterek yumuşatma, yüzeyi çizmeden kazıma ve hangi yüzeyde asit kullanılmaz.
 category: temizlik
-date: 2026-12-25T12:00
+date: 2026-12-26T12:00
 draft: true
 durum: taslak
 imageAlt: Taşlaşmış kirecin streç filmle sarılmış sirkeli bezle yumuşatılması

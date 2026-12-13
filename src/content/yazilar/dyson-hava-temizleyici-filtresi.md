@@ -4,7 +4,7 @@ slug: dyson-hava-temizleyici-filtresi
 description: >-
   Dyson hava temizleyici filtresi yıkanır mı? HEPA ve karbon filtre neden yıkanmaz, 12 aylık değişim önerisi, filtre ömrünü sıfırlama ve dış temizlik.
 category: temizlik
-date: 2027-01-02T18:00
+date: 2027-01-03T18:00
 draft: true
 durum: taslak
 imageAlt: Dyson hava temizleyicinin silindir filtresinin çıkarılması

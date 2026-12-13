@@ -4,7 +4,7 @@ slug: sararmis-seffaf-silikon-nasil-temizlenir
 description: >-
   Sararmış şeffaf silikon nasıl temizlenir? Sararmanın nedenini anlama, karbonat ve oksijenli temizleyiciyle toparlama ve silikonu ne zaman yenilemeli.
 category: temizlik
-date: 2027-01-08T18:00
+date: 2027-01-09T18:00
 draft: true
 durum: taslak
 imageAlt: Lavabo kenarında sararmış şeffaf silikon

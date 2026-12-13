@@ -4,7 +4,7 @@ slug: dyson-airwrap-nasil-temizlenir
 description: >-
   Dyson Airwrap nasıl temizlenir? Filtre kafesini çıkarma, filtre ağını fırçayla temizleme, kafesi durulayıp kurutma ve başlıkların bakımı.
 category: temizlik
-date: 2027-01-01T18:00
+date: 2027-01-02T18:00
 draft: true
 durum: taslak
 imageAlt: Dyson Airwrap filtre kafesinin temizlik fırçasıyla temizlenmesi

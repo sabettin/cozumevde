@@ -10,7 +10,7 @@ seoDescription: >-
   Toplu zeytinyağı alırken sınıf, asitlik, hasat yılı ve etiket kontrolü.
   Sızma ile riviera farkı nedir, bir aile yılda ne kadar zeytinyağı kullanır?
 category: tasarruf
-date: 2026-12-15T12:00
+date: 2026-12-16T12:00
 draft: true
 durum: taslak
 shortAnswer: >-

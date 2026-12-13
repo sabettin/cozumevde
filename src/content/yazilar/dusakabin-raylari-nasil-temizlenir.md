@@ -4,7 +4,7 @@ slug: dusakabin-raylari-nasil-temizlenir
 description: >-
   Sürgülü duşakabin rayları nasıl temizlenir? Raylarda biriken kir ve kireç, takılan kapı, tekerlek bakımı ve rayları temiz tutmanın pratik yolları.
 category: temizlik
-date: 2027-01-06T12:00
+date: 2027-01-07T12:00
 draft: true
 durum: taslak
 imageAlt: Sürgülü duşakabin rayının diş fırçasıyla temizlenmesi

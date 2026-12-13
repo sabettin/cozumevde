@@ -4,7 +4,7 @@ slug: dusakabin-nasil-temizlenir
 description: >-
   Duşakabin nasıl temizlenir? Cam, alüminyum profil, lastik, duş teknesi ve gideri 20 dakikada sırasıyla temizleme, doğal karışım tarifi ve haftalık bakım düzeni.
 category: temizlik
-date: 2027-01-04T12:00
+date: 2027-01-05T12:00
 draft: true
 durum: taslak
 imageAlt: Temizlenmiş, parlak cam duşakabin

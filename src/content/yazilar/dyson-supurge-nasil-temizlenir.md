@@ -4,7 +4,7 @@ slug: dyson-supurge-nasil-temizlenir
 description: >-
   Dyson süpürge nasıl temizlenir? Toz haznesi, siklon, filtre yıkama ve kurutma, fırça başlığındaki saçları alma, emiş düştüğünde ve koku yaptığında ne yapılır.
 category: temizlik
-date: 2026-12-15T18:00
+date: 2026-12-16T18:00
 draft: true
 durum: taslak
 imageAlt: Dyson şarjlı süpürgenin filtresinin çıkarılıp yıkanması

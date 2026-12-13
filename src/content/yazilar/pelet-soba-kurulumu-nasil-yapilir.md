@@ -10,7 +10,7 @@ seoDescription: >-
   Pelet soba kurarken yer seçimi, duvar mesafesi, zemin plakası, sızdırmaz
   baca, topraklı priz ve ilk yakma adımları. Kurulumda en sık yapılan hatalar.
 category: bakim-onarim
-date: 2026-12-16T18:00
+date: 2026-12-17T18:00
 draft: true
 durum: taslak
 imageType: stok

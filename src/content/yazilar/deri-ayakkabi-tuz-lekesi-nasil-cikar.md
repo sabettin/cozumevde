@@ -4,7 +4,7 @@ slug: deri-ayakkabi-tuz-lekesi-nasil-cikar
 description: >-
   Deri ayakkabıdaki tuz lekesi nasıl çıkar? Kışın yol tuzunun bıraktığı beyaz halkaları sirkeli su ile temizleme, deriyi besleme ve tuz lekesini önleme.
 category: temizlik
-date: 2026-12-22T12:00
+date: 2026-12-23T12:00
 draft: true
 durum: taslak
 imageAlt: Deri botta kış tuzunun bıraktığı beyaz lekeler

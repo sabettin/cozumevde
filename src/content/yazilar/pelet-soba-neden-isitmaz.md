@@ -10,7 +10,7 @@ seoDescription: >-
   Pelet soba yanıyor ama odayı ısıtmıyorsa çoğu zaman eşanjör kirlidir, soba
   odaya küçük gelir ya da düşük kademede çalışır. Kontrol listesi ve çözümler.
 category: bakim-onarim
-date: 2026-12-14T12:00
+date: "2026-12-14T18:00"
 draft: true
 durum: taslak
 imageType: stok

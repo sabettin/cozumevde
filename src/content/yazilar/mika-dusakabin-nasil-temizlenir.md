@@ -4,7 +4,7 @@ slug: mika-dusakabin-nasil-temizlenir
 description: >-
   Mika ve plastik duşakabin nasıl temizlenir? Çizmeden temizlik, sararmış ve matlaşmış mika panelleri toparlama, kullanılmaması gereken ürünler ve mika ile cam farkı.
 category: temizlik
-date: 2027-01-05T12:00
+date: 2027-01-06T12:00
 draft: true
 durum: taslak
 imageAlt: Sararmış mika duşakabin panelinin yumuşak bezle silinmesi

@@ -4,7 +4,7 @@ slug: bakir-tencere-nasil-temizlenir
 description: >-
   Bakır tencere ve tava nasıl temizlenir? Dipteki yanık, dış yüzeydeki kararma ve yağ lekesini kalaya zarar vermeden temizleme; bakır tencerede yapılmaması gerekenler.
 category: mutfak
-date: 2026-12-30T18:00
+date: 2026-12-31T18:00
 draft: true
 durum: taslak
 imageAlt: Bakır tencerenin dış yüzeyinin parlatılması

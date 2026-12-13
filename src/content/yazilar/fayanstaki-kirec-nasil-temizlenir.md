@@ -4,7 +4,7 @@ slug: fayanstaki-kirec-nasil-temizlenir
 description: >-
   Banyo fayansındaki kireç nasıl temizlenir? Sirke spreyi, karbonat macunu ve limon tuzu ile duş bölgesindeki beyaz matlığı giderme, derzleri koruma ve kireci önleme.
 category: temizlik
-date: 2026-12-26T18:00
+date: 2026-12-27T18:00
 draft: true
 durum: taslak
 imageAlt: Duş bölgesindeki fayansa sirke spreyi sıkılması

@@ -4,7 +4,7 @@ slug: bez-ayakkabi-nasil-yikanir
 description: >-
   Bez ayakkabı nasıl yıkanır? Keten ve kanvas ayakkabıyı elde ve makinede yıkama, sararmadan kurutma, lastik burun ve taban temizliği için pratik yöntemler.
 category: temizlik
-date: 2026-12-21T12:00
+date: 2026-12-22T12:00
 draft: true
 durum: taslak
 imageAlt: Kanvas bez ayakkabının sabunlu suyla fırçalanması

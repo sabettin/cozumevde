@@ -11,7 +11,7 @@ seoDescription: >-
   nereye aktarılır, buzdolabına konur mu, ne kadar dayanır ve bozulduğu nasıl
   anlaşılır?
 category: mutfak
-date: 2026-12-14T18:00
+date: 2026-12-15T18:00
 draft: true
 durum: taslak
 shortAnswer: >-

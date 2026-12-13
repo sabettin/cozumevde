@@ -4,7 +4,7 @@ slug: suet-canta-nasil-temizlenir
 description: >-
   Süet çanta nasıl temizlenir? Sap ve köşelerdeki kararma, yağ ve mürekkep lekesi, ıslanan süet çanta ve saklama; suyla bozmadan evde süet çanta bakımı.
 category: temizlik
-date: 2026-12-22T18:00
+date: 2026-12-23T18:00
 draft: true
 durum: taslak
 imageAlt: Süet çantanın süet fırçasıyla temizlenmesi

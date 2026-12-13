@@ -4,7 +4,7 @@ slug: silikon-mutfak-esyalari-nasil-temizlenir
 description: >-
   Silikon kek kalıbı, spatula ve kaşıklar nasıl temizlenir? Yağlı ve yapışkan his, sinmiş koku, beyaz lekeler için fırında ısıtma, karbonat ve sirke yöntemleri.
 category: mutfak
-date: 2027-01-07T18:00
+date: 2027-01-08T18:00
 draft: true
 durum: taslak
 imageAlt: Silikon kek kalıbı ve spatulaların karbonatla temizlenmesi

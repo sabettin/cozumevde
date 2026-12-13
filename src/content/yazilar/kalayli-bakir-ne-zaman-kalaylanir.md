@@ -4,7 +4,7 @@ slug: kalayli-bakir-ne-zaman-kalaylanir
 description: >-
   Kalaylı bakır kap ne zaman kalaylanır? Kalayın aşındığını gösteren işaretler, kalaylı bakırın doğru temizliği ve kalayı korumak için yapılmaması gerekenler.
 category: mutfak
-date: 2027-01-01T12:00
+date: 2027-01-02T12:00
 draft: true
 durum: taslak
 imageAlt: İç yüzeyindeki kalayı aşınmış bakır tencere

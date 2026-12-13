@@ -4,7 +4,7 @@ slug: termosifon-kireci-belirtileri
 description: >-
   Termosifon kireçlendi mi? Geç ısınma, ses, sigorta attırma ve artan fatura gibi belirtiler, kireç temizliğinin neden servise bırakılması gerektiği.
 category: bakim-onarim
-date: 2026-12-26T12:00
+date: 2026-12-27T12:00
 draft: true
 durum: taslak
 imageAlt: Banyoda duvara monte elektrikli termosifon

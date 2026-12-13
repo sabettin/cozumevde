@@ -4,7 +4,7 @@ slug: bakir-bileklik-nasil-temizlenir
 description: >-
   Bakır bileklik ve bilezik nasıl temizlenir? Kararan bakır takıyı limon, tuz ve ketçapla parlatma, bilekteki yeşil izin nedeni ve takıyı parlak tutma.
 category: temizlik
-date: 2026-12-31T12:00
+date: 2027-01-01T12:00
 draft: true
 durum: taslak
 imageAlt: Kararmış bakır bilekliğin limon ve tuzla parlatılması

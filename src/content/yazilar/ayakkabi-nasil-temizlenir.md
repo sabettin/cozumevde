@@ -4,7 +4,7 @@ slug: ayakkabi-nasil-temizlenir
 description: >-
   Ayakkabı nasıl temizlenir? Deri, süet, kumaş, spor ve beyaz ayakkabıda doğru yöntem, makinede yıkama kuralları, taban ve iç temizliği, kurutma.
 category: temizlik
-date: 2026-12-14T12:00
+date: 2026-12-15T12:00
 draft: true
 durum: taslak
 imageAlt: Fırça ve sabunlu su ile temizlenen farklı türde ayakkabılar

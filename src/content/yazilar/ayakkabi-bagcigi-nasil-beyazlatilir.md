@@ -4,7 +4,7 @@ slug: ayakkabi-bagcigi-nasil-beyazlatilir
 description: >-
   Ayakkabı bağcığı nasıl beyazlatılır? Kararmış beyaz bağcıkları karbonat, oksijenli leke çıkarıcı ve sabunla bekletme yöntemleri; makinede yıkama ve kurutma.
 category: temizlik
-date: 2026-12-21T18:00
+date: 2026-12-22T18:00
 draft: true
 durum: taslak
 imageAlt: Kararmış ve beyazlatılmış ayakkabı bağcıklarının karşılaştırması

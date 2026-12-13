@@ -10,7 +10,7 @@ seoDescription: >-
   Pelet soba otomatik ve temiz, odun sobası elektriksiz ve ucuz, kömür sobası
   yüksek kalorili ama kirli. Verim, maliyet ve kullanım açısından karşılaştırma.
 category: tasarruf
-date: 2026-12-18T12:00
+date: 2026-12-19T12:00
 draft: true
 durum: taslak
 imageType: stok

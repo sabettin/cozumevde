@@ -4,7 +4,7 @@ slug: palamut-nasil-saklanir
 description: >-
   Palamut nasıl saklanır, temizlemeden dondurucuya konur mu? Buzdolabında ve dondurucuda saklama süreleri, porsiyonlama, doğru paketleme ve donmuş palamudu çözdürme.
 category: mutfak
-date: 2027-01-09T18:00
+date: 2027-01-10T18:00
 draft: true
 durum: taslak
 imageAlt: Porsiyonlanıp dondurucu poşetine konmuş palamut dilimleri

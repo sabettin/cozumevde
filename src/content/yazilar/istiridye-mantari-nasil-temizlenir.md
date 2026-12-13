@@ -4,7 +4,7 @@ slug: istiridye-mantari-nasil-temizlenir
 description: >-
   İstiridye mantarı nasıl temizlenir, yıkanır mı? Kökü ve sert sapı kesme, yaprakları ayırma, nemli bezle temizleme, pişirmeden önce kurulama ve buzdolabında saklama.
 category: mutfak
-date: 2027-01-11T12:00
+date: 2027-01-12T12:00
 draft: true
 durum: taslak
 imageAlt: Yaprakları ayrılmış istiridye mantarı
