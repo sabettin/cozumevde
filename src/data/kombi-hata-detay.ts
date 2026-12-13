@@ -69,7 +69,7 @@ export const DETAYLAR: Record<string, KodDetay> = {
   'eca/e03': {
     title: 'ECA Kombi E03 (A03) Hatası Nedir? Aşırı Isınma Uyarısı ve Çözümü',
     seoTitle: 'ECA Kombi E03 Hatası Nedir, Nasıl Giderilir? (Aşırı Isınma)',
-    description: 'ECA kombi E03 (bazı kombilerde A03) hatası, kalorifer suyunun 90 °C’yi geçtiğini gösterir. Petek vanası, hava, basınç ve tıkanıklık kontrolleriyle evde neler yapılır?',
+    description: 'ECA kombi E03 (A03) hatası, kalorifer suyunun 90 °C’yi geçtiğini gösterir. Petek vanası, hava ve basınç kontrolleriyle evde neler yapılır?',
     kisa: 'ECA kombide E03 (bazı kombilerde ekranda A03), kombiden çıkan ve kombiye dönen suyun 90 °C’yi geçtiğini, yani kombinin aşırı ısındığını gösterir. En sık nedeni suyun dolaşamamasıdır: tüm petek vanalarının kapalı olması, kombinin altındaki vanaların kapalı kalması, tesisatta hava ya da düşük basınç. Bunları düzeltip Reset tuşuna basın. Hata geri geliyorsa pompa, filtre ya da eşanjör tıkanıklığı için servis gerekir.',
     kartlar: [
       { etiket: 'Kılavuzdaki tanım', deger: 'Su 90 °C’yi geçti', not: 'Hem giden hem dönen suda' },
@@ -140,7 +140,7 @@ export const DETAYLAR: Record<string, KodDetay> = {
   'eca/e82': {
     title: 'ECA Kombi E82 Hatası Nedir? Alev Sönmesi Uyarısı ve Çözümü',
     seoTitle: 'ECA Kombi E82 Hatası Nedir, Nasıl Giderilir? (Alev Sönüyor)',
-    description: 'ECA kombi E82 hatası, alevin 4 dakika içinde 3’ten fazla kez söndüğünü gösterir. Gaz basıncı, yoğuşma hattı, baca ve topraklama kontrolleri ile servis gereken durumlar.',
+    description: 'ECA kombi E82 hatası, alevin 4 dakikada 3’ten fazla söndüğünü gösterir. Gaz basıncı, yoğuşma hattı, baca ve topraklama kontrolleri, servis gereken durumlar.',
     kisa: 'ECA kombide E82, kombinin yandığını ama alevin kısa sürede art arda söndüğünü gösterir; kılavuz bunu 4 dakika içinde 3’ten fazla sönme olarak tanımlar. Gaz basıncının düştüğü saatler, donmuş ya da tıkalı yoğuşma hattı, kapanan baca ucu ve zayıf topraklama en sık nedenlerdir. Bunları kontrol edip Reset tuşuna bir kez basın; sık tekrar ediyorsa elektrot ve gaz ayarı için servis gerekir.',
     kartlar: [
       { etiket: 'Kılavuzdaki tanım', deger: 'Alev art arda sönüyor', not: '4 dakikada 3’ten fazla' },
@@ -188,7 +188,7 @@ export const DETAYLAR: Record<string, KodDetay> = {
   'eca/e54': {
     title: 'ECA Kombi E54 Hatası Nedir? Tıkalı Sifon Uyarısı ve Çözümü',
     seoTitle: 'ECA Kombi E54 Hatası Nedir, Nasıl Giderilir? (Sifon Tıkalı)',
-    description: 'ECA kombi E54 hatası, yoğuşma suyu sifonunun tıkandığını gösterir. Donan ya da ezilen hortum, tıkalı gider ve sifon temizliği: evde neler yapılır, ne zaman servis gerekir?',
+    description: 'ECA kombi E54 hatası, yoğuşma suyu sifonunun tıkandığını gösterir. Donan hortum, tıkalı gider ve sifon temizliği: evde ne yapılır, ne zaman servis gerekir?',
     kisa: 'ECA kombide E54, yoğuşma suyunun boşaldığı sifonun tıkandığını gösterir. Yoğuşmalı kombi çalışırken su üretir; bu su boşalamazsa kombi güvenlik için durur. Önce dışarıdan geçen hortumun donmadığını ya da ezilmediğini ve bağlandığı giderin akıp akmadığını kontrol edin, sonra Reset tuşuna basın. Hata sürüyorsa sifonun temizlenmesi gerekir; kombinin kapağını açmayı gerektirdiği için bunu servise yaptırmanızı öneririz.',
     kartlar: [
       { etiket: 'Kılavuzdaki tanım', deger: 'Sifon tıkalı', not: 'Yoğuşma suyu boşalamıyor' },
@@ -238,7 +238,7 @@ export const DETAYLAR: Record<string, KodDetay> = {
   'baymak/e03': {
     title: 'Baymak Kombi E03 (03E) Hatası Nedir? Seriye Göre Anlamı ve Çözümü',
     seoTitle: 'Baymak Kombi E03 (03E) Hatası Nedir, Nasıl Giderilir?',
-    description: 'Baymak kombi E03 ya da 03E hatası seriye göre değişir: yeni modellerde aşırı ısınma, eski Eco serisinde baca ya da hava basınç anahtarı. Hangisi olduğunu nasıl anlarsınız?',
+    description: 'Baymak kombi E03 (03E) hatası seriye göre değişir: yeni modellerde aşırı ısınma, eski Eco serisinde baca ya da hava basınç anahtarı. Nasıl anlaşılır?',
     kisa: 'Baymak’ta E03’ün anlamı kombinin serisine göre değişir. Duotec, Lambert ve Luna Avant gibi yeni yoğuşmalı modellerde E03 aşırı ısınmayı gösterir; çoğu zaman kapalı petekler, hava ya da düşük basınçtan olur. Eco gibi eski modellerde kod ekranda 03E olarak da görünebilir ve baca ya da hava basınç anahtarı (prosestat) hatasıdır. Önce kombinizin modelini öğrenin, ardından aşağıdaki ilgili adımları uygulayın.',
     kartlar: [
       { etiket: 'Yeni seriler', deger: 'Aşırı ısınma', not: 'Duotec, Lambert, Luna Avant' },
@@ -288,7 +288,7 @@ export const DETAYLAR: Record<string, KodDetay> = {
   'demirdokum/f05': {
     title: 'Demirdöküm Kombi F5 (F05) Hatası Nedir? Hava Akışı Arızası ve Çözümü',
     seoTitle: 'Demirdöküm Kombi F5 Hatası Nedir, Nasıl Giderilir?',
-    description: 'Demirdöküm kombi F5 (F05) hatası, Atron gibi eski serilerde hava akışı ya da baca hatasıdır. Baca ucu, rüzgâr ve fan kontrolleri, reset yöntemi ve servis gereken durumlar.',
+    description: 'Demirdöküm kombi F5 (F05) hatası, Atron gibi eski serilerde baca ya da hava akışı hatasıdır. Baca ucu ve fan kontrolleri, reset yöntemi, servis gereken durumlar.',
     kisa: 'Demirdöküm’ün Atron gibi eski serilerinde F5 (ekranda F05), fanın çalıştığı ama baca yolundan yeterli hava geçişinin algılanmadığı anlamına gelir. Karlı ve rüzgârlı günlerde baca ucunun önünün kapanması en sık nedendir. Baca ucunu dışarıdan kontrol edip “eco/comfort-reset” tuşuna bir kez basın. Baca temizken hata tekrar ediyorsa fan, prosestat ya da baca bağlantısı için servis gerekir.',
     kartlar: [
       { etiket: 'Ne demek?', deger: 'Hava akışı hatası', not: 'Fan çalışıyor, hava geçişi algılanmıyor' },

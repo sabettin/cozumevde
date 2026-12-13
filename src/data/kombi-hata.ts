@@ -125,7 +125,7 @@ export const MARKALAR: Marka[] = [
         detay: {
           title: 'Vaillant Kombi F28 Hatası Nedir? Arıza Nasıl Giderilir, Nasıl Resetlenir?',
           seoTitle: 'Vaillant Kombi F28 Hatası Nedir, Nasıl Giderilir? (Reset)',
-          description: 'Vaillant kombi F28 hatası ne demek? F28, ateşlemenin başarısız olduğunu gösterir. Gaz vanası, kartlı sayaç, donmuş yoğuşma hortumu ve reset adımlarıyla evde neleri kontrol edebileceğinizi anlattık.',
+          description: 'Vaillant kombi F28 hatası, ateşlemenin başarısız olduğunu gösterir. Gaz vanası, kartlı sayaç, donmuş yoğuşma hortumu ve reset adımlarıyla evde neler yapılır?',
           kisa: 'F28, kombinin brülörü yakmaya çalıştığı ama alev oluşmadığı anlamına gelir. En sık nedenler kapalı gaz vanası, kartlı sayaçta kontörün bitmesi, doğalgaz kesintisi ve soğuk havalarda donan yoğuşma hortumudur. Bunları kontrol edip reset tuşuna 3 saniyeden uzun basın. Hata tekrar ediyorsa sorun büyük olasılıkla ateşleme sistemindedir ve yetkili servis gerekir.',
           kartlar: [
             { etiket: 'Ne demek?', deger: 'Ateşleme başarısız', not: 'Kombi yanmaya başlayamadı' },
@@ -635,7 +635,7 @@ export const ORTAK_KODLAR: { slug: string; ad: string }[] = [
   { slug: 'f37', ad: 'F37' }, { slug: 'f4', ad: 'F4' }, { slug: 'e01', ad: 'E01' }, { slug: 'ap', ad: 'AP' },
   { slug: 'f7', ad: 'F7' }, { slug: 'e10', ad: 'E10' }, { slug: 'f28', ad: 'F28' }, { slug: 'f1', ad: 'F1' },
   { slug: 'e03', ad: 'E03' }, { slug: 'f22', ad: 'F22' }, { slug: 'f29', ad: 'F29' }, { slug: 'e05', ad: 'E05' },
-  { slug: 'e02', ad: 'E02' }, { slug: 'a01', ad: 'A01' }, { slug: 'e04', ad: 'E04' },
+  { slug: 'e02', ad: 'E02' }, { slug: 'a01', ad: 'A01' }, { slug: 'e04', ad: 'E04' }, { slug: 'f5', ad: 'F5' },
 ];
 export const ortakEslesme = (slug: string) => MARKALAR.flatMap((m) =>
   m.kodlar.filter((k) => k.kod.split(/\s*[\/–-]\s*|\s+/).some((p) => kodNorm(p) === kodNorm(slug))).map((k) => ({ m, k })));
