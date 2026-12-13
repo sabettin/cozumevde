@@ -26,10 +26,30 @@ const birer = (list: Post[], n: number, skip = new Set<string>()) => {
   return out;
 };
 
-// 1) Kayan manşet: öne çıkan yazı + farklı raflardan görselli 3 yazı (aktüel hariç)
+// 1) Kayan manşet: öne çıkan yazı + görselli yazılardan en fazla 12 tane (aktüel hariç).
+// Raflar sırayla döner (kış, temizlik, mutfak...), aynı raftan iki yazı arka arkaya gelmez;
+// son yazı da ilk yazıyla aynı raftan olmaz (döngü başa sararken tekrar görünmesin diye).
 const featured = posts.find((p) => p.data.featured);
-const gorselli = posts.filter((p) => p.data.image && p.data.category !== 'aktuel');
-const slides = birer([...(featured ? [featured] : []), ...gorselli], 4);
+const gorselli = posts.filter((p) => p.data.image && p.data.category !== 'aktuel' && p !== featured);
+const MANSET = 12;
+const slides: Post[] = featured ? [featured] : [];
+{
+  const kuyruk = new Map<string, Post[]>();
+  for (const p of gorselli) { const r = raf(p); if (!kuyruk.has(r)) kuyruk.set(r, []); kuyruk.get(r)!.push(p); }
+  const sira = [...kuyruk.keys()];
+  while (slides.length < MANSET && [...kuyruk.values()].some((q) => q.length)) {
+    let eklendi = false;
+    for (const r of sira) {
+      if (slides.length >= MANSET) break;
+      const q = kuyruk.get(r)!; if (!q.length) continue;
+      const son = slides[slides.length - 1];
+      if (son && raf(son) === r) continue;
+      slides.push(q.shift()!); eklendi = true;
+    }
+    if (!eklendi) break;
+  }
+  while (slides.length > 2 && raf(slides[slides.length - 1]) === raf(slides[0])) slides.pop();
+}
 const kullanildi = new Set(slides.map((p) => p.id));
 
 // 2) Her raftan en yenisi
@@ -107,7 +127,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'Organization', '@i
 </div>
 {slides.length > 1 && (
 <div class="v-dots">
-{slides.map((p, i) => <button type="button" class={i === 0 ? 'on' : ''} aria-label={`${i + 1}. yazı: ${p.data.title}`}><i></i>{rafAd(p)}</button>)}
+{slides.map((p, i) => <button type="button" class={i === 0 ? 'on' : ''} aria-label={`${i + 1}. yazı: ${p.data.title}`}><i></i><span>{rafAd(p)}</span></button>)}
 </div>
 )}
 </div>

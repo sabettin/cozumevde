@@ -285,7 +285,7 @@ picture{display:contents}
 .v-dots{display:flex;flex-wrap:wrap;gap:4px;margin-top:10px}
 .v-dots button{min-height:44px;padding:0 10px;border:0;background:none;font:inherit;font-size:13px;font-weight:600;color:var(--soft);display:flex;align-items:center;gap:8px;cursor:pointer}
 .v-dots i{width:10px;height:6px;border-radius:3px;background:#CFC9BC;transition:width .4s ease,background .4s ease}
-.v-dots button.on{color:var(--ink)}.v-dots button.on i{width:28px;background:var(--green)}
+.v-dots button{padding:0 4px}.v-dots button span{display:none}.v-dots button.on span{display:inline}.v-dots button.on{color:var(--ink);padding:0 8px}.v-dots button.on i{width:28px;background:var(--green)}
 .v-fresh{flex:1 1 300px;min-width:0;display:flex;flex-direction:column}
 .v-fresh h2{margin:0;font-size:22px}.v-fresh .meta{margin:2px 0 6px;font-size:13px}
 .v-row{display:flex;gap:12px;padding:10px 8px;border-bottom:1px solid var(--line);border-radius:8px;color:var(--ink)}
