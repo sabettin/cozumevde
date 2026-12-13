@@ -11,7 +11,7 @@ seoDescription: >-
   iki ayda bir ödeniyor. Kimler alabilir, e-Devlet başvurusu ve faturaya
   kullanma adımları.
 category: tasarruf
-date: 2026-12-15T18:00
+date: 2026-12-13T16:45
 draft: true
 shortAnswer: >-
   Düzenli Doğal Gaz Tüketim Desteği, Aile ve Sosyal Hizmetler Bakanlığı'nın
