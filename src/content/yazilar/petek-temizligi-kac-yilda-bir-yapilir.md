@@ -12,7 +12,7 @@ seoDescription: >-
   uygun aralığı tablodan bulun.
 category: bakim-onarim
 date: 2026-12-09T16:00
-updated: 2026-12-11
+updated: 2026-12-13
 draft: false
 durum: yayinda
 image: /images/1ppetek temizliği.jpg
@@ -51,6 +51,8 @@ faq:
       yılında ikisini aynı gün yaptırmak masrafı azaltır.
 ---
 "Petek temizliği her yıl mı yapılmalı?" sorusuna ustalardan bile farklı cevaplar gelir. Bunun nedeni, doğru aralığın evden eve gerçekten değişmesi. Bir apartman dairesinde 4 yılda bir yeterli olan temizlik, eski bir müstakil evde her yıl gerekebilir. Aşağıda evinize uygun aralığı bulmanız için ölçüleri tek tek açıkladık.
+
+> Temizliğin evde ve servisle nasıl yapıldığını adım adım [Petek Temizliği Nasıl Yapılır?](/petek-temizligi-nasil-yapilir/) rehberimizde anlattık.
 
 Peteklerin düzenli olarak temizlenmesi geniş zamana yayıldığında faturaya olumlu olarak etki edecektir. Biriken tortu vb. şeyler peteğin tam güçle ısıtma yapmasına engel olacağından dolayı düzenli aralıklarla temizletmek uygun olacaktır.
 

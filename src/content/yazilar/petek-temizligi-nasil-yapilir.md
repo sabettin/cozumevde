@@ -1,13 +1,12 @@
 ---
-title: Petek Temizliği Nasıl Yapılır? Belirtiler ve Zamanı
+title: 'Petek Temizliği Nasıl Yapılır? Evde Dış, Servisle İç Temizlik'
 slug: petek-temizligi-nasil-yapilir
 description: >-
-  Petek temizliği nasıl yapılır, ne zaman gerekir? Kirli petek belirtileri, evde
-  yapılabilen dış temizlik, iç temizliğin servisle yapılması ve sık yapılan
-  hatalar.
+  Petek temizliği nasıl yapılır? Evde dış toz temizliği adım adım, servisin
+  yaptığı iç temizlikte neler olur, sonrasında nelere bakılır ve sık hatalar.
 category: tasarruf
 date: 2026-12-09T15:00
-updated: 2026-12-11
+updated: 2026-12-13
 draft: false
 durum: yayinda
 image: /images/1petekk.jpg
@@ -41,19 +40,11 @@ faq:
 ---
 Peteğiniz kombi çalıştığı hâlde tam ısınmıyorsa sorun her zaman kombide değildir. Tesisatın içinde zamanla biriken **çamur ve tortu**, sıcak suyun peteğin her yerine ulaşmasını engeller. Ancak her ısınma sorunu çamurdan kaynaklanmaz; önce belirtiyi doğru okumak gerekir.
 
-## Petek temizliği gerekiyor mu? Belirtiler
+## Önce kısa kontrol: Temizlik mi, hava mı?
 
-Kombi çalışırken elinizi peteğin farklı yerlerine dokundurun:
+Kombi çalışırken peteğe elinizi koyun. **Üstü soğuk, altı sıcaksa** sorun havadır; [petek havası alarak](/petek-havasi-nasil-alinir/) birkaç dakikada evde çözersiniz. **Üstü sıcak, altı soğuksa** peteğin dibinde çamur birikmiştir ve iç temizlik gerekir. Hava alırken siyah, çamurlu su gelmesi de aynı şeyi gösterir.
 
-| Belirti | Olası neden | Ne yapmalı? |
-| -------------------------------- | ---------------------------------------------------- | ------------------------------------------------ |
-| Üst kısım soğuk, alt kısım sıcak | Petekte hava var | [Petek havası alın](/petek-havasi-nasil-alinir/) |
-| Üst kısım sıcak, alt kısım soğuk | Altta çamur birikmiş | İç temizlik gerekebilir |
-| Ortası soğuk, kenarları sıcak | Tortu ya da kısmi tıkanma | Servise danışın |
-| Tüm petek ılık | Vana kısık, kombi ayarı düşük ya da tesisat dengesiz | Vanayı ve kombi ayarını kontrol edin |
-| Bir oda hiç ısınmıyor | Vana kapalı ya da arızalı | Vanayı kontrol edin, gerekirse servis |
-
-Bunların dışında **kombiden ya da peteklerden gelen gurultu ve tıkırtı**, kombi basıncının sık düşmesi ve petek havası alırken **siyah, çamurlu su** gelmesi de tesisatta tortu olduğuna işarettir.
+Belirtileri tek tek nasıl okuyacağınızı [Petek Temizliği Gerekli mi?](/petek-temizligi-gerekli-mi/) yazımızda, evde 10 dakikalık bir kontrolle anlattık.
 
 ## Evde petek dış temizliği nasıl yapılır?
 
@@ -74,27 +65,48 @@ Petek dilimlerinin arasındaki toz ısının odaya yayılmasını azaltır ve ı
 
 ## Petek iç temizliği nasıl yapılır?
 
-İç temizlik, tesisattaki çamurun dışarı atılmasıdır. Genellikle şu şekilde yapılır:
+İç temizlik, tesisattaki çamurun dışarı atılmasıdır. Servis genellikle şu sırayla çalışır:
 
-1. Servis tesisata özel bir **yıkama pompası** bağlar.
-2. Tesisata çamur çözücü, tesisata uygun bir kimyasal verilir ve bir süre dolaştırılır.
-3. Petekler tek tek yıkanarak çamurlu su dışarı atılır.
-4. Tesisat temiz suyla doldurulur, gerekirse koruyucu (inhibitör) eklenir.
-5. Havası alınır ve kombi basıncı doğru değere getirilir.
+1. Tesisata özel bir **yıkama pompası** bağlar.
+2. Tesisata uygun bir çamur çözücü verir ve bir süre dolaştırır.
+3. Petekleri tek tek yıkayarak çamurlu suyu dışarı atar.
+4. Tesisatı temiz suyla doldurur, gerekirse koruyucu (inhibitör) ekler.
+5. Havasını alır ve kombi basıncını doğru değere getirir.
 
 Bu işlem tesisatın boşaltılmasını, bağlantıların açılmasını ve sistemin yeniden basınçlandırılmasını gerektirir. Yanlış yapıldığında su kaçağı, parke ve komşu tavanında hasar ya da kombinin susuz çalışması gibi sorunlar ortaya çıkabilir. Bu yüzden **yetkili servis ya da deneyimli bir tesisatçıya** yaptırılması önerilir.
 
-## Petek temizliği ne zaman yapılmalı?
+### Hangi yöntem seçilmeli?
 
-- **En uygun zaman:** Isınma sezonu başlamadan önce, sonbaharda. Kış ortasında da yapılabilir ama ev bir süre ısınmaz. Bundan dolayı havalar tam soğumadan önce kombiyi çalıştırmandan evvel yapmanız tavsiye edilir.
-- Yeni taşındığınız evde ısınma sorunu varsa sezon başında kontrol ettirin.
-- Kombi değişiminde, eski tesisattaki çamurun yeni kombiye zarar vermemesi için tesisat temizliği sıkça önerilir.
+Ustaların "ilaçlı", "makineli" ya da "kompresörlü" dediği yöntemler, çamuru çözme ve atma biçiminde ayrılır:
+
+| Yöntem | Nasıl çalışır? | Ne zaman uygun? |
+| --- | --- | --- |
+| İlaçlı (bekletmeli) | Kimyasal tesisata konur, kombi birkaç gün çalışır, sonra su boşaltılır | Hafif kirlilik, düzenli bakım |
+| Makineli | Pompa kimyasallı suyu tesisatta sürekli döndürür | Orta düzey çamur |
+| Kompresörlü (darbeli) | Su ve hava darbesiyle tortu koparılır | Uzun süre temizlenmemiş, ağır tortulu tesisat |
+
+Yöntemlerin artısını, eksisini ve ustanın işi doğru yaptığını nasıl anlayacağınızı [İlaçlı mı, Makineli mi? Petek Temizleme Yöntemleri](/ilacli-mi-makineli-mi-petek-temizleme-yontemleri/) yazımızda karşılaştırdık. Ortalama ücretler ve fiyatı belirleyen etkenler için [Petek Temizliği Fiyatları](/petek-temizligi-fiyatlari/), masrafın kime ait olduğu için [Petek Temizliği Kiracıya mı Ait?](/petek-temizligi-kiraciya-mi-ait/) yazılarımıza bakabilirsiniz.
+
+## Temizlik bittikten sonra kontrol edin
+
+Usta gitmeden önce şu dört şeye bakın:
+
+- **Kombi basıncı:** Gösterge kombinizin önerdiği aralıkta olmalı; düşükse ustadan tamamlamasını isteyin.
+- **Bütün petekler:** Her peteğin hem üstü hem altı ısınmalı.
+- **Vanalar ve rakorlar:** Açılan bağlantıların dibinde damla ya da ıslaklık olmamalı.
+- **Son yıkama suyu:** Tesisattan çıkan son su berrak olmalı.
+
+İlk bir iki gün bazı peteklerin geç ısınması normaldir. Daha uzun sürerse nedenleri ve çözümü için [Petek Temizliğinden Sonra Petekler Isınmıyor](/petek-temizliginden-sonra-petekler-isinmiyor/) yazımıza bakın.
+
+## Ne zaman yaptırmalı?
+
+En uygun zaman ısınma sezonu başlamadan, sonbahardır; kış ortasında yapılırsa ev bir süre ısınmaz. Kombi değişiminde de eski tesisattaki çamurun yeni kombiye zarar vermemesi için temizlik sıkça önerilir. Evinizin tesisatına göre kaç yılda bir gerektiğini [Petek Temizliği Kaç Yılda Bir Yapılır?](/petek-temizligi-kac-yilda-bir-yapilir/) yazımızda tablo hâlinde verdik.
 
 ## Sık yapılan hatalar
 
 - **Her ısınma sorununu çamura bağlamak:** Üstü soğuk petekte sorun havadır ve birkaç dakikada evde çözülür.
 - **Peteğe tuz ruhu ya da çamaşır suyu dökmek:** Tesisatı ve kombinin parçalarını aşındırır.
-- **Temizlikten sonra basıncı kontrol etmemek:** İşlem sonrası kombi basıncı düşük kalırsa kombi arıza verir. Doğru değer için [Kombi Basıncı Düşüyor: Ne Yapmalı?](/kombi-basinci-dusuyor-ne-yapmali/) yazımıza bakın.
+- **Temizlikten sonra basıncı kontrol etmemek:** İşlem sonrası kombi basıncı düşük kalırsa kombi arıza verir. Doğru değer için [Kombi Basıncı Sürekli Düşüyor](/kombi-basinci-surekli-dusuyor/) yazımıza bakın.
 - **Petek önünü kapatmak:** Kalın perde, mobilya ya da üzerine kurutulan çamaşır ısının odaya yayılmasını engeller. Kombi her ne kadar verimli çalışsa da peteğin önünde bir takım engeller olursa petek verimli şekilde ısıyı yayamayacaktır.
 
 ## Petek temizliği hakkında merak edilen diğer konular
@@ -108,6 +120,6 @@ Bu işlem tesisatın boşaltılmasını, bağlantıların açılmasını ve sist
 
 ## Isınmayı ve faturayı birlikte düşünün
 
-Temiz bir tesisat tek başına yetmez; kombinin doğru derecede çalışması da önemlidir. [Kombi Kaç Derecede Çalıştırılmalı?](/kombi-kac-derecede-calistirilmali/) ve [Pencere ve Kapılardan Isı Kaçağı Nasıl Önlenir?](/pencere-ve-kapilardan-isi-kacagi-nasil-onlenir/) yazılarımız ısınmayı iyileştirmenize yardımcı olur.
+Temiz bir tesisat tek başına yetmez; kombinin doğru derecede çalışması da önemlidir. [Kombi Kaç Derecede Çalıştırılmalı?](/kombi-kac-derecede-calistirilmali/) ve [Kombi Gece Kapatılmalı mı?](/kombi-gece-kapatilmali-mi/) yazılarımız ısınmayı iyileştirmenize yardımcı olur.
 
 > **Güvenlik:** Kombinin bulunduğu yerde gaz kokusu alırsanız hiçbir elektrik düğmesine dokunmayın, pencereleri açın, doğalgaz vanasını kapatın, evden çıkın ve dışarıdan **187 Doğalgaz Acil** hattını arayın.

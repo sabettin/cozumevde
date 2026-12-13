@@ -12,7 +12,7 @@ seoDescription: >-
   çağırmanız gerektiğini öğrenin.
 category: bakim-onarim
 date: 2026-12-09T17:00
-updated: 2026-12-11
+updated: 2026-12-13
 draft: false
 durum: yayinda
 image: /images/2petek.jpg
@@ -53,6 +53,8 @@ faq:
       olabilir; ustaya bildirin.
 ---
 Petek temizliği yaptırdınız, ama petekler beklediğiniz gibi ısınmıyor, hatta bazıları öncekinden de soğuk. Bu durum düşündüğünüzden daha yaygın ve çoğu zaman temizliğin kötü yapıldığı anlamına gelmez. Temizlik sırasında tesisat boşaltılıp yeniden doldurulduğu için sistemin dengesi bozulur ve birkaç basit ayar gerekir.
+
+> Temizliğin doğru yapılıp yapılmadığını anlamak için iç temizliğin adımlarını ve usta gitmeden yapılacak kontrolleri [Petek Temizliği Nasıl Yapılır?](/petek-temizligi-nasil-yapilir/) rehberimizde anlattık.
 
 Peteklerin içinde bir süredir var olan tortu vb. maddeler boşaltıldığından dolayın bunların kaplamış olduğu alanların tekrardan sıcak su ile doldurulması ve suyu o alanı ısıtması birkaç gün zaman alacaktır.
 

@@ -12,7 +12,7 @@ seoDescription: >-
   anlaşılır?
 category: bakim-onarim
 date: 2026-12-09T14:00
-updated: 2026-12-09
+updated: 2026-12-13
 draft: false
 durum: yayinda
 image: /images/12121 petek.jpg
@@ -55,6 +55,8 @@ faq:
       ustaya yaptırmak gerekir.
 ---
 Petek temizliği için usta aradığınızda karşınıza "ilaçlı", "makineli", "kompresörlü", "darbeli" gibi farklı adlar çıkar ve fiyatlar da buna göre değişir. Aslında üç ana yöntem var. Hangisinin size uygun olduğunu bilmek hem gereksiz para ödemenizi hem de yarım kalan bir temizliği önler.
+
+> Hangi yöntem seçilirse seçilsin temizliğin genel adımlarını ve sonrasında yapılacak kontrolleri [Petek Temizliği Nasıl Yapılır?](/petek-temizligi-nasil-yapilir/) rehberimizde anlattık.
 
 Eğer uzun süredir petekleriniz temizlenmiyor, faturanıza rağmen yeterli derecede ısınamadığınızı düşünüyorsanız aşağıdaki yöntemlerden kendinize uygun olanını seçebilirsiniz. Bu noktada sırf ucuz olduğu için işinize yaramayacak ve size fayda sağlamayacak olan yöntemi seçmemeye dikkat etmeniz önerilir.
 

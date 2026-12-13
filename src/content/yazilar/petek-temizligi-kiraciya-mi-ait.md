@@ -12,7 +12,7 @@ seoDescription: >-
   masraf ev sahibine düşebilir.
 category: tasarruf
 date: 2026-12-09T13:00
-updated: 2026-12-09
+updated: 2026-12-13
 draft: false
 durum: yayinda
 image: /images/1petek temizliği.jpg
@@ -52,6 +52,8 @@ faq:
       bürosundan destek almak daha güvenlidir.
 ---
 Kış gelip petekler ısınmayınca kiralık evlerde ilk soru şu olur: "Ustayı ben mi çağıracağım, ev sahibi mi?" Kanun bu konuda tek cümlelik bir cevap vermiyor ama hangi durumda kimin ödeyeceğini ayırmak için net bir ölçü koyuyor. Bu yazı genel bilgi içerir, hukuki danışmanlık yerine geçmez.
+
+> Dış temizliğin evde nasıl yapıldığını, iç temizlikte servisin neler yaptığını [Petek Temizliği Nasıl Yapılır?](/petek-temizligi-nasil-yapilir/) rehberimizde anlattık.
 
 Kendi çevremizde duyduklarımız genelde yıllık ufak bakım ve periyodik onarımların kiracılar tarafından yapıldığı, kalan büyük iş ve işlemlerin ise ev sahibi tarafından yapıldığı yönünde.
 

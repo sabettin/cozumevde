@@ -12,7 +12,7 @@ seoDescription: >-
   öğrenin.
 category: tasarruf
 date: 2026-12-09T10:00
-updated: 2026-12-11
+updated: 2026-12-13
 draft: false
 durum: yayinda
 image: /images/1petek1.jpg
@@ -52,6 +52,8 @@ faq:
       hata kodları ve pahalı parça değişimleri görülebilir.
 ---
 "Petek temizliği yaptırsam mı?" sorusunun cevabı çoğu zaman evin içinde, ellerinizin altında. Her kış başında usta çağırmak zorunda değilsiniz; ama gerçekten gerektiği hâlde ertelemek de hem faturayı hem kombiyi yorar. Aşağıdaki 10 dakikalık kontrolle kararı kendiniz verebilirsiniz.
+
+> Kontrol sonucunda temizlik gerektiğine karar verirseniz, evde yapılan dış temizlik ile servisin yaptığı iç temizliğin adımlarını [Petek Temizliği Nasıl Yapılır?](/petek-temizligi-nasil-yapilir/) rehberimizde anlattık.
 
 Lakin uzun süredir petek temizliği yaptırmadıysanız ve geçmiş dönemlere göre kombiyi aynı derecede yakmanıza rağmen gerekli ısıyı alamadığınızı düşünüyorsanız peteklerinize baktırmanın vakti gelmiş olabilir. 
 
