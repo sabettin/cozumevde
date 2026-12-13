@@ -3,7 +3,7 @@ media:
   output: /images
 content:
 - name: yazilar
-  label: 📚 Tüm yazılar (399)
+  label: 📚 Tüm yazılar (400)
   type: collection
   path: src/content/yazilar
   view:
@@ -1017,7 +1017,7 @@ content:
     label: Yazı
     type: rich-text
 - name: kat-aktuel
-  label: 📂 Aktüel (6)
+  label: 📂 Aktüel (7)
   type: collection
   path: src/content/yazilar
   view:
