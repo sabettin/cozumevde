@@ -32,6 +32,10 @@ BİM'in 15 Aralık 2026 Salı afişi "Haftanın Önerileri" başlığıyla sporc
 
 Fiyatlar BİM'in yayımladığı afişten alınmıştır. Stoklar sınırlıdır.
 
+[![BİM 15 Aralık 2026 Salı aktüel ürünler afişi](/images/afis-bim-15-aralik-2026.jpg)](/images/afis-bim-15-aralik-2026.jpg)
+
+*Afişi büyütmek için üzerine dokunun.*
+
 ## Protein Ocean ürünleri
 
 | Ürün | Gramaj | Fiyat |

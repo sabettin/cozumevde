@@ -46,6 +46,10 @@ A101'in 17 Aralık 2026 Perşembe aktüel kataloğu yayımlandı. Aşağıda kat
 
 Fiyatlar marketin yayımladığı katalogdan alınmıştır. Kampanya 17-23 Aralık arasında geçerlidir, stoklar mağazaya göre değişebilir.
 
+[![A101 17-23 Aralık 2026 Aldın Aldın aktüel afişi](/images/afis-a101-17-aralik-2026.jpg)](/images/afis-a101-17-aralik-2026.jpg)
+
+*Afişi büyütmek için üzerine dokunun.*
+
 ## A101 17 Aralık 2026 aktüel ürünler listesi
 
 ### Televizyon ve elektronik

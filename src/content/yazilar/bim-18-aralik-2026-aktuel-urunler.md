@@ -36,6 +36,10 @@ BİM'in 18 Aralık 2026 Cuma afişi tamamen kışa yönelik: örgü ipleri, pola
 
 Fiyatlar BİM'in yayımladığı afişten alınmıştır. Stoklar sınırlıdır.
 
+[![BİM 18 Aralık 2026 Cuma aktüel ürünler afişi](/images/afis-bim-18-aralik-2026.jpg)](/images/afis-bim-18-aralik-2026.jpg)
+
+*Afişi büyütmek için üzerine dokunun.*
+
 ## Örgü ipi
 
 | Ürün | Fiyat |

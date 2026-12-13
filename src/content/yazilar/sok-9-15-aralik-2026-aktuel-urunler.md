@@ -37,6 +37,10 @@ faq:
 
 Fiyatlar ŞOK'un yayımladığı katalogdan alınmıştır. Kampanya 15 Aralık Salı gününe kadar geçerlidir, stoklar sınırlıdır.
 
+[![ŞOK 9-15 Aralık 2026 Haftanın Fırsatları ve elektronik ev aletleri afişi](/images/afis-sok-9-15-aralik-2026.jpg)](/images/afis-sok-9-15-aralik-2026.jpg)
+
+*Afişi büyütmek için üzerine dokunun.*
+
 ## Küçük ev aletleri
 
 | Ürün | Fiyat |

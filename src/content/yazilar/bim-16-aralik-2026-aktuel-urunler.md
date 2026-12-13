@@ -39,6 +39,10 @@ BİM'in 16 Aralık 2026 Çarşamba afişi bu hafta "eve teslim" ürünlerinden o
 
 Fiyatlar BİM'in yayımladığı afişten alınmıştır. Stoklar sınırlıdır.
 
+[![BİM 16 Aralık 2026 Çarşamba eve teslim aktüel ürünler afişi](/images/afis-bim-16-aralik-2026.jpg)](/images/afis-bim-16-aralik-2026.jpg)
+
+*Afişi büyütmek için üzerine dokunun.*
+
 ## Isınma: pelet ve odun sobası
 
 | Ürün | Öne çıkan özellikler | Fiyat |

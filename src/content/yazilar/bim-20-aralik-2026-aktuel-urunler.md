@@ -38,6 +38,10 @@ BİM'in 20 Aralık 2026 Pazar afişinde mutfak ve temizlik ürünleri öne çık
 
 Fiyatlar BİM'in yayımladığı afişten alınmıştır. Stoklar sınırlıdır.
 
+[![BİM 20 Aralık 2026 Pazar aktüel ürünler afişi](/images/afis-bim-20-aralik-2026.jpg)](/images/afis-bim-20-aralik-2026.jpg)
+
+*Afişi büyütmek için üzerine dokunun.*
+
 ## Ankastre setler ve ocak
 
 | Ürün | İçerik | Fiyat |
