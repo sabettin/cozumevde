@@ -10,7 +10,7 @@ seoDescription: >-
   Kar ve tipi uyarısında evde alınacak önlemler: boru ve sayaç donması, kombi,
   elektrik kesintisi, ısı kaybı ve karbonmonoksit tehlikesine karşı yapılacaklar.
 category: bakim-onarim
-date: 2026-12-13T18:30
+date: 2026-12-14T09:00
 draft: true
 shortAnswer: >-
   Kar fırtınası uyarısı geldiğinde ilk iş açıktaki su borularını ve sayacı
