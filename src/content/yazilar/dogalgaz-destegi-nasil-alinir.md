@@ -1,5 +1,7 @@
 ---
-title: "Doğalgaz Desteği 2026: Kimler Alabilir, Ne Kadar Ödeniyor, Başvuru Nasıl Yapılır?"
+title: >-
+  Doğalgaz Desteği 2026: Kimler Alabilir, Ne Kadar Ödeniyor, Başvuru Nasıl
+  Yapılır?
 slug: dogalgaz-destegi-nasil-alinir
 description: >-
   Düzenli Doğal Gaz Tüketim Desteği 2026'da kimlere veriliyor, aylık ne kadar
@@ -7,19 +9,25 @@ description: >-
   kullanılır? Şartlar ve sık sorulanlar.
 seoTitle: "Doğalgaz Desteği 2026: Şartlar, Tutar ve Başvuru"
 seoDescription: >-
-  Doğal gaz tüketim desteği aylık 188-438 TL arasında, ekim-mayıs döneminde
-  iki ayda bir ödeniyor. Kimler alabilir, e-Devlet başvurusu ve faturaya
-  kullanma adımları.
+  Doğal gaz tüketim desteği aylık 188-438 TL arasında, ekim-mayıs döneminde iki
+  ayda bir ödeniyor. Kimler alabilir, e-Devlet başvurusu ve faturaya kullanma
+  adımları.
 category: tasarruf
 date: 2026-12-13T16:45
-draft: true
+updated: 2026-12-13
+draft: false
+image: /images/elifalpar-lira-7982667_1920.png
+imageAlt: Türk Lirası
+imageType: stok
 shortAnswer: >-
   Düzenli Doğal Gaz Tüketim Desteği, Aile ve Sosyal Hizmetler Bakanlığı'nın
   ihtiyaç sahibi hanelere verdiği bir sosyal yardımdır. Destek ile göre aylık
-  188 TL ile 438 TL arasında değişir, ekim-mayıs arasındaki 8 ay için iki
-  ayda bir kullandırılır. Başvuru e-Devlet'teki Sosyal Yardım Başvuru Hizmeti
-  üzerinden yapılır, hak sahipliğine Sosyal Yardımlaşma ve Dayanışma Vakfı
-  karar verir.
+  188 TL ile 438 TL arasında değişir, ekim-mayıs arasındaki 8 ay için iki ayda
+  bir kullandırılır. Başvuru e-Devlet'teki Sosyal Yardım Başvuru Hizmeti
+  üzerinden yapılır, hak sahipliğine Sosyal Yardımlaşma ve Dayanışma Vakfı karar
+  verir.
+featured: true
+popular: true
 faq:
   - q: Doğalgaz desteği her ay yeniden başvuru gerektirir mi?
     a: >-
@@ -29,20 +37,19 @@ faq:
   - q: Kiracılar doğalgaz desteği alabilir mi?
     a: >-
       Destek, ikamet edilen adreste mesken türü doğalgaz aboneliği olmasına
-      bağlıdır. Abonelik durumunuzu ve başvurunuzun değerlendirmesini
-      bağlı olduğunuz Sosyal Yardımlaşma ve Dayanışma Vakfı'na sorabilirsiniz.
+      bağlıdır. Abonelik durumunuzu ve başvurunuzun değerlendirmesini bağlı
+      olduğunuz Sosyal Yardımlaşma ve Dayanışma Vakfı'na sorabilirsiniz.
   - q: Doğalgaz desteği neden ilden ile farklı?
     a: >-
       Tutar, illerin iklim koşulları ve sıcaklık farkları dikkate alınarak
       belirleniyor. Soğuk illerde destek daha yüksek, ılıman illerde daha
       düşüktür.
 ---
-
 Kış aylarında doğalgaz faturası birçok hane için ciddi bir yük. Aile ve Sosyal Hizmetler Bakanlığı'nın **Düzenli Doğal Gaz Tüketim Desteği**, ihtiyaç sahibi hanelerin bu faturanın bir kısmını karşılamasına yardımcı oluyor. Bu yazıda desteğin kimlere verildiğini, ne kadar ödendiğini, nasıl başvurulduğunu ve faturaya nasıl kullanıldığını anlatıyoruz.
 
 Bilgiler Aile ve Sosyal Hizmetler Bakanlığı'nın açıklamalarına dayanmaktadır. Tutarlar ve şartlar değişebileceği için başvurudan önce e-Devlet'teki güncel bilgileri kontrol edin.
 
-<!-- GÖRSEL: doğalgaz faturası ya da kombi fotoğrafı -->
+![publicdomainpictures-background-16735_1920.jpg](/images/publicdomainpictures-background-16735_1920.jpg)
 
 ## Doğalgaz desteğini kimler alabilir?
 
@@ -59,7 +66,7 @@ Vakıf, başvuruda hanenin gelir ve sosyal durumunu inceler. Desteğin verilip v
 ## Doğalgaz desteği ne kadar?
 
 | Konu | Bilgi |
-|---|---|
+| --------------- | ----------------------------------------- |
 | Aylık tutar | İle göre en az 188 TL, en fazla 438 TL |
 | Kapsadığı dönem | Ekim'den mayısa kadar 8 ay |
 | Ödeme sıklığı | İki ayda bir |
