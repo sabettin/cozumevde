@@ -1,41 +1,44 @@
 ---
-title: "Pelet Soba Neden Söner? Kendi Kendine Sönen Sobanın 7 Sebebi"
+title: Pelet Soba Neden Söner? Kendi Kendine Sönen Sobanın 7 Sebebi
 slug: pelet-soba-neden-soner
 description: >-
   Pelet soba neden kendi kendine söner? Biten ya da tıkanan yakıt beslemesi,
   dolan pota, tıkalı baca, termostat ve eko mod gibi sebepleri öğrenin, hangisi
   arıza hangisi normal ayırt edin.
-seoTitle: "Pelet Soba Neden Söner? Kendi Kendine Sönmenin 7 Sebebi"
+seoTitle: Pelet Soba Neden Söner? Kendi Kendine Sönmenin 7 Sebebi
 seoDescription: >-
   Pelet soba yanarken sönüyorsa sebep çoğunlukla dolan pota, helezona gelmeyen
   pelet ya da tıkalı bacadır. Oda ısınınca sönmesi ise normal olabilir.
 category: bakim-onarim
 date: 2026-12-13T18:00
-draft: true
-imageType: stok
+updated: 2026-12-13
+draft: false
 image: /images/pelet-soba-neden-soner.jpg
-imageAlt: "Pelet soba yanma odasında küçük alev"
-imageCredit: "Christophe.Finot / Wikimedia Commons (CC BY-SA 3.0)"
+imageAlt: Pelet soba yanma odasında küçük alev
+imageType: stok
+imageCredit: Christophe.Finot / Wikimedia Commons (CC BY-SA 3.0)
 shortAnswer: >-
   Pelet soba yanarken sönüyorsa en sık sebepler külle dolan yanma potası,
   haznede biten ya da köprü yapan pelet, tıkalı baca ve aşırı ısınmada atan
   güvenlik termostatıdır. Oda ayarlanan sıcaklığa ulaştığında eko modda
   kendiliğinden sönüp yeniden yanması ise arıza değil, normal çalışmadır.
+featured: true
+popular: true
 faq:
   - q: Pelet soba oda ısınınca söner mi?
     a: >-
-      Eko ya da stand-by modu açık olan sobalar oda ayarlanan sıcaklığa
-      ulaşınca kendini kapatır, sıcaklık düşünce yeniden yakar. Bu bir arıza
-      değildir. Modu kapatırsanız soba en düşük kademede yanmaya devam eder.
+      Eko ya da stand-by modu açık olan sobalar oda ayarlanan sıcaklığa ulaşınca
+      kendini kapatır, sıcaklık düşünce yeniden yakar. Bu bir arıza değildir.
+      Modu kapatırsanız soba en düşük kademede yanmaya devam eder.
   - q: Pelet soba gece neden söner?
     a: >-
       Gece genellikle hazne biter ya da pota küle doyar. Yatmadan önce hazneyi
       doldurmak ve potayı boşaltmak çoğu zaman sorunu çözer.
   - q: Pelet soba sönünce ne yapılır?
     a: >-
-      Ekrandaki uyarıya bakın, sobanın soğumasını bekleyin, potadaki
-      yanmamış peleti boşaltın ve deliklerini temizleyin. Ardından kumandadan
-      hatayı sıfırlayıp yeniden başlatın.
+      Ekrandaki uyarıya bakın, sobanın soğumasını bekleyin, potadaki yanmamış
+      peleti boşaltın ve deliklerini temizleyin. Ardından kumandadan hatayı
+      sıfırlayıp yeniden başlatın.
 ---
 Soba bir süre güzelce yanıp sonra kendiliğinden sönüyorsa sebep ya bir bakım eksiği ya da sobanın kendini koruyan sensörlerinden biridir. Bazen de hiçbir arıza yoktur: soba odayı ısıttığı için dinlenmeye geçmiştir. Önce hangisi olduğunu ayırt edin.
 
