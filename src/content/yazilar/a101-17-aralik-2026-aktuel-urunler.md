@@ -1,16 +1,19 @@
 ---
-title: "A101 17 Aralık 2026 Aktüel Ürünler Listesi ve Fiyatları: Hangi Ürün Kimlere Uygun?"
+title: >-
+  A101 17 Aralık 2026 Aktüel Ürünler Listesi ve Fiyatları: Hangi Ürün Kimlere
+  Uygun?
 slug: a101-17-aralik-2026-aktuel-urunler
 description: >-
   A101 17 Aralık 2026 aktüel kataloğundaki tüm ürünler ve fiyatları. Elektrikli
   ısıtıcı, termosifon, ütü, mikrodalga ve ankastre set kimlere uygun, almadan
   önce nelere bakılmalı?
-seoTitle: "A101 17 Aralık 2026 Aktüel Ürünler ve Fiyat Listesi"
+seoTitle: A101 17 Aralık 2026 Aktüel Ürünler ve Fiyat Listesi
 seoDescription: >-
   A101 17 Aralık aktüel kataloğunun tam listesi: televizyon, beyaz eşya, küçük
   ev aletleri, kişisel bakım ve gıda fiyatları. Ev ürünleri kimlere uygun?
 category: aktuel
 date: 2026-12-13T15:00
+updated: 2026-12-13
 draft: true
 image: /images/afis-a101-17-aralik-2026.jpg
 imageAlt: A101 17-23 Aralık 2026 Aldın Aldın aktüel afişi
@@ -18,10 +21,12 @@ imageType: stok
 imageCredit: "Görsel: A101"
 shortAnswer: >-
   A101'in 17 Aralık 2026 Perşembe kataloğunda 65 inç QLED televizyon 28.999 TL,
-  481 litre No-Frost buzdolabı 31.499 TL, 10 kg çamaşır makinesi 18.499 TL,
-  65 litre termosifon 9.299 TL, akıllı elektrikli ısıtıcı 5.499 TL ve 2800 W
+  481 litre No-Frost buzdolabı 31.499 TL, 10 kg çamaşır makinesi 18.499 TL, 65
+  litre termosifon 9.299 TL, akıllı elektrikli ısıtıcı 5.499 TL ve 2800 W
   buharlı ütü 3.199 TL fiyatla yer alıyor. Kampanya 17-23 Aralık arasında
   geçerli, stoklar mağazaya göre değişebilir.
+featured: false
+popular: false
 faq:
   - q: A101 17 Aralık aktüel ürünleri ne zaman satışa çıkıyor?
     a: >-
@@ -37,7 +42,6 @@ faq:
       Kullanılmamış ve ambalajı açılmamış ürünler fişle birlikte mağazaya iade
       edilebilir. Kullanılmış elektrikli ürünlerde garanti süreci geçerlidir.
 ---
-
 A101'in 17 Aralık 2026 Perşembe aktüel kataloğu yayımlandı. Aşağıda kataloğun tam listesini ve fiyatlarını bulabilirsiniz. Ev ürünleri için ayrıca hangi ürünün kimlerin ihtiyacına daha uygun olduğunu ve almadan önce nelere bakmanın faydalı olacağını derledik.
 
 Fiyatlar marketin yayımladığı katalogdan alınmıştır. Kampanya 17-23 Aralık arasında geçerlidir, stoklar mağazaya göre değişebilir.
@@ -47,7 +51,7 @@ Fiyatlar marketin yayımladığı katalogdan alınmıştır. Kampanya 17-23 Aral
 ### Televizyon ve elektronik
 
 | Ürün | Fiyat |
-|---|---|
+| ----------------------------------- | --------- |
 | 65 inç 4K UHD Smart QLED TV | 28.999 TL |
 | 55 inç 4K UHD TV | 21.999 TL |
 | 32 inç HD QLED TV | 8.999 TL |
@@ -58,7 +62,7 @@ Fiyatlar marketin yayımladığı katalogdan alınmıştır. Kampanya 17-23 Aral
 ### Beyaz eşya
 
 | Ürün | Fiyat |
-|---|---|
+| ----------------------------------------- | --------- |
 | No-Frost buzdolabı 481 litre | 31.499 TL |
 | No-Frost buzdolabı 427 litre | 28.999 TL |
 | 10 kg çamaşır makinesi | 18.499 TL |
@@ -68,7 +72,7 @@ Fiyatlar marketin yayımladığı katalogdan alınmıştır. Kampanya 17-23 Aral
 ### Ev ve küçük ev aletleri
 
 | Ürün | Fiyat |
-|---|---|
+| ----------------------------- | -------- |
 | Tekli katlanır yataklı koltuk | 5.999 TL |
 | Akıllı elektrikli ısıtıcı | 5.499 TL |
 | Yatay süpürge | 3.999 TL |
@@ -80,7 +84,7 @@ Fiyatlar marketin yayımladığı katalogdan alınmıştır. Kampanya 17-23 Aral
 ### Kişisel bakım
 
 | Ürün | Fiyat |
-|---|---|
+| -------------------------------- | -------- |
 | IPL lazer epilasyon cihazı | 2.599 TL |
 | 10 başlıklı masaj aleti | 1.799 TL |
 | Profesyonel saç kurutma makinesi | 1.699 TL |
@@ -100,7 +104,7 @@ Fiyatlar marketin yayımladığı katalogdan alınmıştır. Kampanya 17-23 Aral
 ### Elektrikli araç ve bisiklet
 
 | Ürün | Fiyat |
-|---|---|
+| ------------------------------------------- | ---------- |
 | Üç tekerlekli elektrikli moped 76,8 V 60 Ah | 179.990 TL |
 | Üç tekerlekli moped 60 V 20 Ah | 99.990 TL |
 | Elektrikli moped 1500 W | 32.990 TL |
@@ -111,7 +115,7 @@ Fiyatlar marketin yayımladığı katalogdan alınmıştır. Kampanya 17-23 Aral
 A101'in 17-23 Aralık afişindeki gıda ürünleri markalarıyla birlikte şöyle:
 
 | Ürün | Eski fiyat | Yeni fiyat |
-|---|---|---|
+| ------------------------------------------------------------- | ---------- | ---------- |
 | Orkide kanola yağı 5 L | 459 TL | 429 TL |
 | Tchibo Barista Classic filtre kahve 250 g | 629,95 TL | 374,95 TL |
 | Züber yer fıstığı ezmesi ve Peanutzilla kakaolu krema 2x200 g | 539 TL | 289 TL |
@@ -130,7 +134,7 @@ Katalogda ayrıca dana kavurma (999 TL), dondurulmuş Türk somonu fileto 400 g 
 ### Evcil hayvan maması
 
 | Ürün | Fiyat |
-|---|---|
+| ------------------------------ | --------- |
 | Biftekli kedi maması 1,2 kg | 149,50 TL |
 | Yaş kedi maması 4x85 g | 89,50 TL |
 | Kuzulu köpek kuru maması 150 g | 19,50 TL |
@@ -140,7 +144,9 @@ Katalogda ayrıca dana kavurma (999 TL), dondurulmuş Türk somonu fileto 400 g 
 
 ### Akıllı elektrikli ısıtıcı – 5.499 TL
 
-**Kimlere uygun:** Tek bir odayı ya da çalışma alanını kısa sürede ısıtmak isteyenler, ek ısıtma ihtiyacı olanlar. Akıllı modellerde genellikle zamanlayıcı ve termostat bulunur; bu özellikler cihazın gereğinden uzun çalışmasını önler.
+**Kimlere uygun:** Tek bir odayı ya da çalışma alanını kısa sürede ısıtmak isteyenler, ek ısıtma ihtiyacı olanlar. Akıllı modellerde genellikle zamanlayıcı ve termostat bulunur; bu özellikler cihazın gereğinden uzun çalışmasını önler. 
+
+Eğer büyük bir alanı uzun süre boyunca ısıtmak istiyorsanız bu ürün ihtiyacınızı tam olarak karşılama noktasında eksik kalabilir. 
 
 **Almadan önce bakılabilecekler:** Güç kademeleri, termostat, devrilme emniyeti. Elektrikli ısıtıcıların tüketimini merak ediyorsanız [elektrikli ısıtıcı ne kadar elektrik yakar](/elektrikli-isitici-ne-kadar-elektrik-yakar/) yazımıza göz atabilirsiniz.
 
@@ -158,7 +164,7 @@ Katalogda ayrıca dana kavurma (999 TL), dondurulmuş Türk somonu fileto 400 g 
 
 ### Mikrodalga fırın – 3.999 TL
 
-**Kimlere uygun:** Yemek ısıtma ve buz çözme için pratik bir çözüm arayanlar. Tek kişilik evler için küçük hacimler yeterli olurken aileler daha geniş hacimleri tercih edebilir.
+**Kimlere uygun:** Yemek ısıtma ve buz çözme için pratik bir çözüm arayanlar. Tek kişilik evler için küçük hacimler yeterli olurken aileler daha geniş hacimleri tercih edebilir. Bu ürün sayesinde yemeklerinizi hızlı bir şekilde ısıtabilirsiniz. 
 
 **Almadan önce bakılabilecekler:** İç hacim, ızgara özelliği ve iç yüzey malzemesi.
 
