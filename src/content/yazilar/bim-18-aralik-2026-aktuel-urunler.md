@@ -1,26 +1,31 @@
 ---
-title: "BİM 18 Aralık 2026 Aktüel Ürünler ve Fiyatları: Örgü İpi, Termal Giyim ve Polar Kimlere Uygun?"
+title: >-
+  BİM 18 Aralık 2026 Aktüel Ürünler ve Fiyatları: Örgü İpi, Termal Giyim ve
+  Polar Kimlere Uygun?
 slug: bim-18-aralik-2026-aktuel-urunler
 description: >-
   BİM 18 Aralık 2026 Cuma aktüel kataloğu: Ören Bayan Star yumak, polar ve
-  welsoft mont, termal fanila, termal çorap, tayt ve pijama fiyatları ve
-  kimlere uygun oldukları.
+  welsoft mont, termal fanila, termal çorap, tayt ve pijama fiyatları ve kimlere
+  uygun oldukları.
 seoTitle: "BİM 18 Aralık 2026 Aktüel: Star Yumak ve Kışlık Giyim"
 seoDescription: >-
-  BİM 18 Aralık Cuma afişindeki Star yumak, polar, termal fanila, termal
-  çorap ve kışlık giyim ürünlerinin fiyatları. Hangi ürün kimlere uygun?
+  BİM 18 Aralık Cuma afişindeki Star yumak, polar, termal fanila, termal çorap
+  ve kışlık giyim ürünlerinin fiyatları. Hangi ürün kimlere uygun?
 category: aktuel
 date: 2026-12-13T15:00
-draft: true
+updated: 2026-12-13
+draft: false
 image: /images/afis-bim-18-aralik-2026.jpg
 imageAlt: BİM 18 Aralık 2026 Cuma aktüel ürünler afişi
 imageType: stok
 imageCredit: "Görsel: BİM"
 shortAnswer: >-
-  BİM'in 18 Aralık 2026 Cuma kataloğunda Ören Bayan Star yumak 3'lü set
-  135 TL, yarım fermuarlı polar 299 TL, tam fermuarlı welsoft mont 549 TL,
-  Blackspade termal fanila 559 TL, kadın ve erkek termal çorap 79 TL ve
-  Casilli şardonlu termal tayt 449 TL'ye satışa çıkıyor.
+  BİM'in 18 Aralık 2026 Cuma kataloğunda Ören Bayan Star yumak 3'lü set 135 TL,
+  yarım fermuarlı polar 299 TL, tam fermuarlı welsoft mont 549 TL, Blackspade
+  termal fanila 559 TL, kadın ve erkek termal çorap 79 TL ve Casilli şardonlu
+  termal tayt 449 TL'ye satışa çıkıyor.
+featured: true
+popular: true
 faq:
   - q: BİM 18 Aralık ürünleri ne zaman satışa çıkıyor?
     a: >-
@@ -31,7 +36,6 @@ faq:
       Afişte Ören Bayan Star yumağın 3'lü set olarak 135 TL'ye satıldığı
       belirtiliyor.
 ---
-
 BİM'in 18 Aralık 2026 Cuma afişi tamamen kışa yönelik: örgü ipleri, polar ve mont, termal içlikler, çoraplar ve ev giyimi. Afişteki ürünlerin listesini ve hangi ürünün kimlere uygun olduğunu aşağıda bulabilirsiniz.
 
 Fiyatlar BİM'in yayımladığı afişten alınmıştır. Stoklar sınırlıdır.
@@ -43,15 +47,17 @@ Fiyatlar BİM'in yayımladığı afişten alınmıştır. Stoklar sınırlıdır
 ## Örgü ipi
 
 | Ürün | Fiyat |
-|---|---|
+| ------------------------------- | ------ |
 | Ören Bayan Star yumak, 3'lü set | 135 TL |
 
 **Kimlere uygun:** Atkı, bere, hırka ya da bebek örgüsü yapmak isteyenler. Afişte mavi, gri, sarı, kırmızı, pembe, yeşil, mor ve krem gibi birçok renk görünüyor. Örgü yapacağınız modelin kaç yumak gerektirdiğini önceden hesaplarsanız aynı renkten yeterli sayıda alabilirsiniz; farklı partilerde renk tonu değişebilir.
 
+Kış aylarında kendi yaptığı sıcak çorapları giymek, arkadaşlara, dostlara, çocuklara veya torunlara hediye etmek isteyenler için örgü ipleri bu hafta BİM'de.
+
 ## Polar, mont ve ev giyimi
 
 | Ürün | Beden | Fiyat |
-|---|---|---|
+| ------------------------------------ | --------- | ------ |
 | Yarım fermuarlı polar, erkek | S/M, L/XL | 299 TL |
 | Yarım fermuarlı polar, kadın | S/M, L/XL | 299 TL |
 | Tam fermuarlı welsoft mont | S/M, L/XL | 549 TL |
@@ -65,7 +71,7 @@ Fiyatlar BİM'in yayımladığı afişten alınmıştır. Stoklar sınırlıdır
 ## Termal içlik ve tayt
 
 | Ürün | Fiyat |
-|---|---|
+| --------------------------------------------------- | ------ |
 | Blackspade termal fanila, erkek | 559 TL |
 | Blackspade termal fanila, çocuk (7/9 yaş) | 379 TL |
 | Casilli şardonlu termal tayt (S, M, L, XL) | 449 TL |
@@ -76,7 +82,7 @@ Fiyatlar BİM'in yayımladığı afişten alınmıştır. Stoklar sınırlıdır
 ## Çoraplar ve iç giyim
 
 | Ürün | Fiyat |
-|---|---|
+| ------------------------------------------------- | ------ |
 | Termal çorap çeşitleri, kadın / erkek | 79 TL |
 | Comfort Family termal çorap, kız / erkek çocuk | 49 TL |
 | Reflect Studio nakışlı çorap, kadın / erkek | 119 TL |
@@ -85,4 +91,4 @@ Fiyatlar BİM'in yayımladığı afişten alınmıştır. Stoklar sınırlıdır
 | Penti pantolon çorabı, 15 denye | 39 TL |
 | Reflect Studio nakışlı boxer, erkek (S, M, L, XL) | 169 TL |
 
-**Kimlere uygun:** Termal çoraplar soğuk zeminli evler ve kışın ayağı üşüyenler için. Çocuk termal çorapları okul ve oyun için ekonomik bir seçenek.
+**Kimlere uygun:** Termal çoraplar soğuk zeminli evler ve kışın ayağı üşüyenler için. Çocuk termal çorapları okul ve oyun için ekonomik bir seçenek. Özellikle soğuk kış aylarında ayakları sıcak tutmak için gayet iyi bir tercih olabilir.
