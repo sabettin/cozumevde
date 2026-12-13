@@ -1,5 +1,7 @@
 ---
-title: "BİM 20 Aralık 2026 Aktüel Ürünler ve Fiyatları: Ankastre Set, Philips Süpürge ve Ütü Kimlere Uygun?"
+title: >-
+  BİM 20 Aralık 2026 Aktüel Ürünler ve Fiyatları: Ankastre Set, Philips Süpürge
+  ve Ütü Kimlere Uygun?
 slug: bim-20-aralik-2026-aktuel-urunler
 description: >-
   BİM 20 Aralık 2026 Pazar aktüel kataloğu: Kumtel turbo ankastre setler,
@@ -11,7 +13,8 @@ seoDescription: >-
   blender seti ve baharat öğütücü fiyatları. Hangi ürün kimlere uygun?
 category: aktuel
 date: 2026-12-13T15:00
-draft: true
+updated: 2026-12-13
+draft: false
 image: /images/afis-bim-20-aralik-2026.jpg
 imageAlt: BİM 20 Aralık 2026 Pazar aktüel ürünler afişi
 imageType: stok
@@ -19,9 +22,11 @@ imageCredit: "Görsel: BİM"
 shortAnswer: >-
   BİM'in 20 Aralık 2026 Pazar kataloğunda Kumtel beyaz turbo cam ankastre set
   11.550 TL, siyah turbo cam ankastre set 11.250 TL, Philips şarjlı süpürge
-  XC6452/10 11.900 TL, Philips toz torbasız süpürge FC9332/07 7.490 TL,
-  Philips kazanlı ütü PSG7040/10 18.900 TL ve Philips Azur ütü DST7510
-  4.290 TL'ye satışa çıkıyor.
+  XC6452/10 11.900 TL, Philips toz torbasız süpürge FC9332/07 7.490 TL, Philips
+  kazanlı ütü PSG7040/10 18.900 TL ve Philips Azur ütü DST7510 4.290 TL'ye
+  satışa çıkıyor.
+featured: true
+popular: true
 faq:
   - q: BİM 20 Aralık ürünleri ne zaman satışa çıkıyor?
     a: >-
@@ -29,11 +34,10 @@ faq:
       sınırlıdır ve mağazaya göre değişebilir.
   - q: BİM'deki ankastre setin kurulumu ücretli mi?
     a: >-
-      Afişte Kumtel ankastre setler için kurulumun ücretsiz olduğu ve
-      doğalgaz ocağın LPG'ye dönüşüme uygun olduğu belirtiliyor. Kurulum için
-      Kumtel çağrı merkezine (0850 333 56 85) başvuruluyor.
+      Afişte Kumtel ankastre setler için kurulumun ücretsiz olduğu ve doğalgaz
+      ocağın LPG'ye dönüşüme uygun olduğu belirtiliyor. Kurulum için Kumtel
+      çağrı merkezine (0850 333 56 85) başvuruluyor.
 ---
-
 BİM'in 20 Aralık 2026 Pazar afişinde mutfak ve temizlik ürünleri öne çıkıyor: iki renk seçenekli ankastre set, set üstü ocak, blender seti ve Philips'in süpürge ve ütüleri. Afişteki ürünlerin tamamını ve hangi ürünün kimlerin ihtiyacına uygun olduğunu aşağıda bulabilirsiniz.
 
 Fiyatlar BİM'in yayımladığı afişten alınmıştır. Stoklar sınırlıdır.
