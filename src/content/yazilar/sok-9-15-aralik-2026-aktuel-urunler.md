@@ -1,27 +1,32 @@
 ---
-title: "ŞOK 9-15 Aralık 2026 Aktüel Ürünler ve Fiyatları: Küçük Ev Aletleri ve Battaniyeler Kimlere Uygun?"
+title: >-
+  ŞOK 9-15 Aralık 2026 Aktüel Ürünler ve Fiyatları: Küçük Ev Aletleri ve
+  Battaniyeler Kimlere Uygun?
 slug: sok-9-15-aralik-2026-aktuel-urunler
 description: >-
-  ŞOK 9-15 Aralık 2026 aktüel kataloğu: Arzum blender seti, Kiwi meyve
-  sıkacağı ve Türk kahve makinesi, Torima quartz ısıtıcı, Sarar ve Dinarsu
-  battaniyeler. Fiyatlar ve kimlere uygun oldukları.
-seoTitle: "ŞOK 9-15 Aralık 2026 Aktüel Ürünler ve Fiyatları"
+  ŞOK 9-15 Aralık 2026 aktüel kataloğu: Arzum blender seti, Kiwi meyve sıkacağı
+  ve Türk kahve makinesi, Torima quartz ısıtıcı, Sarar ve Dinarsu battaniyeler.
+  Fiyatlar ve kimlere uygun oldukları.
+seoTitle: ŞOK 9-15 Aralık 2026 Aktüel Ürünler ve Fiyatları
 seoDescription: >-
   ŞOK 9-15 Aralık afişindeki küçük ev aletleri, ısıtıcı, battaniye, yorgan,
   mutfak ürünleri ve spor ekipmanlarının fiyatları. Hangi ürün kimlere uygun?
 category: aktuel
 date: 2026-12-13T15:00
-draft: true
+updated: 2026-12-13
+draft: false
 image: /images/afis-sok-9-15-aralik-2026.jpg
 imageAlt: ŞOK 9-15 Aralık 2026 Haftanın Fırsatları ve elektronik ev aletleri afişi
 imageType: stok
 imageCredit: "Görsel: ŞOK Marketler"
 shortAnswer: >-
-  ŞOK'un 9-15 Aralık 2026 kataloğunda Arzum Lusso el blender seti 2.199 TL,
-  Kiwi katı meyve sıkacağı KCJ-1807 1.999 TL, Arzum Mixxi Lite mikser
-  1.799 TL, Torima HT-106 quartz ısıtıcı 1.499 TL, Kiwi Türk kahve makinesi
-  KCM-7510 375 TL ve Sarar çift kişilik battaniye 550 TL'ye satılıyor.
-  Kampanya 15 Aralık Salı akşamına kadar geçerli.
+  ŞOK'un 9-15 Aralık 2026 kataloğunda Arzum Lusso el blender seti 2.199 TL, Kiwi
+  katı meyve sıkacağı KCJ-1807 1.999 TL, Arzum Mixxi Lite mikser 1.799 TL,
+  Torima HT-106 quartz ısıtıcı 1.499 TL, Kiwi Türk kahve makinesi KCM-7510 375
+  TL ve Sarar çift kişilik battaniye 550 TL'ye satılıyor. Kampanya 15 Aralık
+  Salı akşamına kadar geçerli.
+featured: true
+popular: true
 faq:
   - q: ŞOK 9-15 Aralık kampanyası ne zaman bitiyor?
     a: >-
@@ -32,7 +37,6 @@ faq:
       Kol saatleri ve spor ekipmanları ŞOK'un İste Gelsin sistemiyle sipariş
       edilip adrese teslim ediliyor.
 ---
-
 ŞOK'un 9-15 Aralık 2026 kataloğunda küçük ev aletleri, kışlık battaniye ve yorganlar, mutfak gereçleri ve spor ekipmanları bulunuyor. Afişteki ürünleri ve hangi ürünün kimlere uygun olduğunu aşağıda derledik.
 
 Fiyatlar ŞOK'un yayımladığı katalogdan alınmıştır. Kampanya 15 Aralık Salı gününe kadar geçerlidir, stoklar sınırlıdır.
@@ -44,7 +48,7 @@ Fiyatlar ŞOK'un yayımladığı katalogdan alınmıştır. Kampanya 15 Aralık 
 ## Küçük ev aletleri
 
 | Ürün | Fiyat |
-|---|---|
+| ------------------------------------------ | -------- |
 | Arzum Lusso el blender seti | 2.199 TL |
 | Kiwi katı meyve sıkacağı KCJ-1807 | 1.999 TL |
 | Arzum AR1209 Mixxi Lite mikser | 1.799 TL |
@@ -57,16 +61,16 @@ Fiyatlar ŞOK'un yayımladığı katalogdan alınmıştır. Kampanya 15 Aralık 
 **Kimlere uygun:**
 
 - **El blender seti:** Çorba, püre ve sos yapanlar için pratik bir seçenek. Doğrayıcı ve çırpıcı aparatlarıyla birden fazla işi tek cihazla görmek isteyenlere hitap ediyor.
-- **Katı meyve sıkacağı:** Elma, havuç ve portakal gibi meyvelerden sık sık taze suyu sıkanlar için.
+- **Katı meyve sıkacağı:** Elma, havuç ve portakal gibi meyvelerden sık sık taze suyu sıkanlar için. Uygun fiyatıyla özellikle kış aylarında taze meyve suyu içmek isteyenler için fırsat ürünü.
 - **El mikseri:** Kek, krema ve hamur işleri yapanlar için.
 - **Quartz ısıtıcı:** Banyo, çalışma odası gibi küçük alanları kısa sürede ısıtmak isteyenler için ek ısıtma seçeneği. Elektrikli ısıtıcıların tüketimini [elektrikli ısıtıcı ne kadar elektrik yakar](/elektrikli-isitici-ne-kadar-elektrik-yakar/) yazımızda hesapladık.
-- **Elektrikli tencere:** Yurtta ya da tek kişilik evde ocağa ihtiyaç duymadan küçük porsiyon yemek ve çorba pişirmek isteyenler için.
+- **Elektrikli tencere:** Tek kişilik evde  veya az kişinin çalıştığı bir iş yerinde ocağa ihtiyaç duymadan küçük porsiyon yemek ve çorba pişirmek isteyenler için.
 - **Türk kahve makinesi:** Kahveyi cezvede beklemeden, taşırmadan pişirmek isteyenler için.
 
 ## Aydınlatma ve elektrik
 
 | Ürün | Fiyat |
-|---|---|
+| ----------------------------- | ------ |
 | Nilson Flash beyaz 3'lü priz | 275 TL |
 | Ledolet 9 W acil durum ampulü | 175 TL |
 | Ledolet 9 W sensörlü ampul | 100 TL |
@@ -77,7 +81,7 @@ Fiyatlar ŞOK'un yayımladığı katalogdan alınmıştır. Kampanya 15 Aralık 
 ## Battaniye, yorgan ve nevresim
 
 | Ürün | Fiyat |
-|---|---|
+| ------------------------------------------------ | -------- |
 | Dinarsu çift kişilik çift taraflı sherpa yorgan | 2.500 TL |
 | Ranforce çift kişilik nevresim seti | 999 TL |
 | Sarar çift kişilik pamuklu soft scotch battaniye | 550 TL |
@@ -90,7 +94,7 @@ Fiyatlar ŞOK'un yayımladığı katalogdan alınmıştır. Kampanya 15 Aralık 
 ## Mutfak gereçleri
 
 | Ürün | Fiyat |
-|---|---|
+| ------------------------------------------------ | -------- |
 | Kollu narenciye sıkacağı | 1.990 TL |
 | Şekilli kırmızı çizgili şeker tabak 25 cm | 350 TL |
 | Lav yuvarlak kapaklı cam saklama kabı 2370 cc | 225 TL |
@@ -106,7 +110,7 @@ Fiyatlar ŞOK'un yayımladığı katalogdan alınmıştır. Kampanya 15 Aralık 
 ## Spor ekipmanları ve tartılar
 
 | Ürün | Fiyat |
-|---|---|
+| ----------------------------------------------------------------------- | --------- |
 | Bezt 2'li Pro Sports ayarlanabilir dambıl | 11.749 TL |
 | Bezt Premium Sports 3'ü 1 arada halter, kettlebell ve dambıl seti 24 kg | 10.999 TL |
 | Bezt Bluetooth uygulamalı koşu bandı | 9.849 TL |
@@ -120,7 +124,7 @@ Fiyatlar ŞOK'un yayımladığı katalogdan alınmıştır. Kampanya 15 Aralık 
 ## Kol saatleri
 
 | Ürün | Fiyat |
-|---|---|
+| ------------------------------------------------------------------------------------- | -------- |
 | Just Cavalli kadın kol saati (JC1L382M0055, JC1L382M0065, JC1L382M0085, JC1L390M0055) | 4.499 TL |
 | Columbia CSS22-104 erkek kol saati | 2.599 TL |
 | Columbia CSS23-105 ve CSS24-106 erkek kol saati | 2.249 TL |
