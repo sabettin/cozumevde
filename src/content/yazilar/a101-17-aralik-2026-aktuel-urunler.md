@@ -10,8 +10,12 @@ seoDescription: >-
   A101 17 Aralık aktüel kataloğunun tam listesi: televizyon, beyaz eşya, küçük
   ev aletleri, kişisel bakım ve gıda fiyatları. Ev ürünleri kimlere uygun?
 category: aktuel
-date: 2026-12-14T09:00
-draft: true
+date: 2026-12-13T15:00
+draft: false
+image: /images/afis-a101-17-aralik-2026.jpg
+imageAlt: A101 17-23 Aralık 2026 Aldın Aldın aktüel afişi
+imageType: stok
+imageCredit: "Görsel: A101"
 shortAnswer: >-
   A101'in 17 Aralık 2026 Perşembe kataloğunda 65 inç QLED televizyon 28.999 TL,
   481 litre No-Frost buzdolabı 31.499 TL, 10 kg çamaşır makinesi 18.499 TL,
@@ -104,22 +108,24 @@ Fiyatlar marketin yayımladığı katalogdan alınmıştır. Kampanya 17-23 Aral
 
 ### Gıda
 
-| Ürün | Fiyat |
-|---|---|
-| Dana kavurma | 999 TL |
-| Kanola yağı 5 litre | 429 TL |
-| Filtre kahve 250 g | 374,95 TL |
-| Dondurulmuş Türk somonu fileto 400 g | 269 TL |
-| Colombia çekirdek kahve 250 g | 255 TL |
-| Paket margarin 6x250 g | 239 TL |
-| Osmancık pirinç 2 kg | 199,50 TL |
-| Ayçiçek yağı 2 litre | 199 TL |
-| Yarım yağlı bidon yoğurt 2 kg | 179,50 TL |
-| Demlik poşet gurme çay 100'lü | 150 TL |
-| Kırmızı mercimek 1 kg | 69,50 TL |
-| Yeşil mercimek 1 kg | 69,50 TL |
-| Süt 1 litre | 55 TL |
-| Makarna 500 g | 23,50 TL |
+A101'in 17-23 Aralık afişindeki gıda ürünleri markalarıyla birlikte şöyle:
+
+| Ürün | Eski fiyat | Yeni fiyat |
+|---|---|---|
+| Orkide kanola yağı 5 L | 459 TL | 429 TL |
+| Tchibo Barista Classic filtre kahve 250 g | 629,95 TL | 374,95 TL |
+| Züber yer fıstığı ezmesi ve Peanutzilla kakaolu krema 2x200 g | 539 TL | 289 TL |
+| Kurukahveci Mehmet Efendi Colombia çekirdek kahve 250 g | 425 TL | 255 TL |
+| Bizim paket margarin 6x250 g | 319 TL | 239 TL |
+| Yudum ayçiçek yağı 2 L | 359 TL | 239 TL |
+| Kahve Dünyası orta kavrulmuş Türk kahvesi 250 g | 300 TL | 199,50 TL |
+| Doğuş Gurme demlik poşet çay 100'lü | 299,95 TL | 150 TL |
+| Nescafé Fine Blend kavanoz kahve 95 g | 249 TL | 125 TL |
+| Yörsan süt 1 L (%1 yağlı) | 65 TL | 55 TL |
+
+Katalogda ayrıca dana kavurma (999 TL), dondurulmuş Türk somonu fileto 400 g (269 TL), Osmancık pirinç 2 kg (199,50 TL), yarım yağlı bidon yoğurt 2 kg (179,50 TL), kırmızı ve yeşil mercimek 1 kg (69,50 TL) ve makarna 500 g (23,50 TL) yer alıyor.
+
+**Kimlere uygun:** Yağ, çay ve kahve gibi uzun ömürlü ürünlerde indirim oranı yüksek; bu ürünleri stoklamak isteyenler için uygun bir hafta. Afişe göre ürünler her biri en az 13.500 adet ile sınırlı.
 
 ### Evcil hayvan maması
 
