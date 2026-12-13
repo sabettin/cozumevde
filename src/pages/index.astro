@@ -1,76 +1,167 @@
 ---
 import Base from '../layouts/Base.astro';
-import Card from '../components/Card.astro';
-import { getPosts, postUrl, readMin, trDate, activeCategories } from '../data/posts';
-import { SITE, CATEGORIES, catBySlug } from '../data/site';
+import { getPosts, postSlug, postUrl, readMin, trDate, BGS, activeCategories, type Post } from '../data/posts';
+import { SITE, catBySlug } from '../data/site';
+import { guncelAfisler, MARKETLER } from '../data/aktuel';
 import authorData from '../data/yazar.json';
 
 const posts = await getPosts();
-const hero = posts.find((p) => p.data.featured) ?? posts[0];
-const rest = posts.filter((p) => p !== hero);
-// Sol sütun: en yeni 5 yazı (öne çıkan hariç)
-const newest = rest.slice(0, 5);
-const left = rest.filter((p) => !newest.includes(p));
-// Sağ sütun: popüler işaretliler, yoksa soldakileri tekrar etmeyen yazılar
-let popular = left.filter((p) => p.data.popular);
-// Orta alanla aynı boyda kalsın diye her zaman en fazla 5 yazı
-popular = [...popular, ...left.filter((p) => !popular.includes(p))].slice(0, 5);
-// "En çok okunanlar" listesinin 1. sırasına sabitlenen sayfa (bitiş tarihine kadar; site her derlemede kontrol eder)
-const PIN = { title: 'Kombi Hata Kodları ve Anlamları', url: '/kombi-hata-kodlari/', label: 'Bakım & Onarım', until: '2027-01-06' };
-const pinActive = new Date() < new Date(PIN.until + 'T00:00:00+03:00');
-if (pinActive) popular = popular.slice(0, 4);
-const fresh = left.filter((p) => !popular.includes(p));
-const latest = (fresh.length >= 6 ? fresh : rest).slice(0, 9);
-const cats = await activeCategories();
+
+// Ana sayfa dengesi: kış yazıları (pelet, soba, kombi, petek, doğalgaz, donma) tek bir "raf" sayılır,
+// diğer yazılar kendi kategorisinin rafındadır. Her listede bir raftan en fazla 1 yazı gösterilir,
+// böylece hangi konuda çok yazı yayınlanırsa yayınlansın ana sayfa tek konuya boğulmaz.
+const KIS = /pelet|soba|kombi|petek|dogalgaz|don(an|mus|masin|mas)|boru|sayac|termosifon|isitici|cam-terlem/;
+const raf = (p: Post) => (p.data.category !== 'aktuel' && KIS.test(postSlug(p)) && !/dondurucu|donmus-et/.test(postSlug(p)) ? 'kis' : p.data.category);
+const RAF_AD: Record<string, string> = { kis: 'Kış Rehberi' };
+const rafAd = (p: Post) => RAF_AD[raf(p)] ?? catBySlug(p.data.category)?.name ?? '';
+const RENK: Record<string, string> = { kis: '#2B5A8A', temizlik: '#8A5A12', mutfak: '#9A3B2E', tasarruf: '#1F4D3A', 'bakim-onarim': '#5B4A8A', 'duzen-depolama': '#5A574F', bitki: '#3F6B2A', aktuel: '#9A5B0E' };
+const renk = (p: Post) => RENK[raf(p)] ?? '#1F4D3A';
 const altOf = (d: any) => (d.imageAlt && d.imageAlt.trim().split(/\s+/).length >= 3 ? d.imageAlt : d.title);
+
+// Her raftan birer yazı seçen yardımcı (sıra korunur)
+const birer = (list: Post[], n: number, skip = new Set<string>()) => {
+  const used = new Set<string>(); const out: Post[] = [];
+  for (const p of list) { const r = raf(p); if (out.length >= n) break; if (skip.has(p.id) || used.has(r)) continue; used.add(r); out.push(p); }
+  return out;
+};
+
+// 1) Kayan manşet: öne çıkan yazı + farklı raflardan görselli 3 yazı (aktüel hariç)
+const featured = posts.find((p) => p.data.featured);
+const gorselli = posts.filter((p) => p.data.image && p.data.category !== 'aktuel');
+const slides = birer([...(featured ? [featured] : []), ...gorselli], 4);
+const kullanildi = new Set(slides.map((p) => p.id));
+
+// 2) Her raftan en yenisi
+const RAF_SIRA = ['kis', 'aktuel', 'temizlik', 'mutfak', 'tasarruf', 'bakim-onarim', 'duzen-depolama', 'bitki'];
+const fresh = RAF_SIRA.map((r) => posts.find((p) => raf(p) === r && !kullanildi.has(p.id))).filter(Boolean) as Post[];
+fresh.forEach((p) => kullanildi.add(p.id));
+
+// 3) Aktüel afiş şeridi
+const yayinda = new Set(posts.map((p) => postUrl(p)));
+const afisler = guncelAfisler().map((a) => ({ ...a, link: a.yazi && yayinda.has(a.yazi) ? a.yazi : '/aktuel/' }));
+const kayan = afisler.length >= 4;
+
+// 4) En çok okunanlar: sabit sayfa + her raftan en fazla 1 yazı
+const PIN = { title: 'Kombi Hata Kodları ve Anlamları', url: '/kombi-hata-kodlari/', label: 'Bakım & Onarım', until: '2027-01-06', raf: 'kis' };
+const pinActive = new Date() < new Date(PIN.until + 'T00:00:00+03:00');
+const popAday = [...posts.filter((p) => p.data.popular), ...posts.filter((p) => !p.data.popular && p.data.category !== 'aktuel')];
+const popular = birer(popAday.filter((p) => !(pinActive && raf(p) === PIN.raf)), pinActive ? 4 : 5);
+
+// 5) Kategori kartları: kış rafı + her kategori (aktüel hariç). Kış yazıları yalnızca Kış Rehberi kartında görünür;
+// Kış kartında da her alt konudan (soba, kombi, petek, doğalgaz, donma) en fazla 1 yazı olur.
+const cats = (await activeCategories()).filter((c) => c.slug !== 'aktuel');
+const kart = (list: Post[]) => {
+  const out: Post[] = [];
+  for (const p of [...list.filter((p) => p.data.image), ...list.filter((p) => !p.data.image)]) {
+    if (out.length >= 3) break; if (raf(p) === 'kis') continue; out.push(p);
+  }
+  return out;
+};
+const altKonu = (p: Post) => (postSlug(p).match(/pelet|soba|kombi|petek|dogalgaz|don|boru|sayac|termosifon|isitici/) ?? ['diger'])[0].replace(/^(soba)$/, 'pelet').replace(/^(boru|sayac)$/, 'don');
+const kisTum = posts.filter((p) => raf(p) === 'kis');
+const kisListe: Post[] = []; const konular = new Set<string>();
+for (const p of [...kisTum.filter((p) => p.data.image), ...kisTum.filter((p) => !p.data.image)]) { const k = altKonu(p); if (konular.has(k)) continue; konular.add(k); kisListe.push(p); }
+const kartlar = [
+  ...(kisListe.length ? [{ ad: 'Kış Rehberi', url: '/kis-rehberi/', renk: RENK.kis, liste: [...kisListe.filter((p) => p.data.image), ...kisListe.filter((p) => !p.data.image)].slice(0, 3) }] : []),
+  ...cats.map((c) => ({ ad: c.name, url: `/kategori/${c.slug}/`, renk: RENK[c.slug] ?? '#1F4D3A', liste: kart(posts.filter((p) => p.data.category === c.slug)) })),
+].filter((k) => k.liste.length);
+
 const schema = [{ '@context': 'https://schema.org', '@type': 'Organization', '@id': SITE.url + '/#organization', name: SITE.name, url: SITE.url + '/',
   description: SITE.description, logo: { '@type': 'ImageObject', url: SITE.url + '/logo.png', width: 512, height: 512 }, email: SITE.email, sameAs: SITE.sameAs },
   { '@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE.url + '/#website', name: SITE.name, url: SITE.url + '/', inLanguage: 'tr-TR', publisher: { '@id': SITE.url + '/#organization' },
   potentialAction: { '@type': 'SearchAction', target: SITE.url + '/ara/?q={q}', 'query-input': 'required name=q' } }];
 ---
 <Base title={SITE.name} schema={schema}>
-{hero && <h1 class="home-h1">Ev ve yaşam için pratik çözümler</h1>}
-{hero ? (
-<section class="hero">
-<aside class="side side-new">
-<h2>Son yazılar</h2>
-{newest.map((p) => (
-<a href={postUrl(p)} class="mini">
-<div class="ph">{p.data.image && <img src={p.data.image} alt={altOf(p.data)} loading="lazy" decoding="async" data-sizes="120px">}</div>
-<span><strong>{p.data.title}</strong><small class="meta"><time datetime={p.data.date.toISOString()}>{trDate(p.data.date)}</time></small></span>
+<h1 class="home-h1">Ev ve yaşam için pratik çözümler</h1>
+{slides.length ? (
+<section class="v-top">
+<div class="v-hero-wrap v-rise">
+<div class="v-hero" data-vitrin>
+{slides.map((p, i) => (
+<a href={postUrl(p)} class={`v-slide${i === 0 ? ' on' : ''}`} aria-hidden={i === 0 ? undefined : 'true'} tabindex={i === 0 ? undefined : '-1'} style={`background:${BGS[i % BGS.length]}`}>
+{p.data.image && <img src={p.data.image} alt={altOf(p.data)} loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} decoding="async" data-sizes="(max-width: 900px) 100vw, 720px">}
+<span class="v-cap">
+<span class="v-kick">{rafAd(p)}{p === featured ? ' · Öne çıkan' : ''}</span>
+<span class="v-title">{p.data.title}</span>
+<span class="v-desc">{p.data.description}</span>
+<span class="v-meta"><time datetime={p.data.date.toISOString()}>{trDate(p.data.date)}</time> · {authorData.name} · {readMin(p)} dk okuma</span>
+</span>
+</a>
+))}
+{slides.length > 1 && <div class="v-arrows"><button type="button" class="v-prev" aria-label="Önceki yazı">‹</button><button type="button" class="v-next" aria-label="Sonraki yazı">›</button></div>}
+</div>
+{slides.length > 1 && (
+<div class="v-dots">
+{slides.map((p, i) => <button type="button" class={i === 0 ? 'on' : ''} aria-label={`${i + 1}. yazı: ${p.data.title}`}><i></i>{rafAd(p)}</button>)}
+</div>
+)}
+</div>
+<aside class="v-fresh v-rise v-d2">
+<h2>Her raftan en yenisi</h2>
+<p class="meta">Her konudan yalnızca son yazı</p>
+{fresh.map((p) => (
+<a href={postUrl(p)} class="v-row v-lift" style={`--c:${renk(p)}`}>
+<span class="v-bar"></span>
+<span><small>{rafAd(p)}</small><strong>{p.data.title}</strong></span>
 </a>
 ))}
 </aside>
-<a href={postUrl(hero)} class="hero-main">
-<div class="ph">{hero.data.image && <img src={hero.data.image} alt={altOf(hero.data)} loading="eager" fetchpriority="high" data-sizes="(max-width: 900px) 100vw, 560px">}</div>
-<span class="kicker">{catBySlug(hero.data.category)?.name} · Öne çıkan</span>
-<h2 class="hero-title">{hero.data.title}</h2>
-<p>{hero.data.description}</p>
-<span class="meta"><time datetime={hero.data.date.toISOString()}>{trDate(hero.data.date)}</time> · {authorData.name} · {readMin(hero)} dk okuma</span>
-</a>
-<aside class="side side-pop">
-<h2>En çok okunanlar</h2>
-{pinActive && <a href={PIN.url} class="pop"><b>1</b><span><strong>{PIN.title}</strong><small class="meta">{PIN.label}</small></span></a>}
-{popular.length ? popular.map((p, n) => (
-<a href={postUrl(p)} class="pop"><b>{n + 1 + (pinActive ? 1 : 0)}</b><span><strong>{p.data.title}</strong><small class="meta">{catBySlug(p.data.category)?.name}</small></span></a>
-)) : <p class="meta">Yeni yazılar yolda.</p>}
-</aside>
 </section>
 ) : (
-<section><h1 style="margin:0 0 12px">Ev ve yaşam için pratik çözümler</h1><div class="empty">İlk yazılar çok yakında burada.</div></section>
+<section><div class="empty">İlk yazılar çok yakında burada.</div></section>
+)}
+
+{afisler.length > 0 && (
+<section class="v-akt v-rise v-d3">
+<div class="v-akt-h">
+<h2>Bu haftanın aktüelleri</h2>
+<div class="v-chips">{Object.entries(MARKETLER).map(([k, m]) => <a href={`/aktuel/#${k}`}>{m.ad}</a>)}<a href="/aktuel/" class="v-all">Tümü →</a></div>
+</div>
+<div class={`v-belt${kayan ? ' v-kayan' : ''}`}>
+<div class="v-track">
+{(kayan ? [...afisler, ...afisler] : afisler).map((a, i) => (
+<a href={a.link} class="v-afis v-lift" aria-hidden={kayan && i >= afisler.length ? 'true' : undefined} tabindex={kayan && i >= afisler.length ? '-1' : undefined}>
+<span class="v-afis-img"><img src={a.gorsel} alt={a.baslik} loading="lazy" decoding="async" width="64" height="64"></span>
+<span><strong>{MARKETLER[a.market].ad} · {trDate(new Date(a.bas + 'T12:00:00Z')).replace(/ \d{4}$/, '')}</strong><small>{a.aciklama}</small></span>
+</a>
+))}
+</div>
+</div>
+</section>
 )}
 
 <section class="sec">
-<h2>Kategoriler</h2>
-<div class="cat-grid">
-{cats.map((c) => <a href={`/kategori/${c.slug}/`} class="cat-card"><strong>{c.name}</strong><span>{c.desc}</span></a>)}
+<h2>En çok okunanlar</h2>
+<div class="v-pops">
+{pinActive && <a href={PIN.url} class="v-pop v-lift"><b>1</b><strong>{PIN.title}</strong><small>{PIN.label}</small></a>}
+{popular.map((p, n) => <a href={postUrl(p)} class="v-pop v-lift"><b>{n + 1 + (pinActive ? 1 : 0)}</b><strong>{p.data.title}</strong><small>{rafAd(p)}</small></a>)}
 </div>
 </section>
 
-{latest.length > 0 && (
 <section class="sec">
-<div class="sec-h"><h2>Diğer yazılar</h2><a href="/yazilar/" style="font-weight:600">Tümünü gör →</a></div>
-<div class="grid">{latest.map((p, i) => <Card post={p} i={i} />)}</div>
+<div class="sec-h"><h2>Kategorilere göz at</h2><a href="/yazilar/" style="font-weight:600">Tüm yazılar →</a></div>
+<div class="v-cats">
+{kartlar.map((k, i) => (
+<div class="v-cat v-lift" style={`--c:${k.renk}`}>
+<div class="v-cat-h"><a href={k.url} class="v-cat-ad">{k.ad}</a><a href={k.url} class="v-cat-all">Tümü →</a></div>
+<a href={postUrl(k.liste[0])} class="v-lead">
+<span class="v-zoom" style={`background:${BGS[i % BGS.length]}`}>{k.liste[0].data.image && <img src={k.liste[0].data.image} alt={altOf(k.liste[0].data)} loading="lazy" decoding="async" data-sizes="110px">}</span>
+<strong>{k.liste[0].data.title}</strong>
+</a>
+{k.liste.slice(1).map((p) => <a href={postUrl(p)} class="v-link">{p.data.title}</a>)}
+</div>
+))}
+</div>
 </section>
-)}
+
+<script is:inline>
+(function(){var h=document.querySelector('[data-vitrin]');if(!h)return;var s=h.querySelectorAll('.v-slide');if(s.length<2)return;
+var d=document.querySelectorAll('.v-dots button'),i=0,t=null,az=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function git(n){i=(n+s.length)%s.length;s.forEach(function(e,k){var on=k===i;e.classList.toggle('on',on);if(on){e.removeAttribute('aria-hidden');e.removeAttribute('tabindex')}else{e.setAttribute('aria-hidden','true');e.setAttribute('tabindex','-1')}});d.forEach(function(e,k){e.classList.toggle('on',k===i)})}
+function bas(){if(az)return;dur();t=setInterval(function(){git(i+1)},5500)}function dur(){if(t)clearInterval(t);t=null}
+h.querySelector('.v-prev').addEventListener('click',function(){git(i-1);bas()});h.querySelector('.v-next').addEventListener('click',function(){git(i+1);bas()});
+d.forEach(function(e,k){e.addEventListener('click',function(){git(k);bas()})});
+h.addEventListener('mouseenter',dur);h.addEventListener('mouseleave',bas);h.addEventListener('focusin',dur);
+document.addEventListener('visibilitychange',function(){document.hidden?dur():bas()});bas();})();
+</script>
 </Base>
