@@ -30,7 +30,10 @@ const birer = (list: Post[], n: number, skip = new Set<string>()) => {
 // Raflar sırayla döner (kış, temizlik, mutfak...), aynı raftan iki yazı arka arkaya gelmez;
 // son yazı da ilk yazıyla aynı raftan olmaz (döngü başa sararken tekrar görünmesin diye).
 const featured = posts.find((p) => p.data.featured);
-const gorselli = posts.filter((p) => p.data.image && p.data.category !== 'aktuel' && p !== featured);
+// Sıralama: Search Console'da en çok tıklananlar (POPULER) önce, kalanlar yeniden eskiye.
+const popSira = (p: Post) => { const k = POPULER.indexOf(postUrl(p)); return k < 0 ? 1000 : k; };
+const gorselli = posts.filter((p) => p.data.image && p.data.category !== 'aktuel' && p !== featured)
+  .map((p, i) => ({ p, k: popSira(p) * 10000 + i })).sort((a, b) => a.k - b.k).map((x) => x.p);
 const MANSET = 12;
 const slides: Post[] = featured ? [featured] : [];
 {
