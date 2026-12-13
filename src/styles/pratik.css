@@ -1,0 +1,48 @@
+/* Pratik rehberler (leke seçici, ev takvimi, yazdırılabilir listeler) ortak stilleri */
+.pr{max-width:900px}
+.pr-kutu{background:#F4F1EA;border-radius:16px;padding:20px 20px 12px;margin:8px 0 28px}
+.pr-kutu h2{margin:0 0 6px;font-size:22px}
+.pr-cips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.pr-cip{font:inherit;font-size:15px;border:1px solid #D9D5CC;background:#fff;border-radius:999px;padding:9px 14px;cursor:pointer;color:var(--ink);min-height:44px}
+.pr-cip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.pr-etiket{font-size:13px;font-weight:700;color:var(--soft);text-transform:uppercase;letter-spacing:.6px;margin:14px 0 2px}
+.pr-sonuc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:14px 0 10px}
+.pr-sonuc h3{margin:0 0 8px;font-size:20px}
+.pr-sonuc ol{margin:8px 0 12px;padding-left:22px;line-height:1.65}
+.pr-ilk{background:#FFF6E0;border-left:4px solid var(--mustard);padding:10px 14px;border-radius:8px;margin:8px 0}
+.pr-yapma{background:#FDECEA;border-left:4px solid #C0392B;padding:10px 14px;border-radius:8px;margin:8px 0;font-size:15px}
+.pr-ilgili{font-size:15px;margin-top:10px}
+.pr-ilgili a{display:inline-block;margin:4px 10px 0 0}
+.pr-kartlar{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:12px 0 30px}
+.pr-kart{display:flex;flex-direction:column;gap:6px;padding:18px;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink)}
+.pr-kart:hover{text-decoration:none;border-color:var(--green)}
+.pr-kart .ik{font-size:28px}.pr-kart b{font-family:var(--head);font-size:18px}.pr-kart small{color:var(--soft);font-size:14px;line-height:1.5}
+.pr-ay{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 16px}
+.pr-liste{list-style:none;padding:0;margin:8px 0 18px}
+.pr-liste li{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line)}
+.pr-liste input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--green)}
+.pr-liste label{flex:1;cursor:pointer;line-height:1.5}
+.pr-liste label small{display:block;color:var(--soft);font-size:14px}
+.pr-liste li.ok label{color:var(--soft);text-decoration:line-through}
+.pr-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:8px 0}
+.pr-ilerleme{flex:1;min-width:160px;height:10px;background:#E6E3DC;border-radius:99px;overflow:hidden}
+.pr-ilerleme i{display:block;height:100%;background:var(--green);width:0;transition:width .3s}
+.pr-btn{font:inherit;font-size:15px;font-weight:600;border:0;background:var(--green);color:#fff;border-radius:10px;padding:11px 18px;cursor:pointer;min-height:44px}
+.pr-btn.ikincil{background:#fff;color:var(--green);border:1px solid var(--green)}
+.pr-tablo{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 22px}
+.pr-tablo th,.pr-tablo td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+.pr-tablo th{background:#F4F1EA;font-weight:700}
+.pr-tablo td.kutu{width:44px;text-align:center}
+.pr-tablo-wrap{overflow-x:auto}
+.pr-yazdir-bas{display:none}
+@media print{
+  .site-head,.site-foot,.cookie,.crumbs,.pr-noprint,.adsbygoogle,ins,iframe,.dg-serit,.faq,.share{display:none!important}
+  body{background:#fff;font-size:12pt}
+  main{padding-top:0}
+  .pr-yazdir-bas{display:block;font-size:10pt;color:#555;margin-bottom:8px}
+  .pr-liste li{padding:6px 0;break-inside:avoid}
+  .pr-liste li.ok label{text-decoration:none;color:#000}
+  .pr-tablo{font-size:10.5pt}
+  .pr-tablo th,.pr-tablo td{border-color:#999;padding:6px}
+  a{color:#000}
+}

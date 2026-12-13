@@ -1,0 +1,83 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/pratik.css';
+import { AYLAR } from '../../data/takvim';
+import { getPosts, postSlug, postUrl } from '../../data/posts';
+import { SITE } from '../../data/site';
+
+const posts = await getPosts();
+const bul = (re?: RegExp) => (re ? posts.find((p) => re.test(postSlug(p))) : undefined);
+const url = `${SITE.url}/ev-bakim-takvimi/`;
+const title = 'Ay Ay Ev Bakım Takvimi: Her Ay Evde Yapılacaklar Listesi';
+const desc = 'Ocak’tan Aralık’a her ay evde yapılması gereken bakım ve temizlik işleri: kombi, petek, klima, buzdolabı, kireç ve kışa hazırlık. İşaretleyin, yazdırın.';
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: title, url, description: desc, inLanguage: 'tr-TR', isPartOf: { '@id': `${SITE.url}/#website` } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Pratik rehberler', item: SITE.url + '/pratik-rehberler/' },
+    { '@type': 'ListItem', position: 3, name: 'Ev bakım takvimi', item: url } ] },
+];
+---
+<Base title={title} seoTitle="Ev Bakım Takvimi: Ay Ay Evde Yapılacaklar" description={desc} schema={schema}>
+<div class="pr">
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href="/pratik-rehberler/">Pratik rehberler</a><span>›</span><span>Ev bakım takvimi</span></nav>
+<h1>Ay Ay Ev Bakım Takvimi</h1>
+<p class="lead">Her ay evde neye bakmanız gerektiğini tek listede topladık. Yaptığınız işi işaretleyin; işaretler bu cihazda saklanır. İsterseniz listeyi yazdırıp buzdolabına asın.</p>
+
+<div class="pr-ay pr-noprint" id="tk-aylar" role="tablist" aria-label="Ay seçin">
+{AYLAR.map((a) => <button type="button" class="pr-cip" data-ay={a.slug} aria-pressed="false">{a.ad}</button>)}
+</div>
+
+{AYLAR.map((a, i) => (
+  <section class="tk-ay" data-ay={a.slug} id={a.slug}>
+    <p class="pr-yazdir-bas">cozumevde.com · Ev bakım takvimi</p>
+    <h2 style="margin:6px 0 4px">{a.ad} ayında evde yapılacaklar</h2>
+    <p class="meta" style="margin:0 0 6px">{a.ozet}</p>
+    <div class="pr-bar pr-noprint"><div class="pr-ilerleme"><i></i></div><span class="tk-sayi">0/{a.isler.length}</span><button type="button" class="pr-btn ikincil tk-yazdir">🖨️ Yazdır</button></div>
+    <ul class="pr-liste">
+      {a.isler.map((x, j) => { const p = bul(x.re); return (
+        <li><input type="checkbox" id={`tk-${a.slug}-${j}`} data-k={`${a.slug}-${j}`} /><label for={`tk-${a.slug}-${j}`}>{x.is}{x.not && <small>{x.not}</small>}{p && <small><a href={postUrl(p)}>Nasıl yapılır? {p.data.title} →</a></small>}</label></li>
+      ); })}
+    </ul>
+  </section>
+))}
+
+<div class="prose pr-noprint">
+<h2>Takvimi nasıl kullanmalı?</h2>
+<p>Her ayın başında o ayın listesine göz atın ve işleri haftalara yayın. Kombi ve klima bakımı gibi servis gerektiren işleri yoğun sezon başlamadan, bir ay önceden planlamak hem bekleme süresini kısaltır hem de arızaları önler. Listeye kendi evinize özel işleri de ekleyebilirsiniz: yazdırdığınız sayfanın boş kısmına not almanız yeterli.</p>
+<blockquote class="callout warn"><p><strong>Güvenlik:</strong> Kombi, doğalgaz tesisatı, baca ve elektrik panosuyla ilgili işlerde yalnızca kullanıcının yapabileceği kontrolleri yapın; kasa açma, bağlantı sökme gibi işler yetkili servisin işidir.</p></blockquote>
+</div>
+</div>
+
+<script is:inline>
+(function(){
+  var AY = ['ocak','subat','mart','nisan','mayis','haziran','temmuz','agustos','eylul','ekim','kasim','aralik'];
+  var yil = new Date().getFullYear(), anahtar = 'cozumevde-takvim-' + yil, veri = {};
+  try { veri = JSON.parse(localStorage.getItem(anahtar) || '{}') || {}; } catch(_) {}
+  function kaydet(){ try { localStorage.setItem(anahtar, JSON.stringify(veri)); } catch(_) {} }
+  var secili = location.hash.slice(1);
+  if (AY.indexOf(secili) < 0) secili = AY[new Date().getMonth()];
+  function guncelle(sec){
+    var kutular = sec.querySelectorAll('input'), n = 0;
+    kutular.forEach(function(k){ k.closest('li').classList.toggle('ok', k.checked); if (k.checked) n++; });
+    sec.querySelector('.tk-sayi').textContent = n + '/' + kutular.length;
+    sec.querySelector('.pr-ilerleme i').style.width = (100 * n / kutular.length) + '%';
+  }
+  function goster(ay){
+    secili = ay;
+    document.querySelectorAll('#tk-aylar button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.ay === ay ? 'true' : 'false'); });
+    document.querySelectorAll('.tk-ay').forEach(function(s){ s.hidden = s.dataset.ay !== ay; });
+  }
+  document.querySelectorAll('.tk-ay').forEach(function(sec){
+    sec.querySelectorAll('input').forEach(function(k){
+      k.checked = !!veri[k.dataset.k];
+      k.addEventListener('change', function(){ if (k.checked) veri[k.dataset.k] = 1; else delete veri[k.dataset.k]; kaydet(); guncelle(sec); });
+    });
+    sec.querySelector('.tk-yazdir').addEventListener('click', function(){ window.print(); });
+    guncelle(sec);
+  });
+  document.getElementById('tk-aylar').addEventListener('click', function(e){ var b = e.target.closest('button'); if (!b) return; goster(b.dataset.ay); try { history.replaceState(null, '', '#' + b.dataset.ay); } catch(_) {} });
+  goster(secili);
+})();
+</script>
+</Base>

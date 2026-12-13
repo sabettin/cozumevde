@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/pratik.css';
+import { LISTELER } from '../../data/listeler';
+import { SITE } from '../../data/site';
+const url = `${SITE.url}/yazdirilabilir-listeler/`;
+const title = 'Yazdırılabilir Ev Listeleri: Kontrol Listesi, Çizelge ve Tablolar';
+const desc = 'Kışa hazırlık kontrol listesi, haftalık temizlik çizelgesi, buzdolabı saklama süreleri ve deprem çantası listesi. Ücretsiz, yazdırılabilir, PDF olarak kaydedilebilir.';
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, url, description: desc, inLanguage: 'tr-TR', isPartOf: { '@id': `${SITE.url}/#website` } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Yazdırılabilir listeler', item: url } ] },
+];
+---
+<Base title={title} seoTitle="Yazdırılabilir Ev Listeleri ve Çizelgeler (Ücretsiz)" description={desc} schema={schema}>
+<div class="pr">
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href="/pratik-rehberler/">Pratik rehberler</a><span>›</span><span>Yazdırılabilir listeler</span></nav>
+<h1>Yazdırılabilir Listeler</h1>
+<p class="lead">Ekranda işaretleyebileceğiniz ya da yazdırıp buzdolabına asabileceğiniz listeler. Yazdır düğmesinde “PDF olarak kaydet”i seçerek telefonunuza da kaydedebilirsiniz.</p>
+<div class="pr-kartlar">{LISTELER.map((l) => <a class="pr-kart" href={`/yazdirilabilir-listeler/${l.slug}/`}><span class="ik">{l.ikon}</span><b>{l.ad}</b><small>{l.aciklama}</small></a>)}</div>
+</div>
+</Base>

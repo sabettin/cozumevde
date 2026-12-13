@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/pratik.css';
+import { LISTELER } from '../../data/listeler';
+import { SITE } from '../../data/site';
+const url = `${SITE.url}/pratik-rehberler/`;
+const title = 'Pratik Rehberler: Leke Seçici, Ev Takvimi, Hata Kodu Bulucu';
+const desc = 'Çözüm Evde’nin etkileşimli rehberleri: leke çıkarma seçici, ay ay ev bakım takvimi, kombi hata kodu bulucu, hesaplama araçları ve yazdırılabilir listeler.';
+const ARACLAR = [
+  { href: '/leke-cikarma-rehberi/', ik: '🧺', ad: 'Leke çıkarma rehberi', acik: 'Lekeyi ve kumaşı seçin, adım adım yöntemi görün.' },
+  { href: '/ev-bakim-takvimi/', ik: '📅', ad: 'Ay ay ev bakım takvimi', acik: 'Bu ay evde neye bakmalısınız? İşaretleyin, yazdırın.' },
+  { href: '/kombi-hata-kodlari/', ik: '🔥', ad: 'Kombi hata kodu bulucu', acik: 'Markayı seçin, kodu yazın; anlamını ve ne yapacağınızı öğrenin.' },
+  { href: '/hesaplama-araclari/', ik: '🧮', ad: 'Hesaplama araçları', acik: 'Doğalgaz, elektrik ve yakıt tüketimini hesaplayın.' },
+  { href: '/kis-rehberi/', ik: '☃️', ad: 'Kış rehberi', acik: 'Kombi, petek, fatura ve donma önlemleri tek sayfada.' },
+  { href: '/yazdirilabilir-listeler/', ik: '🖨️', ad: 'Yazdırılabilir listeler', acik: 'Kontrol listeleri, temizlik çizelgesi, saklama süreleri.' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, url, description: desc, inLanguage: 'tr-TR', isPartOf: { '@id': `${SITE.url}/#website` } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Pratik rehberler', item: url } ] },
+];
+---
+<Base title={title} seoTitle="Pratik Rehberler ve Araçlar | Çözüm Evde" description={desc} schema={schema}>
+<div class="pr">
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><span>Pratik rehberler</span></nav>
+<h1>Pratik Rehberler</h1>
+<p class="lead">Okumak yerine hızlıca cevap almak isteyenler için: seçin, işaretleyin, hesaplayın.</p>
+<div class="pr-kartlar">{ARACLAR.map((a) => <a class="pr-kart" href={a.href}><span class="ik">{a.ik}</span><b>{a.ad}</b><small>{a.acik}</small></a>)}</div>
+<h2 style="font-size:22px">Yazdırılabilir listeler</h2>
+<div class="pr-kartlar">{LISTELER.map((l) => <a class="pr-kart" href={`/yazdirilabilir-listeler/${l.slug}/`}><span class="ik">{l.ikon}</span><b>{l.ad}</b></a>)}</div>
+</div>
+</Base>
