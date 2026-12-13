@@ -1,0 +1,55 @@
+---
+import { YAKITLAR, SOBALAR, YALITIM } from '../data/hesap';
+import { PELET, KARSILASTIRMA, faydaliKwh } from '../data/pelet';
+const veri = JSON.stringify({ yakit: YAKITLAR, soba: SOBALAR, yal: YALITIM, gazK1: KARSILASTIRMA.gazK1, gazKwh: KARSILASTIRMA.gazKwh, elektrik: KARSILASTIRMA.elektrik, cop: KARSILASTIRMA.klimaCop, peletKg: PELET.tonFiyat / 1000, peletKwh: faydaliKwh });
+---
+<section class="dg-hesap" id="odun-hesap" aria-labelledby="odun-hesap-h">
+<h2 id="odun-hesap-h">Odun ve kömür sobası tüketim hesaplama</h2>
+<p class="meta">Yakıtı, sobanızı, ısıttığınız alanı ve sobanın günde kaç saat yandığını girin. Günlük ve aylık yakıt ihtiyacını, bütün kış için kaç ton gerektiğini ve maliyetini görün.</p>
+<form class="dg-form" onsubmit="return false">
+<label>Yakıt
+<select name="yakit">{YAKITLAR.map((y, i) => <option value={y.id} selected={i === 0}>{y.ad}</option>)}</select>
+</label>
+<label>Soba türü
+<select name="soba">{SOBALAR.map((s) => <option value={s.id} selected={s.id === 'dokum'}>{s.ad}</option>)}</select>
+</label>
+<label>Isıtılan alan (m²)<input type="number" name="alan" min="5" max="400" step="1" value="40" inputmode="numeric"></label>
+<label>Evin yalıtımı
+<select name="yal">{YALITIM.map((y) => <option value={y.id} selected={y.id === 'orta'}>{y.ad}</option>)}</select>
+</label>
+<label>Günde kaç saat yanıyor?<input type="number" name="saat" min="1" max="24" step="1" value="12" inputmode="numeric"></label>
+<label>Kış kaç gün sürüyor? <small>(Kasım–Mart ≈ 150 gün)</small><input type="number" name="kis" min="30" max="240" step="1" value="150" inputmode="numeric"></label>
+<label>Ton fiyatı (TL)<input type="number" name="fiyat" min="1" step="1" inputmode="numeric"></label>
+</form>
+<div class="dg-sonuc" aria-live="polite"></div>
+<p class="dg-not">Varsayımlar: kuru odun 4,1 kWh/kg, nemli odun 3,2 kWh/kg, ithal kömür 7,2 kWh/kg (yaklaşık 6.200 kcal/kg), yerli linyit 5,0 kWh/kg ısı verir. Soba verimi eski sac sobada %45, döküm sobada %60, yeni nesil sobada %70 alınmıştır. Isı ihtiyacı kış ortası için iyi yalıtımlı evde 45, ortada 65, zayıfta 90 W/m²'dir. Ay 30 gün sayılır. Sonuçlar yaklaşıktır; odunun nemi, kömürün kalorisi, dış sıcaklık ve sobayı yakma biçimi tüketimi değiştirir.</p>
+<script type="application/json" id="odun-veri" set:html={veri}></script>
+</section>
+<script is:inline>
+(function(){
+var root=document.getElementById('odun-hesap'); if(!root) return;
+var V=JSON.parse(document.getElementById('odun-veri').textContent);
+var f=root.querySelector('form'), out=root.querySelector('.dg-sonuc');
+var nf=function(x,d){return x.toLocaleString('tr-TR',{minimumFractionDigits:d||0,maximumFractionDigits:d||0})};
+var bul=function(l,id){return l.find(function(x){return x.id===id})};
+var sonYakit=null;
+function hesap(){
+  var y=bul(V.yakit,f.yakit.value), s=bul(V.soba,f.soba.value), yl=bul(V.yal,f.yal.value);
+  if(sonYakit!==y.id){f.fiyat.value=y.ton;sonYakit=y.id}
+  var alan=Math.max(5,parseFloat(f.alan.value)||0), saat=Math.min(24,Math.max(1,parseFloat(f.saat.value)||0)), kis=Math.max(30,parseFloat(f.kis.value)||150);
+  var fiyat=parseFloat(String(f.fiyat.value).replace(',','.'));
+  if(!(fiyat>0)){out.innerHTML='<p class="dg-ozet bad">Ton fiyatını girin.</p>';return}
+  var kw=alan*yl.w/1000, isiGun=kw*saat, faydali=y.kwh*s.verim;
+  var kgSaat=kw/faydali, kgGun=isiGun/faydali, kgAy=kgGun*30, tonKis=kgGun*kis/1000;
+  var tlAy=kgAy*fiyat/1000, tlKis=tonKis*fiyat, isiAy=isiGun*30;
+  var gaz=isiAy/V.gazKwh*V.gazK1, pelet=isiAy/V.peletKwh*V.peletKg, klima=isiAy/V.cop*V.elektrik;
+  var satir=[[y.ad+' ('+s.ad.toLowerCase()+')',tlAy,true],['Pelet soba (ton alımı)',pelet],['Doğalgaz (Kademe-1)',gaz],['Klima (inverter)',klima],['Elektrikli ısıtıcı',isiAy*V.elektrik]].sort(function(a,b){return a[1]-b[1]});
+  var rows=satir.map(function(r){return '<tr'+(r[2]?' class="guncel"':'')+'><td>'+r[0]+'</td><td><b>'+nf(r[1])+' TL</b></td></tr>'}).join('');
+  var cuval=y.birim==='kömür'?' (25 kg\'lık torbayla ayda yaklaşık <b>'+nf(Math.ceil(kgAy/25))+' torba</b>)':'';
+  out.innerHTML='<div class="dg-kartlar"><div class="dg-kart vurgu"><span>Günde</span><b>'+nf(kgGun,1)+' kg</b><small>saatte '+nf(kgSaat,2)+' kg '+y.birim+'</small></div><div class="dg-kart"><span>Ayda</span><b>'+nf(kgAy)+' kg</b><small>yaklaşık '+nf(tlAy)+' TL</small></div><div class="dg-kart"><span>Bütün kış ('+nf(kis)+' gün)</span><b>'+nf(tonKis,1)+' ton</b><small>yaklaşık '+nf(tlKis)+' TL</small></div></div>'
+   +'<p class="dg-ozet ok">'+nf(alan)+' m²\'lik alanı günde '+nf(saat)+' saat ısıtmak için sobanız günde yaklaşık <b>'+nf(kgGun,1)+' kg</b> '+y.birim+' yakar'+cuval+'. Bütün kış için <b>'+nf(Math.ceil(tonKis*2)/2,1)+' ton</b> almanız yeterli olur.</p>'
+   +'<p class="meta">Aynı ısıyı (ayda '+nf(isiAy)+' kWh) başka yöntemlerle almanın aylık maliyeti, ucuzdan pahalıya:</p><div class="dg-tablo"><table><thead><tr><th>Yöntem</th><th>Aylık maliyet</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+}
+f.addEventListener('input',hesap); f.addEventListener('change',hesap); hesap();
+})();
+</script>

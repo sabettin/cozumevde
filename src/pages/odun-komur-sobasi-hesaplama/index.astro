@@ -1,0 +1,85 @@
+---
+import Base from '../../layouts/Base.astro';
+import OdunHesap from '../../components/OdunHesap.astro';
+import { YAKITLAR, SOBALAR, YALITIM, HESAP_GUNCELLEME, HESAP_KAYNAKLAR } from '../../data/hesap';
+import { tl } from '../../data/pelet';
+import { getPosts, postSlug, postUrl, trDate } from '../../data/posts';
+import { SITE } from '../../data/site';
+
+const url = `${SITE.url}/odun-komur-sobasi-hesaplama/`;
+const guncel = new Date(HESAP_GUNCELLEME + 'T12:00:00Z');
+const Y = Object.fromEntries(YAKITLAR.map((y) => [y.id, y]));
+const S = Object.fromEntries(SOBALAR.map((s) => [s.id, s]));
+const orta = YALITIM.find((y) => y.id === 'orta')!.w;
+// kg/gün: alan m², saat, yakıt, soba
+const kgGun = (alan: number, saat: number, y: string, s: string, w = orta) => (alan * w / 1000) * saat / (Y[y].kwh * S[s].verim);
+const odun = kgGun(40, 12, 'odun-kuru', 'dokum'), komur = kgGun(40, 12, 'komur-ithal', 'dokum');
+const ALANLAR = [20, 30, 40, 60, 80, 100];
+const yazilar = (await getPosts()).filter((p) => /odun|komur|soba/.test(postSlug(p)) && !/pelet/.test(postSlug(p))).slice(0, 10);
+const title = 'Odun ve Kömür Sobası Hesaplama: Günde Kaç Kilo Yakar, Kışa Kaç Ton Gider?';
+const desc = `Odun sobası günde kaç kilo odun, kömür sobası kaç kilo kömür yakar? Isıttığınız alana ve sobanıza göre hesaplayın; bütün kış için kaç ton yakacak alacağınızı ve maliyetini görün.`;
+const faq = [
+  { q: 'Odun sobası günde kaç kilo odun yakar?', a: `40 m²'lik bir alanı ısıtan döküm soba, günde 12 saat yanarsa yaklaşık ${tl(odun)} kg kuru odun yakar. Odun nemliyse aynı ısı için ${tl(kgGun(40, 12, 'odun-nemli', 'dokum'))} kg'a çıkar; eski sac sobada bu miktar ${tl(kgGun(40, 12, 'odun-kuru', 'sac'))} kg olur.` },
+  { q: 'Kömür sobası günde kaç kilo kömür yakar?', a: `Aynı 40 m²'lik alan için ithal kömür günde yaklaşık ${tl(komur)} kg, yerli linyit ${tl(kgGun(40, 12, 'komur-yerli', 'dokum'))} kg yakar. Kömürün kalorisi yükseldikçe gereken miktar azalır.` },
+  { q: 'Bir kış için kaç ton odun gerekir?', a: `Kasım–Mart arası (yaklaşık 150 gün) 40 m²'yi günde 12 saat ısıtan döküm soba için ${tl(odun * 150 / 1000, 1)} ton kuru odun yeterlidir. Bütün evi (80–100 m²) sobayla ısıtan hanelerde bu miktar 3,5–5 tona çıkar.` },
+  { q: 'Bir kış için kaç ton kömür gerekir?', a: `40 m² ve günde 12 saat için ithal kömürle yaklaşık ${tl(komur * 150 / 1000, 1)} ton yeter. Yerli linyit kullanan hanelerde aynı ısı için ${tl(kgGun(40, 12, 'komur-yerli', 'dokum') * 150 / 1000, 1)} ton gerekir.` },
+  { q: 'Odun mu kömür mü daha ekonomik?', a: 'Kömür kilogram başına odunun yaklaşık iki katı ısı verir; ancak ton fiyatı da daha yüksektir. Ton fiyatlarını araca girerek kendi bölgenizdeki fiyatlarla karşılaştırabilirsiniz. Kuru odunla yaş odun arasındaki fark çoğu zaman odunla kömür arasındaki farktan büyüktür: yaş odun hem daha çok yakar hem de bacayı daha hızlı kurumla doldurur.' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: title, url, dateModified: guncel.toISOString(), inLanguage: 'tr-TR', isPartOf: { '@id': `${SITE.url}/#website` }, publisher: { '@id': `${SITE.url}/#organization` } },
+  { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Odun ve kömür sobası tüketim hesaplama', url, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Tümü', inLanguage: 'tr-TR', offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Hesaplama araçları', item: SITE.url + '/hesaplama-araclari/' },
+    { '@type': 'ListItem', position: 3, name: 'Odun ve kömür sobası hesaplama', item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={title} seoTitle="Odun ve Kömür Sobası Günde Kaç Kilo Yakar? Hesaplama" description={desc} schema={schema}>
+<div class="dg">
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href="/hesaplama-araclari/">Hesaplama araçları</a><span>›</span><span>Odun ve kömür sobası</span></nav>
+<h1>{title}</h1>
+<p class="lead">Sobanın ne kadar yakacağı; ısıttığınız alana, evin ne kadar ısı kaybettiğine, sobanın verimine ve yakıtın kalitesine bağlı. Aşağıdaki araçla kendi evinize göre günlük tüketimi, kışlık yakacak miktarını ve maliyetini hesaplayabilirsiniz.</p>
+<p class="meta">Son güncelleme: <time datetime={guncel.toISOString()}>{trDate(guncel)}</time></p>
+
+<div class="short"><strong>Kısa cevap</strong><p>40 m²'lik bir alanı günde 12 saat ısıtan döküm soba yaklaşık <b>{tl(odun)} kg kuru odun</b> ya da <b>{tl(komur)} kg ithal kömür</b> yakar. Kasım–Mart arası için bu, yaklaşık <b>{tl(odun * 150 / 1000, 1)} ton odun</b> ya da <b>{tl(komur * 150 / 1000, 1)} ton kömür</b> demektir.</p></div>
+
+<OdunHesap />
+
+<section class="sec">
+<h2 id="tablo">Alana göre günlük odun ve kömür tüketimi</h2>
+<p>Tablo, orta yalıtımlı bir evde döküm sobanın günde 12 saat yanması için hesaplanmıştır. Bütün kış sütunu 150 günü kapsar.</p>
+<div class="dg-tablo">
+<table>
+<thead><tr><th>Isıtılan alan</th><th>Kuru odun (kg/gün)</th><th>İthal kömür (kg/gün)</th><th>Bütün kış odun</th><th>Bütün kış kömür</th></tr></thead>
+<tbody>{ALANLAR.map((a) => { const o = kgGun(a, 12, 'odun-kuru', 'dokum'), k = kgGun(a, 12, 'komur-ithal', 'dokum'); return <tr class={a === 40 ? 'guncel' : ''}><td><b>{a} m²</b></td><td>{tl(o, 1)}</td><td>{tl(k, 1)}</td><td>{tl(o * 0.15, 1)} ton</td><td>{tl(k * 0.15, 1)} ton</td></tr>; })}</tbody>
+</table>
+</div>
+</section>
+
+<section class="sec">
+<h2 id="neye-bagli">Soba tüketimini neler değiştirir?</h2>
+<p><strong>Odunun nemi.</strong> Yeni kesilmiş odunun ağırlığının üçte biri kadarı su olabilir. Bu su yanarken buharlaşır ve ısının bir bölümünü alır götürür. En az bir yaz kurumuş, nemi %20'nin altına inmiş odun, yaş oduna göre aynı ısıyı yaklaşık %25 daha az odunla verir.</p>
+<p><strong>Sobanın verimi.</strong> İnce sacdan yapılmış eski sobalar ısının yarısından fazlasını bacadan kaçırır. Döküm ve yeni nesil sobalar ısıyı daha uzun süre tutar ve daha az yakar.</p>
+<p><strong>Kömürün kalorisi.</strong> İthal kömürlerin çoğu 6.000 kcal/kg'ın üzerindedir; yerli linyitlerde bu değer 4.000–5.000 kcal/kg civarındadır. Torbanın üzerindeki kalori değeri, alacağınız miktarı doğrudan belirler.</p>
+<p><strong>Yalıtım ve hava akışı.</strong> Kapı ve pencere aralıklarından kaçan sıcak hava, sobanın daha çok yakmasına yol açar. Sobanın hava klapesini çok açık tutmak da yakıtı hızla tüketir.</p>
+<p class="dg-kutu"><strong>Güvenlik</strong>Odun ve kömür sobası kullanılan evlerde baca her kış başında temizletilmeli, soba gece boyunca kısık yanmaya bırakılmamalı ve bir karbonmonoksit dedektörü bulundurulmalıdır. Baş ağrısı, baş dönmesi ya da mide bulantısı hissederseniz ortamı hemen terk edin ve 112'yi arayın.</p>
+</section>
+
+{yazilar.length > 0 && (
+<section class="sec kis-grup" id="rehber">
+<h2>Soba rehberi</h2>
+<ul>{yazilar.map((p) => <li><a href={postUrl(p)}>{p.data.title}</a></li>)}</ul>
+</section>
+)}
+
+<section class="faq"><h2 id="sss">Sık sorulan sorular</h2>
+{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+</section>
+
+<aside class="tariff"><strong>Kaynaklar ve varsayımlar</strong>
+<p>Varsayılan ton fiyatları Aralık 2026 için kuru meşe odunu {tl(Y['odun-kuru'].ton)} TL, ithal kömür {tl(Y['komur-ithal'].ton)} TL, yerli kömür {tl(Y['komur-yerli'].ton)} TL olarak alınmıştır. Fiyatlar il ve satıcıya göre büyük farklar gösterir; araca kendi fiyatınızı girebilirsiniz. Pelet sobası için ayrıca <a href="/pelet-soba/">pelet soba hesaplama</a> aracımız var.</p>
+<ul>{HESAP_KAYNAKLAR.slice(0, 2).map((k) => <li><a href={k.url} target="_blank" rel="noopener">{k.ad}</a></li>)}</ul>
+</aside>
+</div>
+</Base>

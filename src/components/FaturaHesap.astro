@@ -1,0 +1,51 @@
+---
+import { ILLER, AYLAR, TUKETICI_FIYAT } from '../data/dogalgaz-limit';
+const veri = JSON.stringify({ iller: ILLER.map((i) => [i.slug, i.il, i.aylik]), k1: TUKETICI_FIYAT.k1, k2: TUKETICI_FIYAT.k2 });
+---
+<section class="dg-hesap" id="fatura-hesap" aria-labelledby="fatura-hesap-h">
+<h2 id="fatura-hesap-h">Doğalgaz faturası hesaplama</h2>
+<p class="meta">İlinizi, faturanın ait olduğu ayı ve tükettiğiniz metreküpü (m³) girin. Faturanızın yaklaşık kaç TL geleceğini, Kademe-1'de mi Kademe-2'de mi kaldığınızı ve limite ne kadar yaklaştığınızı görün. Tüketimi bilmiyorsanız sayacın ilk ve son endeksini yazabilirsiniz.</p>
+<form class="dg-form" onsubmit="return false">
+<label>İl
+<select name="il">{ILLER.map((i) => <option value={i.slug} selected={i.slug === 'istanbul'}>{i.il}</option>)}</select>
+</label>
+<label>Ay
+<select name="ay">{AYLAR.map((a, i) => <option value={i}>{a}</option>)}</select>
+</label>
+<label>Tüketim (m³)<input type="number" name="m3" min="0" step="0.01" value="200" inputmode="decimal"></label>
+<label>İlk endeks <small>(isteğe bağlı)</small><input type="number" name="e1" min="0" step="0.001" inputmode="decimal" placeholder="ör. 1520"></label>
+<label>Son endeks <small>(isteğe bağlı)</small><input type="number" name="e2" min="0" step="0.001" inputmode="decimal" placeholder="ör. 1720"></label>
+<label>Kademe-1 birim fiyatı (TL/m³)<input type="number" name="k1" min="0.1" step="0.01" value={TUKETICI_FIYAT.k1} inputmode="decimal"></label>
+<label>Kademe-2 birim fiyatı (TL/m³)<input type="number" name="k2" min="0.1" step="0.01" value={TUKETICI_FIYAT.k2} inputmode="decimal"></label>
+</form>
+<div class="dg-sonuc" aria-live="polite"></div>
+<p class="dg-not">Birim fiyatlar vergiler (ÖTV, KDV) ve sistem kullanım bedeli dahil Türkiye ortalamasıdır (Kademe-1 {TUKETICI_FIYAT.k1.toLocaleString('tr-TR')} TL, Kademe-2 {TUKETICI_FIYAT.k2.toLocaleString('tr-TR')} TL/m³); dağıtım bölgesine göre birkaç kuruş değişir. Faturanızdaki birim fiyatı kutulara yazarak hesabı kendi faturanıza göre yapabilirsiniz. Limit, faturanın tamamı seçilen ay içindeymiş gibi o ayın aylık limitiyle karşılaştırılır. Okuma dönemi iki aya yayılıyorsa ay ay hesap için <a href="/dogalgaz-limitleri/#hesapla">doğalgaz limiti hesaplama</a> aracını kullanın.</p>
+<script type="application/json" id="fatura-veri" set:html={veri}></script>
+</section>
+<script is:inline>
+(function(){
+var root=document.getElementById('fatura-hesap'); if(!root) return;
+var V=JSON.parse(document.getElementById('fatura-veri').textContent);
+var AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+var f=root.querySelector('form'), out=root.querySelector('.dg-sonuc');
+var nf=function(x,d){return x.toLocaleString('tr-TR',{minimumFractionDigits:d==null?0:d,maximumFractionDigits:d==null?0:d})};
+var sayi=function(el){return parseFloat(String(el.value).replace(',','.'))};
+f.ay.value=new Date().getMonth();
+function hesap(e){
+  var e1=sayi(f.e1), e2=sayi(f.e2);
+  if(e&&(e.target===f.e1||e.target===f.e2)&&!isNaN(e1)&&!isNaN(e2)&&e2>=e1) f.m3.value=Math.round((e2-e1)*100)/100;
+  var il=V.iller.find(function(x){return x[0]===f.il.value}), ay=+f.ay.value;
+  var m3=sayi(f.m3), k1=sayi(f.k1), k2=sayi(f.k2);
+  if(!il||isNaN(m3)||m3<0||!(k1>0)||!(k2>0)){out.innerHTML='<p class="dg-uyari">Tüketimi ve birim fiyatları girin.</p>';return}
+  var lim=il[2][ay], asti=m3>lim, tutar=m3*(asti?k2:k1), k1Tutar=m3*k1, limTutar=lim*k1;
+  var oran=Math.min(100,m3/lim*100);
+  var kart='<div class="dg-kartlar"><div class="dg-kart vurgu"><span>Tahmini fatura</span><b>'+nf(tutar)+' TL</b><small>'+nf(m3,2)+' m³ × '+nf(asti?k2:k1,2)+' TL</small></div><div class="dg-kart"><span>'+il[1]+' '+AY[ay]+' limiti</span><b>'+nf(lim,2)+' m³</b><small>bu kadar tüketim ≈ '+nf(limTutar)+' TL</small></div><div class="dg-kart"><span>Kademe</span><b class="'+(asti?'k2':'k1')+'">'+(asti?'Kademe-2':'Kademe-1')+'</b><small>limit kullanımı: %'+nf(m3/lim*100)+'</small></div></div>';
+  var bar='<div class="ft-bar" role="img" aria-label="Limitin yüzde '+nf(m3/lim*100)+' kullanıldı"><span class="'+(asti?'bad':'')+'" style="width:'+oran.toFixed(1)+'%"></span></div>';
+  var ozet=asti
+    ? '<p class="dg-ozet bad">Limiti <b>'+nf(m3-lim,2)+' m³</b> aştınız. Bu yüzden ayın tüketiminin <b>tamamı</b> Kademe-2 fiyatından faturalanır. Limit aşılmasaydı faturanız <b>'+nf(k1Tutar)+' TL</b> olurdu; aşım size <b>'+nf(tutar-k1Tutar)+' TL</b> fazladan ödetiyor.</p>'
+    : '<p class="dg-ozet ok">Limitin altındasınız, tüketimin tamamı Kademe-1 fiyatından faturalanır. Kademe-2\'ye geçmeden bu ay <b>'+nf(lim-m3,2)+' m³</b> daha kullanabilirsiniz (yaklaşık '+nf((lim-m3)*k1)+' TL).</p>';
+  out.innerHTML=kart+bar+ozet;
+}
+f.addEventListener('input',hesap); f.addEventListener('change',hesap); hesap();
+})();
+</script>

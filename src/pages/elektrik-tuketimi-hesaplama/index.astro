@@ -1,0 +1,79 @@
+---
+import Base from '../../layouts/Base.astro';
+import ElektrikHesap from '../../components/ElektrikHesap.astro';
+import { CIHAZLAR, HESAP_GUNCELLEME, HESAP_KAYNAKLAR } from '../../data/hesap';
+import { KARSILASTIRMA, tl } from '../../data/pelet';
+import { getPosts, postSlug, postUrl, trDate } from '../../data/posts';
+import { SITE } from '../../data/site';
+
+const url = `${SITE.url}/elektrik-tuketimi-hesaplama/`;
+const guncel = new Date(HESAP_GUNCELLEME + 'T12:00:00Z');
+const fiyat = KARSILASTIRMA.elektrik;
+const aylik = (c: (typeof CIHAZLAR)[number]) => (c.w * c.saat * c.gun) / 1000;
+const bul = (ad: string) => CIHAZLAR.find((c) => c.ad.startsWith(ad))!;
+const buz = bul('Buzdolabı'), isit = bul('Elektrikli ısıtıcı'), cam = bul('Çamaşır');
+const yazilar = (await getPosts()).filter((p) => /elektrik|termosifon|klima|buzdolabi|bekleme-modu|isitici|battaniye/.test(postSlug(p))).slice(0, 10);
+const title = 'Elektrik Tüketimi Hesaplama: Hangi Cihaz Ayda Kaç kWh, Kaç TL Harcar?';
+const desc = 'Evinizdeki cihazların elektrik tüketimini hesaplayın: buzdolabı, ısıtıcı, klima, çamaşır makinesi ve diğerleri ayda kaç kWh harcar, faturaya kaç TL yansır? Cihaz ekleyin, toplamı görün.';
+const faq = [
+  { q: 'Elektrik tüketimi nasıl hesaplanır?', a: `Cihazın gücü (W) ile günde çalıştığı saat çarpılır, 1.000'e bölünerek kWh bulunur. Bu, ayda kaç gün kullanıldığıyla çarpılınca aylık tüketim çıkar. Örneğin 2.000 W'lık bir ısıtıcı günde 5 saat çalışırsa günde 10 kWh, ayda ${tl(aylik(isit))} kWh harcar; bu da yaklaşık ${tl(aylik(isit) * fiyat)} TL eder.` },
+  { q: '1 kWh elektrik kaç TL?', a: `4 Nisan 2026 mesken tarifesinde vergiler dahil 1 kWh yaklaşık ${tl(fiyat, 2)} TL'dir (100 kWh = 323,8 TL). Yıllık tüketimi yüksek olan haneler daha pahalı tarifeden faturalanır.` },
+  { q: 'Buzdolabı ayda kaç kWh harcar?', a: `A++ ya da yeni A sınıfı bir buzdolabı ayda yaklaşık ${tl(aylik(buz))} kWh harcar; bu yaklaşık ${tl(aylik(buz) * fiyat)} TL eder. 10 yaşından eski buzdolapları bunun iki katını harcayabilir.` },
+  { q: 'Çamaşır makinesi bir yıkamada kaç kWh harcar?', a: `40 °C'lik standart bir program yaklaşık 1 kWh harcar. Ayda 12 yıkama ${tl(aylik(cam))} kWh, yani yaklaşık ${tl(aylik(cam) * fiyat)} TL eder. 60 °C ve üzeri programlarda tüketim 1,5–2 katına çıkar.` },
+  { q: 'Faturayı en çok hangi cihazlar artırır?', a: 'Isı üreten cihazlar: elektrikli ısıtıcı, yağlı radyatör, elektrikli termosifon, fırın ve kurutma makinesi. Kışın ısıtıcı kullanılan evlerde faturanın yarısından fazlası çoğu zaman tek bir ısıtıcıdan gelir.' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: title, url, dateModified: guncel.toISOString(), inLanguage: 'tr-TR', isPartOf: { '@id': `${SITE.url}/#website` }, publisher: { '@id': `${SITE.url}/#organization` } },
+  { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Elektrik tüketimi hesaplama', url, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Tümü', inLanguage: 'tr-TR', offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Hesaplama araçları', item: SITE.url + '/hesaplama-araclari/' },
+    { '@type': 'ListItem', position: 3, name: 'Elektrik tüketimi hesaplama', item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+const sirali = [...CIHAZLAR].sort((a, b) => aylik(b) - aylik(a));
+---
+<Base title={title} seoTitle="Elektrik Tüketimi Hesaplama: Cihaz Ayda Kaç kWh, Kaç TL?" description={desc} schema={schema}>
+<div class="dg">
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href="/hesaplama-araclari/">Hesaplama araçları</a><span>›</span><span>Elektrik tüketimi</span></nav>
+<h1>{title}</h1>
+<p class="lead">Elektrik faturasının neden yüksek geldiğini anlamanın en kolay yolu, cihazları tek tek hesaplamak. Aşağıdaki araca evinizdeki cihazları ekleyin; hangisinin ayda kaç kWh harcadığını ve faturanın en büyük payını hangisinin aldığını görün.</p>
+<p class="meta">Son güncelleme: <time datetime={guncel.toISOString()}>{trDate(guncel)}</time></p>
+
+<div class="short"><strong>Kısa cevap</strong><p>Tüketim = güç (W) × günlük saat × gün ÷ 1.000. 1 kWh vergiler dahil yaklaşık <b>{tl(fiyat, 2)} TL</b>. Buzdolabı ayda yaklaşık <b>{tl(aylik(buz))} kWh ({tl(aylik(buz) * fiyat)} TL)</b> harcarken, günde 5 saat çalışan 2.000 W'lık bir ısıtıcı <b>{tl(aylik(isit))} kWh ({tl(aylik(isit) * fiyat)} TL)</b> harcar.</p></div>
+
+<ElektrikHesap />
+
+<section class="sec">
+<h2 id="tablo">Ev cihazlarının ortalama aylık elektrik tüketimi</h2>
+<p>Tablodaki değerler, her cihazın tipik kullanım süresine göre hesaplanmıştır; yukarıdaki araçta saatleri kendinize göre değiştirebilirsiniz.</p>
+<div class="dg-tablo">
+<table>
+<thead><tr><th>Cihaz</th><th>Ortalama güç</th><th>Kullanım</th><th>Aylık kWh</th><th>Aylık TL</th></tr></thead>
+<tbody>{sirali.map((c) => <tr><td>{c.ad}</td><td>{tl(c.w)} W</td><td>{tl(c.saat, c.saat % 1 ? 2 : 0)} saat × {c.gun} gün</td><td>{tl(aylik(c), 1)}</td><td><b>{tl(aylik(c) * fiyat)} TL</b></td></tr>)}</tbody>
+</table>
+</div>
+</section>
+
+<section class="sec">
+<h2 id="ipucu">Cihazın gücünü nereden öğrenirim?</h2>
+<p>Cihazın arkasında ya da altındaki etikette "W" ya da "kW" ile yazan değer, çekebileceği en yüksek güçtür. Buzdolabı, klima ve fırın gibi termostatlı cihazlar bu gücü sürekli çekmez; motor ya da rezistans belli aralıklarla devreye girer. Bu cihazlarda enerji etiketindeki yıllık kWh değerini 12'ye bölmek daha doğru sonuç verir. Prize takılan ucuz bir enerji ölçer ile de bir cihazın gerçek tüketimini birkaç gün içinde ölçebilirsiniz.</p>
+</section>
+
+{yazilar.length > 0 && (
+<section class="sec kis-grup" id="rehber">
+<h2>Elektrik tasarrufu rehberi</h2>
+<ul>{yazilar.map((p) => <li><a href={postUrl(p)}>{p.data.title}</a></li>)}</ul>
+</section>
+)}
+
+<section class="faq"><h2 id="sss">Sık sorulan sorular</h2>
+{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+</section>
+
+<aside class="tariff"><strong>Kaynaklar ve varsayımlar</strong>
+<p>Cihaz güçleri piyasadaki yaygın modellerin etiket değerlerinden ve enerji etiketlerindeki yıllık tüketimlerden derlenmiş ortalamalardır. Birim fiyat 4 Nisan 2026 mesken tarifesidir.</p>
+<ul>{HESAP_KAYNAKLAR.slice(2).map((k) => <li><a href={k.url} target="_blank" rel="noopener">{k.ad}</a></li>)}</ul>
+</aside>
+</div>
+</Base>

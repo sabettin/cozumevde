@@ -1,0 +1,79 @@
+---
+import Base from '../../layouts/Base.astro';
+import FaturaHesap from '../../components/FaturaHesap.astro';
+import { ILLER, TUKETICI_FIYAT, LIMIT_GUNCELLEME } from '../../data/dogalgaz-limit';
+import { getPosts, postSlug, postUrl, trDate } from '../../data/posts';
+import { tl } from '../../data/pelet';
+import { SITE } from '../../data/site';
+
+const url = `${SITE.url}/dogalgaz-fatura-hesaplama/`;
+const guncel = new Date(LIMIT_GUNCELLEME + 'T12:00:00Z');
+const { k1, k2 } = TUKETICI_FIYAT;
+const ist = ILLER.find((i) => i.slug === 'istanbul')!;
+const ank = ILLER.find((i) => i.slug === 'ankara')!;
+const ORNEK = [50, 100, 150, 200, 250, 300, 400];
+const yazilar = (await getPosts()).filter((p) => /dogalgaz-fatura|dogalgaz-tasarruf|kombi-kac-derece|dogalgaz-.*(tuketim|harca)/.test(postSlug(p))).slice(0, 8);
+const title = 'Doğalgaz Faturası Hesaplama: m³ Başına Kaç TL, Faturam Ne Kadar Gelir?';
+const desc = `Doğalgaz faturanızı hesaplayın: 1 m³ doğalgaz Kademe-1'de ${tl(k1, 2)} TL, Kademe-2'de ${tl(k2, 2)} TL. İlinizin limitine göre faturanızın kaç TL geleceğini ve limiti aşıp aşmadığınızı görün.`;
+const faq = [
+  { q: 'Doğalgaz faturası nasıl hesaplanır?', a: `Fatura, dönemde tükettiğiniz metreküp ile birim fiyatın çarpımıdır. Birim fiyat BOTAŞ gaz bedeli, sistem kullanım (dağıtım) bedeli, ÖTV ve KDV'yi içerir. Tüketiminiz ilin aylık limitinin altındaysa Kademe-1 (ortalama ${tl(k1, 2)} TL/m³), üstündeyse Kademe-2 (ortalama ${tl(k2, 2)} TL/m³) fiyatı uygulanır.` },
+  { q: '1 m³ doğalgaz kaç TL?', a: `Aralık 2026'da vergiler dahil Türkiye ortalaması Kademe-1 için ${tl(k1, 2)} TL, Kademe-2 için ${tl(k2, 2)} TL'dir. Dağıtım şirketine göre birkaç kuruş fark olabilir; kesin fiyat faturanızın "birim fiyat" satırında yazar.` },
+  { q: '100 m³ doğalgaz kaç TL?', a: `Kademe-1'de 100 m³ yaklaşık ${tl(100 * k1)} TL tutar. Aynı tüketim limiti aşan bir ayda Kademe-2'den faturalanırsa ${tl(100 * k2)} TL olur.` },
+  { q: 'Limit aşılırsa fatura ne kadar artar?', a: `Limit 1 m³ bile aşılsa o ayın tüketiminin tamamı Kademe-2'den faturalanır. Örneğin İstanbul'da Aralık limiti ${tl(ist.aylik[11], 2)} m³; 260 m³ kullanan bir ev ${tl(260 * k2)} TL öderken 259 m³ kullanan ${tl(259 * k1)} TL öder.` },
+  { q: 'Hesapladığım tutar faturamdan neden farklı?', a: 'Okuma dönemi iki takvim ayına yayıldığında limit her ay için ayrı hesaplanır, dağıtım bölgesinin birim fiyatı ortalamadan biraz farklı olabilir ve faturaya önceki dönemden kalan kuruş farkları eklenebilir. Ay ay doğru sonuç için limit hesaplama aracını kullanın.' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: title, url, dateModified: guncel.toISOString(), inLanguage: 'tr-TR', isPartOf: { '@id': `${SITE.url}/#website` }, publisher: { '@id': `${SITE.url}/#organization` } },
+  { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Doğalgaz faturası hesaplama', url, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Tümü', inLanguage: 'tr-TR', offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Hesaplama araçları', item: SITE.url + '/hesaplama-araclari/' },
+    { '@type': 'ListItem', position: 3, name: 'Doğalgaz faturası hesaplama', item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={title} seoTitle="Doğalgaz Faturası Hesaplama 2026: 1 m³ Kaç TL?" description={desc} schema={schema}>
+<div class="dg">
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href="/hesaplama-araclari/">Hesaplama araçları</a><span>›</span><span>Doğalgaz faturası</span></nav>
+<h1>{title}</h1>
+<p class="lead">Faturanın kaç TL geleceği iki şeye bağlı: kaç metreküp gaz kullandığınız ve bu tüketimin ilinizin aylık limitinin altında kalıp kalmadığı. Aşağıdaki araca tüketiminizi girin; hangi kademeden faturalanacağınızı ve tutarı hemen görün.</p>
+<p class="meta">Son güncelleme: <time datetime={guncel.toISOString()}>{trDate(guncel)}</time></p>
+
+<div class="short"><strong>Kısa cevap</strong><p>1 m³ doğalgaz vergiler dahil Kademe-1'de yaklaşık <b>{tl(k1, 2)} TL</b>, Kademe-2'de <b>{tl(k2, 2)} TL</b>. Ayda 200 m³ kullanan bir ev limitin altındaysa yaklaşık <b>{tl(200 * k1)} TL</b> öder. Limit aşılırsa ayın tüketiminin tamamı Kademe-2'den faturalanır ve aynı 200 m³ <b>{tl(200 * k2)} TL</b> tutar.</p></div>
+
+<FaturaHesap />
+
+<section class="sec">
+<h2 id="tablo">Tüketime göre doğalgaz faturası tablosu</h2>
+<p>Aşağıdaki tutarlar vergiler dahil ortalama birim fiyatlarla hesaplanmıştır. Hangi sütunun size uyduğunu ilinizin o ayki limiti belirler. Örneğin Aralık'ta İstanbul'un limiti {tl(ist.aylik[11], 2)} m³, Ankara'nınki {tl(ank.aylik[11], 2)} m³.</p>
+<div class="dg-tablo">
+<table>
+<thead><tr><th>Aylık tüketim</th><th>Kademe-1 (limit altında)</th><th>Kademe-2 (limit aşıldıysa)</th><th>Fark</th></tr></thead>
+<tbody>{ORNEK.map((m) => <tr><td><b>{m} m³</b></td><td>{tl(m * k1)} TL</td><td>{tl(m * k2)} TL</td><td>{tl(m * (k2 - k1))} TL</td></tr>)}</tbody>
+</table>
+</div>
+</section>
+
+<section class="sec">
+<h2 id="nasil">Doğalgaz faturası nasıl hesaplanır?</h2>
+<p>Faturadaki tutar, sayacınızın iki okuma arasında ölçtüğü tüketimle birim fiyatın çarpımıdır. Tüketim, son endeksten ilk endeksin çıkarılmasıyla bulunur; sayaç metreküp gösterse de fatura standart metreküp (Sm³) üzerinden kesilir ve aradaki fark çok küçüktür.</p>
+<p>Birim fiyatın içinde BOTAŞ'ın gaz bedeli, dağıtım şirketinin sistem kullanım bedeli, ÖTV ve %20 KDV vardır. Kademeli tarifeye göre her ilin her ay için bir tüketim limiti bulunur. Hanenin o ayki tüketimi limitin altındaysa Kademe-1, üstündeyse Kademe-2 fiyatı uygulanır. Limit aşıldığında yalnızca fazla kısım değil, ayın <strong>bütün tüketimi</strong> pahalı fiyattan faturalanır; bu yüzden limite yaklaşan evlerde birkaç metreküp, faturada binlerce lira fark yaratabilir.</p>
+<p>İlinizin bütün aylara ait limitlerini <a href="/dogalgaz-limitleri/">il il doğalgaz limitleri</a> sayfasında bulabilirsiniz.</p>
+</section>
+
+{yazilar.length > 0 && (
+<section class="sec kis-grup" id="rehber">
+<h2>Doğalgaz faturası rehberi</h2>
+<ul>{yazilar.map((p) => <li><a href={postUrl(p)}>{p.data.title}</a></li>)}</ul>
+</section>
+)}
+
+<section class="faq"><h2 id="sss">Sık sorulan sorular</h2>
+{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+</section>
+
+<aside class="tariff"><strong>Kaynaklar ve varsayımlar</strong>
+<p>Aylık limitler BOTAŞ'ın yayımladığı kademeli fiyat uygulaması tablolarından alınmıştır. Vergiler dahil ortalama birim fiyatlar Ekim–Kasım 2026'da yayımlanan il il fatura fiyatlarına dayanır. Fiyatlar değiştiğinde bu sayfa güncellenir; kendi faturanızdaki birim fiyatı araca yazarak kesin hesap yapabilirsiniz.</p>
+</aside>
+</div>
+</Base>

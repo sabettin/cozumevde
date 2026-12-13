@@ -1,0 +1,55 @@
+---
+import { CIHAZLAR, VARSAYILAN_CIHAZ } from '../data/hesap';
+import { KARSILASTIRMA } from '../data/pelet';
+const veri = JSON.stringify({ cihaz: CIHAZLAR, ilk: VARSAYILAN_CIHAZ, fiyat: KARSILASTIRMA.elektrik });
+---
+<section class="dg-hesap" id="el-hesap" aria-labelledby="el-hesap-h">
+<h2 id="el-hesap-h">Elektrik tüketimi hesaplama</h2>
+<p class="meta">Evinizdeki cihazları ekleyin; gücünü (W), günde kaç saat ve ayda kaç gün çalıştığını düzenleyin. Her cihazın aylık kWh tüketimini, faturaya etkisini ve toplamı görün. Gücü cihazın etiketinde ya da kullanım kılavuzunda bulabilirsiniz.</p>
+<div class="el-ekle">
+<label>Cihaz ekle
+<select name="sec"><option value="">Listeden seçin…</option>{CIHAZLAR.map((c, i) => <option value={i}>{c.ad}</option>)}<option value="ozel">Listede olmayan cihaz</option></select>
+</label>
+<label>Elektrik birim fiyatı (TL/kWh)<input type="number" name="fiyat" min="0.1" step="0.001" value={KARSILASTIRMA.elektrik} inputmode="decimal"></label>
+</div>
+<div class="dg-tablo el-liste"><table><thead><tr><th>Cihaz</th><th>Güç (W)</th><th>Saat/gün</th><th>Gün/ay</th><th>kWh/ay</th><th>TL/ay</th><th><span class="sr">Sil</span></th></tr></thead><tbody></tbody></table></div>
+<div class="dg-sonuc" aria-live="polite"></div>
+<p class="dg-not">Birim fiyat, 4 Nisan 2026 mesken tarifesinde vergiler dahil {KARSILASTIRMA.elektrik.toLocaleString('tr-TR')} TL/kWh'tir (100 kWh = 323,8 TL). Yıllık tüketimi yüksek olan evler daha pahalı tarifeden faturalanır; faturanızdaki birim fiyatı kutuya yazarak hesabı kendinize göre yapabilirsiniz. Buzdolabı gibi termostatlı cihazlarda verilen güç, motorun açılıp kapanması hesaba katılmış ortalamadır.</p>
+<script type="application/json" id="el-veri" set:html={veri}></script>
+</section>
+<script is:inline>
+(function(){
+var root=document.getElementById('el-hesap'); if(!root) return;
+var V=JSON.parse(document.getElementById('el-veri').textContent);
+var tb=root.querySelector('tbody'), out=root.querySelector('.dg-sonuc'), sec=root.querySelector('[name=sec]'), fi=root.querySelector('[name=fiyat]');
+var nf=function(x,d){return x.toLocaleString('tr-TR',{minimumFractionDigits:d||0,maximumFractionDigits:d||0})};
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var sayi=function(el){var v=parseFloat(String(el.value).replace(',','.'));return isNaN(v)||v<0?0:v};
+function ekle(c){
+  var tr=document.createElement('tr');
+  tr.innerHTML='<td><input name="ad" value="'+esc(c.ad)+'" aria-label="Cihaz adı"></td><td data-l="Güç (W)"><input name="w" type="number" min="0" step="1" value="'+c.w+'" inputmode="numeric" aria-label="Güç (W)"></td><td data-l="Saat/gün"><input name="s" type="number" min="0" max="24" step="0.05" value="'+c.saat+'" inputmode="decimal" aria-label="Günde kaç saat"></td><td data-l="Gün/ay"><input name="g" type="number" min="0" max="31" step="1" value="'+c.gun+'" inputmode="numeric" aria-label="Ayda kaç gün"></td><td class="kwh" data-l="kWh/ay"></td><td class="tl" data-l="TL/ay"></td><td><button type="button" class="el-sil" aria-label="Cihazı sil">×</button></td>';
+  tb.appendChild(tr); hesap();
+}
+function hesap(){
+  var fiyat=sayi(fi), top=0, liste=[];
+  tb.querySelectorAll('tr').forEach(function(tr){
+    var k=sayi(tr.querySelector('[name=w]'))*Math.min(24,sayi(tr.querySelector('[name=s]')))*Math.min(31,sayi(tr.querySelector('[name=g]')))/1000;
+    tr.querySelector('.kwh').textContent=nf(k,1); tr.querySelector('.tl').textContent=nf(k*fiyat);
+    top+=k; liste.push([tr.querySelector('[name=ad]').value||'Cihaz',k]);
+  });
+  if(!liste.length){out.innerHTML='<p class="meta">Hesaplamak için listeden bir cihaz ekleyin.</p>';return}
+  liste.sort(function(a,b){return b[1]-a[1]});
+  var bar=liste.map(function(x){var p=top?x[1]/top*100:0;return '<tr><td>'+esc(x[0])+'</td><td class="dg-bar"><span style="width:'+p.toFixed(1)+'%"></span></td><td>%'+nf(p)+'</td></tr>'}).join('');
+  out.innerHTML='<div class="dg-kartlar"><div class="dg-kart vurgu"><span>Aylık toplam</span><b>'+nf(top*fiyat)+' TL</b><small>'+nf(top,1)+' kWh</small></div><div class="dg-kart"><span>Günlük ortalama</span><b>'+nf(top/30,1)+' kWh</b><small>yaklaşık '+nf(top*fiyat/30)+' TL</small></div><div class="dg-kart"><span>Yıllık (aynı kullanımla)</span><b>'+nf(top*12)+' kWh</b><small>yaklaşık '+nf(top*12*fiyat)+' TL</small></div></div>'
+   +'<p class="dg-ozet ok">Faturanızın en büyük kalemi <b>'+esc(liste[0][0])+'</b>: bu cihazın aylık tüketimdeki payı %'+nf(top?liste[0][1]/top*100:0)+'.</p>'
+   +'<div class="dg-tablo"><table><thead><tr><th>Cihaz</th><th class="dg-bar-h">Pay</th><th>%</th></tr></thead><tbody>'+bar+'</tbody></table></div>';
+}
+sec.addEventListener('change',function(){
+  var v=sec.value; if(v==='') return;
+  ekle(v==='ozel'?{ad:'Yeni cihaz',w:100,saat:1,gun:30}:V.cihaz[+v]); sec.value='';
+});
+tb.addEventListener('input',hesap); fi.addEventListener('input',hesap);
+tb.addEventListener('click',function(e){var b=e.target.closest('.el-sil'); if(b){b.closest('tr').remove();hesap()}});
+V.ilk.forEach(function(ad){var c=V.cihaz.find(function(x){return x.ad===ad}); if(c) ekle(c)});
+})();
+</script>

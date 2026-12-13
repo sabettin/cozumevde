@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../data/site';
+
+const url = `${SITE.url}/hesaplama-araclari/`;
+const title = 'Hesaplama Araçları: Doğalgaz, Elektrik, Soba ve Fatura Hesaplama';
+const desc = 'Ücretsiz ev hesaplama araçları: doğalgaz faturası ve kademe limiti, elektrik tüketimi, pelet, odun ve kömür sobası tüketimi. Kendi değerlerinizi girin, sonucu hemen görün.';
+const ARACLAR = [
+  { href: '/dogalgaz-fatura-hesaplama/', ad: 'Doğalgaz faturası hesaplama', acik: 'Tüketiminize ve ilinizin limitine göre faturanız kaç TL gelir, hangi kademedesiniz?', etiket: 'Fatura' },
+  { href: '/dogalgaz-limitleri/#hesapla', ad: 'Doğalgaz limiti hesaplama', acik: 'İki aya yayılan okuma döneminde limiti ay ay hesaplayın, Kademe-2\'ye geçip geçmediğinizi görün.', etiket: 'Doğalgaz' },
+  { href: '/elektrik-tuketimi-hesaplama/', ad: 'Elektrik tüketimi hesaplama', acik: 'Buzdolabı, ısıtıcı, klima ve diğer cihazlar ayda kaç kWh, kaç TL harcar?', etiket: 'Elektrik' },
+  { href: '/pelet-soba/', ad: 'Pelet soba hesaplama', acik: 'Pelet sobası günde kaç kilo yakar, 15 kg çuval kaç saat gider, ayda kaç TL tutar?', etiket: 'Isınma' },
+  { href: '/odun-komur-sobasi-hesaplama/', ad: 'Odun ve kömür sobası hesaplama', acik: 'Sobanız günde kaç kilo odun ya da kömür yakar, bütün kış için kaç ton almalısınız?', etiket: 'Isınma' },
+  { href: '/kombi-hata-kodlari/', ad: 'Kombi hata kodu sorgulama', acik: 'Markanızı seçin, ekrandaki kodun anlamını ve evde yapabileceklerinizi öğrenin.', etiket: 'Kombi' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, url, description: desc, inLanguage: 'tr-TR', isPartOf: { '@id': `${SITE.url}/#website` },
+    mainEntity: { '@type': 'ItemList', itemListElement: ARACLAR.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.ad, url: SITE.url + a.href })) } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Hesaplama araçları', item: url } ] },
+];
+---
+<Base title={title} seoTitle="Hesaplama Araçları: Doğalgaz, Elektrik ve Soba" description={desc} schema={schema}>
+<div class="dg">
+<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><span>Hesaplama araçları</span></nav>
+<h1>Hesaplama Araçları</h1>
+<p class="lead">Fatura ve yakıt hesaplarını tahmine bırakmayın. Aşağıdaki araçlara kendi tüketiminizi, ilinizi ya da cihazınızı girin; sonucu sayfadan ayrılmadan hemen görün. Araçlar ücretsizdir, kayıt istemez ve girdiğiniz bilgiler hiçbir yere gönderilmez.</p>
+<div class="hesap-araclar">
+{ARACLAR.map((a) => <a href={a.href}><i>{a.etiket}</i><b>{a.ad}</b><span>{a.acik}</span></a>)}
+</div>
+<p class="meta">Araçlardaki fiyatlar ve limitler düzenli olarak güncellenir; her araçta kendi faturanızdaki birim fiyatı da girebilirsiniz.</p>
+</div>
+</Base>
