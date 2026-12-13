@@ -1,5 +1,5 @@
 ---
-title: "Pelet Soba Yanmıyor, Ne Yapmalı? Tutuşmama ve Az Yanmanın Sebepleri"
+title: Pelet Soba Yanmıyor, Ne Yapmalı? Tutuşmama ve Az Yanmanın Sebepleri
 slug: pelet-soba-yanmiyor-ne-yapmali
 description: >-
   Pelet soba yanmıyor, tutuşmuyor ya da az yanıyorsa ne yapmalı? Kirli pota,
@@ -12,39 +12,41 @@ seoDescription: >-
   çözümler.
 category: bakim-onarim
 date: 2026-12-13T12:00
-draft: true
-imageType: stok
+updated: 2026-12-13
+draft: false
 image: /images/pelet-soba-yanmiyor-ne-yapmali.jpg
-imageAlt: "Pelet soba camının arkasında zayıf yanan köz"
-imageCredit: "Siriusplot / Wikimedia Commons (CC BY-SA 3.0)"
+imageAlt: Pelet soba camının arkasında zayıf yanan köz
+imageType: stok
+imageCredit: Siriusplot / Wikimedia Commons (CC BY-SA 3.0)
 shortAnswer: >-
-  Pelet soba yanmıyorsa en sık sebep külle dolmuş yanma potasıdır; ardından
-  boş ya da köprü yapmış hazne, nemli pelet ve arızalı ateşleme rezistansı
-  gelir. Soba soğukken potayı boşaltıp deliklerini açın, haznede pelet
-  olduğundan emin olun ve sobayı yeniden başlatın. İki denemede tutuşmazsa
-  potada biriken peleti boşaltmadan üçüncü kez çalıştırmayın; servis çağırın.
+  Pelet soba yanmıyorsa en sık sebep külle dolmuş yanma potasıdır; ardından boş
+  ya da köprü yapmış hazne, nemli pelet ve arızalı ateşleme rezistansı gelir.
+  Soba soğukken potayı boşaltıp deliklerini açın, haznede pelet olduğundan emin
+  olun ve sobayı yeniden başlatın. İki denemede tutuşmazsa potada biriken peleti
+  boşaltmadan üçüncü kez çalıştırmayın; servis çağırın.
+featured: false
+popular: false
 faq:
   - q: Pelet soba neden yanmaz?
     a: >-
-      En sık sebepler kirli yanma potası, boş ya da tıkalı yakıt haznesi,
-      nemli pelet, arızalı ateşleme rezistansı ve atmış güvenlik
-      termostatıdır. Tıkalı baca da sobanın çalışmasını engelleyebilir.
+      En sık sebepler kirli yanma potası, boş ya da tıkalı yakıt haznesi, nemli
+      pelet, arızalı ateşleme rezistansı ve atmış güvenlik termostatıdır. Tıkalı
+      baca da sobanın çalışmasını engelleyebilir.
   - q: Pelet soba az yanıyorsa ne yapmalı?
     a: >-
-      Önce potayı temizleyin ve peletin kuru olduğundan emin olun. Sorun
-      sürerse menüden yakıt besleme ayarını bir kademe artırın. Alev kısa ve
-      bembeyazsa hava fazla, uzun ve isliyse yakıt fazla demektir.
+      Önce potayı temizleyin ve peletin kuru olduğundan emin olun. Sorun sürerse
+      menüden yakıt besleme ayarını bir kademe artırın. Alev kısa ve bembeyazsa
+      hava fazla, uzun ve isliyse yakıt fazla demektir.
   - q: Pelet soba ateşleme hatası verirse ne yapılır?
     a: >-
-      Sobayı kapatın, soğumasını bekleyin, potadaki yanmamış peleti boşaltın
-      ve pota deliklerini temizleyin. Ardından hatayı kumandadan sıfırlayıp
-      yeniden başlatın. Hata tekrarlanıyorsa ateşleme rezistansı arızalı
-      olabilir.
+      Sobayı kapatın, soğumasını bekleyin, potadaki yanmamış peleti boşaltın ve
+      pota deliklerini temizleyin. Ardından hatayı kumandadan sıfırlayıp yeniden
+      başlatın. Hata tekrarlanıyorsa ateşleme rezistansı arızalı olabilir.
   - q: Manuel pelet soba nasıl tutuşturulur?
     a: >-
       Potaya bir avuç pelet koyup üzerine ateş başlatıcı jel ya da tutuşturucu
-      tablet yerleştirin, yaktıktan sonra alev oturana kadar hava klapesini
-      tam açık tutun. Benzin, tiner gibi sıvıları asla kullanmayın.
+      tablet yerleştirin, yaktıktan sonra alev oturana kadar hava klapesini tam
+      açık tutun. Benzin, tiner gibi sıvıları asla kullanmayın.
 ---
 Soğuk bir sabahta sobanın çalışmaya başlayıp bir süre sonra "ateşleme hatası" vermesi ya da potada pelet olduğu halde alevin oluşmaması kış aylarının en can sıkıcı arızalarından biri. Çoğu zaman sebep basit bir bakım eksiği; servis çağırmadan önce aşağıdaki kontrolleri sırayla yapın.
 
