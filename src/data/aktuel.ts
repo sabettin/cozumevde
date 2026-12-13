@@ -1,0 +1,35 @@
+// Aktüel afişleri. Yeni afiş eklemek için listeye bir satır eklemek yeterli.
+// bas / bit: kampanyanın geçerli olduğu tarihler (YYYY-AA-GG). bit geçince afiş "Geçmiş afişler"e düşer.
+// gorsel: public/images içindeki dosya (afis-market-gun-ay-yil.jpg biçiminde).
+// yazi: varsa bu afişle ilgili yazının adresi (ör. '/a101-17-aralik-2026-aktuel-urunler/').
+export type Afis = {
+  market: 'bim' | 'a101' | 'sok';
+  baslik: string;
+  bas: string;
+  bit: string;
+  gorsel: string;
+  aciklama: string;
+  yazi?: string;
+};
+
+export const MARKETLER = {
+  bim: { ad: 'BİM', renk: '#E30613', gunler: 'Salı ve Cuma aktüel, Çarşamba eve teslim, Pazar ek afiş' },
+  a101: { ad: 'A101', renk: '#00ADEF', gunler: 'Perşembe Aldın Aldın, Cuma-Perşembe Haftanın Yıldızları' },
+  sok: { ad: 'ŞOK', renk: '#FFC400', gunler: 'Çarşamba Haftanın Fırsatları' },
+} as const;
+
+export const AFISLER: Afis[] = [
+  { market: 'bim', baslik: 'BİM 15 Aralık 2026 Salı aktüel afişi', bas: '2026-12-15', bit: '2026-12-21', gorsel: '/images/afis-bim-15-aralik-2026.jpg',
+    aciklama: 'Haftanın önerileri: protein tozu ve protein bar çeşitleri, vitamin, kolajen ve sporcu takviyeleri.' },
+  { market: 'bim', baslik: 'BİM 16 Aralık 2026 Çarşamba eve teslim afişi', bas: '2026-12-16', bit: '2026-12-22', gorsel: '/images/afis-bim-16-aralik-2026.jpg',
+    aciklama: 'Eve teslim ürünler: pelet soba, fırınlı odun sobası, yaylı yataklar, yorgan, davlumbaz, ankastre set ve su sebili.' },
+  { market: 'bim', baslik: 'BİM 18 Aralık 2026 Cuma aktüel afişi', bas: '2026-12-18', bit: '2026-12-24', gorsel: '/images/afis-bim-18-aralik-2026.jpg',
+    aciklama: 'Örgü ipi (Star Yumak), polar ve kışlık giyim, termal çorap, içlik ve pijama takımları.' },
+  { market: 'bim', baslik: 'BİM 20 Aralık 2026 Pazar aktüel afişi', bas: '2026-12-20', bit: '2026-12-26', gorsel: '/images/afis-bim-20-aralik-2026.jpg',
+    aciklama: 'Ankastre setler, inox ocak, blender seti, kazanlı ütü, şarjlı ve toz torbasız süpürge.' },
+];
+
+const bugun = () => new Date(Date.now() + 3 * 3600 * 1000).toISOString().slice(0, 10);
+export const guncelAfisler = () => AFISLER.filter((a) => a.bit >= bugun()).sort((a, b) => a.bas.localeCompare(b.bas));
+export const gecmisAfisler = () => AFISLER.filter((a) => a.bit < bugun()).sort((a, b) => b.bas.localeCompare(a.bas));
+export const trTarih = (s: string) => new Date(s + 'T12:00:00Z').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', weekday: 'long', timeZone: 'UTC' });

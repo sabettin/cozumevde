@@ -78,7 +78,8 @@ var s=document.createElement('script');s.defer=true;s.src='https://static.cloudf
 <span style="color:#1F4D3A">çözüm<span>evde</span></span></a>
 <nav class="cats-nav" aria-label="Kategoriler">
 <a href="/kis-rehberi/" class="kis"><svg class="kardan" width="26" height="30" viewBox="0 0 26 30" aria-hidden="true"><rect x="8" y="1" width="10" height="5" rx="1" fill="#1C1F1D"/><rect x="6" y="5.5" width="14" height="2" rx="1" fill="#1C1F1D"/><circle cx="13" cy="21" r="8" fill="#fff" stroke="#9DB3C7" stroke-width="1.2"/><circle cx="13" cy="11.5" r="5.5" fill="#fff" stroke="#9DB3C7" stroke-width="1.2"/><circle cx="11" cy="10.8" r=".9" fill="#1C1F1D"/><circle cx="15" cy="10.8" r=".9" fill="#1C1F1D"/><path d="M12.6 12.4l3.4.9-3.4.7z" fill="#E8772E"/><circle cx="10.3" cy="13.2" r=".9" fill="#F4A6B5"/><circle cx="15.7" cy="13.2" r=".9" fill="#F4A6B5"/><path d="M8 16.2q5 2.4 10 0" stroke="#C0392B" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M15.5 16.8l1.2 4" stroke="#C0392B" stroke-width="2" stroke-linecap="round"/><circle cx="13" cy="20" r=".9" fill="#1C1F1D"/><circle cx="13" cy="23.5" r=".9" fill="#1C1F1D"/></svg>Kış Rehberi</a>
-{cats.map((c) => <a href={`/kategori/${c.slug}/`}>{c.name}</a>)}
+<a href="/aktuel/">Aktüel</a>
+{cats.filter((c) => c.slug !== 'aktuel').map((c) => <a href={`/kategori/${c.slug}/`}>{c.name}</a>)}
 </nav>
 <form class="search" role="search" action="/ara/" method="get">
 <label for="ara" class="sr">Sitede ara</label>

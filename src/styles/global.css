@@ -253,3 +253,16 @@ picture{display:contents}
 .kis-bas h2{font-size:22px}
 }
 @media(max-width:700px){.kis-cips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:0 16px 6px;scrollbar-width:none}.kis-cips::-webkit-scrollbar{display:none}.kis-cips a{flex:0 0 auto}.kis-araclar{gap:8px}.kis-araclar a{padding:12px 14px}.kis-araclar b{font-size:16px}}
+
+/* Aktüel afişler */
+.akt-not{font-size:14px;color:#5b625e;margin:-6px 0 6px}
+.akt-market{margin:34px 0}
+.akt-market .kis-bas{border-left:4px solid var(--r,var(--green));padding-left:12px}
+.akt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:14px}
+.akt-afis{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.akt-afis img{display:block;width:100%;height:auto}
+.akt-afis figcaption{padding:12px 14px;font-size:14px;display:grid;gap:6px}
+.akt-afis figcaption b{font-size:15px;text-transform:capitalize}
+.akt-afis figcaption a{font-weight:600}
+.akt-bos{color:#5b625e;font-size:15px}
+.akt-yazilar{padding-left:18px;line-height:1.8}
