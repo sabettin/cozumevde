@@ -3,7 +3,7 @@ media:
   output: /images
 content:
 - name: yazilar
-  label: 📚 Tüm yazılar (394)
+  label: 📚 Tüm yazılar (399)
   type: collection
   path: src/content/yazilar
   view:
@@ -250,7 +250,7 @@ content:
     label: Yazı
     type: rich-text
 - name: kat-mutfak
-  label: 📂 Mutfak (62)
+  label: 📂 Mutfak (67)
   type: collection
   path: src/content/yazilar
   view:
