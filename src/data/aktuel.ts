@@ -19,13 +19,13 @@ export const MARKETLER = {
 } as const;
 
 export const AFISLER: Afis[] = [
-  { market: 'bim', baslik: 'BİM 15 Aralık 2026 Salı aktüel afişi', bas: '2026-12-15', bit: '2026-12-21', gorsel: '/images/afis-bim-15-aralik-2026.jpg',
+  { market: 'bim', baslik: 'BİM 15 Aralık 2026 Salı aktüel afişi', bas: '2026-12-15', bit: '2026-12-21', gorsel: '/images/afis-bim-15-aralik-2026.jpg', yazi: '/bim-15-aralik-2026-aktuel-urunler/',
     aciklama: 'Haftanın önerileri: protein tozu ve protein bar çeşitleri, vitamin, kolajen ve sporcu takviyeleri.' },
-  { market: 'bim', baslik: 'BİM 16 Aralık 2026 Çarşamba eve teslim afişi', bas: '2026-12-16', bit: '2026-12-22', gorsel: '/images/afis-bim-16-aralik-2026.jpg',
+  { market: 'bim', baslik: 'BİM 16 Aralık 2026 Çarşamba eve teslim afişi', bas: '2026-12-16', bit: '2026-12-22', gorsel: '/images/afis-bim-16-aralik-2026.jpg', yazi: '/bim-16-aralik-2026-aktuel-urunler/',
     aciklama: 'Eve teslim ürünler: pelet soba, fırınlı odun sobası, yaylı yataklar, yorgan, davlumbaz, ankastre set ve su sebili.' },
-  { market: 'bim', baslik: 'BİM 18 Aralık 2026 Cuma aktüel afişi', bas: '2026-12-18', bit: '2026-12-24', gorsel: '/images/afis-bim-18-aralik-2026.jpg',
+  { market: 'bim', baslik: 'BİM 18 Aralık 2026 Cuma aktüel afişi', bas: '2026-12-18', bit: '2026-12-24', gorsel: '/images/afis-bim-18-aralik-2026.jpg', yazi: '/bim-18-aralik-2026-aktuel-urunler/',
     aciklama: 'Örgü ipi (Star Yumak), polar ve kışlık giyim, termal çorap, içlik ve pijama takımları.' },
-  { market: 'bim', baslik: 'BİM 20 Aralık 2026 Pazar aktüel afişi', bas: '2026-12-20', bit: '2026-12-26', gorsel: '/images/afis-bim-20-aralik-2026.jpg',
+  { market: 'bim', baslik: 'BİM 20 Aralık 2026 Pazar aktüel afişi', bas: '2026-12-20', bit: '2026-12-26', gorsel: '/images/afis-bim-20-aralik-2026.jpg', yazi: '/bim-20-aralik-2026-aktuel-urunler/',
     aciklama: 'Ankastre setler, inox ocak, blender seti, kazanlı ütü, şarjlı ve toz torbasız süpürge.' },
 ];
 

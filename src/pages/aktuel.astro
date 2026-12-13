@@ -21,7 +21,7 @@ const ogImage = guncel[0]?.gorsel;
 <Base title={title} seoTitle="Aktüel Afişler: BİM, A101, ŞOK Bu Hafta" description={desc} image={ogImage} schema={schema}>
 <nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><span>Aktüel</span></nav>
 <h1>Aktüel Afişler</h1>
-<p class="lead">BİM, A101 ve ŞOK'un bu hafta ve gelecek hafta satışa çıkacak aktüel ürün afişleri. Afişe dokunarak büyük hâlini açabilirsiniz.</p>
+<p class="lead">BİM, A101 ve ŞOK'un bu hafta ve gelecek hafta satışa çıkacak aktüel ürün afişleri. Afişe dokunarak içindeki ürünlerin listesine, fiyatlarına ve kimlere uygun olduklarına ulaşabilirsiniz.</p>
 <p class="akt-not">Afişler marketlerin kendi yayımladığı görsellerdir. Ürünler stoklarla sınırlıdır; fiyat ve bulunabilirlik mağazaya göre değişebilir.</p>
 
 <nav class="kis-cips" aria-label="Marketler">{marketler.map((m) => <a href={`#${m.k}`} style={`--r:${m.renk}`}><i></i>{m.ad}<small>{m.liste.length}</small></a>)}</nav>
@@ -32,8 +32,8 @@ const ogImage = guncel[0]?.gorsel;
 {m.liste.length ? (
 <div class="akt-grid">{m.liste.map((a) => (
 <figure class="akt-afis">
-<a href={a.gorsel} target="_blank" rel="noopener"><img src={a.gorsel} alt={a.baslik} loading="lazy" decoding="async" data-sizes="(max-width: 700px) 92vw, 380px"></a>
-<figcaption><b>{trTarih(a.bas)}</b><span>{a.aciklama}</span>{a.yazi && <a href={a.yazi}>Ürün listesi ve fiyatlar →</a>}</figcaption>
+<a href={a.yazi || a.gorsel}><img src={a.gorsel} alt={a.baslik} loading="lazy" decoding="async" data-sizes="(max-width: 700px) 92vw, 380px"></a>
+<figcaption><b>{trTarih(a.bas)}</b><span>{a.aciklama}</span>{a.yazi && <a href={a.yazi}>Ürünler, fiyatlar ve kimlere uygun →</a>}</figcaption>
 </figure>
 ))}</div>
 ) : <p class="akt-bos">{m.ad} için yeni afiş yayımlandığında bu bölüme eklenecek.</p>}
