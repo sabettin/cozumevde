@@ -9,6 +9,7 @@ shortAnswer: "Teflon tavayı ılık suda bulaşık deterjanı ve yumuşak sünge
 featured: false
 popular: false
 draft: true
+durum: taslak
 faq:
   - q: "Teflon tava bulaşık makinesinde yıkanır mı?"
     a: "Üretici izin veriyorsa yıkanabilir, ancak elde yıkamak kaplamanın ömrünü uzatır. Tavanın altındaki ya da kutusundaki işaretleri kontrol edin."

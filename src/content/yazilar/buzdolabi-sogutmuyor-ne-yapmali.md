@@ -6,6 +6,7 @@ description: >-
 category: bakim-onarim
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Buzdolabının arka kısmındaki tozlu kondenser ızgarası
 imageType: stok
 shortAnswer: >-

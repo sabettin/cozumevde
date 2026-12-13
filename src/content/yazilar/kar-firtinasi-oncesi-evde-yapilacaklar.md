@@ -12,6 +12,7 @@ seoDescription: >-
 category: bakim-onarim
 date: 2026-12-14T09:00
 draft: true
+durum: taslak
 shortAnswer: >-
   Kar fırtınası uyarısı geldiğinde ilk iş açıktaki su borularını ve sayacı
   yalıtmak, kombiyi kapatmak yerine düşük derecede çalışır bırakmak, el feneri,

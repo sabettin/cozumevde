@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2026-12-07T13:00
 updated: 2026-12-06
 draft: false
+durum: yayinda
 image: /images/su sayacı.jpg
 imageType: stok
 shortAnswer: >-

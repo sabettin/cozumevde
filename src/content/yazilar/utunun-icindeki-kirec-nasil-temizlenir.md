@@ -7,6 +7,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Buharlı ütünün kireç temizleme düğmesine basılarak lavabo üzerinde tutulması
 imageType: stok
 shortAnswer: >-

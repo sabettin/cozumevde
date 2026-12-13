@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2026-12-03T20:05
 updated: 2026-12-04
 draft: false
+durum: yayinda
 image: /images/pexels-heiko-ruth-53441229-7859953.jpg
 imageAlt: Eldivenli teknisyen kapağı açılmış kombinin sirkülasyon pompasını kontrol ediyor
 imageType: stok

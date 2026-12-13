@@ -14,6 +14,7 @@ category: tasarruf
 date: 2026-12-09T10:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 image: /images/1petek1.jpg
 imageAlt: Kalorifer peteğinin karşıdan görüntüsü
 imageType: stok

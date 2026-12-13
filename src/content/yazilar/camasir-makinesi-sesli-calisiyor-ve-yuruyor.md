@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2026-12-03T19:53
 updated: 2026-12-03
 draft: false
+durum: yayinda
 image: /images/pexels-vlad-deep-29415806-34397245.jpg
 imageAlt: Çamaşır makinesinin ayaklarının su terazisiyle ayarlanması
 imageType: stok

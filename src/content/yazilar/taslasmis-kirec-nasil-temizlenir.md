@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-25T12:00
 draft: true
+durum: taslak
 imageAlt: Taşlaşmış kirecin streç filmle sarılmış sirkeli bezle yumuşatılması
 imageType: stok
 shortAnswer: >-

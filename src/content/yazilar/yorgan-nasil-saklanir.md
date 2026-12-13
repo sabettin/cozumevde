@@ -8,6 +8,7 @@ description: >-
 category: duzen-depolama
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Pamuklu kumaş torbada katlanmış yün yorgan ve lavanta kesesi
 imageType: stok
 shortAnswer: >-

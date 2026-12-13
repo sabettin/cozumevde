@@ -5,6 +5,7 @@ description: Buzdolabı, çamaşır ve bulaşık makinesi alırken enerji etiket
 category: tasarruf
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

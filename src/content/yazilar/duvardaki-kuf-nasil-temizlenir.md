@@ -9,6 +9,7 @@ shortAnswer: "Küçük küf lekelerine beyaz sirke püskürtüp 1 saat bekletin,
 featured: false
 popular: false
 draft: true
+durum: taslak
 faq:
   - q: "Küfün üzerine boya yapılır mı?"
     a: "Küf temizlenmeden yapılan boya kısa sürede kabarır ve küf yeniden çıkar. Önce temizleyip duvarı tamamen kurutun, ardından küf önleyici astar ve boya kullanın."

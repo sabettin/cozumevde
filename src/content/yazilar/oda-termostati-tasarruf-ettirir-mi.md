@@ -9,6 +9,7 @@ category: tasarruf
 date: 2026-12-02
 updated: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Duvara monte edilmiş kablosuz oda termostatı
 imageType: stok
 shortAnswer: >-

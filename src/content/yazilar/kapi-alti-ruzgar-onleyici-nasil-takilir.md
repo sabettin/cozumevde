@@ -8,6 +8,7 @@ category: tasarruf
 date: 2026-12-02
 updated: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: İç kapının altına takılmış fırçalı rüzgâr önleyici
 imageType: stok
 shortAnswer: >-

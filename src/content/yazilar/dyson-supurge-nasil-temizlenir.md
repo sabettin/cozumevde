@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-15T18:00
 draft: true
+durum: taslak
 imageAlt: Dyson şarjlı süpürgenin filtresinin çıkarılıp yıkanması
 imageType: stok
 shortAnswer: >-

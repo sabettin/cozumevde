@@ -14,6 +14,7 @@ category: bakim-onarim
 date: 2026-12-08T13:02
 updated: 2026-12-08
 draft: false
+durum: yayinda
 image: /images/32 pelettt.jpg
 imageAlt: Pelet sobasının yanma anı
 imageType: stok

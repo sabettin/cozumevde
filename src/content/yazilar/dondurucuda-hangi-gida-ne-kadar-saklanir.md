@@ -8,6 +8,7 @@ category: mutfak
 date: 2027-01-04T18:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-kevin-malik-9031968.jpg
 imageType: stok
 featured: false

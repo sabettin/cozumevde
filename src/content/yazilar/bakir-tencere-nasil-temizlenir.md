@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2026-12-30T18:00
 draft: true
+durum: taslak
 imageAlt: Bakır tencerenin dış yüzeyinin parlatılması
 imageType: stok
 shortAnswer: >-

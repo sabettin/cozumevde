@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Karbonatlı suyla kaynatılarak temizlenen yanmış granit tava
 imageType: stok
 shortAnswer: >-

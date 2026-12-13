@@ -9,6 +9,7 @@ shortAnswer: "Kelebek orkideyi parlak ama doğrudan güneş almayan bir yere koy
 featured: false
 popular: true
 draft: true
+durum: taslak
 faq:
   - q: "Orkidenin kökleri neden saksıdan dışarı çıkıyor?"
     a: "Hava kökleri orkideler için normaldir. Kesmeyin. Sağlıklı hava kökleri sert ve gümüşi ya da yeşildir."

@@ -8,6 +8,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Yıkandıktan sonra kurumaya bırakılmış şarjlı süpürge HEPA filtresi
 imageType: stok
 shortAnswer: >-

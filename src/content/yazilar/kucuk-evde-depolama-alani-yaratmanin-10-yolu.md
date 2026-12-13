@@ -5,6 +5,7 @@ description: Küçük daire ve stüdyo evlerde ek depolama alanı yaratmak için
 category: duzen-depolama
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

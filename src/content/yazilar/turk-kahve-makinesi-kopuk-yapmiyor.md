@@ -8,6 +8,7 @@ description: >-
 category: mutfak
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Kahve makinesinden fincana dökülen bol köpüklü Türk kahvesi
 imageType: stok
 shortAnswer: >-

@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2027-01-07T12:00
 draft: true
+durum: taslak
 imageAlt: Sararmış şeffaf telefon kılıfının sabunlu suyla yıkanması
 imageType: stok
 shortAnswer: >-

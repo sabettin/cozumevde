@@ -9,6 +9,7 @@ shortAnswer: "Bekleme modundaki cihazları prizden çekin, LED ampule geçin, ç
 featured: false
 popular: false
 draft: true
+durum: taslak
 faq:
   - q: "Bekleme modundaki cihazlar gerçekten elektrik harcar mı?"
     a: "Evet. Tek tek az görünse de televizyon, uydu alıcısı, oyun konsolu ve şarj aletlerinin sürekli bekleme tüketimi yıl içinde fark edilir bir miktara ulaşır."

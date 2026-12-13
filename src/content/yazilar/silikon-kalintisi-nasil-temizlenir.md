@@ -6,6 +6,7 @@ description: >-
 category: bakim-onarim
 date: 2027-01-06T18:00
 draft: true
+durum: taslak
 imageAlt: Fayans kenarındaki eski silikonun plastik kazıyıcıyla sökülmesi
 imageType: stok
 shortAnswer: >-

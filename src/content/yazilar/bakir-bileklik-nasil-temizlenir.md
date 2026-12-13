@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-31T12:00
 draft: true
+durum: taslak
 imageAlt: Kararmış bakır bilekliğin limon ve tuzla parlatılması
 imageType: stok
 shortAnswer: >-

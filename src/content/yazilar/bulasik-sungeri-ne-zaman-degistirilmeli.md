@@ -8,6 +8,7 @@ category: mutfak
 date: 2026-12-23T12:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-rdne-5591896.jpg
 imageType: stok
 featured: false

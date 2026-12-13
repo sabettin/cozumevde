@@ -16,6 +16,7 @@ category: tasarruf
 date: 2026-12-13T16:45
 updated: 2026-12-13
 draft: false
+durum: yayinda
 image: /images/elifalpar-lira-7982667_1920.png
 imageAlt: Türk Lirası
 imageType: stok

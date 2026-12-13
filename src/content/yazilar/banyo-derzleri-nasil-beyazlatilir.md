@@ -11,6 +11,7 @@ category: temizlik
 date: 2026-11-30
 updated: 2026-12-04
 draft: false
+durum: yayinda
 image: /images/pexels-karola-g-4239007.jpg
 imageAlt: >-
   Sarı eldivenli eller sünger ve sprey şişesiyle beyaz banyo fayanslarını

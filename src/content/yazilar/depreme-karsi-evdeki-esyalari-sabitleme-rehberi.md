@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2026-12-26T18:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-artbovich-7546725.jpg
 imageType: stok
 featured: false

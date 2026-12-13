@@ -8,6 +8,7 @@ category: temizlik
 date: 2026-12-30T18:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-ann-hannes-45017-6589323.jpg
 imageType: stok
 featured: false

@@ -14,6 +14,7 @@ category: bakim-onarim
 date: 2026-12-09T17:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 image: /images/2petek.jpg
 imageAlt: Pencere önündeki petekler
 imageType: stok

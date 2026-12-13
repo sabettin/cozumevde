@@ -5,6 +5,7 @@ description: Yazlık ve kışlık kıyafetleri sezon boyunca güve, nem ve sarar
 category: duzen-depolama
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

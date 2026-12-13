@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-31T18:00
 draft: true
+durum: taslak
 imageAlt: Yeşil oksit tabakası oluşmuş eski bakır kap
 imageType: stok
 shortAnswer: >-

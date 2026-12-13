@@ -9,6 +9,7 @@ shortAnswer: "Dolabı tamamen boşaltın, iç yüzeyi sirkeli suyla silip kapakl
 featured: false
 popular: false
 draft: true
+durum: taslak
 faq:
   - q: "Nem alıcı kutular işe yarar mı?"
     a: "Kalsiyum klorür içeren nem alıcı kutular kapalı dolaplarda nemi belirgin şekilde azaltır. Biriken suyu düzenli kontrol edip dolunca kutuyu değiştirin."

@@ -34,6 +34,7 @@ const yazilar = defineCollection({
     featured: z.boolean().default(false),
     popular: z.boolean().default(false),
     draft: z.boolean().default(false),
+    durum: z.string().optional().nullable(),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).optional().nullable(),
   }),
 });

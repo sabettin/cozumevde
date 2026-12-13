@@ -9,6 +9,7 @@ category: tasarruf
 date: 2026-12-08T12:00
 updated: 2026-12-02
 draft: false
+durum: yayinda
 image: /images/1dddogalz.jpg
 imageAlt: Petek sıcaklık vanası
 imageType: stok

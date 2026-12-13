@@ -8,6 +8,7 @@ category: temizlik
 date: 2027-01-06T18:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-curtis-adams-1694007-16501255.jpg
 imageType: stok
 featured: false

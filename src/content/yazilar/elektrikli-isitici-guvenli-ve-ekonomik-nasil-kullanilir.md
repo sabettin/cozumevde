@@ -8,6 +8,7 @@ category: tasarruf
 date: 2027-01-01T18:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-drmkhawarnazir-30025336.jpg
 imageType: stok
 featured: false

@@ -9,6 +9,7 @@ shortAnswer: "Çoğu makinede en az enerji ve su harcayan program Eko (genellikl
 featured: false
 popular: false
 draft: true
+durum: taslak
 faq:
   - q: "Hızlı program tasarruflu mudur?"
     a: "Hızlı programlar kısa sürer ama genellikle az ve hafif kirli çamaşır için tasarlanmıştır. Dolu makinede kullanılınca temizlik zayıf kalabilir ve tekrar yıkama gerekebilir."

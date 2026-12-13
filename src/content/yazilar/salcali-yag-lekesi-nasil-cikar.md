@@ -7,6 +7,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Beyaz tişörtteki salçalı yağ lekesine bulaşık deterjanı sürülmesi
 imageType: stok
 shortAnswer: >-

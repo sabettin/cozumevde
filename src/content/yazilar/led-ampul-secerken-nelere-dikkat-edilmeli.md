@@ -5,6 +5,7 @@ description: LED ampul alırken watt yerine lümen, renk sıcaklığı (Kelvin),
 category: tasarruf
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

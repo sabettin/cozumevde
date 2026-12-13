@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2027-01-09T12:00
 draft: true
+durum: taslak
 imageAlt: Kesme tahtasında temizlenip halka dilimlenmiş palamut
 imageType: stok
 shortAnswer: >-

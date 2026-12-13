@@ -9,6 +9,7 @@ shortAnswer: "Kombi soğukken basınç 1-1,5 bar, çalışırken 1,5-2 bar civar
 featured: false
 popular: true
 draft: true
+durum: taslak
 faq:
   - q: "Kombi basıncı 3 bar olursa ne olur?"
     a: "Kombilerdeki emniyet ventili genellikle 3 barda devreye girer ve suyu dışarı atar. Basınç 2,5 barı geçtiyse bir petekten biraz su boşaltarak düşürebilirsiniz."

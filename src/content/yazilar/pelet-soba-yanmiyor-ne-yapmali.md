@@ -14,6 +14,7 @@ category: bakim-onarim
 date: 2026-12-13T12:00
 updated: 2026-12-13
 draft: false
+durum: yayinda
 image: /images/pelet-soba-yanmiyor-ne-yapmali.jpg
 imageAlt: Pelet soba camının arkasında zayıf yanan köz
 imageType: stok

@@ -6,6 +6,7 @@ description: >-
 category: bakim-onarim
 date: 2026-12-28T18:00
 draft: true
+durum: taslak
 imageAlt: Paslı mangal ızgarasının tel fırçayla temizlenmesi
 imageType: stok
 shortAnswer: >-

@@ -5,6 +5,7 @@ description: Yeni taşınılan ev nasıl temizlenir? Eşyalar gelmeden önce yap
 category: temizlik
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

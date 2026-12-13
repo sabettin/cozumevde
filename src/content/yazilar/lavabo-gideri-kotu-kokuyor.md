@@ -8,6 +8,7 @@ category: mutfak
 date: 2026-12-05T15:00
 updated: 2026-12-04
 draft: false
+durum: yayinda
 image: /images/3.jpg
 imageAlt: Lavabo
 imageType: stok

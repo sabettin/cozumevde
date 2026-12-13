@@ -13,6 +13,7 @@ category: bakim-onarim
 date: 2026-12-11T18:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 image: /images/003pelet.jpg
 imageAlt: Soba içinde bulunan peletler.
 imageType: stok

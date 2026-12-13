@@ -16,6 +16,7 @@ category: bakim-onarim
 date: 2026-12-10T12:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 image: /images/03peletsoba.jpg
 imageAlt: Farklı tipte pelet sobaları yan yana
 imageType: stok

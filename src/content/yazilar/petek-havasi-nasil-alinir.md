@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2026-12-05T18:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 image: /images/4.jpg
 imageAlt: Petek
 imageType: temsili

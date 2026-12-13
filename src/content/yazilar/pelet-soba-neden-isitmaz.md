@@ -12,6 +12,7 @@ seoDescription: >-
 category: bakim-onarim
 date: 2026-12-14T12:00
 draft: true
+durum: taslak
 imageType: stok
 image: /images/pelet-soba-neden-isitmaz.jpg
 imageAlt: "Siyah gövdeli pelet soba"

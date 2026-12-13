@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2026-12-25T18:00
 draft: true
+durum: taslak
 imageAlt: Elektrikli çay makinesinin kireçlenmiş alt haznesi
 imageType: stok
 shortAnswer: >-

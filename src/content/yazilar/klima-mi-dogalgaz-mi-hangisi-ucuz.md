@@ -7,6 +7,7 @@ category: tasarruf
 date: 2026-12-02
 updated: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Duvara monte inverter klima ve kalorifer peteği aynı odada
 imageType: stok
 shortAnswer: >-

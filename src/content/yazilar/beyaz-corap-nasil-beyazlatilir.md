@@ -8,6 +8,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Kararmış tabanlı beyaz çorapların sıcak suda bekletilmesi
 imageType: stok
 shortAnswer: >-

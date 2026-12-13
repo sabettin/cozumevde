@@ -7,6 +7,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Kepin iç bandındaki sarı ter lekesinin diş fırçası ve karbonatla temizlenmesi
 imageType: stok
 shortAnswer: >-

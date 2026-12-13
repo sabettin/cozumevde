@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2027-01-05T12:00
 draft: true
+durum: taslak
 imageAlt: Sararmış mika duşakabin panelinin yumuşak bezle silinmesi
 imageType: stok
 shortAnswer: >-

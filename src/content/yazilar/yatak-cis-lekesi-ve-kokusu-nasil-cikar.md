@@ -7,6 +7,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Yataktaki ıslak lekeye kuru havluyla bastırılması
 imageType: stok
 shortAnswer: >-

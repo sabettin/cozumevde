@@ -13,6 +13,7 @@ category: bakim-onarim
 date: 2026-12-08T13:01
 updated: 2026-12-08
 draft: false
+durum: yayinda
 image: /images/2pelet soba.jpg
 imageAlt: Pelet sobasının yanma potasında yeni tutuşan alev
 imageType: stok

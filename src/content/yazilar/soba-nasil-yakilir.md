@@ -13,6 +13,7 @@ category: bakim-onarim
 date: 2026-12-19T18:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 shortAnswer: >-
   Sobayı en az dumanla yakmanın yolu üstten yakmadır: önce ızgaraya kömürü ya
   da kalın odunları koyun, üstüne ince odun ve çıra, en üste buruşturulmuş

@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-14T12:00
 draft: true
+durum: taslak
 imageAlt: Fırça ve sabunlu su ile temizlenen farklı türde ayakkabılar
 imageType: stok
 shortAnswer: >-

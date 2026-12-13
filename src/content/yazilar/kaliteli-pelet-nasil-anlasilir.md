@@ -12,6 +12,7 @@ seoDescription: >-
 category: bakim-onarim
 date: 2026-12-15T18:00
 draft: true
+durum: taslak
 imageType: stok
 image: /images/kaliteli-pelet-nasil-anlasilir.jpg
 imageAlt: "Yakından çekilmiş odun pelet taneleri"

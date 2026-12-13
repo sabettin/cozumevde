@@ -5,6 +5,7 @@ description: Kıyafetlerdeki rutubet kokusu nasıl giderilir? Kokunun nedenleri,
 category: temizlik
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

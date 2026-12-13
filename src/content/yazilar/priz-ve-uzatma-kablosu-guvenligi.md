@@ -5,6 +5,7 @@ description: 'Priz ve uzatma kablosu güvenliği: çoklu priz kuralları, yükse
 category: bakim-onarim
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

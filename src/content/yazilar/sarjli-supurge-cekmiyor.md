@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Şarjlı dikey süpürgenin borusu, başlığı ve toz haznesi ayrılmış hâlde
 imageType: stok
 shortAnswer: >-

@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Robot süpürgenin üstündeki lidar sensör kulesinin temizlenmesi
 imageType: stok
 shortAnswer: >-

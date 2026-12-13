@@ -8,6 +8,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Diş fırçası ve karbonat macunuyla temizlenen beyaz bez ayakkabı
 imageType: stok
 shortAnswer: >-

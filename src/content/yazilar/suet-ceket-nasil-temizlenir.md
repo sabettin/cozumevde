@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-23T18:00
 draft: true
+durum: taslak
 imageAlt: Askıdaki süet ceketin yakasının fırçalanması
 imageType: stok
 shortAnswer: >-

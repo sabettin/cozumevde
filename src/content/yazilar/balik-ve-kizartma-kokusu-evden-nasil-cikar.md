@@ -6,6 +6,7 @@ category: temizlik
 date: '2026-12-08T18:00'
 updated: 2026-11-30
 draft: true
+durum: taslak
 image: /images/pexels-rdne-10432706.jpg
 imageType: stok
 featured: false

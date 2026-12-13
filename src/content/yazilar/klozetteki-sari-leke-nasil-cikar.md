@@ -8,6 +8,7 @@ category: temizlik
 date: '2026-12-03T15:00'
 updated: 2026-12-02
 draft: false
+durum: yayinda
 image: /images/pexels-jonast-7545637.jpg
 imageType: stok
 shortAnswer: >-

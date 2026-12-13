@@ -8,6 +8,7 @@ category: bitki
 date: 2026-12-29T18:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-maria-r-2151357627-39613000.jpg
 imageType: stok
 featured: false

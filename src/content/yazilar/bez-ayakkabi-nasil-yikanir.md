@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-21T12:00
 draft: true
+durum: taslak
 imageAlt: Kanvas bez ayakkabının sabunlu suyla fırçalanması
 imageType: stok
 shortAnswer: >-

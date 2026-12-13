@@ -5,6 +5,7 @@ description: Bakliyat, un, makarna ve konserveleri böceklenmeden saklamak için
 category: duzen-depolama
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

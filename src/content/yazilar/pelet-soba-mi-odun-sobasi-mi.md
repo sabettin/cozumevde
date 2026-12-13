@@ -12,6 +12,7 @@ seoDescription: >-
 category: tasarruf
 date: 2026-12-18T12:00
 draft: true
+durum: taslak
 imageType: stok
 image: /images/pelet-soba-mi-odun-sobasi-mi.jpg
 imageAlt: "Avuç içinde odun pelet"

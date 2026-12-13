@@ -5,6 +5,7 @@ description: Paslanmaz çelik lavabodaki su lekeleri, kireç izleri ve matlığ�
 category: mutfak
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

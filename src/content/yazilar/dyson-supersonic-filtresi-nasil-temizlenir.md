@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2027-01-02T12:00
 draft: true
+durum: taslak
 imageAlt: Dyson Supersonic saç kurutma makinesinin filtre kafesi
 imageType: stok
 shortAnswer: >-

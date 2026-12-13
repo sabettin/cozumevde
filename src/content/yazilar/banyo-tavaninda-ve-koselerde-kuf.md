@@ -9,6 +9,7 @@ category: temizlik
 date: 2026-12-02T15:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-polina-kovaleva-5644327.jpg
 imageType: stok
 featured: false

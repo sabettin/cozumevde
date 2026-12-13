@@ -5,6 +5,7 @@ description: Havluların sertleşmesinin nedeni çoğu zaman fazla deterjan ve y
 category: temizlik
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

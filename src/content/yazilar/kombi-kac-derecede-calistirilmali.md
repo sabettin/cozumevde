@@ -10,6 +10,7 @@ category: tasarruf
 date: 2026-12-06T15:00
 updated: 2026-12-05
 draft: false
+durum: yayinda
 image: /images/kombi.jpg
 imageAlt: Kombi panelinde petek suyu sıcaklığının ayarlanması
 imageType: stok

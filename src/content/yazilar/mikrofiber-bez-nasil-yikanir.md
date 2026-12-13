@@ -5,6 +5,7 @@ description: Mikrofiber bezler yanlış yıkanınca tozu tutmaz ve iz bırakır.
 category: temizlik
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

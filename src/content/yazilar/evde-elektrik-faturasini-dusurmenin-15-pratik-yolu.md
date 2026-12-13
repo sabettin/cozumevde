@@ -6,6 +6,7 @@ category: tasarruf
 date: 2026-11-30
 updated: 2026-12-09
 draft: false
+durum: yayinda
 image: /images/evde-elektrik-faturasini-dusurmenin-15-pratik-yolu.webp
 imageAlt: "Elinde uzun bir fatura fişini tutup inceleyen kadın"
 imageType: stok

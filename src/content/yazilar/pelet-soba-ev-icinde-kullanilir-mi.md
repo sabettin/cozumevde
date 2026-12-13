@@ -12,6 +12,7 @@ seoDescription: >-
 category: bakim-onarim
 date: 2026-12-16T12:00
 draft: true
+durum: taslak
 imageType: stok
 image: /images/pelet-soba-ev-icinde-kullanilir-mi.jpg
 imageAlt: "Ev içinde çalışan dikey pelet soba"

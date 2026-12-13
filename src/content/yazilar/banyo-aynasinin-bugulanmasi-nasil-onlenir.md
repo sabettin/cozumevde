@@ -9,6 +9,7 @@ category: temizlik
 date: 2026-12-01T12:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-shaza-jocarlos-841367558-39135421.jpg
 imageType: stok
 featured: false

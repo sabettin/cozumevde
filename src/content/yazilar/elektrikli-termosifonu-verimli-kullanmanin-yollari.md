@@ -5,6 +5,7 @@ description: Elektrikli termosifon ve şofbenlerde enerji tüketimini azaltmak i
 category: tasarruf
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

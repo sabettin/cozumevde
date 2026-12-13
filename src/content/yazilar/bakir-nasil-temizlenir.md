@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-16T18:00
 draft: true
+durum: taslak
 imageAlt: Kararmış bakır cezvenin limon ve tuzla parlatılması
 imageType: stok
 shortAnswer: >-

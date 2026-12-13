@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2026-12-27T12:00
 draft: true
+durum: taslak
 imageAlt: Bulaşık makinesinden çıkmış beyaz lekeli bardaklar
 imageType: stok
 shortAnswer: >-

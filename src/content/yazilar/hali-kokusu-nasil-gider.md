@@ -7,6 +7,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Halının üzerine elekle karbonat serpilmesi
 imageType: stok
 shortAnswer: >-

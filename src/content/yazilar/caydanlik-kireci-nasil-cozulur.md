@@ -9,6 +9,7 @@ shortAnswer: "Çaydanlığı yarısına kadar suyla doldurun, 1 su bardağı sir
 featured: false
 popular: false
 draft: true
+durum: taslak
 faq:
   - q: "Sirke çaydanlığa zarar verir mi?"
     a: "Çelik ve cam çaydanlıklarda kısa süreli kullanım zarar vermez. Alüminyum çaydanlıklarda uzun bekletmeyin ve işlemden sonra iyice durulayın."

@@ -13,6 +13,7 @@ category: bakim-onarim
 date: 2026-12-12T12:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 image: /images/pelet-soba-neden-duman-yapar.jpg
 imageAlt: Pelet sobanın kül birikmiş yanma potası ve içindeki pelet
 imageType: stok

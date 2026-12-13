@@ -8,6 +8,7 @@ category: bitki
 date: 2026-11-29
 updated: 2026-12-06
 draft: false
+durum: yayinda
 image: /images/aloe-vera-bakimi-ve-cogaltma.webp
 imageAlt: Pencere önünde toprak saksıda aloe vera ve yanında yavrusundan
   çoğaltılmış küçük aloe

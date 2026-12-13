@@ -9,6 +9,7 @@ shortAnswer: "Paşa kılıcını toprağı tamamen kuruduğunda sulayın; bu gen
 featured: false
 popular: false
 draft: true
+durum: taslak
 faq:
   - q: "Paşa kılıcı evcil hayvanlar için zararlı mı?"
     a: "Paşa kılıcı kedi ve köpekler için zehirli kabul edilir; yendiğinde mide bulantısı ve kusmaya yol açabilir. Evcil hayvanların ulaşamayacağı bir yerde tutun."

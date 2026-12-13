@@ -8,6 +8,7 @@ category: temizlik
 date: 2027-01-05T12:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-andreaedavis-9139239.jpg
 imageType: stok
 featured: false

@@ -12,6 +12,7 @@ seoDescription: >-
 category: bakim-onarim
 date: 2026-12-19T12:00
 draft: true
+durum: taslak
 imageType: stok
 image: /images/pelet-soba-neden-su-akitir.jpg
 imageAlt: "Pelet brülöründe yanan pelet"

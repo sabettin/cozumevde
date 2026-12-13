@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2026-12-30T12:00
 draft: true
+durum: taslak
 imageAlt: Parlatılmış bakır çaydanlık ve demlik takımı
 imageType: stok
 shortAnswer: >-

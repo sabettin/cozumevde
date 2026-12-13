@@ -14,6 +14,7 @@ category: tasarruf
 date: 2026-12-09T11:00
 updated: 2026-12-09
 draft: false
+durum: yayinda
 image: /images/1duvarın altındaki petek.jpg
 imageAlt: Pencere altındaki petek
 imageType: stok

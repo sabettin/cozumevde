@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Kireçlenmiş kettle'ın içinde limon tuzlu suyla kaynatma
 imageType: stok
 shortAnswer: >-

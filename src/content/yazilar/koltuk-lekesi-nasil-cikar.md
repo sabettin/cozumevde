@@ -7,6 +7,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Kumaş koltuktaki lekenin nemli beyaz bezle tamponlanması
 imageType: stok
 shortAnswer: >-

@@ -12,6 +12,7 @@ category: bakim-onarim
 date: 2026-12-22T12:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 shortAnswer: >-
   Soba camı, soba tamamen soğuduktan sonra nemli bir gazeteyi sobanın kendi
   külüne bulayıp camı ovarak ya da soba camına uygun bir temizleyiciyle

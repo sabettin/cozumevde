@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-22T18:00
 draft: true
+durum: taslak
 imageAlt: Süet çantanın süet fırçasıyla temizlenmesi
 imageType: stok
 shortAnswer: >-

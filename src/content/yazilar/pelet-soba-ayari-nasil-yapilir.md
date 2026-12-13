@@ -12,6 +12,7 @@ seoDescription: >-
 category: bakim-onarim
 date: 2026-12-15T12:00
 draft: true
+durum: taslak
 imageType: stok
 image: /images/pelet-soba-ayari-nasil-yapilir.jpg
 imageAlt: "Pelet soba potasında yanan alev"

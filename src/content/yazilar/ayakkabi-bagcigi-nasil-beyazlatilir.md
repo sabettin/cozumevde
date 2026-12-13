@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-21T18:00
 draft: true
+durum: taslak
 imageAlt: Kararmış ve beyazlatılmış ayakkabı bağcıklarının karşılaştırması
 imageType: stok
 shortAnswer: >-

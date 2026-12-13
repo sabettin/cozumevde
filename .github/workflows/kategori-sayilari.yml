@@ -18,15 +18,27 @@ jobs:
           python3 - <<'PY'
           import glob, re
           say = {}
+          taslak = 0
           dosyalar = glob.glob('src/content/yazilar/**/*.md', recursive=True)
           for f in dosyalar:
-              m = re.search(r'^category:\s*["\']?([\w-]+)', open(f, encoding='utf-8').read(), re.M)
+              metin = open(f, encoding='utf-8').read()
+              m = re.search(r'^category:\s*["\']?([\w-]+)', metin, re.M)
               if m: say[m.group(1)] = say.get(m.group(1), 0) + 1
+              # "durum" alanini Taslak kutusuna gore guncelle (paneldeki Taslaklar listesi bunu kullanir)
+              bas, ayrac, govde = metin.partition('\n---')
+              d = re.search(r'^draft:\s*(true|false)\s*$', bas, re.M)
+              durum = 'taslak' if d and d.group(1) == 'true' else 'yayinda'
+              if durum == 'taslak': taslak += 1
+              yeni = re.sub(r'^durum:.*\n?', '', bas, flags=re.M)
+              d = re.search(r'^draft:.*$', yeni, re.M)
+              yeni = yeni[:d.end()] + '\ndurum: ' + durum + yeni[d.end():] if d else yeni + '\ndurum: ' + durum
+              if yeni != bas:
+                  open(f, 'w', encoding='utf-8').write(yeni + ayrac + govde)
           satirlar = open('.pages.yml', encoding='utf-8').read().split('\n')
           for i, s in enumerate(satirlar[:-1]):
-              m = re.match(r'- name: (yazilar|kat-([\w-]+))$', s)
+              m = re.match(r'- name: (yazilar|taslaklar|kat-([\w-]+))$', s)
               if m and satirlar[i+1].startswith('  label: '):
-                  n = len(dosyalar) if m.group(1) == 'yazilar' else say.get(m.group(2), 0)
+                  n = len(dosyalar) if m.group(1) == 'yazilar' else taslak if m.group(1) == 'taslaklar' else say.get(m.group(2), 0)
                   etiket = re.sub(r' \(\d+\)$', '', satirlar[i+1])
                   satirlar[i+1] = f'{etiket} ({n})'
           open('.pages.yml', 'w', encoding='utf-8').write('\n'.join(satirlar))
@@ -36,5 +48,6 @@ jobs:
           git diff --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Panel: kategori yazi sayilari [skip ci]"
+          git add -A .pages.yml src/content/yazilar
+          git commit -m "Panel: kategori yazi sayilari ve durum [skip ci]"
           git push

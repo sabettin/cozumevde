@@ -5,6 +5,7 @@ description: Limondan daha fazla su almak için yuvarlama ve ısıtma yöntemler
 category: mutfak
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

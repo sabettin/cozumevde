@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2027-01-07T12:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-polina-tankilevitch-5583051.jpg
 imageType: stok
 featured: false

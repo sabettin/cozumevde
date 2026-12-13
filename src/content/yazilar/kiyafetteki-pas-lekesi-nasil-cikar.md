@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-29T18:00
 draft: true
+durum: taslak
 imageAlt: Beyaz tişörtteki pas lekesine limon tuzu sürülmesi
 imageType: stok
 shortAnswer: >-

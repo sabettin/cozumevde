@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2027-01-11T12:00
 draft: true
+durum: taslak
 imageAlt: Yaprakları ayrılmış istiridye mantarı
 imageType: stok
 shortAnswer: >-

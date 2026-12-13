@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Pişirme sırasında hava çıkışından hafif duman çıkan airfryer
 imageType: stok
 shortAnswer: >-

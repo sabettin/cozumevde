@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-23T12:00
 draft: true
+durum: taslak
 imageAlt: Çamurlu süet botun kurumayı beklerken fırçalanması
 imageType: stok
 shortAnswer: >-

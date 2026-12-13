@@ -12,6 +12,7 @@ seoDescription: >-
 category: tasarruf
 date: 2026-12-17T18:00
 draft: true
+durum: taslak
 imageType: stok
 image: /images/pelet-soba-alinir-mi.jpg
 imageAlt: "Mağazada sergilenen pelet ve odun sobaları"

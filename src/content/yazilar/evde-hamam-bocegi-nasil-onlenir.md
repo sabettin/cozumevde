@@ -5,6 +5,7 @@ description: Evde hamam böceği nasıl önlenir? Yiyecek ve su kaynaklarını k
 category: temizlik
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

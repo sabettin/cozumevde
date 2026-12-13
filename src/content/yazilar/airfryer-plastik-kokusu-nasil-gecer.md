@@ -8,6 +8,7 @@ description: >-
 category: mutfak
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Yeni airfryer'ın sepetinin ilk kullanım öncesi yıkanması
 imageType: stok
 shortAnswer: >-

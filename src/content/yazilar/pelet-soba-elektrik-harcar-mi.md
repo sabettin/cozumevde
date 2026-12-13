@@ -13,6 +13,7 @@ category: tasarruf
 date: 2026-12-10T18:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 image: /images/01peletsoba.jpg
 imageAlt: Pelet sobasının arkasındaki elektrik fişi ve kablosu
 imageType: stok

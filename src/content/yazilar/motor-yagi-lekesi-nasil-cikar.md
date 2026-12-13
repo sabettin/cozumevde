@@ -7,6 +7,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Kot pantolondaki motor yağı lekesine karbonat serpilmesi
 imageType: stok
 shortAnswer: >-

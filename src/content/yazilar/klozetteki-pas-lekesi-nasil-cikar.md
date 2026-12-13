@@ -7,6 +7,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Klozet içindeki turuncu pas izinin limon tuzuyla temizlenmesi
 imageType: stok
 shortAnswer: >-

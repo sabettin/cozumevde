@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2027-01-04T12:00
 draft: true
+durum: taslak
 imageAlt: Temizlenmiş, parlak cam duşakabin
 imageType: stok
 shortAnswer: >-

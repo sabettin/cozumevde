@@ -8,6 +8,7 @@ category: temizlik
 date: 2027-01-03T18:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-karola-g-4194866.jpg
 imageType: stok
 featured: false

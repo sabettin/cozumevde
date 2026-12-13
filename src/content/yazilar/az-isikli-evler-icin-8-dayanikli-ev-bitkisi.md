@@ -9,6 +9,7 @@ category: bitki
 date: '2026-12-04T12:00'
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-107014568-9550951.jpg
 imageType: stok
 featured: false

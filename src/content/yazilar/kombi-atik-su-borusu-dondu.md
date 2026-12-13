@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2026-12-07T17:00
 updated: 2026-12-06
 draft: false
+durum: yayinda
 image: /images/kombi gider borusu.jpg
 imageType: stok
 shortAnswer: >-

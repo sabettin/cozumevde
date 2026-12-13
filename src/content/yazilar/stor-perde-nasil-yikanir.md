@@ -7,6 +7,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Stor perdenin takılıyken süpürgenin fırça başlığıyla temizlenmesi
 imageType: stok
 shortAnswer: >-

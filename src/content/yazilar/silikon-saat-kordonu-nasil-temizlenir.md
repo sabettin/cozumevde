@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2027-01-08T12:00
 draft: true
+durum: taslak
 imageAlt: Silikon akıllı saat kordonunun sabunlu suyla temizlenmesi
 imageType: stok
 shortAnswer: >-

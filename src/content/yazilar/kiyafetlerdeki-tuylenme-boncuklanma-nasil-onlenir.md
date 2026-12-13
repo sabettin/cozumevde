@@ -5,6 +5,7 @@ description: Kazak ve tişörtlerde oluşan küçük tüy toplarının nedeni s�
 category: temizlik
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

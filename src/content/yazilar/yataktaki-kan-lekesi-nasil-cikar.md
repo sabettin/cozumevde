@@ -7,6 +7,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Yatak üzerindeki kan lekesinin soğuk suyla nemli bezle tamponlanması
 imageType: stok
 shortAnswer: >-

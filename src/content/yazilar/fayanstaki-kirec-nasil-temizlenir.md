@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-26T18:00
 draft: true
+durum: taslak
 imageAlt: Duş bölgesindeki fayansa sirke spreyi sıkılması
 imageType: stok
 shortAnswer: >-

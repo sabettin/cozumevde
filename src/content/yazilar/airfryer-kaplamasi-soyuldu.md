@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Kaplaması yer yer soyulmuş airfryer sepetinin yakın görünümü
 imageType: stok
 shortAnswer: >-

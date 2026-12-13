@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2026-12-03T20:41
 updated: 2026-12-06
 draft: false
+durum: yayinda
 image: /images/1.jpg
 imageAlt: Duvardaki kombi ve ona bağlı tesisat boruları
 imageType: stok

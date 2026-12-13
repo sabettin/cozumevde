@@ -9,6 +9,7 @@ category: tasarruf
 date: 2026-12-09T15:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 image: /images/1petekk.jpg
 imageAlt: Kalorifer peteğinin vanasını tutan el
 imageType: stok

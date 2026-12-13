@@ -9,6 +9,7 @@ category: tasarruf
 date: 2026-12-02T23:06
 updated: 2026-12-07
 draft: false
+durum: yayinda
 image: /images/kelly-sikkema-7edddu99-8Q-unsplash.jpg
 imageAlt: Masada hesap makinesi açık telefon, kalem ve fatura evrakları
 imageType: stok

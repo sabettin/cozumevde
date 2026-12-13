@@ -8,6 +8,7 @@ category: temizlik
 date: 2026-12-31T18:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-rdne-5591578.jpg
 imageType: stok
 featured: false

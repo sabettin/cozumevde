@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-24T18:00
 draft: true
+durum: taslak
 imageAlt: Koyun postu botun dış süet yüzeyinin fırçalanması
 imageType: stok
 shortAnswer: >-

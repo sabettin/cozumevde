@@ -8,6 +8,7 @@ category: temizlik
 date: 2026-12-29T12:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-ron-lach-10566503.jpg
 imageType: stok
 featured: false

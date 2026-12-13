@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2027-01-01T18:00
 draft: true
+durum: taslak
 imageAlt: Dyson Airwrap filtre kafesinin temizlik fırçasıyla temizlenmesi
 imageType: stok
 shortAnswer: >-

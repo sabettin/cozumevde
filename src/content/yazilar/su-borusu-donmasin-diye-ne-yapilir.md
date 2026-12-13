@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2026-12-07T09:00
 updated: 2026-12-06
 draft: false
+durum: yayinda
 image: /images/pexels-mariia-stepanova-2152382414-36983669.jpg
 imageType: temsili
 shortAnswer: >-

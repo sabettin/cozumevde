@@ -6,6 +6,7 @@ category: bitki
 date: 2027-01-05T18:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-nesrine-elbehi-2162023314-37926251.jpg
 imageType: stok
 featured: false

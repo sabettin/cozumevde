@@ -13,6 +13,7 @@ category: bakim-onarim
 date: 2026-12-20T18:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 shortAnswer: >-
   Sobanın çekmemesinin en sık nedenleri soğuk baca, kurumla tıkanmış boru ya da
   baca, yanlış takılmış veya çok uzun boru, odaya yeterince hava girmemesi ve

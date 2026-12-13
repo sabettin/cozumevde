@@ -5,6 +5,7 @@ description: Tıkanan klozeti kimyasal kullanmadan klozet pompası (vantuz), sı
 category: bakim-onarim
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

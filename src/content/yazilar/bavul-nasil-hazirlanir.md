@@ -8,6 +8,7 @@ category: duzen-depolama
 date: 2027-01-06T12:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-vlada-karpovich-7365329.jpg
 imageType: stok
 featured: false

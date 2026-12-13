@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Beyaz gömlek yakasındaki sarı lekenin diş fırçasıyla temizlenmesi
 imageType: stok
 shortAnswer: >-

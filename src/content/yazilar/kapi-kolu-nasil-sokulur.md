@@ -7,6 +7,7 @@ description: >-
 category: bakim-onarim
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Rozetli iç kapı kolunun alyan anahtarıyla sökülmesi
 imageType: stok
 shortAnswer: >-

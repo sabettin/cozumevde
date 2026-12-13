@@ -7,6 +7,7 @@ description: >-
 category: mutfak
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Ayrı file çuvallarda serin ve karanlık yerde saklanan patates ve soğan
 imageType: stok
 shortAnswer: >-

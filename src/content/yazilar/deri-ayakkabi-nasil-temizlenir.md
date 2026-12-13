@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-20T12:00
 draft: true
+durum: taslak
 imageAlt: Deri ayakkabının nemli bezle silinip kremlenmesi
 imageType: stok
 shortAnswer: >-

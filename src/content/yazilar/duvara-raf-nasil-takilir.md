@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2027-01-04T12:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-cottonbro-5789769.jpg
 imageType: stok
 featured: false

@@ -15,6 +15,7 @@ category: aktuel
 date: 2026-12-13T15:00
 updated: 2026-12-13
 draft: false
+durum: yayinda
 image: /images/afis-bim-16-aralik-2026.jpg
 imageAlt: BİM 16 Aralık 2026 Çarşamba eve teslim aktüel ürünler afişi
 imageType: stok

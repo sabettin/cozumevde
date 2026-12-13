@@ -5,6 +5,7 @@ description: Ev bitkilerinin çoğu fazla sulamadan zarar görür. Toprak kontro
 category: bitki
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

@@ -13,6 +13,7 @@ category: bakim-onarim
 date: 2026-12-11T15:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 image: /images/002pelet.jpg
 imageAlt: Yakılmaya hazır peletler.
 imageType: stok

@@ -9,6 +9,7 @@ shortAnswer: "Yumurtayı bir kap suya bırakın. Dibe yatıyorsa taze, dibe değ
 featured: false
 popular: false
 draft: true
+durum: taslak
 faq:
   - q: "Yumurta buzdolabında ne kadar dayanır?"
     a: "Buzdolabında doğru saklanan yumurta, ambalajdaki son tüketim tarihine kadar güvenle tüketilebilir. Tarihi geçmiş yumurtayı tüketmeyin."

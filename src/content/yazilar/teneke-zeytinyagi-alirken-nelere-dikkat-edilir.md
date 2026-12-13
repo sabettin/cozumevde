@@ -12,6 +12,7 @@ seoDescription: >-
 category: tasarruf
 date: 2026-12-15T12:00
 draft: true
+durum: taslak
 shortAnswer: >-
   Teneke zeytinyağı alırken önce sınıfına bakın: kahvaltı ve salata için
   natürel sızma, pişirme için natürel birinci ya da riviera yeterlidir.

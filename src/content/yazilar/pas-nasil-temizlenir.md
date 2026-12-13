@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-16T12:00
 draft: true
+durum: taslak
 imageAlt: Paslı metal bir aletin sirke ve fırçayla temizlenmesi
 imageType: stok
 shortAnswer: >-

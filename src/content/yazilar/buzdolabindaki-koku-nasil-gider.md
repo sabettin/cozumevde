@@ -8,6 +8,7 @@ category: mutfak
 date: 2026-11-29
 updated: 2026-12-06
 draft: false
+durum: yayinda
 image: /images/pexels-polina-tankilevitch-4443442.jpg
 imageAlt: Temiz cam raflarında sebze, meyve ve meyve suyu şişeleri duran buzdolabının içi
 imageType: stok

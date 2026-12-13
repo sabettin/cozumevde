@@ -5,6 +5,7 @@ description: Laminat parke nasıl silinir? Az suyla doğru temizlik adımları, 
 category: temizlik
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

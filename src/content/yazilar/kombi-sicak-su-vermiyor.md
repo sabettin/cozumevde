@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2026-12-03T20:28
 updated: 2026-12-07
 draft: false
+durum: yayinda
 image: /images/pexels-huum-sauna-heaters-718199222-36077581.jpg
 imageAlt: Duvardaki dijital ısıtma kontrol panelinin sıcaklık ayarını parmakla değiştiren el ve yanında oda termostatı
 imageType: stok

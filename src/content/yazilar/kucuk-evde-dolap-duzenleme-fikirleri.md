@@ -9,6 +9,7 @@ shortAnswer: "Önce kullanmadığınız kıyafetleri ayıklayın. Ardından katl
 featured: false
 popular: false
 draft: true
+durum: taslak
 faq:
   - q: "Kıyafet ayıklarken neye göre karar vermeliyim?"
     a: "Son bir yılda hiç giymediğiniz, üzerinize olmayan ya da onarımı ertelenmiş kıyafetler ilk elenecek adaylardır. Bağışlanabilecekleri ayrı bir torbaya ayırın."

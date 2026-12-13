@@ -8,6 +8,7 @@ category: temizlik
 date: 2026-12-25T12:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-polina-tankilevitch-5583116.jpg
 imageType: stok
 featured: false

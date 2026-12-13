@@ -13,6 +13,7 @@ seoDescription: >-
 category: mutfak
 date: 2026-12-14T18:00
 draft: true
+durum: taslak
 shortAnswer: >-
   Zeytinyağı serin, karanlık ve ağzı sıkıca kapalı bir kapta saklanmalıdır.
   En iyi kaplar koyu renkli cam şişe, paslanmaz çelik ya da teneke kutudur.

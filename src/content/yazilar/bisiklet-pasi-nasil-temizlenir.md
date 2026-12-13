@@ -6,6 +6,7 @@ description: >-
 category: bakim-onarim
 date: 2026-12-29T12:00
 draft: true
+durum: taslak
 imageAlt: Paslı bisiklet zincirinin fırça ile temizlenmesi
 imageType: stok
 shortAnswer: >-

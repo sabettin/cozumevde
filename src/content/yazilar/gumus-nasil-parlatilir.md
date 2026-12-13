@@ -7,6 +7,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Alüminyum folyolu kapta karbonatlı sıcak suyla parlatılan gümüş kolye
 imageType: stok
 shortAnswer: >-

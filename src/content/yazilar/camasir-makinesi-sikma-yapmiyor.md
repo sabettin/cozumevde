@@ -8,6 +8,7 @@ description: >-
 category: bakim-onarim
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Çamaşır makinesinin program panelinde sıkma devri ayarı
 imageType: stok
 shortAnswer: >-

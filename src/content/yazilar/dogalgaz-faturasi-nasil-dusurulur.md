@@ -9,6 +9,7 @@ shortAnswer: "Ev sıcaklığını 20-21 derecede tutun, kombiyi gece ve evde yok
 featured: false
 popular: true
 draft: true
+durum: taslak
 faq:
   - q: "Kombiyi kapatıp açmak mı, sürekli açık tutmak mı daha tasarruflu?"
     a: "Kombiyi tamamen kapatmak, ev soğuduğu için yeniden ısıtırken daha fazla gaz harcatabilir. Kısa süreli çıkışlarda ve gece sıcaklığı 2-3 derece düşürmek genellikle daha verimlidir."

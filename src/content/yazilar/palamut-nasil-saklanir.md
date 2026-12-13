@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2027-01-09T18:00
 draft: true
+durum: taslak
 imageAlt: Porsiyonlanıp dondurucu poşetine konmuş palamut dilimleri
 imageType: stok
 shortAnswer: >-

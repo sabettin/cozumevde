@@ -9,6 +9,7 @@ category: bakim-onarim
 date: 2026-11-29
 updated: 2026-12-10
 draft: false
+durum: yayinda
 image: /images/pexels-karola-g-4239112.jpg
 imageAlt: Sarı eldivenli elde köpüklü sünger, akan musluk suyu ve beyaz lavabonun gideri
 imageType: stok

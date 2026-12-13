@@ -12,6 +12,7 @@ seoDescription: >-
 category: mutfak
 date: 2026-12-14T12:00
 draft: true
+durum: taslak
 shortAnswer: >-
   Sahte zeytinyağını evde yapılan bir testle kesin olarak anlamak mümkün
   değildir; buzdolabında donma testi güvenilir sonuç vermez. En sağlam

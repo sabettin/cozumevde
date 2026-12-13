@@ -7,6 +7,7 @@ description: >-
 category: mutfak
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Karbonat macunuyla temizlenen döküm ocak ızgarası
 imageType: stok
 shortAnswer: >-

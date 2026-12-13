@@ -13,6 +13,7 @@ category: bakim-onarim
 date: 2026-12-12T18:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 image: /images/pelet-soba-zehirler-mi.jpg
 imageAlt: Oda içine kurulmuş siyah pelet soba
 imageType: stok

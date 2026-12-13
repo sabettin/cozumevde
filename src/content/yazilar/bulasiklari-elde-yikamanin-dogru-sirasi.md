@@ -8,6 +8,7 @@ category: mutfak
 date: 2026-12-25T18:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-kampus-7964651.jpg
 imageType: stok
 featured: false

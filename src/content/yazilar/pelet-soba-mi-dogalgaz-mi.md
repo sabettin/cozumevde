@@ -13,6 +13,7 @@ category: tasarruf
 date: 2026-12-10T15:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 image: /images/02pelet soba.jpg
 imageAlt: Pelet sobası ve kombi peteği karşılaştırması
 imageType: stok

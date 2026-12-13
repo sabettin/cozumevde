@@ -8,6 +8,7 @@ category: tasarruf
 date: 2026-12-02
 updated: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Kalorifer peteğinin arkasına yerleştirilen alüminyum kaplı yalıtım levhası
 imageType: stok
 shortAnswer: >-

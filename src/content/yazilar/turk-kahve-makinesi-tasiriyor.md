@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Türk kahve makinesinin cezvesinden taşmış kahve
 imageType: stok
 shortAnswer: >-

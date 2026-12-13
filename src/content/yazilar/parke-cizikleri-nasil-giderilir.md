@@ -7,6 +7,7 @@ description: >-
 category: bakim-onarim
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Laminat parkedeki çiziğin rötuş kalemiyle kapatılması
 imageType: stok
 shortAnswer: >-

@@ -8,6 +8,7 @@ category: tasarruf
 date: 2026-12-02
 updated: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Doğalgaz faturası ve sayaç okumasının hesap makinesiyle kontrolü
 imageType: stok
 shortAnswer: >-

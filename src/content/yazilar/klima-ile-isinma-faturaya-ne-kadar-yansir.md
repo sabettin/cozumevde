@@ -9,6 +9,7 @@ category: tasarruf
 date: 2026-12-02
 updated: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Isıtma modunda çalışan duvar tipi klimanın kumandası
 imageType: stok
 shortAnswer: >-

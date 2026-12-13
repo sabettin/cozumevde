@@ -8,6 +8,7 @@ description: >-
 category: bakim-onarim
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Bulaşık makinesinden çıkan, üzerinde beyaz lekeler olan bardaklar
 imageType: stok
 shortAnswer: >-

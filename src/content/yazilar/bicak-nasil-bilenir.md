@@ -8,6 +8,7 @@ category: mutfak
 date: '2026-12-09T15:00'
 updated: 2026-12-11
 draft: false
+durum: yayinda
 image: /images/pexels-sash2s-17216356.jpg
 imageType: stok
 featured: false

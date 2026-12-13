@@ -8,6 +8,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Kıyafete yapışmış sakızın buz küpüyle dondurulması
 imageType: stok
 shortAnswer: >-

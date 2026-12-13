@@ -8,6 +8,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Çamaşır makinesinin kapak lastiğinin kıvrımlarındaki siyah küf
 imageType: stok
 shortAnswer: >-

@@ -5,6 +5,7 @@ description: Kışın çamaşırları ev içinde kurutmak nem ve küf sorununa y
 category: temizlik
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

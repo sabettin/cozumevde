@@ -7,6 +7,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Kurumuş kan lekeli beyaz kumaşın soğuk tuzlu suda bekletilmesi
 imageType: stok
 shortAnswer: >-

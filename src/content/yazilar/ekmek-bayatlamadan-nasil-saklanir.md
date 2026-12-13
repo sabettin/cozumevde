@@ -9,6 +9,7 @@ category: mutfak
 date: '2026-12-03T18:00'
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-cottonbro-10202985.jpg
 imageType: stok
 featured: true

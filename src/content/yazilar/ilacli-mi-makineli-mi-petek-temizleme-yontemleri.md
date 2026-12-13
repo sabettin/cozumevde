@@ -14,6 +14,7 @@ category: bakim-onarim
 date: 2026-12-09T14:00
 updated: 2026-12-09
 draft: false
+durum: yayinda
 image: /images/12121 petek.jpg
 imageAlt: Petek
 imageType: stok

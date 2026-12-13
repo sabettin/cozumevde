@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2027-01-02T18:00
 draft: true
+durum: taslak
 imageAlt: Dyson hava temizleyicinin silindir filtresinin çıkarılması
 imageType: stok
 shortAnswer: >-

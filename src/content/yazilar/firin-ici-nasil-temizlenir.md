@@ -9,6 +9,7 @@ shortAnswer: "Yarım su bardağı karbonatı birkaç kaşık suyla macun kıvam�
 featured: false
 popular: false
 draft: true
+durum: taslak
 faq:
   - q: "Fırının kendi kendini temizleme programı nedir?"
     a: "Pirolitik temizleme özelliği olan fırınlar çok yüksek sıcaklıkta kirleri küle çevirir. İşlemden sonra külü nemli bezle silmek yeterlidir. Fırınınızda bu özellik varsa kılavuzdaki talimatlara uyun."

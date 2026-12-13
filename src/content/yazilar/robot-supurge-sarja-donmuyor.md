@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Robot süpürgenin şarj istasyonuna yanaşması ve metal temas noktaları
 imageType: stok
 shortAnswer: >-

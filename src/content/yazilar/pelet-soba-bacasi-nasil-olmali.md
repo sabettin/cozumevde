@@ -12,6 +12,7 @@ seoDescription: >-
 category: bakim-onarim
 date: 2026-12-14T18:00
 draft: true
+durum: taslak
 imageType: stok
 image: /images/pelet-soba-bacasi-nasil-olmali.jpg
 imageAlt: "Paslanmaz baca borusuna bağlanmış pelet kazanı"

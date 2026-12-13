@@ -7,6 +7,7 @@ category: tasarruf
 date: "2026-12-03T10:00"
 updated: 2026-12-08
 draft: false
+durum: yayinda
 image: /images/elektrikli-termosifon-tasarrufu-nasil-yapilir.webp
 imageAlt: "Banyo duvarındaki elektrikli termosifon, sıcaklık düğmesi ve zaman ayarlı priz çizimi"
 imageType: temsili

@@ -15,6 +15,7 @@ category: aktuel
 date: 2026-12-13T15:00
 updated: 2026-12-13
 draft: false
+durum: yayinda
 image: /images/afis-sok-9-15-aralik-2026.jpg
 imageAlt: ŞOK 9-15 Aralık 2026 Haftanın Fırsatları ve elektronik ev aletleri afişi
 imageType: stok

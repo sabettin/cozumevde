@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-20T18:00
 draft: true
+durum: taslak
 imageAlt: Nubuk botun yumuşak fırçayla temizlenmesi
 imageType: stok
 shortAnswer: >-

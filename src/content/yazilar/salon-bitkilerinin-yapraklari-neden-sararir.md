@@ -9,6 +9,7 @@ shortAnswer: "Salon bitkilerinde yaprak sararmasının en yaygın sebebi aşır�
 featured: false
 popular: false
 draft: true
+durum: taslak
 faq:
   - q: "Sararan yaprakları kesmeli miyim?"
     a: "Tamamen sararan yaprak tekrar yeşile dönmez. Temiz bir makasla dibinden keserek bitkinin enerjisini sağlıklı yapraklara yönlendirebilirsiniz."

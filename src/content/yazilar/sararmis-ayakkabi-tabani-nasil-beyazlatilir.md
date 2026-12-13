@@ -8,6 +8,7 @@ description: >-
 category: temizlik
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Sararmış beyaz lastik ayakkabı tabanının sihirli süngerle temizlenmesi
 imageType: stok
 shortAnswer: >-

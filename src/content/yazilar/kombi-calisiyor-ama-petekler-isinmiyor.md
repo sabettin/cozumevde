@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2026-12-03T20:20
 updated: 2026-12-11
 draft: false
+durum: yayinda
 image: /images/pexels-patrycja-grobelny-57039264-12034871.jpg
 imageAlt: Beyaz duvara monte, termostatik vanalı eski tip döküm kalorifer peteği
 imageType: stok

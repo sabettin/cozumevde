@@ -5,6 +5,7 @@ description: Toz akarlarına bağlı alerji ve astım belirtilerini azaltmak iç
 category: temizlik
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

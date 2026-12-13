@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2027-01-05T18:00
 draft: true
+durum: taslak
 imageAlt: Duş teknesinin karbonat ve süngerle temizlenmesi
 imageType: stok
 shortAnswer: >-

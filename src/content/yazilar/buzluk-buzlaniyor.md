@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2026-12-05T12:00
 updated: 2026-12-04
 draft: false
+durum: yayinda
 image: /images/2.jpg
 imageAlt: Duvarları kalın buz tabakasıyla kaplanmış dondurucu çekmeceleri
 imageType: stok

@@ -13,6 +13,7 @@ category: bakim-onarim
 date: 2026-12-21T18:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 shortAnswer: >-
   Sobada en iyi yanan odunlar meşe, gürgen, kayın ve dişbudak gibi sert ve
   yoğun odunlardır; uzun yanar ve iyi kor yaparlar. Çam ve kavak gibi yumuşak

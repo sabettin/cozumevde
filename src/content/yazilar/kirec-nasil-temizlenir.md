@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-15T12:00
 draft: true
+durum: taslak
 imageAlt: Kireç tutmuş musluk başlığının sirkeyle temizlenmesi
 imageType: stok
 shortAnswer: >-

@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-24T12:00
 draft: true
+durum: taslak
 imageAlt: Süet görünümlü koltuğun yumuşak fırçayla fırçalanması
 imageType: stok
 shortAnswer: >-

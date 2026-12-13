@@ -5,6 +5,7 @@ description: Fırın kapağının iki camı arasına giren yağ ve kir dışarı
 category: temizlik
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

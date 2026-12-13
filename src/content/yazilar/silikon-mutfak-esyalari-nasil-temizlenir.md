@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2027-01-07T18:00
 draft: true
+durum: taslak
 imageAlt: Silikon kek kalıbı ve spatulaların karbonatla temizlenmesi
 imageType: stok
 shortAnswer: >-

@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2027-01-01T12:00
 draft: true
+durum: taslak
 imageAlt: İç yüzeyindeki kalayı aşınmış bakır tencere
 imageType: stok
 shortAnswer: >-

@@ -8,6 +8,7 @@ description: >-
 category: bakim-onarim
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Bulaşık makinesinin tabanında filtre çevresinde biriken su
 imageType: stok
 shortAnswer: >-

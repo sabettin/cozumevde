@@ -13,6 +13,7 @@ category: bakim-onarim
 date: 2026-12-21T12:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 shortAnswer: >-
   Soba zehirlenmesine, yakıtın eksik yanmasıyla oluşan renksiz ve kokusuz
   karbonmonoksit gazı neden olur. İlk belirtiler baş ağrısı, baş dönmesi,

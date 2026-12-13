@@ -8,6 +8,7 @@ category: tasarruf
 date: 2027-01-08T12:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-anna-pou-8329912.jpg
 imageType: stok
 featured: true

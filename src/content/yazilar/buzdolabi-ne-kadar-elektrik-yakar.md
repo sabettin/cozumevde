@@ -8,6 +8,7 @@ category: tasarruf
 date: 2026-12-02T22:58
 updated: 2026-12-09
 draft: false
+durum: yayinda
 image: /images/alex-tyson-IjfDxaiM6bE-unsplash.jpg
 imageAlt: Buzdolabı kapağındaki enerji etiketi ve yıllık kWh değeri
 imageType: stok

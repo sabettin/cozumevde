@@ -13,6 +13,7 @@ category: bakim-onarim
 date: 2026-12-20T12:00
 updated: 2026-12-11
 draft: false
+durum: yayinda
 shortAnswer: >-
   Soba borusu, sobanın duman çıkış ağzıyla aynı çapta olmalıdır; ev sobalarında
   en yaygın ölçüler 10 ve 12 santimdir. Borular dar ucu aşağıya, yani sobaya

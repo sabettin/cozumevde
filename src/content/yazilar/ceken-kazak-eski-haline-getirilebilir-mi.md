@@ -8,6 +8,7 @@ category: temizlik
 date: '2026-12-04T18:00'
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-arina-krasnikova-5710046.jpg
 imageType: stok
 featured: false

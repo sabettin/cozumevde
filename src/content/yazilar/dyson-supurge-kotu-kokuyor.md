@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2027-01-03T18:00
 draft: true
+durum: taslak
 imageAlt: Dyson süpürgenin toz haznesinin çöpe boşaltılması
 imageType: stok
 shortAnswer: >-

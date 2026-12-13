@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2027-01-08T18:00
 draft: true
+durum: taslak
 imageAlt: Lavabo kenarında sararmış şeffaf silikon
 imageType: stok
 shortAnswer: >-

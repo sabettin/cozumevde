@@ -8,6 +8,7 @@ category: temizlik
 date: '2026-12-09T18:00'
 updated: 2026-12-11
 draft: false
+durum: yayinda
 image: /images/pexels-artbovich-6580219.jpg
 imageType: stok
 featured: false

@@ -5,6 +5,7 @@ description: Ev taşırken koli hazırlama, kırılacak eşyaları paketleme, et
 category: duzen-depolama
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

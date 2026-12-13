@@ -9,6 +9,7 @@ category: bakim-onarim
 date: '2026-12-01T15:00'
 updated: 2026-12-08
 draft: false
+durum: yayinda
 image: /images/pexels-iebarts-38893932.jpg
 imageAlt: "Kış sabahı içten buğulanmış ve kenarında su damlaları biriken pencere camı"
 imageType: stok

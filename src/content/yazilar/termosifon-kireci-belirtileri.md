@@ -6,6 +6,7 @@ description: >-
 category: bakim-onarim
 date: 2026-12-26T12:00
 draft: true
+durum: taslak
 imageAlt: Banyoda duvara monte elektrikli termosifon
 imageType: stok
 shortAnswer: >-

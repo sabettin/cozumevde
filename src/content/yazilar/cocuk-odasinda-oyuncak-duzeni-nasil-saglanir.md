@@ -8,6 +8,7 @@ category: duzen-depolama
 date: 2026-12-28T12:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-artbovich-7031881.jpg
 imageType: stok
 featured: false

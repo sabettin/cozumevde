@@ -5,6 +5,7 @@ description: Kahve telvesinin bitkiler üzerindeki etkisi, doğru kullanım yoll
 category: bitki
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

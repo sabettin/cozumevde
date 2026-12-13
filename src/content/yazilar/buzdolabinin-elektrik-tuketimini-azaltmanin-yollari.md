@@ -10,6 +10,7 @@ category: tasarruf
 date: 2026-12-02T23:00
 updated: 2026-12-10
 draft: false
+durum: yayinda
 image: /images/pexels-polina-tankilevitch-5418581.jpg
 imageAlt: Buzdolabının açık kapağı ve raflarda düzenli yerleştirilmiş yiyecekler
 imageType: stok

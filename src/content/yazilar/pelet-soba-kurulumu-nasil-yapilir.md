@@ -12,6 +12,7 @@ seoDescription: >-
 category: bakim-onarim
 date: 2026-12-16T18:00
 draft: true
+durum: taslak
 imageType: stok
 image: /images/pelet-soba-kurulumu-nasil-yapilir.jpg
 imageAlt: "Şömine boşluğuna yerleştirilmiş pelet soba"

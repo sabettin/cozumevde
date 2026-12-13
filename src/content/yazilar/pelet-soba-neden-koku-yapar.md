@@ -12,6 +12,7 @@ seoDescription: >-
 category: bakim-onarim
 date: 2026-12-17T12:00
 draft: true
+durum: taslak
 imageType: stok
 image: /images/pelet-soba-neden-koku-yapar.jpg
 imageAlt: "Pelet soba yanma odasında yükselen alev"

@@ -5,6 +5,7 @@ description: Koltuk kumaşının etiketindeki W, S, WS ve X kodları hangi temiz
 category: temizlik
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

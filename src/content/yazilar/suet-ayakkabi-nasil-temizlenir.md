@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-14T18:00
 draft: true
+durum: taslak
 imageAlt: Süet ayakkabının süet fırçasıyla tek yönde fırçalanması
 imageType: stok
 shortAnswer: >-

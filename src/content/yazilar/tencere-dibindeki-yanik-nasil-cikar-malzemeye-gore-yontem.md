@@ -7,6 +7,7 @@ updated: 2026-12-04
 category: mutfak
 date: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/tencere-dibindeki-yanik-nasil-cikar-malzemeye-gore-yontem.webp
 imageAlt: "İndüksiyon ocağın üzerinde duran içi su dolu paslanmaz çelik tencere ve yanında kapağı"
 imageType: stok

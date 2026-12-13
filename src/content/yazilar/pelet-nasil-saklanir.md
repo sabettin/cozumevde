@@ -12,6 +12,7 @@ seoDescription: >-
 category: duzen-depolama
 date: 2026-12-18T18:00
 draft: true
+durum: taslak
 imageType: stok
 image: /images/pelet-nasil-saklanir.jpg
 imageAlt: "Depoda yığılmış odun pelet"

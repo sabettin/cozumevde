@@ -9,6 +9,7 @@ category: duzen-depolama
 date: 2026-11-29
 updated: 2026-12-04
 draft: false
+durum: yayinda
 image: /images/pexels-pixabay-325876.jpg
 imageAlt: Gardırop askılığında siyah askılara asılmış gri ve lacivert ceketler
 imageType: stok

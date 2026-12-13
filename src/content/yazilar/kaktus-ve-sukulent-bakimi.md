@@ -5,6 +5,7 @@ description: Kaktüs ve sukulentlerin kolay bakımlı olduğu düşünülse de y
 category: bitki
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

@@ -8,6 +8,7 @@ category: mutfak
 date: 2027-01-01T12:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-cup-of-couple-6632867.jpg
 imageType: stok
 featured: false

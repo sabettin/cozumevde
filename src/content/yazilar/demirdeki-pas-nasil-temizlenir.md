@@ -6,6 +6,7 @@ description: >-
 category: bakim-onarim
 date: 2026-12-28T12:00
 draft: true
+durum: taslak
 imageAlt: Paslı balkon korkuluğunun tel fırçayla temizlenmesi
 imageType: stok
 shortAnswer: >-

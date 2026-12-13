@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2027-01-06T12:00
 draft: true
+durum: taslak
 imageAlt: Sürgülü duşakabin rayının diş fırçasıyla temizlenmesi
 imageType: stok
 shortAnswer: >-

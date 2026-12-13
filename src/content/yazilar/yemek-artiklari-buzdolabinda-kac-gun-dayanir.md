@@ -5,6 +5,7 @@ description: Pişmiş yemeklerin buzdolabında güvenle saklanma süresi, doğru
 category: mutfak
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

@@ -8,6 +8,7 @@ category: tasarruf
 date: 2026-12-02
 updated: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Çamaşır makinesi program düğmesinde Eko 40-60 seçeneği
 imageType: stok
 shortAnswer: >-

@@ -6,6 +6,7 @@ category: bitki
 date: '2026-12-09T12:00'
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-asya-vlasova-228168-2575375.jpg
 imageType: stok
 featured: false

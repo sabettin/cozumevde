@@ -5,6 +5,7 @@ description: Pilav tane tane nasıl olur? Pirinç yıkama ve ıslatma, doğru pi
 category: mutfak
 date: '2026-11-30'
 draft: true
+durum: taslak
 featured: false
 popular: false
 faq:

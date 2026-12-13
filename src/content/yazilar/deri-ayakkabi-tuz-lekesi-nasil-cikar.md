@@ -6,6 +6,7 @@ description: >-
 category: temizlik
 date: 2026-12-22T12:00
 draft: true
+durum: taslak
 imageAlt: Deri botta kış tuzunun bıraktığı beyaz lekeler
 imageType: stok
 shortAnswer: >-

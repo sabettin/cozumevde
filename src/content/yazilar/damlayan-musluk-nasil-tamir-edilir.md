@@ -9,6 +9,7 @@ shortAnswer: "Önce musluğun bağlı olduğu ara vanayı ya da ana vanayı kapa
 featured: false
 popular: false
 draft: true
+durum: taslak
 faq:
   - q: "Damlayan musluk ne kadar su israf eder?"
     a: "Sürekli damlayan bir musluk ay içinde yüzlerce litre suyun boşa gitmesine yol açabilir. Küçük görünen bu kayıp faturaya da yansır."

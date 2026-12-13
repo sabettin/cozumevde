@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2026-12-27T18:00
 draft: true
+durum: taslak
 imageAlt: Pas noktaları olan mutfak bıçağının karbonat macunuyla temizlenmesi
 imageType: stok
 shortAnswer: >-

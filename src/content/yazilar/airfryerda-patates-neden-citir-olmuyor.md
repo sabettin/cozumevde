@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Airfryer sepetinde tek kat dizilmiş altın renkli çıtır patatesler
 imageType: stok
 shortAnswer: >-

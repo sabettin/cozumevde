@@ -6,6 +6,7 @@ description: >-
 category: mutfak
 date: 2027-01-10T18:00
 draft: true
+durum: taslak
 imageAlt: Sapları külah şeklinde ayıklanmış taze bamyalar
 imageType: stok
 shortAnswer: >-

@@ -9,6 +9,7 @@ shortAnswer: "Yeşillikleri yıkayıp iyice kurulayın, kâğıt havluya sarıp 
 featured: false
 popular: false
 draft: true
+durum: taslak
 faq:
   - q: "Maydanoz dondurulabilir mi?"
     a: "Evet. Yıkayıp kuruttuktan sonra ince doğrayın ve dondurucu poşetinde saklayın. Rengi ve dokusu biraz değişir ama yemeklerde rahatça kullanılır."

@@ -9,6 +9,7 @@ shortAnswer: "Makine boşken deterjan bölmesine 1 su bardağı beyaz sirke ya d
 featured: false
 popular: false
 draft: true
+durum: taslak
 faq:
   - q: "Sirke çamaşır makinesine zarar verir mi?"
     a: "Ayda bir kullanılan sirke çoğu makinede sorun yaratmaz. Ancak bazı üreticiler sirke önermez. Makinenizin kılavuzunu kontrol edin, varsa üreticinin önerdiği temizleyiciyi kullanın."

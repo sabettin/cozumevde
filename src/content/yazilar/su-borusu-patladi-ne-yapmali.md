@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2026-12-07T19:00
 updated: 2026-12-06
 draft: false
+durum: yayinda
 image: /images/1www.jpg
 imageType: stok
 shortAnswer: >-

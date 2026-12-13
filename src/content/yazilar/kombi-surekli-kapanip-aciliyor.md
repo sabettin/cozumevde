@@ -8,6 +8,7 @@ category: bakim-onarim
 date: 2026-12-03T20:37
 updated: 2026-12-06
 draft: false
+durum: yayinda
 image: /images/pexels-boom-12644994.jpg
 imageAlt: Duvara monte beyaz kombinin ön paneli ve altındaki tesisat boruları
 imageType: stok

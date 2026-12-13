@@ -6,6 +6,7 @@ description: >-
 category: bakim-onarim
 date: 2027-01-03T12:00
 draft: true
+durum: taslak
 imageAlt: Dyson şarjlı süpürgenin borusunda tıkanıklık kontrolü
 imageType: stok
 shortAnswer: >-

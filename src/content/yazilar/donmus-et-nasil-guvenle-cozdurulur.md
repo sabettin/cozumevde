@@ -8,6 +8,7 @@ category: mutfak
 date: 2027-01-08T18:00
 updated: 2026-11-30
 draft: false
+durum: yayinda
 image: /images/pexels-shliftik-7333264.jpg
 imageType: stok
 featured: true

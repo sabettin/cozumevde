@@ -6,6 +6,7 @@ description: >-
 category: bakim-onarim
 date: 2026-12-02
 draft: true
+durum: taslak
 imageAlt: Buzdolabının arka iç duvarındaki defrost gider deliği ve su oluğu
 imageType: stok
 shortAnswer: >-
