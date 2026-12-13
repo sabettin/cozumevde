@@ -25,7 +25,7 @@ shortAnswer: >-
   litre termosifon 9.299 TL, akıllı elektrikli ısıtıcı 5.499 TL ve 2800 W
   buharlı ütü 3.199 TL fiyatla yer alıyor. Kampanya 17-23 Aralık arasında
   geçerli, stoklar mağazaya göre değişebilir.
-featured: true
+featured: false
 popular: true
 faq:
   - q: A101 17 Aralık aktüel ürünleri ne zaman satışa çıkıyor?
