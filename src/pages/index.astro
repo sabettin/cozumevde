@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import { getPosts, postSlug, postUrl, readMin, trDate, BGS, activeCategories, type Post } from '../data/posts';
 import { SITE, catBySlug } from '../data/site';
 import { guncelAfisler, MARKETLER } from '../data/aktuel';
+import { POPULER } from '../data/populer';
 import authorData from '../data/yazar.json';
 
 const posts = await getPosts();
@@ -40,12 +41,26 @@ fresh.forEach((p) => kullanildi.add(p.id));
 const yayinda = new Set(posts.map((p) => postUrl(p)));
 const afisler = guncelAfisler().map((a) => ({ ...a, link: a.yazi && yayinda.has(a.yazi) ? a.yazi : '/aktuel/' }));
 const kayan = afisler.length >= 4;
+const aktYazilar = posts.filter((p) => p.data.category === 'aktuel').slice(0, 4);
 
-// 4) En çok okunanlar: sabit sayfa + her raftan en fazla 1 yazı
-const PIN = { title: 'Kombi Hata Kodları ve Anlamları', url: '/kombi-hata-kodlari/', label: 'Bakım & Onarım', until: '2027-01-06', raf: 'kis' };
+// 4) En çok okunanlar: Search Console'daki sıraya göre (src/data/populer.ts). Aktüel yazıları girmez;
+// aynı konudan (doğalgaz il sayfaları, kombi, pelet, petek ya da aynı kategori) yalnızca 1 sayfa gösterilir.
+const PIN = { title: 'Kombi Hata Kodları ve Anlamları', url: '/kombi-hata-kodlari/', label: 'Bakım & Onarım', until: '2027-01-06', grp: 'kombi' };
 const pinActive = new Date() < new Date(PIN.until + 'T00:00:00+03:00');
-const popAday = [...posts.filter((p) => p.data.popular), ...posts.filter((p) => !p.data.popular && p.data.category !== 'aktuel')];
-const popular = birer(popAday.filter((p) => !(pinActive && raf(p) === PIN.raf)), pinActive ? 4 : 5);
+type Pop = { title: string; url: string; label: string; grp: string };
+const altKonuPop = (slug: string) => (slug.match(/pelet|soba|kombi|petek|dogalgaz|elektrik/) ?? [''])[0].replace(/^soba$/, 'pelet');
+const popAday: Pop[] = [];
+for (const yol of POPULER) {
+  if (yol.startsWith('/dogalgaz-limitleri/')) { popAday.push({ title: 'İl İl Doğalgaz Kademe Limitleri (Aralık 2026)', url: '/dogalgaz-limitleri/', label: 'Tasarruf', grp: 'dogalgaz' }); continue; }
+  if (yol.startsWith('/kombi-hata-kodlari/')) { popAday.push({ title: PIN.title, url: PIN.url, label: PIN.label, grp: 'kombi' }); continue; }
+  const p = posts.find((x) => postUrl(x) === yol);
+  if (!p || p.data.category === 'aktuel') continue;
+  popAday.push({ title: p.data.title, url: yol, label: rafAd(p), grp: altKonuPop(postSlug(p)) || p.data.category });
+}
+// Liste kısa kalırsa yeni yazılarla tamamlanır (aktüel hariç)
+for (const p of posts) if (p.data.category !== 'aktuel') popAday.push({ title: p.data.title, url: postUrl(p), label: rafAd(p), grp: altKonuPop(postSlug(p)) || p.data.category });
+const popular: Pop[] = pinActive ? [{ title: PIN.title, url: PIN.url, label: PIN.label, grp: PIN.grp }] : [];
+for (const c of popAday) { if (popular.length >= 5) break; if (popular.some((x) => x.grp === c.grp || x.url === c.url)) continue; popular.push(c); }
 
 // 5) Kategori kartları: kış rafı + her kategori (aktüel hariç). Kış yazıları yalnızca Kış Rehberi kartında görünür;
 // Kış kartında da her alt konudan (soba, kombi, petek, doğalgaz, donma) en fazla 1 yazı olur.
@@ -111,21 +126,31 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'Organization', '@i
 <section><div class="empty">İlk yazılar çok yakında burada.</div></section>
 )}
 
-{afisler.length > 0 && (
+{(afisler.length > 0 || aktYazilar.length > 0) && (
 <section class="v-akt v-rise v-d3">
 <div class="v-akt-h">
-<h2>Bu haftanın aktüelleri</h2>
-<div class="v-chips">{Object.entries(MARKETLER).map(([k, m]) => <a href={`/aktuel/#${k}`}>{m.ad}</a>)}<a href="/aktuel/" class="v-all">Tümü →</a></div>
+<div><h2>Bu haftanın aktüelleri</h2><p class="meta">BİM, A101 ve ŞOK kataloglarında bu hafta neler var, hangi ürün kimlere uygun?</p></div>
+<div class="v-chips">{Object.entries(MARKETLER).map(([k, m]) => <a href={`/aktuel/#${k}`} style={`--m:${m.renk}`}><i></i>{m.ad}</a>)}<a href="/aktuel/" class="v-all">Tüm kataloglar →</a></div>
 </div>
+<div class="v-akt-body">
+{afisler.length > 0 && (
 <div class={`v-belt${kayan ? ' v-kayan' : ''}`}>
 <div class="v-track">
 {(kayan ? [...afisler, ...afisler] : afisler).map((a, i) => (
 <a href={a.link} class="v-afis v-lift" aria-hidden={kayan && i >= afisler.length ? 'true' : undefined} tabindex={kayan && i >= afisler.length ? '-1' : undefined}>
-<span class="v-afis-img"><img src={a.gorsel} alt={a.baslik} loading="lazy" decoding="async" width="64" height="64"></span>
-<span><strong>{MARKETLER[a.market].ad} · {trDate(new Date(a.bas + 'T12:00:00Z')).replace(/ \d{4}$/, '')}</strong><small>{a.aciklama}</small></span>
+<span class="v-afis-img"><img src={a.gorsel} alt={a.baslik} loading="lazy" decoding="async" data-sizes="220px"></span>
+<span class="v-afis-tx"><strong style={`--m:${MARKETLER[a.market].renk}`}>{MARKETLER[a.market].ad} · {trDate(new Date(a.bas + 'T12:00:00Z')).replace(/ \d{4}$/, '')}</strong><small>{a.aciklama}</small></span>
 </a>
 ))}
 </div>
+</div>
+)}
+{aktYazilar.length > 0 && (
+<aside class="v-akt-list">
+<h3>Son aktüel yazıları</h3>
+{aktYazilar.map((p) => <a href={postUrl(p)} class="v-akt-row"><strong>{p.data.title}</strong><small><time datetime={p.data.date.toISOString()}>{trDate(p.data.date)}</time></small></a>)}
+</aside>
+)}
 </div>
 </section>
 )}
@@ -133,8 +158,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'Organization', '@i
 <section class="sec">
 <h2>En çok okunanlar</h2>
 <div class="v-pops">
-{pinActive && <a href={PIN.url} class="v-pop v-lift"><b>1</b><strong>{PIN.title}</strong><small>{PIN.label}</small></a>}
-{popular.map((p, n) => <a href={postUrl(p)} class="v-pop v-lift"><b>{n + 1 + (pinActive ? 1 : 0)}</b><strong>{p.data.title}</strong><small>{rafAd(p)}</small></a>)}
+{popular.map((p, n) => <a href={p.url} class="v-pop v-lift"><b>{n + 1}</b><strong>{p.title}</strong><small>{p.label}</small></a>)}
 </div>
 </section>
 
