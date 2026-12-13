@@ -11,7 +11,7 @@ seoDescription: >-
   blender seti ve baharat öğütücü fiyatları. Hangi ürün kimlere uygun?
 category: aktuel
 date: 2026-12-13T15:00
-draft: false
+draft: true
 image: /images/afis-bim-20-aralik-2026.jpg
 imageAlt: BİM 20 Aralık 2026 Pazar aktüel ürünler afişi
 imageType: stok

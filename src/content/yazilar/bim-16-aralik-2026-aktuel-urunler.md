@@ -11,7 +11,7 @@ seoDescription: >-
   yorgan, ankastre set ve su sebili fiyatları. Hangi ürün kimlere uygun?
 category: aktuel
 date: 2026-12-13T15:00
-draft: false
+draft: true
 image: /images/afis-bim-16-aralik-2026.jpg
 imageAlt: BİM 16 Aralık 2026 Çarşamba eve teslim aktüel ürünler afişi
 imageType: stok

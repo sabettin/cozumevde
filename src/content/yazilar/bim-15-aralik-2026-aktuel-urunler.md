@@ -11,7 +11,7 @@ seoDescription: >-
   ve vitamin ürünlerinin fiyat listesi.
 category: aktuel
 date: 2026-12-13T15:00
-draft: false
+draft: true
 image: /images/afis-bim-15-aralik-2026.jpg
 imageAlt: BİM 15 Aralık 2026 Salı aktüel ürünler afişi
 imageType: stok

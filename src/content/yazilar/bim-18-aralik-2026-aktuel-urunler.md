@@ -11,7 +11,7 @@ seoDescription: >-
   çorap ve kışlık giyim ürünlerinin fiyatları. Hangi ürün kimlere uygun?
 category: aktuel
 date: 2026-12-13T15:00
-draft: false
+draft: true
 image: /images/afis-bim-18-aralik-2026.jpg
 imageAlt: BİM 18 Aralık 2026 Cuma aktüel ürünler afişi
 imageType: stok

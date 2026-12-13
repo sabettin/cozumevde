@@ -11,7 +11,7 @@ seoDescription: >-
   ev aletleri, kişisel bakım ve gıda fiyatları. Ev ürünleri kimlere uygun?
 category: aktuel
 date: 2026-12-13T15:00
-draft: false
+draft: true
 image: /images/afis-a101-17-aralik-2026.jpg
 imageAlt: A101 17-23 Aralık 2026 Aldın Aldın aktüel afişi
 imageType: stok

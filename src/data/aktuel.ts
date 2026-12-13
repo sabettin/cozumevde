@@ -29,6 +29,8 @@ export const AFISLER: Afis[] = [
     aciklama: 'Ankastre setler, inox ocak, blender seti, kazanlı ütü, şarjlı ve toz torbasız süpürge.' },
   { market: 'a101', baslik: 'A101 17-23 Aralık 2026 Aldın Aldın aktüel afişi', bas: '2026-12-17', bit: '2026-12-23', gorsel: '/images/afis-a101-17-aralik-2026.jpg', yazi: '/a101-17-aralik-2026-aktuel-urunler/',
     aciklama: 'Yağ, çay, kahve ve süt indirimleri; katalogda televizyon, beyaz eşya, elektrikli ısıtıcı, termosifon ve küçük ev aletleri.' },
+  { market: 'sok', baslik: 'ŞOK 9-15 Aralık 2026 aktüel afişi', bas: '2026-12-09', bit: '2026-12-15', gorsel: '/images/afis-sok-9-15-aralik-2026.jpg', yazi: '/sok-9-15-aralik-2026-aktuel-urunler/',
+    aciklama: 'Arzum blender seti, Kiwi meyve sıkacağı ve kahve makinesi, Torima quartz ısıtıcı, Sarar ve Dinarsu battaniyeler.' },
 ];
 
 const bugun = () => new Date(Date.now() + 3 * 3600 * 1000).toISOString().slice(0, 10);

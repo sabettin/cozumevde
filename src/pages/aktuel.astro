@@ -4,8 +4,10 @@ import { getPosts, postUrl } from '../data/posts';
 import { SITE } from '../data/site';
 import { MARKETLER, guncelAfisler, gecmisAfisler, trTarih } from '../data/aktuel';
 const posts = (await getPosts()).filter((p) => p.data.category === 'aktuel');
-const guncel = guncelAfisler();
-const gecmis = gecmisAfisler().slice(0, 12);
+const yayinda = new Set(posts.map((p) => postUrl(p)));
+const acik = (a: { yazi?: string }) => !!a.yazi && yayinda.has(a.yazi);
+const guncel = guncelAfisler().filter(acik);
+const gecmis = gecmisAfisler().filter(acik).slice(0, 12);
 const marketler = (Object.keys(MARKETLER) as (keyof typeof MARKETLER)[]).map((k) => ({ k, ...MARKETLER[k], liste: guncel.filter((a) => a.market === k) }));
 const url = `${SITE.url}/aktuel/`;
 const title = 'Aktüel Afişler: BİM, A101 ve ŞOK Bu Hafta Neler Var?';
@@ -18,7 +20,7 @@ const schema = [
 ];
 const ogImage = guncel[0]?.gorsel;
 ---
-<Base title={title} seoTitle="Aktüel Afişler: BİM, A101, ŞOK Bu Hafta" description={desc} image={ogImage} schema={schema}>
+<Base title={title} seoTitle="Aktüel Afişler: BİM, A101, ŞOK Bu Hafta" description={desc} image={ogImage} schema={schema} noindex={guncel.length === 0}>
 <nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><span>Aktüel</span></nav>
 <h1>Aktüel Afişler</h1>
 <p class="lead">BİM, A101 ve ŞOK'un bu hafta ve gelecek hafta satışa çıkacak aktüel ürün afişleri. Afişe dokunarak içindeki ürünlerin listesine, fiyatlarına ve kimlere uygun olduklarına ulaşabilirsiniz.</p>
@@ -50,7 +52,7 @@ const ogImage = guncel[0]?.gorsel;
 {gecmis.length > 0 && (
 <section class="akt-market">
 <header class="kis-bas"><h2>Geçmiş afişler</h2></header>
-<ul class="akt-yazilar">{gecmis.map((a) => <li><a href={a.gorsel} target="_blank" rel="noopener">{a.baslik}</a></li>)}</ul>
+<ul class="akt-yazilar">{gecmis.map((a) => <li><a href={a.yazi}>{a.baslik}</a></li>)}</ul>
 </section>
 )}
 </Base>
