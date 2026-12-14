@@ -10,8 +10,11 @@ seoDescription: >-
   Soba çekmiyor, geri tepiyor ya da poflıyorsa nedeni çoğu zaman baca, boru ya
   da hava eksikliğidir. Nedenleri ve adım adım çözümleri.
 category: bakim-onarim
-date: 2027-01-20T18:00
-updated: 2026-12-11
+image: /images/cinili-soba-kendi.jpg
+imageAlt: Köy evinde kullanılan eski tip çinili soba
+imageType: kendi
+date: 2026-12-14T19:00
+updated: 2026-12-14
 draft: false
 durum: yayinda
 shortAnswer: >-
@@ -44,7 +47,11 @@ faq:
 ---
 Sobanın en can sıkıcı sorunu, dumanı bacaya göndermek yerine odaya vermesidir. Bu yalnızca is ve koku sorunu değil: içeri dönen dumanla birlikte karbonmonoksit de odaya gelir. Neyse ki nedenlerin çoğu evde anlaşılabilir ve düzeltilebilir.
 
-<!-- KENDİ CÜMLEN: Sobanın tüttüğü bir anı ve sorunun neden çıktığını 1-2 cümleyle ekle. -->
+Soba günümüzde müstakil evlerde ve köy evlerinde yoğun bir şekilde kullanılmaya devam ediyor. Bacaların yeterince temiz olmaması yüzünden dumanın içeri tüttüğünü biz de zamanında görmüştük.
+
+![Köy evinde kullanılan eski tip çinili soba](/images/cinili-soba-kendi.jpg)
+
+*Köy evinde kullandığımız eski tip çinili soba. (Fotoğraf: Çözüm Evde)*
 
 ## Önce şunu bilin: soba nasıl çeker?
 
@@ -59,6 +66,8 @@ Sabah ilk yakmada ya da sobanın birkaç gün yakılmadığı durumlarda baca i�
 ### 2. Boru ya da baca tıkalı
 
 Kurum, kuş yuvası, düşmüş tuğla ya da yaprak duman yolunu daraltır. Soba önceden iyi çekip giderek kötüleştiyse ilk şüpheli budur. **Çözüm:** Boruları söküp temizleyin, bacayı baca temizleyicisine kontrol ettirin. Adımlar [soba borusu nasıl takılır ve temizlenir](/soba-borusu-nasil-takilir-ve-temizlenir/) yazısında.
+
+Bizde de çözüm hep aynıydı: önce borular, ardından baca olabildiğince iyi temizlenir, soba öyle kullanılırdı. Özellikle kışa girmeden boruları bahçede temizlerdik; böylece soba yandığında tütme gibi sorunlarla karşılaşmazdık.
 
 ### 3. Boru yanlış takılmış
 
@@ -79,6 +88,8 @@ Kelebek kapalı unutulmuşsa ya da alt kapak tamamen kısılmışsa soba hem çe
 ### 7. Yaş odun ve kalitesiz kömür
 
 Yaş odun düşük ısıyla yanar, baca yeterince ısınmaz ve bol duman çıkar. Kalitesiz kömür de fazla duman ve kurum üretir. Odunun en az bir yaz kurumuş olması, kömürün de belgeli ve satışına izin verilen türden olması çekişi doğrudan iyileştirir.
+
+Sobayı en iyi kuru odunun yaktığını görüyoruz. Ateşin hızla yayılması ve evin çabuk ısınması için mümkün olduğunca kuru odun kullanmaya önem veriyoruz.
 
 ## Soba neden poflar?
 
