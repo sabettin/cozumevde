@@ -6,7 +6,7 @@ description: >-
   aramalı ve sayacın donmaması için kutuya ne konur?
 category: bakim-onarim
 date: 2026-12-07T13:00
-updated: 2026-12-06
+updated: 2026-12-14
 draft: false
 durum: yayinda
 image: /images/su sayacı.jpg
@@ -38,6 +38,8 @@ faq:
 Su sayacı donduğunda evde hiç su gelmez ya da çok az gelir. Sayaç sağlamsa saç kurutma makinesi ya da sıcak havluyla yavaşça ısıtılarak çözülebilir. Ama sayaç kırılmış, çatlamış ya da su sızdırıyorsa kendiniz uğraşmayın; sayaç su idaresine aittir ve **185 ALO Su Arıza** hattı üzerinden bildirilmelidir.
 
 Bizim oturduğumuz apartmanda su sayaçları binanın içinde ve kapaklı bir bölmede olduğu için kış aylarında donma gibi sorunlar yaşamıyoruz. Ancak su sayacı dışarıda olan diğer insanlar, aşırı soğukların olduğu dönemlerde bu tarz problemlerle karşılaşabiliyor.
+
+Kendi köy evimizde ise su sayacı dışarıda olduğu için kış aylarında bu tarz sorunlarla karşılaşabiliyorduk. Bunun önüne geçmek için sayacın etrafını eski, kullanılmayan ama sıcak tutan malzemelerle çeviriyor ve sık sık kontrol ediyorduk. Böylece kış boyunca sayacın donmasının önüne geçmeye çalışıyorduk.
 
 ## Su sayacının donduğu nasıl anlaşılır?
 
@@ -72,6 +74,8 @@ Sayaç çözüldükten sonra vanayı yavaşça açın ve evde bir musluğu açar
 
 Su sayacı su idaresinin malıdır ama birçok idarede sayacın donmaya ve darbeye karşı korunması abonenin sorumluluğunda sayılır. Bu yüzden donan sayacın değişim bedeli çoğu zaman faturaya yansır. Uygulama şehirden şehre değişebilir; kendi su idarenizin (İSKİ, ASKİ, İZSU, BUSKİ vb.) abone hizmetleri yönetmeliğine ya da çağrı merkezine danışın.
 
+Şimdiye kadar donduğu için değiştirilen bir sayaç görmedim. Donan sayacın içi zarar görmemişse ısıtılarak çözülmesi beklenir, ardından kullanımda bir sorun çıkarıp çıkarmadığına bakılırdı. Sizin de başınıza böyle bir şey gelirse, sayaç sağlam görünüyorsa önce çözdürün ve düzgün çalışıp çalışmadığına bakın; ardından su aboneliğinizin bağlı olduğu idareye başvurmanızı tavsiye ederim.
+
 ## Su sayacının donmaması için ne yapılır?
 
 - **Kutuyu doldurun:** Strafor, köpük, eski battaniye ya da kuru talaşla sayacın çevresini doldurun.
@@ -80,6 +84,8 @@ Su sayacı su idaresinin malıdır ama birçok idarede sayacın donmaya ve darbe
 - **Açıktaki boruları yalıtın:** Sayaca giren ve çıkan borulara köpük boru yalıtımı geçirin.
 - **Çok soğuk gecelerde musluğu ince akıtın:** Hareket eden su daha geç donar.
 - **Evden uzun süre ayrılacaksanız:** Sayaçtan sonraki vanayı kapatıp ev tesisatındaki suyu boşaltın.
+
+Sayacı kışın donmalardan koruyacak malzemelerin başında çuvallar ve kalın örtüler geliyor. Bu malzemeler sayaca iyice sarıldığında sayaç donma riskinden büyük ölçüde korunabilir.
 
 
 ## İlgili yazılar
