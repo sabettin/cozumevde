@@ -8,7 +8,9 @@ category: temizlik
 date: '2026-12-14T14:35'
 draft: false
 durum: yayinda
-imageAlt: Klozet içindeki turuncu pas izinin limon tuzuyla temizlenmesi
+image: /images/temiz-beyaz-klozet.jpg
+imageAlt: Temizlenmiş beyaz klozet
+imageCredit: "Bodhi Peace / Wikimedia Commons (CC BY-SA 4.0)"
 imageType: stok
 shortAnswer: >-
   Klozetin suyunu azaltın, pas lekesine limon tuzu serpip birkaç damla sıcak
