@@ -6,11 +6,12 @@ description: >-
   esnetmek mümkün. Adım adım uygulama ve gerçekçi beklentiler.
 category: temizlik
 date: '2026-12-04T18:00'
-updated: 2026-11-30
+updated: 2026-12-14
 draft: false
 durum: yayinda
-image: /images/pexels-arina-krasnikova-5710046.jpg
-imageType: stok
+image: /images/sweatshirt-beyaz-kendi.jpg
+imageAlt: Yatak üzerine serilmiş, yanları gri şeritli beyaz bir sweatshirtin gövde kısmı
+imageType: kendi
 featured: false
 popular: false
 faq:
@@ -28,9 +29,14 @@ faq:
       tekrarlayabilirsiniz. Her denemede lifler biraz daha gevşer. Ancak birkaç
       denemeden sonra ölçüler değişmiyorsa keçeleşme kalıcı hâle gelmiş
       demektir.
-imageCredit: "Arina Krasnikova / Pexels"
 ---
 Yanlış sıcaklıkta yıkanan bir kazak birkaç beden küçülebilir. İyi haber şu ki, liflerin tamamen keçeleşmediği durumlarda kazağı kısmen geri esnetmek mümkündür. Bu yöntem özellikle yün ve kaşmir gibi hayvansal liflerde işe yarar.
+
+Bu, hepimizin olduğu gibi benim de başıma pek çok kez gelen bir durum. Çamaşır makinesinde yanlış derece seçimi, kazakların ve tişörtlerin çekmesinin başlıca nedeni olarak karşımıza çıkıyor.
+
+![Askıya asılı siyah bir sweatshirt](/images/sweatshirt-siyah-kendi.jpg)
+
+*Evimizdeki sweatshirtlerden biri. Kazak gibi sweatshirt ve tişörtler de yanlış derecede yıkanınca çekebiliyor. (Fotoğraf: Çözüm Evde)*
 
 ## Gerekenler
 
@@ -54,10 +60,6 @@ Yanlış sıcaklıkta yıkanan bir kazak birkaç beden küçülebilir. İyi habe
 
 Bu yöntem genellikle kazağı bir miktar geri kazandırır; ancak tamamen eski haline döneceğinin garantisi yoktur. Ağır keçeleşmiş, sertleşmiş kazaklarda başarı düşüktür. Pamuk ve sentetik karışımlarda sonuç farklı olabilir.
 
-## Tekrar çekmesini önlemek
-
-Kazağı yün programında, soğuk suda yıkayın ve düz kurutun. Kurutma makinesi ve sıcak su yünün en büyük düşmanlarıdır.
-
 ## Neden çeker?
 
 Yün ve kaşmir gibi hayvansal liflerin yüzeyinde mikroskobik pullar bulunur. Sıcak su, sürtünme ve deterjan bu pulların açılmasına ve birbirine kenetlenmesine yol açar. Lifler birbirine sıkıca tutunduğunda kumaş küçülür ve sertleşir. Saç kremi bu pulları kaygan hâle getirerek liflerin bir miktar birbirinden ayrılmasına yardım eder; bu yüzden yöntem tam keçeleşmemiş kazaklarda işe yarar.
@@ -74,6 +76,8 @@ Kazağın çektiğini fark ettiğiniz anda, kurumadan önce bu işlemi denemek e
 - Kurutma sırasında kazağı ara sıra çevirin ki her iki yüzü de eşit kurusun.
 
 ## Kazak kurtarılamazsa
+
+Kazak hâlâ kullanılabilir durumdaysa kesinlikle atmıyorum, bir başkasına veriyorum. Böylece kazak kullanılmaya devam ediyor, boş yere çöpe gitmemiş oluyor. Kullanılamayacak kadar kötü duruma geldiyse minder yüzü, bez gibi şeylerde kullanmaya çalışıyorum.
 
 Tamamen keçeleşmiş bir kazak giyilemeyecek kadar küçüldüyse farklı amaçlarla kullanılabilir. Keçeleşmiş yün kalın ve dayanıklı bir kumaş hâline gelir; minder kılıfı, bardak altlığı, sıcak tencere tutacağı ya da kedi köpek yatağı yapmak için idealdir. Kesildiğinde kenarları sökülmez.
 
