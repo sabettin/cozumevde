@@ -96,4 +96,4 @@ Deri ve süet ayakkabılar nefes almaya ihtiyaç duyar ve nemli ortamda küflene
 
 Çocuklar ayakkabı numarasını hızla büyüttüğü için ayakkabılıkta küçülen ayakkabılar birikir. Her mevsim başında çocuk ayakkabılarını deneyip küçülenleri ayırmak, ayakkabılıkta gereksiz yer kaplamalarını önler. Küçülen ama sağlam ayakkabıları bağışlamak ya da küçük kardeşe saklamak iyi bir seçenektir.
 
-Dolap düzenini evin diğer bölümlerine de taşımak isterseniz [kıyafet nasıl katlanır](/kiyafet-nasil-katlanir-dolapta-yer-kaplamasin/) ve [banyo dolabı düzenleme](/banyo-dolabi-duzenleme/) yazılarımıza bakabilirsiniz.
+Dolap düzenini evin diğer bölümlerine de taşımak isterseniz kıyafet nasıl katlanır ve [banyo dolabı düzenleme](/banyo-dolabi-duzenleme/) yazılarımıza bakabilirsiniz.

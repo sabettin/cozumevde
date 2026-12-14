@@ -66,4 +66,4 @@ Sepette ya da haznede **pas** görüyorsanız kaplama zarar görmüş ve metal n
 - Yapışan kalıntıları sıcak su ve deterjanla 15-20 dakika bekleterek yumuşatın.
 - Sepeti tamamen kurulayıp öyle yerleştirin.
 
-Doğru temizlik adımları için [Air Fryer (Fritöz) Nasıl Temizlenir?](/air-fryer-fritoz-nasil-temizlenir/) yazımıza bakın. Benzer kaplamalı tavalar için [Teflon Tava Nasıl Temizlenir?](/teflon-tava-nasil-temizlenir/) ve [Granit Tava Nasıl Temizlenir?](/granit-tava-nasil-temizlenir/) yazıları da yol gösterir.
+Doğru temizlik adımları için [Air Fryer (Fritöz) Nasıl Temizlenir?](/air-fryer-fritoz-nasil-temizlenir/) yazımıza bakın. Benzer kaplamalı tavalar için Teflon Tava Nasıl Temizlenir? ve [Granit Tava Nasıl Temizlenir?](/granit-tava-nasil-temizlenir/) yazıları da yol gösterir.

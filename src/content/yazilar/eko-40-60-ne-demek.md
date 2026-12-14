@@ -79,6 +79,6 @@ Kısacası, zamanınız varsa Eko 40-60 daha tasarrufludur.
 
 ## Kışın ayrıca dikkat
 
-Kışın evde kurutulan çamaşırlar rutubeti artırır. Makinenin sıkma devrini kumaşın izin verdiği en yüksek değerde tutarak çamaşırları daha kuru çıkarın; hem kuruma süresi kısalır hem de evdeki nem azalır. Bkz. [Evde Çamaşır Kurutma](/evde-camasir-kurutma/)
+Kışın evde kurutulan çamaşırlar rutubeti artırır. Makinenin sıkma devrini kumaşın izin verdiği en yüksek değerde tutarak çamaşırları daha kuru çıkarın; hem kuruma süresi kısalır hem de evdeki nem azalır. Bkz. Evde Çamaşır Kurutma
 
 Elektrik faturanızın tamamı için [Evde Elektrik Faturasını Düşürmenin 15 Pratik Yolu](/evde-elektrik-faturasini-dusurmenin-15-pratik-yolu/) yazımıza göz atın.

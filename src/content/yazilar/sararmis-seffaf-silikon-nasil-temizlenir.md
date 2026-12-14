@@ -50,7 +50,7 @@ Silikonun bir bölümünü sabunlu süngerle sertçe silin:
 
 ## Kalıcı sararmada
 
-Silikonu yenilemek kalıcı tek çözümdür: eski silikonu sökün, yüzeyi temizleyip kurutun ve yeni silikon çekin. Söküm adımları: [silikon kalıntısı nasıl temizlenir](/silikon-kalintisi-nasil-temizlenir/).
+Silikonu yenilemek kalıcı tek çözümdür: eski silikonu sökün, yüzeyi temizleyip kurutun ve yeni silikon çekin. Söküm adımları: silikon kalıntısı nasıl temizlenir.
 
 > ✍️ [SENİN NOTUN: evindeki silikonlar ne durumda, kısa gözlem]
 

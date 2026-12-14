@@ -94,4 +94,4 @@ Ekmek kutusunda zamanla kırıntılar birikir ve bu kırıntılar küfün yayıl
 - **Ekmeği buzdolabında saklamak:** Bayatlama hızlanır.
 - **Küflü kısmı kesip kalanını yemek:** Küf görünmeyen kısımlara da yayılmış olabilir.
 
-Diğer yiyecekleri doğru saklamak için [buzdolabı düzeni](/buzdolabi-duzeni/) ve [bal neden kristalleşir](/bal-neden-kristallesir/) yazılarımıza bakabilirsiniz.
+Diğer yiyecekleri doğru saklamak için [buzdolabı düzeni](/buzdolabi-duzeni/) ve bal neden kristalleşir yazılarımıza bakabilirsiniz.

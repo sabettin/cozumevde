@@ -72,4 +72,4 @@ Kılavuzunuz hangi filtrenin yıkanabileceğini gösterir. Yıkanamaz filtreleri
 - İnce tozları (alçı, un, kül) şarjlı süpürgeyle çekmekten kaçının; filtreyi hızla tıkar.
 - Filtreyi yerine tam oturttuğunuzdan emin olun; yanlış takılan filtre de uyarı verdirebilir.
 
-Filtre temiz olduğu hâlde süpürge hâlâ çekmiyorsa tıkanıklık boruda ya da başlıkta olabilir: [Şarjlı Süpürge Çekmiyor, Pisliği Geri Bırakıyor](/sarjli-supurge-cekmiyor/). Evdeki toz için [Evdeki Tozu Azaltmanın 10 Etkili Yolu](/evdeki-tozu-azaltmanin-10-etkili-yolu/) yazımıza bakabilirsiniz.
+Filtre temiz olduğu hâlde süpürge hâlâ çekmiyorsa tıkanıklık boruda ya da başlıkta olabilir: [Şarjlı Süpürge Çekmiyor, Pisliği Geri Bırakıyor](/sarjli-supurge-cekmiyor/). Evdeki toz için Evdeki Tozu Azaltmanın 10 Etkili Yolu yazımıza bakabilirsiniz.

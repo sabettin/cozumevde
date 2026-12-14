@@ -87,4 +87,4 @@ Yünlü kazakları her zaman etiketteki en düşük sıcaklıkta yıkayın, yık
 
 Değerli ve sevdiğiniz kazaklar için riske girmek istemiyorsanız, yıkamayı kuru temizlemeciye bırakmak da her zaman güvenli bir seçenektir.
 
-Bir dahaki yıkamada aynı sorunu yaşamamak için [çamaşır etiketindeki simgeler](/camasir-etiketindeki-simgeler-ne-anlama-geliyor/) yazımızdan yıkama sıcaklığını kontrol edin; kazakları dolapta uzatmadan saklamak için [kıyafet nasıl katlanır](/kiyafet-nasil-katlanir-dolapta-yer-kaplamasin/) yazımıza bakın.
+Bir dahaki yıkamada aynı sorunu yaşamamak için [çamaşır etiketindeki simgeler](/camasir-etiketindeki-simgeler-ne-anlama-geliyor/) yazımızdan yıkama sıcaklığını kontrol edin; kazakları dolapta uzatmadan saklamak için kıyafet nasıl katlanır yazımıza bakın.

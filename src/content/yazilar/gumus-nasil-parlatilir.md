@@ -86,4 +86,4 @@ Az kararmış parçalarda 2 ölçü karbonatı 1 ölçü suyla karıştırın. Y
 
 Gümüş sofra takımlarını yıkadıktan hemen sonra kurulayın; suyla bekletmek leke bırakır. Yumurta, mayonez ve hardal gibi kükürtlü yiyeceklerle uzun süre temasta kalmasın. Bulaşık makinesine girip giremeyeceğini üreticinin talimatından kontrol edin.
 
-Karbonatın evdeki diğer kullanımları için [Karbonatın Evde 12 Pratik Kullanımı](/karbonatin-evde-12-pratik-kullanimi/) ve muslukları parlatmak için [Musluk ve Bataryalar Nasıl Parlatılır?](/musluk-ve-bataryalar-nasil-parlatilir/) yazılarımıza göz atabilirsiniz.
+Karbonatın evdeki diğer kullanımları için Karbonatın Evde 12 Pratik Kullanımı ve muslukları parlatmak için [Musluk ve Bataryalar Nasıl Parlatılır?](/musluk-ve-bataryalar-nasil-parlatilir/) yazılarımıza göz atabilirsiniz.

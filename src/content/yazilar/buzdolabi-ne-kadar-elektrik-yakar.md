@@ -55,7 +55,7 @@ Buzdolabının içinde ya da kapağında bulunan enerji etiketinde **yıllık en
 - Aylık: 240 ÷ 12 = **20 kWh**
 - Maliyet: 20 × 3,24 = yaklaşık **65 TL/ay**
 
-Elektrik fiyatı: Nisan 2026 tarifesiyle 100 kWh'lik mesken faturası 323,8 TL olarak açıklandı (yaklaşık 3,24 TL/kWh). Etiketi okumanın ayrıntıları için [Enerji Etiketi Nasıl Okunur?](/enerji-etiketi-nasil-okunur/) Toplam faturanızı hesaplamak için [Elektrik Faturası Nasıl Hesaplanır?](/elektrik-faturasi-nasil-hesaplanir/) yazımıza göz atabilirsiniz.
+Elektrik fiyatı: Nisan 2026 tarifesiyle 100 kWh'lik mesken faturası 323,8 TL olarak açıklandı (yaklaşık 3,24 TL/kWh). Etiketi okumanın ayrıntıları için Enerji Etiketi Nasıl Okunur? Toplam faturanızı hesaplamak için [Elektrik Faturası Nasıl Hesaplanır?](/elektrik-faturasi-nasil-hesaplanir/) yazımıza göz atabilirsiniz.
 
 **Etiket yoksa:** Buzdolabını prize takılan bir enerji ölçere bağlayın ve en az 24-48 saat bekleyin. Motor aralıklı çalıştığı için kısa ölçüm yanıltır. Ölçtüğünüz günlük değeri 30 ile çarparak aylık tüketimi bulursunuz.
 

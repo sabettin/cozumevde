@@ -77,7 +77,7 @@ Sirkeyle çıkmayan, bardağın yüzeyine işlemiş süt beyazı matlık ya da g
 
 ## Bulaşıklardaki lekeleri hemen temizlemek için
 
-Kireç lekeli bardakları ılık suya yarım su bardağı sirke eklenmiş bir kapta 15-20 dakika bekletin, sonra durulayıp kurulayın. Sirkenin evdeki diğer kullanımları ve sınırları için [Sirke ile Temizlik](/sirke-ile-temizlik/) yazımıza bakın.
+Kireç lekeli bardakları ılık suya yarım su bardağı sirke eklenmiş bir kapta 15-20 dakika bekletin, sonra durulayıp kurulayın. Sirkenin evdeki diğer kullanımları ve sınırları için Sirke ile Temizlik yazımıza bakın.
 
 ## Makinenin kendisi de kireçlenir
 

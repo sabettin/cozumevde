@@ -13,7 +13,6 @@ export const POPULER: string[] = [
   '/bulasik-makinesi-mi-elde-yikama-mi/',
   '/kombi-kac-derecede-calistirilmali/',
   '/dogalgaz-limitleri/mugla/',
-  '/kiyafet-nasil-katlanir-dolapta-yer-kaplamasin/',
   '/kombi-calisiyor-ama-petekler-isinmiyor/',
   '/ceken-kazak-eski-haline-getirilebilir-mi/',
   '/dogalgaz-limitleri/aydin/',

@@ -93,4 +93,4 @@ Kaz tüyü ve kuş tüyü yorganlar da sıkıştırılmayı sevmez. Geniş, nefe
 - Bodrum, kiler gibi rutubetli yerlerde saklamak
 - Yorganı yıllarca hiç havalandırmamak
 
-Mevsimlik eşyaların tümü için [Mevsimlik Kıyafetler Nasıl Saklanır?](/mevsimlik-kiyafetler-nasil-saklanir/) ve dolapta yer kazanmak için [Küçük Evde Depolama Alanı Yaratmanın 10 Yolu](/kucuk-evde-depolama-alani-yaratmanin-10-yolu/) yazılarımız işinize yarayabilir.
+Mevsimlik eşyaların tümü için [Mevsimlik Kıyafetler Nasıl Saklanır?](/mevsimlik-kiyafetler-nasil-saklanir/) ve dolapta yer kazanmak için Küçük Evde Depolama Alanı Yaratmanın 10 Yolu yazılarımız işinize yarayabilir.

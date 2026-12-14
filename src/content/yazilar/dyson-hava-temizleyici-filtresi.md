@@ -58,4 +58,4 @@ Gövdeyi ve hava giriş deliklerini kuru, yumuşak bir bezle ya da süpürgenin 
 
 > ✍️ [SENİN NOTUN: evde hava temizleyici kullanıyorsan kısa gözlem]
 
-Evdeki tozu azaltmak için: [evdeki tozu azaltmanın 10 etkili yolu](/evdeki-tozu-azaltmanin-10-etkili-yolu/) ve [ev tozu akarları ve alerji](/ev-tozu-akarlari-ve-alerji/).
+Evdeki tozu azaltmak için: evdeki tozu azaltmanın 10 etkili yolu ve ev tozu akarları ve alerji.

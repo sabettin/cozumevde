@@ -74,4 +74,4 @@ Fiyatlar il, kademe ve döneme göre değişir. Kendi hesabınız için faturala
 - Gün içinde en çok kullanılan odayı ılık günlerde klimayla 1-2 derece ısıtın.
 - Doğalgaz tüketiminizi [ilinizin aylık limitinin](/dogalgaz-limitleri/) altında tutmayı hedefleyin: [Doğalgaz Kademe Sınırını Aşmamak İçin Ne Yapmalı?](/dogalgaz-kademe-sinirini-asmamak-icin-ne-yapmali/)
 
-Klimanın ısıtmada ne kadar elektrik harcadığını hesaplamak için [Klima ile Isınma Faturaya Ne Kadar Yansır?](/klima-ile-isinma-faturaya-ne-kadar-yansir/) yazımıza, verimli kullanım için [Klimayı Tasarruflu Kullanmanın Yolları](/klimayi-tasarruflu-kullanmanin-yollari/) yazımıza bakın.
+Klimanın ısıtmada ne kadar elektrik harcadığını hesaplamak için [Klima ile Isınma Faturaya Ne Kadar Yansır?](/klima-ile-isinma-faturaya-ne-kadar-yansir/) yazımıza, verimli kullanım için Klimayı Tasarruflu Kullanmanın Yolları yazımıza bakın.

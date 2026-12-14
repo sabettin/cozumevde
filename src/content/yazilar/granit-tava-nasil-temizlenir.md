@@ -92,4 +92,4 @@ Bu işlem üreticiye göre değişebilir; tavanın kutusundaki talimatı esas al
 - Tavaları üst üste koyarken araya bez ya da kâğıt havlu yerleştirin.
 - Yağ spreyleri yerine az miktarda sıvı yağ kullanın; spreyler yüzeyde yapışkan film bırakabilir.
 
-Benzer kaplamalı tavalar için [Teflon Tava Nasıl Temizlenir?](/teflon-tava-nasil-temizlenir/), farklı malzemeler için [Tencere Dibindeki Yanık Nasıl Çıkar? Malzemeye Göre Yöntem](/tencere-dibindeki-yanik-nasil-cikar-malzemeye-gore-yontem/) yazılarımıza bakabilirsiniz.
+Benzer kaplamalı tavalar için Teflon Tava Nasıl Temizlenir?, farklı malzemeler için [Tencere Dibindeki Yanık Nasıl Çıkar? Malzemeye Göre Yöntem](/tencere-dibindeki-yanik-nasil-cikar-malzemeye-gore-yontem/) yazılarımıza bakabilirsiniz.

@@ -78,4 +78,4 @@ Bu belirtiler motor, kayış, karbon fırça ya da elektronik kart arızasına i
 - Pompa filtresini birkaç ayda bir temizleyin.
 - Doğru deterjan miktarını kullanın: [Deterjan Dozu Nasıl Ayarlanır?](/deterjan-dozu-nasil-ayarlanir/)
 
-Islak çamaşırları evde kurutmanın püf noktaları için [Evde Çamaşır Kurutma](/evde-camasir-kurutma/) yazımıza bakın.
+Islak çamaşırları evde kurutmanın püf noktaları için Evde Çamaşır Kurutma yazımıza bakın.

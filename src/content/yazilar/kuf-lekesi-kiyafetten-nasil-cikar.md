@@ -76,4 +76,4 @@ Kıyafet küflendiyse sorun çoğu zaman dolaptadır:
 - Dolabı sık sık açıp havalandırın; nem alıcı kullanın.
 - Islak havlu ve spor kıyafetlerini sepette bekletmeyin.
 
-Dolaptaki koku ve nem için [Dolap İçi Rutubet ve Küf Kokusu Nasıl Gider?](/dolap-ici-rutubet-kokusu-nasil-gider/) ve evde kurutma için [Evde Çamaşır Kurutma](/evde-camasir-kurutma/) yazılarımız yardımcı olur.
+Dolaptaki koku ve nem için [Dolap İçi Rutubet ve Küf Kokusu Nasıl Gider?](/dolap-ici-rutubet-kokusu-nasil-gider/) ve evde kurutma için Evde Çamaşır Kurutma yazılarımız yardımcı olur.

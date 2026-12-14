@@ -62,7 +62,7 @@ Bu yöntemi yalnızca beyaz pamuklu gömleklerde kullanın. Oksijenli suyu çama
 
 - Beyaz pamuklu gömlekleri etiket izin veriyorsa 40-60 °C'de yıkayın.
 - Makineden çıkınca yakayı kontrol edin. Sararma kaldıysa **ütülemeyin**; ütü lekeyi kalıcı hâle getirir.
-- Lekeyi tamamen çıkardıktan sonra ütüleyin. Doğru ütüleme için [Gömlek Nasıl Ütülenir?](/gomlek-nasil-utulenir/) yazımıza bakabilirsiniz.
+- Lekeyi tamamen çıkardıktan sonra ütüleyin. Doğru ütüleme için Gömlek Nasıl Ütülenir? yazımıza bakabilirsiniz.
 
 ## Yaka sararmasını önlemek için
 

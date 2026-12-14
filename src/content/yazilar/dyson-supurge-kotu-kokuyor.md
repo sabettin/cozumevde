@@ -58,4 +58,4 @@ Süpürgeden gelen kötü koku, her açtığınızda evin havasına yayılır. D
 
 > ✍️ [SENİN NOTUN: evcil hayvanın varsa süpürge kokusuyla ilgili gözlemin]
 
-Evcil hayvan tüyü için: [evcil hayvan tüyü nasıl temizlenir](/evcil-hayvan-tuyu-nasil-temizlenir/). Kesik çalışma sorunu için: [Dyson süpürge kesik kesik çalışıyor](/dyson-supurge-kesik-kesik-calisiyor/).
+Evcil hayvan tüyü için: [evcil hayvan tüyü nasıl temizlenir](/evcil-hayvan-tuyu-nasil-temizlenir/). Kesik çalışma sorunu için: Dyson süpürge kesik kesik çalışıyor.

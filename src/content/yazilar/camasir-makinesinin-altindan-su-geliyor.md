@@ -84,4 +84,4 @@ Kaynak makinenin dışında bulunamıyorsa, su alttan ve ortadan geliyorsa ya da
 - Hortumları birkaç yılda bir kontrol edin ve değiştirin.
 - Makinenin altına kenarlı bir su toplama tepsisi koymak küçük sızıntıları erken fark etmenizi sağlar.
 
-Evden uzun süre ayrılmadan önce yapılacaklar için [Tatile Çıkmadan Önce Ev Kontrol Listesi](/tatile-cikmadan-once-ev-kontrol-listesi/) yazımıza bakın.
+Evden uzun süre ayrılmadan önce yapılacaklar için Tatile Çıkmadan Önce Ev Kontrol Listesi yazımıza bakın.

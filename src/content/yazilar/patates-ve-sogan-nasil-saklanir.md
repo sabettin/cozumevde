@@ -100,4 +100,4 @@ Yumuşamış, sulanmış, küflü ya da keskin ve ekşi kokan soğanı atın. D�
 | Kuru soğan (kuru, havadar) | 1-2 ay |
 | Kesilmiş soğan (buzdolabı, kapalı kap) | 3-5 gün |
 
-Süreler ürünün tazeliğine ve ortama göre değişir. Hangi sebzelerin buzdolabına girmemesi gerektiğini [Hangi Sebze ve Meyveler Buzdolabına Konmaz?](/hangi-sebze-ve-meyveler-buzdolabina-konmaz/) yazımızda, sarımsak için de [Sarımsak Nasıl Saklanır?](/sarimsak-nasil-saklanir/) yazımızda bulabilirsiniz. Kuru gıda düzeni için [Kiler ve Kuru Gıda Dolabı Düzeni](/kiler-ve-kuru-gida-dolabi-duzeni/) yazısı da işinize yarar.
+Süreler ürünün tazeliğine ve ortama göre değişir. Hangi sebzelerin buzdolabına girmemesi gerektiğini [Hangi Sebze ve Meyveler Buzdolabına Konmaz?](/hangi-sebze-ve-meyveler-buzdolabina-konmaz/) yazımızda, sarımsak için de Sarımsak Nasıl Saklanır? yazımızda bulabilirsiniz. Kuru gıda düzeni için Kiler ve Kuru Gıda Dolabı Düzeni yazısı da işinize yarar.

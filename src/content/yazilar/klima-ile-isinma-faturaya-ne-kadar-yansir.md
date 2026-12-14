@@ -77,4 +77,4 @@ Aylık tüketiminiz günde ortalama 8 kWh'i, yani ayda yaklaşık 240 kWh'i aşa
 
 ## Klima mı doğalgaz mı?
 
-Tek odayı ılık havada ısıtmak için inverter klima, doğalgazla yakın maliyetli olabilir. Ayrıntılı karşılaştırma için [Klima mı Doğalgaz mı? Isınmada Hangisi Daha Ucuz?](/klima-mi-dogalgaz-mi-hangisi-ucuz/) yazımıza bakın. Yaz kullanımı için [Klimayı Tasarruflu Kullanmanın Yolları](/klimayi-tasarruflu-kullanmanin-yollari/) yazımız işinize yarar.
+Tek odayı ılık havada ısıtmak için inverter klima, doğalgazla yakın maliyetli olabilir. Ayrıntılı karşılaştırma için [Klima mı Doğalgaz mı? Isınmada Hangisi Daha Ucuz?](/klima-mi-dogalgaz-mi-hangisi-ucuz/) yazımıza bakın. Yaz kullanımı için Klimayı Tasarruflu Kullanmanın Yolları yazımız işinize yarar.
