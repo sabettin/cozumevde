@@ -1,50 +1,53 @@
 ---
-title: "Pelet Soba Neden Isıtmaz? Evi Isıtmayan Sobanın Sebepleri ve Çözümü"
+title: Pelet Soba Neden Isıtmaz? Evi Isıtmayan Sobanın Sebepleri ve Çözümü
 slug: pelet-soba-neden-isitmaz
 description: >-
   Pelet soba yanıyor ama ısıtmıyorsa sebep soba gücü, düşük kademe, kirli
   eşanjör, ortam fanı ya da kalitesiz pelet olabilir. Pelet soba evi ısıtır mı,
   sorunu nasıl çözersiniz?
-seoTitle: "Pelet Soba Neden Isıtmaz? 7 Sebep ve Çözümü"
+seoTitle: Pelet Soba Neden Isıtmaz? 7 Sebep ve Çözümü
 seoDescription: >-
   Pelet soba yanıyor ama odayı ısıtmıyorsa çoğu zaman eşanjör kirlidir, soba
   odaya küçük gelir ya da düşük kademede çalışır. Kontrol listesi ve çözümler.
 category: bakim-onarim
-date: "2026-12-14T18:00"
-draft: true
+date: 2026-12-14T18:00
+updated: 2026-12-14
+draft: false
 durum: taslak
-imageType: stok
 image: /images/pelet-soba-neden-isitmaz.jpg
-imageAlt: "Siyah gövdeli pelet soba"
-imageCredit: "Hustvedt / Wikimedia Commons (CC BY-SA 3.0)"
+imageAlt: Siyah gövdeli pelet soba
+imageType: stok
+imageCredit: Hustvedt / Wikimedia Commons (CC BY-SA 3.0)
 shortAnswer: >-
-  Pelet soba yanıyor ama ısıtmıyorsa en sık sebepler kirlenmiş eşanjör
-  (ısıyı odaya veren borular), odaya göre gücü düşük soba, termostatın sobayı
-  düşük kademede tutması, çalışmayan ya da yavaş çalışan ortam fanı ve nemli
-  pelettir. Eşanjör temizliği ve doğru kademe ayarı çoğu zaman sorunu çözer;
-  soba odaya küçükse tek başına yeterli ısıyı veremez.
+  Pelet soba yanıyor ama ısıtmıyorsa en sık sebepler kirlenmiş eşanjör (ısıyı
+  odaya veren borular), odaya göre gücü düşük soba, termostatın sobayı düşük
+  kademede tutması, çalışmayan ya da yavaş çalışan ortam fanı ve nemli pelettir.
+  Eşanjör temizliği ve doğru kademe ayarı çoğu zaman sorunu çözer; soba odaya
+  küçükse tek başına yeterli ısıyı veremez.
+featured: true
+popular: true
 faq:
   - q: Pelet soba evi ısıtır mı?
     a: >-
       Doğru güçte seçilmiş bir pelet sobası bulunduğu salonu ve ona açılan
       odaları rahatça ısıtır. Kapıları kapalı, koridorla ayrılmış odaları ise
-      tek bir soba ısıtamaz; bunun için kaloriferli (su ceketli) pelet sobası
-      ya da pelet kazanı gerekir.
+      tek bir soba ısıtamaz; bunun için kaloriferli (su ceketli) pelet sobası ya
+      da pelet kazanı gerekir.
   - q: Pelet soba neden geç ısıtır?
     a: >-
-      Pelet sobası sıcak havayı fanla odaya verir ve odayı ısıtması döküm
-      odun sobasından daha hızlıdır. Geç ısıtıyorsa soba düşük kademede
-      çalışıyor, eşanjör kirli ya da oda sobanın kapasitesine göre büyük
-      olabilir.
+      Pelet sobası sıcak havayı fanla odaya verir ve odayı ısıtması döküm odun
+      sobasından daha hızlıdır. Geç ısıtıyorsa soba düşük kademede çalışıyor,
+      eşanjör kirli ya da oda sobanın kapasitesine göre büyük olabilir.
   - q: Pelet soba kaç kademede yakılmalı?
     a: >-
       Odayı ısıtırken orta ya da yüksek kademe, oda ısındıktan sonra düşük
-      kademe en verimli kullanımdır. Termostatlı sobalar bunu kendileri
-      ayarlar.
+      kademe en verimli kullanımdır. Termostatlı sobalar bunu kendileri ayarlar.
 ---
 Soba yanıyor, pelet bitiyor ama oda bir türlü ısınmıyor. Bu durumda insan önce sobayı suçluyor, oysa sebep çoğu zaman sobanın kendisi değil; kirlenmiş bir parça, yanlış bir ayar ya da odaya küçük gelen bir güç.
 
-<!-- KENDİ CÜMLEN: Sobanın odayı ısıtmadığı bir dönem yaşadıysan sebebini ve çözümünü 1-2 cümleyle ekle. -->
+Pelet sobada olmasa da diğer sobalarda başımıza gelen bir durumda hem kendimiz hem de çevremizden, kaliteli yakıt seçilmediğinde ne kadar yakılırsa yakılsın istenilen sıcaklık düzeyine bir türlü ulaşmıyordu.
+
+Bundan dolayı pelet soba veya diğer eski sobaları kullanırken kaliteli yakıt kullanımına önem vermek gerekiyor.
 
 ## Pelet sobanın ısıtmamasının 7 sebebi
 
