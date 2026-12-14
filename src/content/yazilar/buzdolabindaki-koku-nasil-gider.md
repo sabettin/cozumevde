@@ -119,4 +119,6 @@ Bu kabı temizlemeden önce buzdolabının fişini mutlaka çekin. Kap çoğu mo
 - Haftada bir rafları gözden geçirip eski yiyecekleri ayıklayın; birkaç ayda bir de [buzdolabı temizliği](/buzdolabi-temizligi/) rehberimizdeki kapsamlı temizliği yapın.
 - Buzdolabının sıcaklığını 4 derece ve altında tutun. Doğru ayar aynı zamanda elektrik tüketimini de etkiler; ayrıntılar için [buzdolabının elektrik tüketimini azaltmanın yolları](/buzdolabinin-elektrik-tuketimini-azaltmanin-yollari/) yazımıza bakabilirsiniz.
 
+Ben mümkün olduğunca hem evde hem de iş yerinde dolapta çabuk bozulacak yiyecek bırakmamaya çalışıyorum; koku yayabilecek yiyecekleri en kısa sürede dolaptan çıkarıyorum.
+
 > **İpucu:** Buzdolabını aşırı doldurmayın. Hava sirkülasyonu zayıflayınca hem soğutma bozulur hem de kokular birbirine geçer. Dolu ve sık açılan bir buzdolabının ne kadar enerji harcadığını merak ediyorsanız [buzdolabı ne kadar elektrik yakar](/buzdolabi-ne-kadar-elektrik-yakar/) yazımızı okuyabilirsiniz.
