@@ -6,7 +6,7 @@ description: >-
   kombi nasıl çözülür ve garantiye girer mi? Kış için kontrol listesi.
 category: bakim-onarim
 date: 2026-12-07T15:00
-updated: 2026-12-06
+updated: 2026-12-14
 draft: false
 durum: yayinda
 image: /images/1petek.jpg
@@ -39,6 +39,8 @@ Kombinin donmaması için en önemli kural, kombinin elektriğini ve gazını ke
 
 Kombinin pek çok evde iç tarafta olduğunu gördüm. Bu durum hem kombiye ev sahibinin hızlı bir şekilde ulaşması ve kombinin sağlığı açısından oldukça önemli bir nokta olarak karşımıza çıkıyor.
 
+Hem bizim hem de komşularımızın kombileri mutfağın cam balkon bölümünde yer alıyor. Evin iç tarafında kaldığı ve soğuk havayla doğrudan teması olmadığı için donma riski pek bulunmuyor. Şimdiye kadar çevremizden ve komşularımızdan kombisinin donduğuna dair bir şey duymadık. Bunda kışların sadece küçük bir bölümünün aşırı soğuk, geri kalanının ise kabul edilebilir soğuklukta geçmesinin de payı büyük.
+
 ## Kombi neden donar?
 
 - Kombi kapalı konuma alınmış ya da sigortası indirilmiş
@@ -53,9 +55,15 @@ Kombinin pek çok evde iç tarafta olduğunu gördüm. Bu durum hem kombiye ev s
 
 Gece ya da evden çıkarken kombiyi kapatmak yerine düşük sıcaklıkta bırakın. Uzun süre evde olmayacaksanız kombiyi "kış" ya da "bekleme" konumunda bırakmak donma korumasını açık tutar.
 
+Biz kış döneminde evden ayrılacaksak kombiyi asla kapatmıyoruz; sadece derecesini düşürüyoruz ve kombi bu şekilde çalışmaya devam ediyor. Geceleri de kombiyi kapatmıyor, termostat yardımıyla sıcaklığı uygun bir dereceye getiriyoruz.
+
 ### 2. Basıncı kontrol edin
 
 Kombi soğukken basınç 1-1,5 bar arasında olmalı. Basınç çok düşükse kombi arıza verip kendini kapatabilir, bu da donma korumasını devre dışı bırakır.
+
+![Kombinin basınç göstergesi, çalışırken yaklaşık 1,7 bar](/images/kombi-basinc-gostergesi-kendi.jpg)
+
+*Kullandığımız kombinin çalışırken basınç göstergesi. Çalışma sırasında basıncın bir miktar yükselmesi normaldir; kombi soğukken 1-1,5 bar aralığında olmalıdır. (Fotoğraf: Çözüm Evde)*
 
 ### 3. Altındaki boruları yalıtın
 
@@ -96,6 +104,8 @@ Sadece sıcak su gelmiyor ama petekler ısınıyorsa sorun kombide değil, evin 
 ## Kombi donması garantiye girer mi?
 
 Çoğu kombi üreticisi donmayı kullanım ya da ortam kaynaklı bir hasar sayar ve garanti kapsamı dışında tutar. Donma sonrası değişen eşanjör ve pompa gibi parçalar ciddi masraf çıkarabilir. Kesin bilgi için garanti belgesine ve servisinize danışın.
+
+Bakım ve temizlik dönemleri dışında kombiyi mümkün olduğunca kapatmamanızı tavsiye ederim. Soğumuş bir evi yeniden ısıtmak için kombi uzun süre yüksek güçte çalışır; bu yüzden kapatarak elde edilen tasarruf sanıldığı kadar büyük olmayabilir.
 
 ## İlgili kombi yazıları
 
