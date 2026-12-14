@@ -79,7 +79,7 @@ Bahçe musluğu, balkon musluğu gibi kışın kullanılmayan hatların ara vana
 
 Sayaç kutusu toprakta ya da dış cephedeyse içini köpük, eski battaniye veya strafor ile doldurun. Kutunun kapağının sıkı kapandığından emin olun.
 
-Apartman dairelerinde sayaçlar genelde binanın içinde olduğu için donma pek söz konusu olmaz. Köy evleri için aynı şeyi söylemek mümkün değil; dışarıda bulunan sayaçlar ve borular donmaya çok açıktır. Köyde biz kullanılmayan halı, yün ya da eski kıyafetlerle sayacı sarıyoruz; bu basit önlem donmanın önüne geçmede işe yarıyor.
+Apartman dairelerinde sayaçlar genelde binanın içinde olduğu için donma pek söz konusu olmaz. Köy evleri için aynı şeyi söylemek mümkün değil; dışarıda bulunan sayaçlar ve borular donmaya çok açıktır. Kullanılmayan halı, yün ya da eski kıyafetler sayacın etrafına sarılarak donmasının önüne geçilebilir.
 
 ### 7. Rüzgâr alan delikleri kapatın
 
