@@ -8,12 +8,12 @@ description: >-
 seoDescription: "Kombi kaç derece olmalı? Dış havaya göre petek suyu tablosu, oda oda ideal sıcaklık, sıcak su ayarı ve faturayı şişiren 6 hata."
 category: tasarruf
 date: 2026-12-06T15:00
-updated: 2026-12-05
+updated: 2026-12-14
 draft: false
 durum: yayinda
-image: /images/kombi.jpg
-imageAlt: Kombi panelinde petek suyu sıcaklığının ayarlanması
-imageType: stok
+image: /images/kombi-panel-kendi.jpg
+imageAlt: Duvara monte kombinin kontrol paneli ve alttaki su ve gaz bağlantıları
+imageType: kendi
 shortAnswer: >-
   Kombideki derece oda sıcaklığı değil, peteklere giden suyun sıcaklığıdır.
   Yoğuşmalı kombilerde ılıman havada 45 °C civarı, sıfırın altındaki günlerde
@@ -75,7 +75,7 @@ Oda sıcaklığını ise ancak **oda termostatıyla** ya da bir termometreyle ö
 | 0 ile -10 °C arası | 50-55 °C | 65-70 °C |
 | -10 °C'nin altı | 55-60 °C | 70 °C civarı |
 
-Tablodaki değerler başlangıç noktasıdır. Yalıtımı iyi, güney cepheli ve petekleri büyük evlerde alt değerler yeter. Yalıtımsız, kuzey cepheli ya da petekleri küçük evlerde üst değerler gerekebilir. Ayarı birden 10 derece değiştirmek yerine **5'er derece** değiştirip evin bir gün içindeki tepkisini izleyin. Kombinizin kılavuzundaki öneriler her zaman önceliklidir. Kombiyi aniden en yüksek seviyede almak evin için de ani bir ısı değişimi yaratmaz ancak gaz tüketimini ve dolayısıyla fatura tutarını artırır. 
+Tablodaki değerler başlangıç noktasıdır. Yalıtımı iyi, güney cepheli ve petekleri büyük evlerde alt değerler yeter. Yalıtımsız, kuzey cepheli ya da petekleri küçük evlerde üst değerler gerekebilir. Ayarı birden 10 derece değiştirmek yerine **5'er derece** değiştirip evin bir gün içindeki tepkisini izleyin. Kombinizin kılavuzundaki öneriler her zaman önceliklidir. Kombiyi aniden en yüksek seviyeye almak evin içinde ani bir ısı değişimi yaratmaz; ancak gaz tüketimini ve dolayısıyla fatura tutarını artırır.
 
 **Düğmesinde rakam olmayan kombilerde:** Ilıman havada düğmeyi orta konumun biraz altına, sıfırın altındaki günlerde ortanın biraz üstüne getirin. En yüksek konum çoğu evde gereksizdir.
 
@@ -111,6 +111,10 @@ Oda termostatı, ev istenen sıcaklığa ulaşınca kombiyi durdurur; düşünce
 
 **Termostatın yeri önemli:** Yerden yaklaşık 1,5 metre yükseklikte, petek, soba, mutfak ve doğrudan güneş almayan, cereyan yapmayan bir iç duvara konmalıdır. Peteğin yanına konan termostat oda ısınmadan "yeterli" sanıp kombiyi erken kapatır.
 
+Biz termostatı gündüzleri 22-23 derece civarında kullanıyoruz. Elbette evin konumu, güneş alıp almaması ve ilin sıcaklık durumu ısınmada büyük önem taşıyor; bu sıcaklık düzeyi bizim yaşadığımız il için yeterli oluyor. Geceleri birkaç derece daha kısıyoruz. Evden çıkarken, evde kimse kalmayacaksa kombi boş evde yüksek ısıda yanmasın diye termostatı 15-16 derece civarında tutmaya özen gösteriyoruz.
+
+Termostat fatura konusunda bize ciddi şekilde yardımcı oluyor. Oda yeterince sıcak olduğunda kombiyi çalıştırmıyor, sadece gerektiğinde çalıştırıyor. Böylece kombi gereksiz yere çalışmamış oluyor; bu da hem elektrik hem de doğalgaz faturasına katkı sağlıyor.
+
 Termostatı olan odadaki peteğin vanasını kısmayın; aksi halde o oda hiç ısınmaz ve kombi durmadan çalışır. Termostatın faydası için: [Oda Termostatı Tasarruf Ettirir mi?](/oda-termostati-tasarruf-ettirir-mi/)
 
 ## Oda termostatı yoksa nasıl ayarlanır?
@@ -129,6 +133,10 @@ Termostatı olan odadaki peteğin vanasını kısmayın; aksi halde o oda hiç �
 - **Peteklerin önünü kapatmak:** Kanepe, kalın perde ya da petek örtüsü ısının odaya yayılmasını engeller. Peteğin önünün mümkün mertebe açık olmasına dikkat edin.
 - **Petek havasını almamak:** Üstü soğuk kalan petek odayı yarım ısıtır. Bkz. [Petek Havası Nasıl Alınır?](/petek-havasi-nasil-alinir/)
 - **Yıllık bakımı atlamak:** Kirlenen eşanjör aynı konfor için daha fazla gaz harcatır. Bakımı ısıtma sezonu başlamadan yaptırmak kışın arızaları da önler.
+
+![Kombinin alt kısmındaki basınç göstergesi, ibre 2 bar civarında](/images/kombi-basinc-kendi.jpg)
+
+*Kombimizin alt kısmındaki basınç göstergesi; ibre yeşil bölgede, 2 bar civarında. Basıncın genellikle 1-2 bar arasında olması önerilir. (Fotoğraf: Çözüm Evde)*
 
 ## Kademeye dikkat
 
