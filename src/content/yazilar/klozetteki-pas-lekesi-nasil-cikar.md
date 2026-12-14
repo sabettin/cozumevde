@@ -5,10 +5,12 @@ description: >-
   Klozetteki turuncu ve kahverengi pas lekesi nasıl çıkar? Limon tuzu, sirke,
   karbonat ve ponza taşı yöntemleri; çamaşır suyunun pası neden kötüleştirdiği.
 category: temizlik
-date: 2026-12-02
-draft: true
-durum: taslak
-imageAlt: Klozet içindeki turuncu pas izinin limon tuzuyla temizlenmesi
+date: '2026-12-14T14:35'
+draft: false
+durum: yayinda
+image: /images/klozetteki-pas-lekesi-nasil-cikar.jpg
+imageAlt: Klozet su hattında biriken kahverengi pas ve kireç tabakası
+imageCredit: "Traumrune / Wikimedia Commons (CC BY-SA 3.0)"
 imageType: stok
 shortAnswer: >-
   Klozetin suyunu azaltın, pas lekesine limon tuzu serpip birkaç damla sıcak
@@ -67,6 +69,10 @@ Lekeye karbonat serpin, üzerine sirke dökün. Köpürme bitince 15 dakika bekl
 ## 4. Islak ponza taşı (inatçı izler)
 
 Asitle yumuşayan ama tamamen çıkmayan izleri **ıslak** ponza taşıyla hafifçe ovun. Taş ve yüzey sürekli ıslak kalmalıdır. Önce görünmeyen bir noktada deneyin; kuru kullanılan taş porseleni çizebilir.
+
+![Islak kullanılan gri ponza taşı](/images/ponza-tasi.jpg)
+
+*Görsel: Ambuj Saxena / Wikimedia Commons (CC BY 2.0)*
 
 > **Dikkat:** Çamaşır suyu pası çıkarmaz, aksine koyulaştırabilir. Asidik temizleyicilerle (limon tuzu, sirke, kireç sökücü) birleşince zehirli klor gazı çıkarır. Klozette çamaşır suyu varken asit kullanmayın; önce sifonu birkaç kez çekin. Bkz. [Çamaşır Suyu ile Asla Karıştırılmaması Gereken 5 Ürün](/camasir-suyu-ile-asla-karistirilmamasi-gereken-5-urun/).
 
