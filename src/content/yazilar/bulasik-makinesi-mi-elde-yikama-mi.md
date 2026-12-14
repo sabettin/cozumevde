@@ -48,7 +48,7 @@ Bulaşık makinesi aynı suyu döngüsel olarak tekrar tekrar püskürtür. Elde
 - Makineye uygun olmayan eşyalarda (ahşap, döküm, bazı bıçaklar, kristaller)
 - Leğen ya da tıkaçlı lavabo kullanılarak, akan su olmadan yıkandığında
 
-Bulaşık çok azsa ve bir süre daha fazla bulaşık çıkmayacaksa elde yıkamayı tercih ediyorum. Çünkü makine dolmayacağı için tabak, çatal gibi malzemelerin kirli şekilde beklemesini istemiyorum. Bıçakları ve ahşap malzemeleri de elde yıkıyorum; bunun dışında makineye sığdırabildiğim her şeyi makineye koyuyorum.
+Bulaşık çok azsa ve bir süre daha fazla bulaşık çıkmayacaksa elde yıkamayı tercih ediyorum. Çünkü makine dolmayacağı için tabak, çatal gibi malzemelerin kirli şekilde beklemesini istemiyorum. Bıçakları elde, ahşap malzemeleri de çoğunlukla elde yıkıyorum; bunun dışında makineye sığdırabildiğim her şeyi makineye koyuyorum.
 
 ## Makineyi verimli kullanmak
 
