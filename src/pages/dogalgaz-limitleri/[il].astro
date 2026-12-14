@@ -33,25 +33,8 @@ const dagDiger = DAGITIM_DIGER[i.slug];
 const edevlet = `https://www.turkiye.gov.tr/${i.slug}-dogal-gaz-sirketleri`;
 const ilin = ek(i.il, 'in');
 const tAlt = o.alt * TUKETICI_FIYAT.k1, tUst = o.ust * TUKETICI_FIYAT.k2;
-const baseTitle = `${i.il} Doğalgaz Limiti ve Kademeleri Aralık 2026 | Limiti Aştım mı? Hesapla`;
-const baseDesc = `${i.il} Aralık 2026 doğalgaz limiti ${tr(ara)} m³ (günde ${tr(gAra)} m³). Faturanızdaki m³'ü girin; kademeyi aşıp aşmadığınızı ve ne kadar fazla ödeyeceğinizi anında görün.`;
-// Search Console'da gösterimi yüksek, tıklaması düşük iller: aranan kalıba göre özel başlık/açıklama
-const OZEL: Record<string, { t: string; d: string }> = {
-  mersin: {
-    t: `Mersin Doğalgaz Kademeleri 2026: Aralık Limiti ${tr(ara)} m³ | Hesapla`,
-    d: `Mersin doğalgaz kademeleri: Aralık 2026 limiti ${tr(ara)} m³ (günde ${tr(gAra)} m³), Kasım ${tr(kas)} m³. Kademe-1 ve Kademe-2 fiyatları, ay ay tablo ve limiti aştınız mı hesaplama aracı.`,
-  },
-  mugla: {
-    t: `Muğla Doğalgaz Limiti ve Kademeleri: Aralık 2026 ${tr(ara)} m³`,
-    d: `Muğla doğalgaz limiti Aralık 2026'da ${tr(ara)} m³ (günde ${tr(gAra)} m³). Muğla doğalgaz kademeleri, Kademe-2 fiyatı, ay ay limit tablosu ve faturanızla limiti aşıp aşmadığınızı hesaplayın.`,
-  },
-  aydin: {
-    t: `Aydın Aralık Ayı Doğalgaz Limiti 2026: ${tr(ara)} m³ | Kademeler`,
-    d: `Aydın aralık ayı doğalgaz limiti ${tr(ara)} m³, günlük ${tr(gAra)} m³. Aydın doğalgaz kademeleri, Kasım ve Ocak limitleri, Kademe-2 fiyatı ve limiti aşıp aşmadığınızı gösteren hesaplama aracı.`,
-  },
-};
-const title = OZEL[i.slug]?.t ?? baseTitle;
-const desc = OZEL[i.slug]?.d ?? baseDesc;
+const title = `${i.il} Aralık Ayı Doğalgaz Limiti 2026: ${tr(ara)} m³`;
+const desc = `${i.il} aralık ayı doğalgaz limiti 2026: ${tr(ara)} m³, günde ortalama ${tr(gAra)} m³. Aşarsanız ayın tamamı Kademe-2'den faturalanır. Ocak limiti, hesaplama aracı ve örnek fatura burada.`;
 const faq = [
   { q: `${i.il} aralık ayı doğalgaz limiti kaç m³?`, a: `${i.il} için Aralık 2026 doğalgaz kademe limiti ${tr(ara)} Sm³, günlük limit ${tr(gAra)} Sm³. Bu miktarı aşmayan konutların Aralık tüketiminin tamamı Kademe-1 fiyatından faturalanır.` },
   { q: `${i.il} Kasım ayı doğalgaz limiti ne kadar?`, a: `${i.il} için Kasım 2026 limiti ${tr(kas)} Sm³ (günlük ${tr(gKas)} Sm³). BOTAŞ 30 Ekim 2026'da Kasım limitini ${tr(i.eski[0])} Sm³'ten ${tr(kas)} Sm³'e güncelledi.` },
@@ -71,10 +54,10 @@ const schema = [
   // 81 ilde aynı soru kalıbı tekrarlandığı için FAQPage şeması kaldırıldı; sorular sayfada görünmeye devam ediyor.
 ];
 ---
-<Base title={`${i.il} Aralık Ayı Doğalgaz Limiti ve Kademeleri 2026`} seoTitle={title} description={desc} image={`/og/dogalgaz/${i.slug}.png`} schema={schema}>
+<Base title={`${i.il} Aralık Ayı Doğalgaz Limiti 2026 Kaç m³?`} seoTitle={title} description={desc} image={`/og/dogalgaz/${i.slug}.png`} schema={schema}>
 <div class="dg">
 <nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href="/dogalgaz-limitleri/">Doğalgaz limitleri</a><span>›</span><span>{i.il}</span></nav>
-<h1>{i.il} Aralık Ayı Doğalgaz Limiti ve Kademeleri 2026</h1>
+<h1>{i.il} Aralık Ayı Doğalgaz Limiti 2026 Kaç m³?</h1>
 <p class="lead">{ilde} konutlar için doğalgaz kademe limiti (halk arasında doğalgaz kotası) Aralık 2026'da <strong>{tr(ara)} Sm³</strong>, Kasım 2026'da <strong>{tr(kas)} Sm³</strong>. Aşağıda 12 aylık tabloyu, günlük limitleri ve faturanızla limit hesaplamayı bulabilirsiniz.</p>
 <p class="meta">Son güncelleme: <time datetime={guncel.toISOString()}>{trDate(guncel)}</time> · Kaynak: BOTAŞ</p>
 
