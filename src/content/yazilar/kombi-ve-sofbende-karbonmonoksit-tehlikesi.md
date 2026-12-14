@@ -1,29 +1,46 @@
 ---
 title: Kombi ve Şofbende Karbonmonoksit Tehlikesi
 slug: kombi-ve-sofbende-karbonmonoksit-tehlikesi
-description: Kokusuz ve renksiz karbonmonoksit gazı her kış zehirlenmelere neden olur. Belirtiler, risk durumları, dedektör kullanımı ve alınması gereken önlemler.
+description: >-
+  Kokusuz ve renksiz karbonmonoksit gazı her kış zehirlenmelere neden olur.
+  Belirtiler, risk durumları, dedektör kullanımı ve alınması gereken önlemler.
 category: bakim-onarim
-date: "2026-12-14T15:00"
-draft: true
+date: 2026-12-14T15:00
+updated: 2026-12-14
+draft: false
 durum: taslak
-imageType: stok
 image: /images/kombi-ve-sofbende-karbonmonoksit-tehlikesi.jpg
 imageAlt: Duvara monte edilmiş karbonmonoksit dedektörü
-imageCredit: "Donald Trung Quoc Don / Wikimedia Commons (CC BY-SA 4.0)"
-featured: false
-popular: false
+imageType: stok
+imageCredit: Donald Trung Quoc Don / Wikimedia Commons (CC BY-SA 4.0)
+featured: true
+popular: true
 faq:
-- q: Gaz kaçağı ile karbonmonoksit aynı şey mi?
-  a: Hayır. Doğalgazın kendisine koku katılır ve kaçak fark edilebilir; karbonmonoksit ise kokusuzdur. Doğalgaz kokusu alırsanız elektrik düğmelerine dokunmadan ortamı havalandırın ve 187 Doğalgaz Acil hattını arayın.
-- q: Dedektör nereye takılır?
-  a: Cihazın bulunduğu alana ve yatak odalarına yakın, üreticinin önerdiği konuma takılmalıdır.
-- q: Karbonmonoksit dedektörü ne kadar süre dayanır?
-  a: Dedektörlerin sensörleri sınırlı bir ömre sahiptir ve genellikle birkaç yıl sonra değiştirilmesi gerekir. Cihazın üzerinde ya da kılavuzunda yazan kullanım ömrünü not edin ve pilini düzenli olarak kontrol edin.
-- q: Kombi odası kapısı kapalı tutulabilir mi?
-  a: Kombinin bulunduğu alanın havalandırması, cihazın tipine ve yerleşimine göre mevzuata uygun şekilde yapılmalıdır. Havalandırma menfezlerini kapatmayın ve emin değilseniz doğalgaz dağıtım şirketinizin ya da yetkili servisin önerisini alın.
+  - q: Gaz kaçağı ile karbonmonoksit aynı şey mi?
+    a: >-
+      Hayır. Doğalgazın kendisine koku katılır ve kaçak fark edilebilir;
+      karbonmonoksit ise kokusuzdur. Doğalgaz kokusu alırsanız elektrik
+      düğmelerine dokunmadan ortamı havalandırın ve 187 Doğalgaz Acil hattını
+      arayın.
+  - q: Dedektör nereye takılır?
+    a: >-
+      Cihazın bulunduğu alana ve yatak odalarına yakın, üreticinin önerdiği
+      konuma takılmalıdır.
+  - q: Karbonmonoksit dedektörü ne kadar süre dayanır?
+    a: >-
+      Dedektörlerin sensörleri sınırlı bir ömre sahiptir ve genellikle birkaç
+      yıl sonra değiştirilmesi gerekir. Cihazın üzerinde ya da kılavuzunda yazan
+      kullanım ömrünü not edin ve pilini düzenli olarak kontrol edin.
+  - q: Kombi odası kapısı kapalı tutulabilir mi?
+    a: >-
+      Kombinin bulunduğu alanın havalandırması, cihazın tipine ve yerleşimine
+      göre mevzuata uygun şekilde yapılmalıdır. Havalandırma menfezlerini
+      kapatmayın ve emin değilseniz doğalgaz dağıtım şirketinizin ya da yetkili
+      servisin önerisini alın.
 ---
-
 Karbonmonoksit, yakıtın tam yanmadığı durumlarda ortaya çıkan renksiz ve kokusuz bir gazdır. Fark edilmesi çok zordur ve özellikle kapalı ortamlarda hayati tehlike yaratır. Her kış soba, şofben ve hatalı kombilerden kaynaklanan zehirlenmeler yaşanmaktadır.
+
+Zehirlenmelerin ve oluşabilecek risklerin önüne geçilmesi açısından kullanılan ısınma aracının bakımlarının eksiksiz ve zamanında yapılması önem taşımaktadır.
 
 ## Riskli durumlar
 
