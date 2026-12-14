@@ -10,8 +10,9 @@ date: '2026-12-05T12:00'
 updated: 2026-12-14
 draft: false
 durum: yayinda
-image: /images/pexels-karola-g-5237888.jpg
-imageType: stok
+image: /images/bulasik-makinesi-sepet-kendi.jpg
+imageAlt: Bulaşık makinesinin üst ve alt sepetine yerleştirilmiş bardak, tava ve çatal kaşıklar
+imageType: kendi
 featured: true
 popular: true
 faq:
@@ -34,7 +35,6 @@ faq:
       Makineyi hemen çalıştırmayacaksanız ve bulaşıklar birkaç gün bekleyecekse,
       kısa ön durulama programı artıkların kurumasını ve kokuyu önler. Aynı gün
       çalıştıracaksanız gerek yoktur.
-imageCredit: "Karola G / Pexels"
 ---
 Düşüncelerin aksine yeni nesi bulaşık makineleri, tam dolu olarak çalıştırıldığında elde yıkamaya göre kat kat daha az su tüketimi yapmaktadır. 
 
@@ -60,6 +60,10 @@ Bulaşık çok azsa ve bir süre daha fazla bulaşık çıkmayacaksa elde yıkam
 
 Ben bulaşık makinesini haftada ortalama 3 kez çalıştırıyorum. Elbette bunda evin durumu belirleyici oluyor; ev kalabalık olduğunda ya da misafir geldiğinde günde 2 kez çalıştırdığım da oluyordu. Eko program yaklaşık 3 saatte yıkamayı tamamlıyor. Bu programı tercih etmemin asıl sebebi, hem su hem de elektrikten tasarruf ederek yıkama yapması. Çatal, kaşık gibi malzemelere acil ihtiyacım olduğunda ise hızlı programı seçiyorum; yıkama 55 dakika ile 1 saat arasında bitiyor.
 
+![Bulaşık makinesinin program düğmeleri: 70°, Eco 50°, 65° ve 45°](/images/bulasik-makinesi-program-kendi.jpg)
+
+*Makinemizin programları: yoğun 70°, Eco 50° ve iki kısa program (65° ve 45°). (Fotoğraf: Çözüm Evde)*
+
 Makinenin çıkaramayacağı türden bir kir varsa o parçayı önce elde yıkıyorum; böylece makinenin daha kolay yıkama yapmasını sağlıyorum.
 
 ## Doğru yerleştirme
@@ -73,6 +77,10 @@ Bulaşıkları üst üste bindirmeden, püskürtme kollarının dönmesini engel
 ## Makine almak mantıklı mı?
 
 Kalabalık ailelerde ve günde birçok öğün yemek pişirilen evlerde bulaşık makinesi hem tasarruf hem de zaman açısından avantaj sağlar. Tek ya da iki kişilik evlerde ise makinenin dolması günler sürebilir; bu durumda kompakt ya da yarım yük programı olan modeller ya da doğru yöntemle elde yıkama daha uygun olabilir. Makine alırken enerji etiketindeki su ve enerji tüketimini karşılaştırmak, uzun vadede doğru seçimi yapmanızı sağlar.
+
+![Bulaşık makinesinde zaman ayarı ve yarım yük düğmeleri](/images/bulasik-makinesi-yarim-yuk-kendi.jpg)
+
+*Makinemizde zaman ayarı, yarım yük (½) ve biberon simgeli ek seçenek düğmeleri bulunuyor. (Fotoğraf: Çözüm Evde)*
 
 ## Elde yıkamayı tasarruflu yapmak
 
