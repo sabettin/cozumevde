@@ -19,6 +19,16 @@ export const MARKETLER = {
 } as const;
 
 export const AFISLER: Afis[] = [
+  { market: 'bim', baslik: 'BİM 22 Aralık 2026 Salı aktüel afişi', bas: '2026-12-22', bit: '2026-12-28', gorsel: '/images/afis-bim-22-aralik-2026.jpg', yazi: '/bim-22-aralik-2026-aktuel-urunler/',
+    aciklama: "2026'nın Favorileri: Daphne pul çikolata, Simbat çiğ badem, Peripella fındık kreması, gofret, bisküvi, limonata ve maden suyu." },
+  { market: 'bim', baslik: 'BİM 23 Aralık 2026 Çarşamba eve teslim afişi', bas: '2026-12-23', bit: '2026-12-29', gorsel: '/images/afis-bim-23-aralik-2026.jpg', yazi: '/bim-23-aralik-2026-aktuel-urunler/',
+    aciklama: 'Eve teslim ürünler: Monster oyun bilgisayarları, Dijitsu 100 ve 85 inç QLED TV, Kumtel masaj koltuğu, mobilya ve BabyBjörn ana kucağı.' },
+  { market: 'a101', baslik: 'A101 12-18 Aralık 2026 10 TL ve Üzeri afişi', bas: '2026-12-12', bit: '2026-12-18', gorsel: '/images/afis-a101-10-tl-ve-uzeri-12-aralik-2026.jpg', yazi: '/a101-10-tl-ve-uzeri-12-aralik-2026-aktuel-urunler/',
+    aciklama: 'Torku ve Sütaş 1 kg tost peyniri, Bingo sıvı çamaşır deterjanı ve Bingo Soft yumuşatıcı indirimli fiyatları.' },
+  { market: 'a101', baslik: 'A101 10 Aralık 2026 Aldın Aldın Ekstra afişi', bas: '2026-12-10', bit: '2026-12-16', gorsel: '/images/afis-a101-aldin-aldin-ekstra-10-aralik-2026.jpg', yazi: '/a101-aldin-aldin-ekstra-10-aralik-2026-aktuel-urunler/',
+    aciklama: 'Yılbaşı çam ağaçları, LED ışıklı dekoratif ağaçlar, kardan adam ve geyik figürleri, çam ağacı süsleri.' },
+  { market: 'a101', baslik: 'A101 10 Aralık 2026 Pati afişi', bas: '2026-12-10', bit: '2026-12-16', gorsel: '/images/afis-a101-pati-10-aralik-2026.jpg', yazi: '/a101-pati-10-aralik-2026-aktuel-urunler/',
+    aciklama: "LaVital, Hill's ve Econature kedi-köpek mamaları, Schesir ödül mamaları, Lindocat kedi kumu ve kedi tuvaleti." },
   { market: 'bim', baslik: 'BİM 15 Aralık 2026 Salı aktüel afişi', bas: '2026-12-15', bit: '2026-12-21', gorsel: '/images/afis-bim-15-aralik-2026.jpg', yazi: '/bim-15-aralik-2026-aktuel-urunler/',
     aciklama: 'Haftanın önerileri: protein tozu ve protein bar çeşitleri, vitamin, kolajen ve sporcu takviyeleri.' },
   { market: 'bim', baslik: 'BİM 16 Aralık 2026 Çarşamba eve teslim afişi', bas: '2026-12-16', bit: '2026-12-22', gorsel: '/images/afis-bim-16-aralik-2026.jpg', yazi: '/bim-16-aralik-2026-aktuel-urunler/',
