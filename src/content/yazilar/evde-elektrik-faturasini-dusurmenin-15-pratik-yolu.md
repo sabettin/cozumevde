@@ -4,13 +4,12 @@ slug: evde-elektrik-faturasini-dusurmenin-15-pratik-yolu
 description: "Elektrik faturası nasıl düşürülür? En çok yakan cihazlar, beyaz eşya, klima, ısıtıcı ve termosifon ayarları, çok zamanlı tarife ve ani artışta yapılacaklar."
 category: tasarruf
 date: 2026-11-30
-updated: 2026-12-09
+updated: 2026-12-14
 draft: false
 durum: yayinda
-image: /images/evde-elektrik-faturasini-dusurmenin-15-pratik-yolu.webp
-imageAlt: "Elinde uzun bir fatura fişini tutup inceleyen kadın"
-imageType: stok
-imageCredit: "Karolina Grabowska / Pexels"
+image: /images/led-ampul-avize-kendi.jpg
+imageAlt: "Tavandaki avizede yanan LED ampul"
+imageType: kendi
 shortAnswer: >-
   Elektrik faturasını en çok ısıtma-soğutma cihazları, termosifon, kurutma
   makinesi, fırın ve buzdolabı belirler; tasarrufa bu cihazlardan başlayın.
@@ -51,6 +50,10 @@ Değerler yaklaşıktır; kendi cihazınızın gücü etiketinde ya da kullanım
 
 Makine, çalıştığı süre içinde enerjisinin en büyük kısmını suyu ısıtmak için kullanır. Az kirli çamaşırları 30-40 derecede yıkamak, enerji tasarrufu için etkili bir yöntemdir.
 
+![Çamaşır makinesinin sıcaklık ve sıkma seçim düğmeleri](/images/camasir-makinesi-sicaklik-kendi.jpg)
+
+*Makinemizde sıcaklık düğmesiyle 90, 60, 40 ve 30 derece ya da soğuk yıkama seçilebiliyor. (Fotoğraf: Çözüm Evde)*
+
 ### 2. Makineyi tam doldurun
 
 Yarım ya da daha az yüklenmiş bir makine, neredeyse tam yüklenmiş bir makine kadar enerji harcar. Aynısı bulaşık makinesi için de geçerlidir; elde yıkamayla karşılaştırması için [bulaşık makinesi mi, elde yıkama mı](/bulasik-makinesi-mi-elde-yikama-mi/) yazımıza bakın.
@@ -59,9 +62,17 @@ Yarım ya da daha az yüklenmiş bir makine, neredeyse tam yüklenmiş bir makin
 
 Bu programlar daha uzun sürse de daha az su ve enerji harcar.
 
+Bizde çamaşır makinesi haftada 4-5 kez çalışıyor; en sık kullandığımız beyaz eşyaların başında geliyor. Bu yüzden elektrik ve su tasarrufu yapabilmek için makineyi eko modunda kullanmaya çalışıyorum.
+
+![Çamaşır makinesinin program düğmesi, Pamuklu Eko programı işaretli](/images/camasir-makinesi-program-kendi.jpg)
+
+*Makinemizin program düğmesi; sağ üstte Pamuklu Eko programı yer alıyor. (Fotoğraf: Çözüm Evde)*
+
 ### 4. Kurutma makinesinin kullanımını azaltın
 
 Özellikle yaz aylarında çamaşırları açık havada kurutmaya çalışın. Kurutma makinesi kullanıyorsanız çamaşırı yüksek devirde sıkın ve filtreyi her kullanımda temizleyin.
+
+Havanın güzel olduğu günlerde, özellikle de yaz aylarında acil bir durum olmadıkça kıyafetleri kurutma makinesinde kurutmamaya çalışıyorum. Kurutma makinesini daha çok kış aylarında kullanıyorum.
 
 ### 5. Buzdolabının kapağını açık bırakmayın
 
@@ -85,6 +96,12 @@ Gündüz perdeleri açık tutmak ışık ihtiyacını azaltır, kışın da odan
 
 Hem enerji tasarrufu hem de israfın önlenmesi açısından kullanılmayan yerlerdeki ışıkların kapatılması önemlidir.
 
+İlk etapta evdeki tüm ışıkların LED ampul olmasına dikkat ediyorum ve kullanmadığım odalarda ışıkların yanmasına asla izin vermiyorum.
+
+![Duvardaki tekli ve ikili ışık anahtarları](/images/isik-anahtari-kendi.jpg)
+
+*Odadan çıkarken ışığı kapatmak, en kolay tasarruf alışkanlıklarından biri. (Fotoğraf: Çözüm Evde)*
+
 ## Bekleme Modu ve Şarj Cihazları
 
 ### 10. Bekleme modunu kapatın
@@ -94,6 +111,8 @@ Televizyon, oyun konsolu, bilgisayar ve modem gibi cihazlar [kapalıyken bile](/
 ### 11. Şarj cihazını prizde bırakmayın
 
 Şarjı dolan cihazları şarjdan çekin, şarj aletlerini de prizde bırakmayın.
+
+Ben de şarj aletlerini mümkün olduğunca prizde bırakmamaya çalışıyorum; her ne kadar çok küçük miktarda elektrik harcasalar da buna izin vermemeye dikkat ediyorum. Buzdolabı gibi zorunlu cihazlar dışında hiçbir cihazın fişini prizde bırakmıyorum. Bunlar küçük hareketler gibi görünse de hepsi bir araya geldiğinde faturaya önemli ölçüde katkı sağlıyor.
 
 ## Isıtma ve Soğutmada Tasarruf
 
@@ -138,6 +157,8 @@ Bu tarife, çamaşır makinesi, bulaşık makinesi ve termosifon gibi tüketimle
 Ayrıca yıllık tüketimi belirli bir limiti aşan meskenler, daha pahalı son kaynak tedarik tarifesinden fatura öder. EPDK, bu limiti 1 Ocak 2027'den itibaren meskenler için yıllık **3.000 kWh** olarak belirledi. Yıllık tüketiminizi faturanızdan ya da elektrik şirketinizin uygulamasından takip etmek, limite yaklaşıp yaklaşmadığınızı görmenizi sağlar.
 
 ## Fatura Aniden Arttıysa: Ne Zaman Elektrikçi Çağırmalı?
+
+Bizim elektrik faturalarımızda ciddi bir artış ya da keskin bir düşüş pek görülmüyor, çünkü her dönem çalıştırdığımız cihazlar aynı. Yalnızca kış aylarında kombinin sürekli çalışması da elektrik faturasına ekleniyor.
 
 Faturanız alışkanlığınız değişmediği hâlde yükseldiyse şu adımları izleyin:
 
