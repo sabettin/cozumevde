@@ -13,7 +13,7 @@ category: bakim-onarim
 date: 2026-12-14T18:00
 updated: 2026-12-14
 draft: false
-durum: taslak
+durum: yayinda
 image: /images/pelet-soba-neden-isitmaz.jpg
 imageAlt: Siyah gövdeli pelet soba
 imageType: stok
