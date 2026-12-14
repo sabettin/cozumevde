@@ -1,23 +1,26 @@
 ---
-title: "Klozetteki Pas Lekesi Nasıl Çıkar? Turuncu İzler İçin"
+title: Klozetteki Pas Lekesi Nasıl Çıkar? Turuncu İzler İçin
 slug: klozetteki-pas-lekesi-nasil-cikar
 description: >-
   Klozetteki turuncu ve kahverengi pas lekesi nasıl çıkar? Limon tuzu, sirke,
   karbonat ve ponza taşı yöntemleri; çamaşır suyunun pası neden kötüleştirdiği.
 category: temizlik
-date: '2026-12-14T14:35'
+date: 2026-12-14T14:35
+updated: 2026-12-14
 draft: false
 durum: yayinda
 image: /images/temiz-beyaz-klozet.jpg
 imageAlt: Temizlenmiş beyaz klozet
-imageCredit: "Bodhi Peace / Wikimedia Commons (CC BY-SA 4.0)"
 imageType: stok
+imageCredit: Bodhi Peace / Wikimedia Commons (CC BY-SA 4.0)
 shortAnswer: >-
-  Klozetin suyunu azaltın, pas lekesine limon tuzu serpip birkaç damla sıcak
-  su ekleyin ve 1-2 saat bekletip fırçalayın. Sirke de benzer şekilde
-  kullanılabilir. İnatçı izlerde ıslak ponza taşıyla hafifçe ovun. Çamaşır
-  suyu kullanmayın; pası koyulaştırabilir ve asitle birleşince zehirli gaz
-  açığa çıkarır.
+  Klozetin suyunu azaltın, pas lekesine limon tuzu serpip birkaç damla sıcak su
+  ekleyin ve 1-2 saat bekletip fırçalayın. Sirke de benzer şekilde
+  kullanılabilir. İnatçı izlerde ıslak ponza taşıyla hafifçe ovun. Çamaşır suyu
+  kullanmayın; pası koyulaştırabilir ve asitle birleşince zehirli gaz açığa
+  çıkarır.
+featured: true
+popular: true
 faq:
   - q: Klozette pas lekesi neden olur?
     a: >-
