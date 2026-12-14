@@ -9,8 +9,8 @@ date: '2026-12-04T18:00'
 updated: 2026-12-14
 draft: false
 durum: yayinda
-image: /images/sweatshirt-beyaz-kendi.jpg
-imageAlt: Yatak üzerine serilmiş, yanları gri şeritli beyaz bir sweatshirtin gövde kısmı
+image: /images/sweatshirt-siyah-yakin-kendi.jpg
+imageAlt: Yıkamadan sonra biraz çekmiş siyah sweatshirtin kumaşına yakından bakış
 imageType: kendi
 featured: false
 popular: false
@@ -36,7 +36,7 @@ Bu, hepimizin olduğu gibi benim de başıma pek çok kez gelen bir durum. Çama
 
 ![Askıya asılı siyah bir sweatshirt](/images/sweatshirt-siyah-kendi.jpg)
 
-*Evimizdeki sweatshirtlerden biri. Kazak gibi sweatshirt ve tişörtler de yanlış derecede yıkanınca çekebiliyor. (Fotoğraf: Çözüm Evde)*
+*Bu siyah sweatshirt biraz çekti ve artık dar geliyor. Kazak gibi sweatshirt ve tişörtler de yanlış derecede yıkanınca çekebiliyor. (Fotoğraf: Çözüm Evde)*
 
 ## Gerekenler
 
