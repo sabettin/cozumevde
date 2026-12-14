@@ -9,7 +9,7 @@ category: tasarruf
 date: 2026-12-14T12:00
 updated: 2026-12-02
 draft: false
-durum: taslak
+durum: yayinda
 image: /images/oda-termostati-tasarruf-ettirir-mi.jpg
 imageAlt: Duvara monte edilmiş kablosuz oda termostatı
 imageType: stok
