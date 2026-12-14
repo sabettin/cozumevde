@@ -10,6 +10,8 @@ date: "2026-12-14T12:00"
 updated: 2026-12-02
 draft: true
 durum: taslak
+image: /images/oda-termostati-tasarruf-ettirir-mi.jpg
+imageCredit: "Shixart1985 / Wikimedia Commons (CC BY 2.0)"
 imageAlt: Duvara monte edilmiş kablosuz oda termostatı
 imageType: stok
 shortAnswer: >-
@@ -49,6 +51,10 @@ Tasarruf oranı evin yalıtımına, alışkanlıklarınıza ve termostatsız dö
 | Kablosuz | Kablo çekmeden istenen odaya konur | Kombi ile salon arası uzak evler |
 | Programlanabilir | Gün ve saat bazlı farklı sıcaklıklar | Gün içinde evde olmayanlar |
 | Akıllı (Wi-Fi) | Telefondan kontrol, tüketim raporu | Uzaktan kontrol ve takip isteyenler |
+
+![Akıllı oda termostatı telefon uygulamasıyla birlikte ayarlanıyor](/images/akilli-oda-termostati-telefon.jpg)
+
+*Görsel: Shixart1985 / Wikimedia Commons (CC BY 2.0)*
 
 Bazı kombilerde **modülasyonlu (OpenTherm vb.)** termostatlar, kombinin gücünü açıp kapatmak yerine kademeli ayarlayarak daha verimli çalışmasını sağlayabilir. Kombinizin desteklediği protokolü kılavuzdan kontrol edin.
 

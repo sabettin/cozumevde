@@ -72,6 +72,10 @@ Pelet içindeki nemi buharlaştırmak için enerji harcanır; bu da odaya verile
 
 Delikleri tıkalı potada pelet havasız yanar, alev küçük kalır. Soba yanıyor gibi görünür ama verdiği ısı düşüktür. Potayı günde bir boşaltın.
 
+![Kül ve kurum birikmiş pelet soba yanma potası](/images/pelet-soba-yanma-haznesi-kul.jpg)
+
+*Görsel: Hustvedt / Wikimedia Commons (CC BY-SA 3.0)*
+
 ### 7. Ev ısıyı tutmuyor ya da sobanın yeri yanlış
 
 Tek camlı pencereler, kapı altlarından giren hava ve yalıtımsız duvarlar, sobanın verdiği ısının hızla kaybolmasına yol açar. Soba bir köşeye ya da kapı yanına sıkıştırılmışsa ısı odaya dağılamaz. Sobayı odanın ortasına yakın, önü açık bir yere koymak ve kapı-pencere sızıntılarını kapatmak ısıyı hissedilir şekilde artırır.

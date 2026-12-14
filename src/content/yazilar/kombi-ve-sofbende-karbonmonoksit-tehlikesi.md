@@ -6,6 +6,10 @@ category: bakim-onarim
 date: "2026-12-14T15:00"
 draft: true
 durum: taslak
+imageType: stok
+image: /images/kombi-ve-sofbende-karbonmonoksit-tehlikesi.jpg
+imageAlt: Duvara monte edilmiş karbonmonoksit dedektörü
+imageCredit: "Donald Trung Quoc Don / Wikimedia Commons (CC BY-SA 4.0)"
 featured: false
 popular: false
 faq:
@@ -63,6 +67,10 @@ Bilinci kapalı birini kurtarırken kendi güvenliğinizi de düşünün; ortam�
 ## Dedektör seçimi ve yerleşimi
 
 Karbonmonoksit dedektörü satın alırken standartlara uygun, sesli alarmı yeterince yüksek ve pil uyarısı olan modelleri tercih edin. Dedektörü yanma cihazının bulunduğu odaya, cihaza çok yakın olmayacak şekilde ve ayrıca yatak odalarına yakın bir noktaya yerleştirin; böylece uyurken de alarmı duyabilirsiniz. Kurulum yüksekliği ve mesafe konusunda üreticinin talimatlarına uyun. Dedektörün test düğmesine ayda bir basarak çalıştığından emin olun ve kullanım ömrü dolduğunda yenisiyle değiştirin.
+
+![Prize takılan dijital göstergeli karbonmonoksit alarmı](/images/karbonmonoksit-alarmi-priz.jpg)
+
+*Görsel: FASTILY / Wikimedia Commons (CC BY-SA 4.0)*
 
 ## Gaz kaçağıyla karıştırmayın
 
