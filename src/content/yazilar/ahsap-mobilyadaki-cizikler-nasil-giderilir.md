@@ -4,11 +4,12 @@ slug: ahsap-mobilyadaki-cizikler-nasil-giderilir
 description: Masa, dolap ve parkelerdeki yüzeysel ve derin çizikleri ceviz, rötuş kalemi, mobilya mumu ve dolgu macunuyla kapatma yöntemleri.
 category: bakim-onarim
 date: '2026-12-05T18:00'
-updated: 2026-11-30
+updated: 2026-12-14
 draft: false
 durum: yayinda
-image: /images/pexels-ohlyesa-1621493101-28855618.jpg
-imageType: stok
+image: /images/lamine-masa-cizik.jpg
+imageAlt: Beyaz lamine bilgisayar masasındaki ince çizik
+imageType: kendi
 featured: false
 popular: false
 faq:
@@ -18,9 +19,8 @@ faq:
   a: Kısa süreli parlaklık verebilir; ancak zamanla yapışkanlaşıp toz toplayabilir. Mobilya bakım ürünleri daha uygundur.
 - q: Çizik giderme işlemi ne kadar kalıcıdır?
   a: Ceviz ve rötuş kalemi yöntemleri genellikle geçici bir çözümdür ve zamanla tekrar gerekebilir. Mobilya mumu ve dolgu macunu ise daha kalıcı sonuç verir.
-imageCredit: "Ohlyesa / Pexels"
 ---
-Ahşap mobilyalar günlük kullanımda kolayca çizilir. Yüzeysel çizikler çoğu zaman evde basit yöntemlerle gizlenebilir; derin çizikler ise biraz daha emek ister.
+Ahşap mobilyalar günlük kullanımda kolayca çizilir. Yüzeysel çizikler çoğu zaman evde basit yöntemlerle gizlenebilir; derin çizikler ise biraz daha emek ister. Sürekli kullandığım beyaz bilgisayar masasında da bir süredir orta boyda bir çizik vardı; aşağıdaki yöntemlerden cevizi onun üzerinde denedim.
 
 ## Çizik derinliğini belirleyin
 
@@ -30,6 +30,12 @@ Ahşap mobilyalar günlük kullanımda kolayca çizilir. Yüzeysel çizikler ço
 ## Ceviz yöntemi
 
 Kabuğu soyulmuş bir ceviz içini çiziğin üzerine sürtün. Cevizin yağı ve rengi çiziği koyulaştırarak belirginliğini azaltır. Birkaç dakika bekleyip yumuşak bezle silin. Özellikle orta ve koyu renkli ahşaplarda işe yarar.
+
+Ben bunu lamine masada denedim, elimde masif ahşap bir masa yoktu. Ceviz içini yaklaşık 30 saniye çiziğe sürttüm, ardından bekledim ama çizikte herhangi bir değişim olmadı. Lamine yüzeyde ceviz içinin pek bir işe yaradığını söylemem mümkün değil.
+
+![Beyaz lamine bilgisayar masasındaki ince çizik](/images/lamine-masa-cizik.jpg)
+
+*Ceviz sürdükten sonra da çizik bu hâliyle kaldı.*
 
 ## Rötuş kalemleri ve mobilya boya kalemleri
 
@@ -51,21 +57,14 @@ Ahşap dolgu macunu derin çizik ve göçükleri doldurmak için kullanılır. K
 
 Ahşap görünümlü lamine yüzeylerde ceviz ve yağ yöntemi işe yaramayabilir. Lamine için üretilmiş rötuş kalemleri ve dolgu ürünleri kullanın.
 
+Ceviz dışında çiziği gidermek için başka bir ürün kullanmadım. Ancak diğer yöntemler çiziğin görünürlüğünü azaltmaya yardımcı olabilir; özellikle masayla aynı renkteki bir kalemle dolgu yapılırsa çizik büyük ölçüde gizlenebilir.
+
 ## Önlemek için
 
 - Mobilya ayaklarına keçe yapıştırın.
 - Seramik ve metal eşyaların altına altlık koyun.
 - Masanın üzerinde yazı yazarken altlık kullanın.
 - Tozu kuru değil, hafif nemli bezle alın; kum taneleri yüzeyi çizebilir.
-
-## Gerekli malzemeler
-
-- Ceviz içi
-- Mobilya rengine uygun rötuş kalemi
-- Renkli mobilya mumu
-- Plastik spatula ya da eski bir kart
-- Yumuşak pamuklu bez
-- İnce zımpara kâğıdı ve ahşap dolgu macunu (derin hasarlar için)
 
 ## Önce temizleyin
 
@@ -79,13 +78,13 @@ Rötuş kalemi ya da mum seçerken mobilyanın rengini doğal gün ışığında
 
 Beyaz, siyah ya da renkli lake ve boyalı mobilyalarda ahşap rötuş kalemleri uygun değildir. Bu yüzeylerde mobilyanın rengine uygun boya rötuş kalemleri ya da çok ince bir fırçayla aynı renk boya kullanılır. Parlak lake yüzeylerdeki ince çizikler ise özel parlatma pastalarıyla yumuşatılabilir.
 
-## Profesyonel destek
+## Değerli mobilyalarda dikkat
 
-Antika, değerli ya da kaplaması çok ince olan mobilyalarda derin çizik ve oyuklar için bir mobilya restoratörüne başvurmak daha güvenlidir. Yanlış müdahale kaplamanın kalkmasına ve mobilyanın değer kaybetmesine neden olabilir.
+Burada bir noktaya daha dikkat etmek gerekiyor. Evinizdeki eşyaların gerek maddi gerekse manevi değeri yüksek olabilir. Bu tarz mobilyalarda derin çizikler veya oyuklar varsa ilk etapta bir profesyonel mobilya restoratörüne başvurmak daha sağlıklı olacaktır. Bizde bulunmayan bazı malzeme ve ekipmanlar bu işle uğraşanlarda olduğu için mobilyanın neye ihtiyacı olduğunu daha iyi tespit edip ona göre hareket edebilirler. Yeterli malzemeniz ve bilginiz yoksa kendi müdahalenizi bekletmenizi tavsiye ederim.
 
 ## Sık yapılan hatalar
 
-- **Koyu kalemle açık ahşabı boyamak:** Çizik daha belirgin hâle gelir.
-- **Mum fazlasını sıyırmamak:** Yüzey yapışkan ve tozlu görünür.
+- **Koyu kalemle açık ahşabı boyamak:** Bunu kesinlikle yapmamanızı tavsiye ederim. Hem çizik daha belirgin hâle gelir hem de ahşapta kendi renginden farklı bir renk oluşur ve göze hoş gözükmez.
+- **Mumu önce denemeden sürmek:** Bu yöntemi deneyecekseniz önce farklı bir ahşapta ya da mobilyanın görünmeyen ufak bir noktasında deneyin. Sonuç beklediğiniz gibi olmazsa asıl mobilyaya hiç bulaştırmamış olursunuz.
 
 Ahşap yüzeylerde bardak ve sıcak tencere izi gibi beyaz lekeler için [ahşap masadaki beyaz su halkası nasıl çıkar](/ahsap-masadaki-beyaz-su-halkasi-nasil-cikar/), mobilyayı taşırken duvarda kalan delikler için [çivi ve dübel delikleri nasıl kapatılır](/duvardaki-civi-ve-dubel-delikleri-nasil-kapatilir/) yazılarımıza bakabilirsiniz.
