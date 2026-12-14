@@ -10,7 +10,7 @@ seoDescription: >-
   Odun ve kömür sobasını az dumanla yakmanın adım adım yolu: üstten yakma,
   hava kapağının ayarı, sobaya ne zaman yakıt eklenir ve nasıl söndürülür.
 category: bakim-onarim
-date: 2026-12-19T18:00
+date: 2027-01-19T18:00
 updated: 2026-12-11
 draft: false
 durum: yayinda

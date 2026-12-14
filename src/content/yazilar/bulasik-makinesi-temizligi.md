@@ -5,7 +5,7 @@ description: >-
   Bulaşık makinesi nasıl temizlenir? Filtre, püskürtme kolları, kapı contası ve
   bakım yıkaması adım adım; kötü koku ve iyi yıkamama sorunlarına çözüm.
 category: temizlik
-date: 2026-12-26T12:00
+date: 2027-01-26T12:00
 updated: 2026-11-30
 draft: false
 durum: yayinda

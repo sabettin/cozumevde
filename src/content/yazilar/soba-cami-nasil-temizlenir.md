@@ -9,7 +9,7 @@ seoDescription: >-
   Soba camını külle ya da camlı soba temizleyicisiyle temizlemenin yolu, camın
   neden is yaptığı, sobanın neden katran akıttığı ve kokunun nasıl önleneceği.
 category: bakim-onarim
-date: 2026-12-22T12:00
+date: 2027-01-22T12:00
 updated: 2026-12-11
 draft: false
 durum: yayinda

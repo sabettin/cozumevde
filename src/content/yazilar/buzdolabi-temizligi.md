@@ -5,7 +5,7 @@ description: >-
   Buzdolabı temizliği nasıl yapılır? Raflar, çekmeceler, kapı contası ve tahliye
   deliği için adım adım rehber; kötü kokuyu önleme ve doğru saklama önerileri.
 category: mutfak
-date: 2026-12-27T12:00
+date: 2027-01-27T12:00
 updated: 2026-11-30
 draft: false
 durum: yayinda

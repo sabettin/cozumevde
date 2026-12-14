@@ -5,7 +5,7 @@ description: >-
   Ahşap mobilyalarda bardak ve sıcak tencere izinden kalan beyaz halkaları ütü,
   saç kurutma makinesi ve hafif parlatma yöntemleriyle giderme.
 category: temizlik
-date: 2027-01-09T12:00
+date: 2027-02-09T12:00
 updated: 2026-11-30
 draft: false
 durum: yayinda

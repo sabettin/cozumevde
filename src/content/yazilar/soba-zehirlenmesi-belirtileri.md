@@ -10,7 +10,7 @@ seoDescription: >-
   Soba zehirlenmesine karbonmonoksit gazı neden olur. Baş ağrısı, bulantı ve
   uyku hali gibi belirtiler, şüphede yapılacaklar ve önlemler.
 category: bakim-onarim
-date: 2026-12-21T12:00
+date: 2027-01-21T12:00
 updated: 2026-12-11
 draft: false
 durum: yayinda

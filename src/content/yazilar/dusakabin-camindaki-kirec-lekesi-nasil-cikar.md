@@ -5,7 +5,7 @@ description: >-
   Duşakabin camında oluşan beyaz kireç ve sabun kalıntısını sirke, limon tuzu ve
   doğru silme alışkanlığıyla temizleyin. Lekenin geri gelmesini önleyin.
 category: temizlik
-date: 2027-01-06T18:00
+date: 2027-02-06T18:00
 updated: 2026-11-30
 draft: false
 durum: yayinda

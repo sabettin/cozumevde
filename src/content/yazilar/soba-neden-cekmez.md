@@ -10,7 +10,7 @@ seoDescription: >-
   Soba çekmiyor, geri tepiyor ya da poflıyorsa nedeni çoğu zaman baca, boru ya
   da hava eksikliğidir. Nedenleri ve adım adım çözümleri.
 category: bakim-onarim
-date: 2026-12-20T18:00
+date: 2027-01-20T18:00
 updated: 2026-12-11
 draft: false
 durum: yayinda

@@ -10,7 +10,7 @@ seoDescription: >-
   Meşe, gürgen, kayın, çam: sobada hangi odun uzun yanar ve az is yapar? Kuru
   odunun anlaşılması, soba kömürü seçimi ve sobada yakılmaması gerekenler.
 category: bakim-onarim
-date: 2026-12-21T18:00
+date: 2027-01-21T18:00
 updated: 2026-12-11
 draft: false
 durum: yayinda

@@ -5,7 +5,7 @@ description: >-
   Çocuk kıyafetleri ve spor giysilerindeki yeşil çim ve toprak lekelerini
   çıkarmanın pratik yöntemleri. Kurumadan önce ve kuruduktan sonra müdahale.
 category: temizlik
-date: 2026-12-30T18:00
+date: 2027-01-30T18:00
 updated: 2026-11-30
 draft: false
 durum: yayinda

@@ -5,7 +5,7 @@ description: >-
   Döküm tava doğru bakımla nesiller boyu kullanılır. Yağlama (seasoning), günlük
   temizlik ve paslanmış döküm tavayı kurtarma adımları.
 category: mutfak
-date: 2027-01-03T12:00
+date: 2027-02-03T12:00
 updated: 2026-11-30
 draft: false
 durum: yayinda

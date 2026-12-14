@@ -5,7 +5,7 @@ description: >-
   Buzdolabının bölmeleri farklı sıcaklıklara sahiptir. Yiyecekleri doğru rafa
   yerleştirerek tazeliği uzatın ve çapraz bulaşmayı önleyin.
 category: duzen-depolama
-date: 2026-12-24T12:00
+date: 2027-01-24T12:00
 updated: 2026-11-30
 draft: false
 durum: yayinda

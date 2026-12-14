@@ -5,7 +5,7 @@ description: >-
   Lavabo altı ve banyo dolaplarını düzenlemek için pratik fikirler: kutular, raf
   ekleme, kategoriye ayırma ve son kullanma tarihi kontrolü.
 category: duzen-depolama
-date: '2026-12-15T18:00'
+date: '2027-01-15T18:00'
 updated: 2026-11-30
 draft: false
 durum: yayinda
