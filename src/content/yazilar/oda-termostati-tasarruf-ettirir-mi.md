@@ -7,7 +7,7 @@ description: >-
   önerileri.
 category: tasarruf
 date: 2026-12-14T12:00
-updated: 2026-12-02
+updated: 2026-12-14
 draft: false
 durum: yayinda
 image: /images/oda-termostati-tasarruf-ettirir-mi.jpg
@@ -38,6 +38,8 @@ Termostatsız bir kombi, kalorifer suyunu ayarladığınız sıcaklıkta tutar a
 
 Böylece ev sıcakken kombi çalışmaya devam etmez ve hem doğalgaz faturasında hem de elektrik faturasında düşüş gözlemlenebilir.
 
+Oturduğumuz evde termostatı bizden önceki kiracı taktırdığı için biz de aynen kullanmaya devam ettik. Bizim kullandığımız model kablolu; yeni nesil ürünler ise kablosuz olarak da kullanılabiliyor. Oda sıcaklığı doğrudan termostattan ayarlandığı için hem daha pratik hem de daha sağlıklı oluyor.
+
 ## Oda termostatı nasıl tasarruf sağlar?
 
 - **Gereksiz yanmayı keser:** Oda 21 °C'ye ulaşınca kombi ısıtmayı durdurur.
@@ -56,6 +58,10 @@ Tasarruf oranı evin yalıtımına, alışkanlıklarınıza ve termostatsız dö
 | Programlanabilir | Gün ve saat bazlı farklı sıcaklıklar | Gün içinde evde olmayanlar |
 | Akıllı (Wi-Fi) | Telefondan kontrol, tüketim raporu | Uzaktan kontrol ve takip isteyenler |
 
+![Duvardaki kablolu, kadranlı oda termostatı](/images/oda-termostati-kendi.jpg)
+
+*Evimizde kullandığımız kablolu, kadranlı oda termostatı. (Fotoğraf: Çözüm Evde)*
+
 ![Akıllı oda termostatı telefon uygulamasıyla birlikte ayarlanıyor](/images/akilli-oda-termostati-telefon.jpg)
 
 *Görsel: Shixart1985 / Wikimedia Commons (CC BY 2.0)*
@@ -71,7 +77,13 @@ Yanlış yere konan termostat, yanlış ölçer:
 - Petek, soba, televizyon, lamba ve doğrudan güneş alan yerlerden uzak tutun.
 - Dış kapı ve sık açılan balkon kapısı yanına koymayın.
 
-Doğrudan sıcak veya soğuk alan yerlere koymamanızın sebebi termostatın odanın sıcaklığından bağımsız olarak hareket eder, oda sıcaklığı yeterli olmasına rağmen kombiyi çalıştırır veya tam tersi oda soğukken, termostat sıcak hava alırsa kombinin çalışmasına engel olur. 
+Doğrudan sıcak veya soğuk alan yerlere koymamanızın sebebi termostatın odanın sıcaklığından bağımsız olarak hareket eder, oda sıcaklığı yeterli olmasına rağmen kombiyi çalıştırır veya tam tersi oda soğukken, termostat sıcak hava alırsa kombinin çalışmasına engel olur.
+
+Biz termostatı oturduğumuz odada kullanıyoruz; burada tarif edildiği gibi yerden yaklaşık 1,5 metre yukarıda ve doğrudan sıcak ya da soğuk havayla teması yok.
+
+![İç duvara takılmış oda termostatı ve kablo kanalı](/images/oda-termostati-duvar-kendi.jpg)
+
+*Termostat iç duvarda; kablosu duvar boyunca kanal içinde geliyor. (Fotoğraf: Çözüm Evde)* 
 
 ## Tasarruflu ayar önerileri
 
@@ -79,6 +91,8 @@ Doğrudan sıcak veya soğuk alan yerlere koymamanızın sebebi termostatın oda
 2. **Gece:** 17-18 °C
 3. **Evde kimse yokken:** 16-17 °C
 4. Uyanmadan ve eve dönmeden 30-60 dakika önce normal sıcaklığa dönecek şekilde programlayın.
+
+Biz gündüz evden çıkacağımız zamanlarda termostatı 15-16 dereceye getiriyoruz, geceleri ise 18-19 derece arasında tutuyoruz; genel olarak yeterli oluyor. Ancak bu ayarlar evin konumuna, yalıtımına, evde yaşayanların sıcaklık beklentisine ve ilin iklimine göre değişebilir.
 
 Gece kapatma ile düşürme farkı için [Kombi Gece Kapatılmalı mı?](/kombi-gece-kapatilmali-mi/) yazımıza bakın.
 
