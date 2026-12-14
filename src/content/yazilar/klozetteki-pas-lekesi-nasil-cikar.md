@@ -8,9 +8,7 @@ category: temizlik
 date: '2026-12-14T14:35'
 draft: false
 durum: yayinda
-image: /images/klozetteki-pas-lekesi-nasil-cikar.jpg
-imageAlt: Klozet su hattında biriken kahverengi pas ve kireç tabakası
-imageCredit: "Traumrune / Wikimedia Commons (CC BY-SA 3.0)"
+imageAlt: Klozet içindeki turuncu pas izinin limon tuzuyla temizlenmesi
 imageType: stok
 shortAnswer: >-
   Klozetin suyunu azaltın, pas lekesine limon tuzu serpip birkaç damla sıcak
