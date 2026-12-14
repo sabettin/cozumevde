@@ -29,7 +29,7 @@ if (kind === 'post') {
   related = posts.filter((p: Post) => p !== entry && p.data.category === d.category).slice(0, 4);
   if (related.length < 3) related = [...related, ...posts.filter((p: Post) => p !== entry && !related.includes(p))].slice(0, 4);
   midPost = posts.find((p: Post) => p !== entry && p.data.category === d.category && !related.includes(p)) || related[3] || null;
-  const author = { '@type': 'Person', '@id': `${SITE.url}/yazar/${authorData.slug}/#person`, name: authorData.name, url: `${SITE.url}/yazar/${authorData.slug}/` };
+  const author = { '@type': 'Organization', '@id': `${SITE.url}/yazar/${authorData.slug}/#ekip`, name: authorData.name, url: `${SITE.url}/yazar/${authorData.slug}/` };
   schema = [
     { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description,
       image: d.image ? [new URL(d.image, SITE.url).href] : undefined, datePublished: d.date.toISOString(),

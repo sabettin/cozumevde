@@ -1,6 +1,11 @@
 /sitemap.xml /sitemap-index.xml 301
-/yazar/sabettin/ /yazar/derya-isik/ 301
-/yazar/sabettin /yazar/derya-isik/ 301
+/yazar/sabettin/ /yazar/cozum-evde-ekibi/ 301
+/yazar/sabettin /yazar/cozum-evde-ekibi/ 301
+/yazar/derya-isik/ /yazar/cozum-evde-ekibi/ 301
+/yazar/derya-isik /yazar/cozum-evde-ekibi/ 301
+/yazar/derya-isik.svg /favicon.svg 301
+/yazar/mustafa-demir/ /yazar/cozum-evde-ekibi/ 301
+/yazar/mustafa-demir /yazar/cozum-evde-ekibi/ 301
 /bavul-nasil-hazirlanir/ /kategori/duzen-depolama/ 301
 /bavul-nasil-hazirlanir /kategori/duzen-depolama/ 301
 /kiyafet-nasil-katlanir-dolapta-yer-kaplamasin/ /kategori/duzen-depolama/ 301

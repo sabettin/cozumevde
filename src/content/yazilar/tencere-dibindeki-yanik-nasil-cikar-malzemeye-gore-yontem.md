@@ -11,7 +11,6 @@ durum: yayinda
 image: /images/yanik-tencere-kendi.jpg
 imageAlt: "Dibinde koyu lekeler ve kalıntı izleri olan paslanmaz çelik tencere"
 imageType: kendi
-author: mustafa-demir
 shortAnswer: "Tencereyi önce sıcak su ve bulaşık deterjanıyla 30-60 dakika bekletip yanığı yumuşatın. Paslanmaz çelik ve emayede dibe karbonatlı su koyup 5-10 dakika kaynatın, tahta spatulayla kazıyın. Alüminyumda karbonat yerine sirkeli ya da limonlu su kaynatın; teflonda yalnızca yumuşak sünger kullanın."
 featured: false
 popular: false

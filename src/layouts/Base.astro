@@ -14,7 +14,7 @@ import { SITE } from '../data/site';
 import { activeCategories } from '../data/posts';
 
 interface Props { title: string; seoTitle?: string | null; description?: string; image?: string | null; type?: string; schema?: object[]; noindex?: boolean; published?: Date; modified?: Date; author?: string }
-const { title, seoTitle, description = SITE.description, image, type = 'website', schema = [], noindex = false, published, modified, author = 'Derya Işık' } = Astro.props;
+const { title, seoTitle, description = SITE.description, image, type = 'website', schema = [], noindex = false, published, modified, author = 'Çözüm Evde Ekibi' } = Astro.props;
 let ogW = 0, ogH = 0;
 if (image && image.startsWith('/')) {
   try {
@@ -96,7 +96,7 @@ var s=document.createElement('script');s.defer=true;s.src='https://static.cloudf
 <div class="wrap">
 <div><strong style="font-family:var(--head);font-size:22px;color:#fff">çözümevde</strong><p>Ev ve yaşam için denenmiş, sade ve uygulanabilir çözümler.</p></div>
 <nav aria-label="Kurumsal">
-<a href="/yazilar/">Tüm yazılar</a><a href="/hesaplama-araclari/">Hesaplama araçları</a><a href="/pratik-rehberler/">Pratik rehberler</a><a href="/hakkimizda/">Hakkımızda</a><a href="/yayin-ilkeleri/">Yayın İlkeleri</a><a href="/yazar/derya-isik/">Yazar</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası (KVKK)</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a>
+<a href="/yazilar/">Tüm yazılar</a><a href="/hesaplama-araclari/">Hesaplama araçları</a><a href="/pratik-rehberler/">Pratik rehberler</a><a href="/hakkimizda/">Hakkımızda</a><a href="/yayin-ilkeleri/">Yayın İlkeleri</a><a href="/yazar/cozum-evde-ekibi/">Yazarlar</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası (KVKK)</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a>
 </nav>
 </div>
 <div class="copy">© {year} cozumevde.com</div>
