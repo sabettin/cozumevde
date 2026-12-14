@@ -6,12 +6,12 @@ description: >-
   Nakliye cıvataları, ayak ayarı, dengesiz yük ve ses türüne göre neden.
 category: bakim-onarim
 date: 2026-12-03T19:53
-updated: 2026-12-03
+updated: 2026-12-14
 draft: false
 durum: yayinda
-image: /images/pexels-vlad-deep-29415806-34397245.jpg
-imageAlt: Çamaşır makinesinin ayaklarının su terazisiyle ayarlanması
-imageType: stok
+image: /images/camasir-makinesi-tambur-kendi.jpg
+imageAlt: Boş çamaşır makinesinin paslanmaz çelik tamburunun içi
+imageType: kendi
 shortAnswer: >-
   Yeni ya da taşınmış makinede önce arkadaki nakliye cıvatalarının
   çıkarıldığından emin olun. Ardından makinenin dört ayağını su terazisiyle
@@ -31,9 +31,8 @@ faq:
       Kaygan zeminlerde makinenin kaymasını azaltabilir ve sesi biraz düşürür.
       Ancak ayarsız ayakları ya da çıkarılmamış nakliye cıvatalarını telafi
       etmez.
-imageCredit: "Vlad Deep / Pexels"
 ---
-Çamaşır makinesi sıkma işlemine başladığı anda ciddi bir ses çıkarır. Geçtiğimiz günlerde bu bizim de başımıza geldi. Makine çok ciddi şekilde ses çıkarıyor ve yerinde duramıyordu, bilyesi değişti ve sorun çözüldü. Ancak çoğu durum kullanıcının makineyi kullanma biçimiyle ilgili olmaktadır. 
+Çamaşır makinesi sıkma işlemine başladığı anda ciddi bir ses çıkarabilir. Birkaç ay önce bu durum bizim de başımıza geldi: Sıkma bölümünde makine adeta yerinden fırlayıp oda değiştirecek hâle geliyordu. Bizde sorun bilyedeydi; ancak çoğu durum kullanıcının makineyi kullanma biçimiyle ilgilidir.
 
 > **Güvenlik:** Kontrollere başlamadan önce fişi çekin ve su musluğunu kapatın.
 
@@ -80,10 +79,18 @@ Cisim tamburun arkasına düştüyse çıkarmak için makinenin açılması gere
 
 **Önlem:** Ceplerini kontrol edin, sütyenleri ve fermuarlı parçaları yıkama torbasında yıkayın.
 
+Ben de makineye çamaşır atmadan önce mutlaka tüm cepleri kontrol etmeye çalışıyorum. Para, toka ya da küçük demir parçalar gibi malzemeler bazen ceplerde kalıyor ve bunlar da makinenin zarar görmesine neden olabiliyor.
+
+![Çamaşır makinesinin kapağı ve tamburu](/images/camasir-makinesi-on-kendi.jpg)
+
+*Makinemizin kapağı. Tambura kaçan küçük cisimler bazen kapak contasının kıvrımında da birikebiliyor. (Fotoğraf: Çözüm Evde)*
+
 ## Ne zaman servis çağırmalı?
 
 Ayaklar ayarlı, yük dengeli, tambur boş olduğu hâlde ses ve titreşim sürüyorsa; özellikle sıkmada sürekli artan bir uğultu varsa rulman ya da amortisör arızası olabilir. Bu arızalar ilerledikçe kazana zarar verebileceği için erken servis çağırmak tamir maliyetini azaltır.
 
-Lakin bazı durumlarda makinenin parçaları dahi değişse eski düzeni ve randımanı almak mümkün olmayabiliyor. Servisinizle görüşün, eğer parça maliyeti yeni makine tutarına ulaşıyorsa 0 bir makine almayı düşünebilirsiniz. 
+Biz önce makinenin dengesizlikten dolayı ses yapabileceğini düşünerek ayaklarını düzeltmeye çalıştık ve kırık bir ayak olup olmadığını kontrol ettik; ancak ayakların hepsi sağlamdı. Ardından servisi çağırdık. Yapılan incelemede makinenin bilyesinin (rulman) dağıldığını ve değişmesi gerektiğini söylediler. Bilye, 2026 yılında yaklaşık 5 bin TL'ye değiştirildi. Fiyat, yaşadığınız ile ve bölgeye göre farklılık gösterebilir.
+
+Lakin bazı durumlarda makinenin parçaları değişse dahi eski düzeni ve randımanı almak mümkün olmayabiliyor. Servisinizle görüşün, eğer parça maliyeti yeni makine tutarına ulaşıyorsa sıfır bir makine almayı düşünebilirsiniz. 
 
 Makinenin genel bakımı için [Çamaşır Makinesi Nasıl Temizlenir?](/camasir-makinesi-nasil-temizlenir/) yazımıza bakabilirsiniz. Yıkamada doğru deterjan miktarı için [deterjan dozu nasıl ayarlanır](/deterjan-dozu-nasil-ayarlanir/), kıyafetlerin hangi programda yıkanacağı için [çamaşır etiketindeki simgeler](/camasir-etiketindeki-simgeler-ne-anlama-geliyor/) yazılarımıza bakabilirsiniz.
