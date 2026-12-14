@@ -6,7 +6,7 @@ description: >-
   gelir. Karbonatla temizlik ve koku emicilerle 6 adımda kalıcı çözüm.
 category: mutfak
 date: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-14
 draft: false
 durum: yayinda
 image: /images/pexels-polina-tankilevitch-4443442.jpg
@@ -46,6 +46,8 @@ imageCredit: "Polina Tankilevitch / Pexels"
 ---
 Buzdolabının kapağını açınca gelen kötü koku genellikle unutulmuş bir yiyecekten, dökülen sıvılardan ya da tıkanmış tahliye deliğinden kaynaklanır. Koku gidericiler sorunu çözmekten ziyade kokunun üzerini örter, bundan dolayı kokunun kaynağının tespit edilmesi ve gerekli temizliğin yapılması oldukça önemlidir.
 
+Çalıştığımız yerdeki buzdolabında unutulan bir meyve zamanla küflenmiş ve dolabı oldukça kötü bir hale getirmişti. Başka bir buzdolabında da dökülen süt dolabı kullanılamaz hale getirmişti. Bu yüzden yiyecek ve içeceklerin zamanında tüketilmesi ya da çürümeden dolaptan uzaklaştırılması çok önemli.
+
 ## Koku nereden geliyor?
 
 Temizliğe başlamadan önce kokunun kaynağını bulmak işinizi kısaltır:
@@ -80,10 +82,28 @@ Kapak contasının kıvrımlarında yemek artığı ve küf birikebilir. Karbona
 
 Birçok buzdolabının arka duvarının alt kısmında suyun aktığı küçük bir oluk ve delik vardır. Bu delik tıkanırsa su birikir ve zamanla kötü koku yapar. Bir pipet ya da kulak temizleme çubuğuyla deliği açın, ardından içine biraz ılık su dökün ve suyun akışını kontrol edin.
 
+## Arkadaki su toplama kabını unutmayın
+
+Tahliye deliğinden akan su, buzdolabının arkasında, genellikle kompresörün üzerindeki plastik bir kaba gelir. Bu su normalde kompresörün ısısıyla buharlaşır. Ancak kabın dibinde zamanla toz, kir ve tortu birikir; bu birikinti de koku yapabilir. Buzdolabını duvardan çekip arkasına baktığımızda kabın dibinde tortu biriktiğini gördük.
+
+![Buzdolabının arkasındaki su toplama kabında biriken tortu](/images/buzdolabi-su-toplama-kabi-kendi.jpg)
+
+*Buzdolabımızın arkasındaki su toplama kabı; dipte biriken tortu kokuya yol açabilir. (Fotoğraf: Çözüm Evde)*
+
+![Kompresörün üzerinde duran su toplama kabı](/images/buzdolabi-arka-kap-kendi.jpg)
+
+*Kap, kompresörün hemen üzerinde duruyor. (Fotoğraf: Çözüm Evde)*
+
+Bu kabı temizlemeden önce buzdolabının fişini mutlaka çekin. Kap çoğu modelde yerinden çıkarılabilir; çıkmıyorsa nemli bir bez ya da kâğıt havluyla içini silin. Kompresöre, borulara ve kablolara su dökmeyin, bunları zorlamayın.
+
 ## 6. Koku emici koyun
 
 - Rafa üstü açık bir kasede karbonat koyun ve ayda bir yenileyin.
 - Alternatif olarak kurutulmuş kahve telvesi ya da aktif kömür kullanabilirsiniz.
+
+![Buzdolabı rafında duran küçük kaseler](/images/buzdolabi-kaseler-kendi.jpg)
+
+*Koku emici koymak için rafın kenarına sığan küçük kaseler işinizi görür. (Fotoğraf: Çözüm Evde)*
 
 ## Temizledim ama koku geçmedi
 
