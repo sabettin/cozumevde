@@ -37,7 +37,7 @@ faq:
 ---
 Su sayacı donduğunda evde hiç su gelmez ya da çok az gelir. Sayaç sağlamsa saç kurutma makinesi ya da sıcak havluyla yavaşça ısıtılarak çözülebilir. Ama sayaç kırılmış, çatlamış ya da su sızdırıyorsa kendiniz uğraşmayın; sayaç su idaresine aittir ve **185 ALO Su Arıza** hattı üzerinden bildirilmelidir.
 
-Bizim oturduğumuz apartmanda su sayaçları binanın içinde ve kapaklı bir bölmede olduğu için kış aylarında donam sorunu gibi sorunlar yaşamıyoruz. Ancak su sayacı dışarıda olan diğer insanlar, aşırı soğukların olduğu dönemlerde bu tarz problemlerle karşılabiliyor.
+Bizim oturduğumuz apartmanda su sayaçları binanın içinde ve kapaklı bir bölmede olduğu için kış aylarında donma gibi sorunlar yaşamıyoruz. Ancak su sayacı dışarıda olan diğer insanlar, aşırı soğukların olduğu dönemlerde bu tarz problemlerle karşılaşabiliyor.
 
 ## Su sayacının donduğu nasıl anlaşılır?
 
@@ -68,8 +68,6 @@ Sayaç sağlam görünüyorsa, sayaçtan sonra eve giden vanayı kapatın. Saya�
 
 Sayaç çözüldükten sonra vanayı yavaşça açın ve evde bir musluğu açarak suyun geldiğini kontrol edin. Ardından sayacın çevresinde damlama olup olmadığına bakın.
 
->
-
 ## Sayacın masrafı kime ait?
 
 Su sayacı su idaresinin malıdır ama birçok idarede sayacın donmaya ve darbeye karşı korunması abonenin sorumluluğunda sayılır. Bu yüzden donan sayacın değişim bedeli çoğu zaman faturaya yansır. Uygulama şehirden şehre değişebilir; kendi su idarenizin (İSKİ, ASKİ, İZSU, BUSKİ vb.) abone hizmetleri yönetmeliğine ya da çağrı merkezine danışın.
@@ -83,7 +81,6 @@ Su sayacı su idaresinin malıdır ama birçok idarede sayacın donmaya ve darbe
 - **Çok soğuk gecelerde musluğu ince akıtın:** Hareket eden su daha geç donar.
 - **Evden uzun süre ayrılacaksanız:** Sayaçtan sonraki vanayı kapatıp ev tesisatındaki suyu boşaltın.
 
-> 📷 **\[GÖRSEL\]** Kendi sayaç kutundan (yalıtılmış hâli) bir fotoğraf koyabilirsen çok iyi olur. Sayaç numarasının görünmemesine dikkat et.
 
 ## İlgili yazılar
 
