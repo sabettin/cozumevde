@@ -4,7 +4,7 @@ import { getPosts, postSlug, postUrl, readMin, trDate, BGS, activeCategories, ty
 import { SITE, catBySlug, AKTUEL_YAYINDA } from '../data/site';
 import { guncelAfisler, MARKETLER } from '../data/aktuel';
 import { POPULER } from '../data/populer';
-import authorData from '../data/yazar.json';
+import { getAuthor } from '../data/yazarlar';
 
 const posts = await getPosts();
 
@@ -122,7 +122,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'Organization', '@i
 <span class="v-kick">{rafAd(p)}{p === featured ? ' · Öne çıkan' : ''}</span>
 <span class="v-title">{p.data.title}</span>
 <span class="v-desc">{p.data.description}</span>
-<span class="v-meta"><time datetime={p.data.date.toISOString()}>{trDate(p.data.date)}</time> · {authorData.name} · {readMin(p)} dk okuma</span>
+<span class="v-meta"><time datetime={p.data.date.toISOString()}>{trDate(p.data.date)}</time> · {getAuthor(p.data.author).name} · {readMin(p)} dk okuma</span>
 </span>
 </a>
 ))}

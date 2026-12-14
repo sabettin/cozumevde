@@ -7,7 +7,7 @@ description: Çözüm Evde nedir, yazıları kim yazıyor ve içerikler nasıl h
 
 ## Yazıları kim hazırlıyor?
 
-Yazılar [Derya Işık](/yazar/derya-isik/) tarafından yazılır ya da düzenlenir. Bilgiler üretici talimatları ve güvenilir kaynaklarla kontrol edilerek yazılır; evde bizzat denenen yöntemler yazının içinde ayrıca belirtilir. Ayrıntılar için [Yayın İlkeleri](/yayin-ilkeleri/) sayfasına bakabilirsiniz.
+Yazılar [Derya Işık](/yazar/derya-isik/) ve [Mustafa Demir](/yazar/mustafa-demir/) tarafından yazılır ya da düzenlenir. Bilgiler üretici talimatları ve güvenilir kaynaklarla kontrol edilerek yazılır; evde bizzat denenen yöntemler yazının içinde ayrıca belirtilir. Ayrıntılar için [Yayın İlkeleri](/yayin-ilkeleri/) sayfasına bakabilirsiniz.
 
 ## İçerik ilkelerimiz
 

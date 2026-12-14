@@ -13,8 +13,8 @@ import path from 'node:path';
 import { SITE } from '../data/site';
 import { activeCategories } from '../data/posts';
 
-interface Props { title: string; seoTitle?: string | null; description?: string; image?: string | null; type?: string; schema?: object[]; noindex?: boolean; published?: Date; modified?: Date }
-const { title, seoTitle, description = SITE.description, image, type = 'website', schema = [], noindex = false, published, modified } = Astro.props;
+interface Props { title: string; seoTitle?: string | null; description?: string; image?: string | null; type?: string; schema?: object[]; noindex?: boolean; published?: Date; modified?: Date; author?: string }
+const { title, seoTitle, description = SITE.description, image, type = 'website', schema = [], noindex = false, published, modified, author = 'Derya Işık' } = Astro.props;
 let ogW = 0, ogH = 0;
 if (image && image.startsWith('/')) {
   try {
@@ -52,7 +52,7 @@ const cats = await activeCategories();
 {ogImage && ogH > 0 && <meta property="og:image:height" content={String(ogH)}>}
 {published && <meta property="article:published_time" content={published.toISOString()}>}
 {modified && <meta property="article:modified_time" content={modified.toISOString()}>}
-{type === 'article' && <meta property="article:author" content="Derya Işık">}
+{type === 'article' && <meta property="article:author" content={author}>}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="p:domain_verify" content="4cbb2a95a392fe21df69ec540f699800"/>
 {SITE.verify.google && <meta name="google-site-verification" content={SITE.verify.google}>}

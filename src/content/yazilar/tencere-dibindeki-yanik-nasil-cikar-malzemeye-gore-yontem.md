@@ -3,15 +3,15 @@ title: 'Yanık Tencere Nasıl Temizlenir? Malzemeye Göre Yanık Dibi Çıkarma'
 seoTitle: 'Yanık Tencere Nasıl Temizlenir? Malzemeye Göre Yöntem'
 slug: tencere-dibindeki-yanik-nasil-cikar-malzemeye-gore-yontem
 description: "Tencere dibindeki yanık nasıl çıkar? Çelik, emaye, alüminyum, teflon ve döküm tencerede güvenli yöntemler; hangi malzemede neyi kullanmamalı."
-updated: 2026-12-04
+updated: 2026-12-15
 category: mutfak
 date: 2026-11-30
 draft: false
 durum: yayinda
-image: /images/tencere-dibindeki-yanik-nasil-cikar-malzemeye-gore-yontem.webp
-imageAlt: "İndüksiyon ocağın üzerinde duran içi su dolu paslanmaz çelik tencere ve yanında kapağı"
-imageType: stok
-imageCredit: "Kampus Production / Pexels"
+image: /images/yanik-tencere-kendi.jpg
+imageAlt: "Dibinde koyu lekeler ve kalıntı izleri olan paslanmaz çelik tencere"
+imageType: kendi
+author: mustafa-demir
 shortAnswer: "Tencereyi önce sıcak su ve bulaşık deterjanıyla 30-60 dakika bekletip yanığı yumuşatın. Paslanmaz çelik ve emayede dibe karbonatlı su koyup 5-10 dakika kaynatın, tahta spatulayla kazıyın. Alüminyumda karbonat yerine sirkeli ya da limonlu su kaynatın; teflonda yalnızca yumuşak sünger kullanın."
 featured: false
 popular: false
@@ -23,6 +23,8 @@ faq:
 ---
 
 Tencere dibindeki yanığı çıkarmanın en güvenli yolu önce yanığı sıcak suyla yumuşatmak, sonra tencerenin malzemesine uygun yöntemi seçmektir. Yemek dibini tuttuğunda ilk refleks tencereyi tel süngerle ovmaktır; bu, bazı tencerelerde kalıcı çiziklere ve kaplama hasarına neden olur.
+
+Çalıştığımız yerde yaptığımız bir yemekten sonra arkadaşlar alüminyum tencereyi yıkamayı unuttukları için, tencerenin içinde kalan yemek birkaç gün içinde tencerenin dibine tutmuştu.
 
 ## Malzemeye göre hızlı karşılaştırma
 
@@ -38,12 +40,22 @@ Tencere dibindeki yanığı çıkarmanın en güvenli yolu önce yanığı sıca
 
 Tencerenin türü ne olursa olsun ilk etapta mutlaka yanığın yumuşatılması gerekiyor. Tencere soğuduktan sonra dibini kapatacak kadar sıcak su ve bir miktar bulaşık deterjanı ekleyin. En az 30 dakika ile 1 saat arasında bekleyin. Tencere üzerindeki hafif yanıklar bu şekilde çözülecektir.
 
+Ben de ilk olarak tencerenin içine bol miktarda sıcak su ekledim ve bir süre bekledim; suyun yemek kalıntılarını yumuşatacağını biliyordum. Sonrasında suyu yeniledim, içine bu kez deterjan ekledim ve yavaş yavaş tencerenin dibini kazımaya başladım. Bu işlem sonuç verdi ve yaklaşık 15-20 dakikanın sonunda tencereyi temizleyebildim. Bu sırada yumuşak sünger kullanmaya dikkat ettim; tel süngerin tencerenin dibini çizme ihtimali olduğu için mümkün olduğunca yumuşak sünger, bol köpük ve tahta kaşık kullanmaya çalıştım.
+
+![Elde tutulan, dibinde koyu lekeler ve kalıntı izleri olan paslanmaz çelik tencere](/images/yanik-tencere-elde-kendi.jpg)
+
+*Dibinde koyu lekeler ve kurumuş kalıntı izleri kalmış bir çelik tencere. Bu tür lekeler önce sıcak suda yumuşatılırsa çok daha kolay çıkar. (Fotoğraf: Çözüm Evde)*
+
 ## Paslanmaz çelik tencere
 
 - Dibe bir iki yemek kaşığı karbonat ve bir bardak su koyun.
 - Kaynamaya bırakın, 5-10 dakika kadar kaynasın.
 - Soğuyunca tahta spatulayla kazıyın, ardından yeşil [bulaşık süngeriyle](/bulasik-sungeri-ne-zaman-degistirilmeli/) ovun.
 - Kalan gökkuşağı renginde lekeler için az miktarda sirkeyle silin, durulayın.
+
+![Dibi temizlenmiş, parlak paslanmaz çelik tencere](/images/temiz-celik-tencere-kendi.jpg)
+
+*Dibi temizlenmiş paslanmaz çelik bir tencere. Ovarken yumuşak sünger kullanmak yüzeyin çizilmesini önler. (Fotoğraf: Çözüm Evde)*
 
 ## Emaye tencere
 

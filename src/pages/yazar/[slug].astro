@@ -3,9 +3,10 @@ import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import { getPosts } from '../../data/posts';
 import { SITE } from '../../data/site';
-import a from '../../data/yazar.json';
-export function getStaticPaths() { return [{ params: { slug: a.slug } }]; }
-const posts = await getPosts();
+import { AUTHORS, getAuthor, type Author } from '../../data/yazarlar';
+export function getStaticPaths() { return AUTHORS.map((a) => ({ params: { slug: a.slug }, props: { a } })); }
+const { a } = Astro.props as { a: Author };
+const posts = (await getPosts()).filter((p) => getAuthor(p.data.author).slug === a.slug);
 const schema = [{ '@context': 'https://schema.org', '@type': 'ProfilePage', url: `${SITE.url}/yazar/${a.slug}/`, isPartOf: { '@id': `${SITE.url}/#website` },
   mainEntity: { '@type': 'Person', '@id': `${SITE.url}/yazar/${a.slug}/#person`, name: a.name, url: `${SITE.url}/yazar/${a.slug}/`, description: a.short, image: `${SITE.url}${a.avatar}`, sameAs: a.sameAs, worksFor: { '@id': `${SITE.url}/#organization` } } }];
 ---

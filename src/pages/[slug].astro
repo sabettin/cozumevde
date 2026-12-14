@@ -5,7 +5,7 @@ import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { getPosts, postSlug, postUrl, readMin, trDate, type Post } from '../data/posts';
 import { SITE, catBySlug } from '../data/site';
-import authorData from '../data/yazar.json';
+import { getAuthor } from '../data/yazarlar';
 
 export async function getStaticPaths() {
   const posts = await getPosts();
@@ -19,6 +19,7 @@ export async function getStaticPaths() {
 const { kind, entry, posts } = Astro.props as any;
 const { Content, headings } = await render(entry);
 const d = entry.data;
+const authorData = getAuthor(d.author);
 const url = SITE.url + Astro.url.pathname;
 
 let cat, midPost: Post | null = null, related: Post[] = [], schema: object[] = [], mins = 0;
@@ -79,7 +80,7 @@ const altOf = (p: any) => (p.imageAlt && p.imageAlt.trim().split(/\s+/).length >
 </article>
 </Base>
 ) : (
-<Base title={d.title} seoTitle={d.seoTitle} description={d.seoDescription || d.description} image={d.image} type="article" schema={schema} published={d.date} modified={d.updated && d.updated > d.date ? d.updated : d.date}>
+<Base title={d.title} seoTitle={d.seoTitle} description={d.seoDescription || d.description} image={d.image} type="article" author={authorData.name} schema={schema} published={d.date} modified={d.updated && d.updated > d.date ? d.updated : d.date}>
 <div class="post-wrap">
 <article class="post">
 <nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>›</span><a href={`/kategori/${d.category}/`}>{cat?.name}</a></nav>
