@@ -6,7 +6,7 @@ description: >-
   karbon filtrenin değişim zamanı ve yangın riskine karşı önlemler.
 category: mutfak
 date: '2026-12-05T15:00'
-updated: 2026-11-30
+updated: 2026-12-14
 draft: false
 durum: yayinda
 image: /images/pexels-artbovich-7534297.jpg
@@ -26,11 +26,15 @@ imageCredit: "Artbovich / Pexels"
 ---
 Davlumbazın yağ filtresi, pişirme sırasında yükselen yağ buharını tutar. Filtre doldukça çekiş gücü azalır, mutfakta koku kalır ve birikmiş yağ yangın riski oluşturabilir. Bu yüzden düzenli temizlik önemlidir.
 
+Ben aspiratörün filtresini haftalık olarak temizlemeye çalışıyorum. Özellikle patates kızartması yapılan günlerde yağlar sıçradığı için filtre daha çabuk kirlenebiliyor. Bu yüzden aralıkları kısa tutuyorum; böylece aşırı yağ ve kir birikmesinin önüne geçiyorum.
+
 ## Filtre türleri
 
 - **Metal (alüminyum ya da paslanmaz) yağ filtresi:** Yıkanabilir.
 - **Karbon (aktif kömür) filtre:** Kokuyu tutar, genellikle yıkanmaz; belirli aralıklarla değiştirilir. Özellikle dışarıya bacası olmayan (iç sirkülasyonlu) aspiratörlerde bulunur.
 - **Keçe filtre:** Tek kullanımlıktır, değiştirilir.
+
+Bizim kullandığımız aspiratörde metal filtre bulunuyor; çıkarması ve temizlemesi oldukça kolay. Mandallarından söktükten sonra filtreyi önce iyice yıkıyorum, ardından siliyorum. Bu şekilde yeterince temiz oluyor.
 
 ## Metal filtreyi temizleme
 
@@ -45,6 +49,8 @@ Davlumbazın yağ filtresi, pişirme sırasında yükselen yağ buharını tutar
 ## Bulaşık makinesinde yıkanır mı?
 
 Birçok metal filtre bulaşık makinesinde yıkanabilir; kılavuzda belirtilmişse filtreyi dik olarak yerleştirip yoğun programda yıkayın. Alüminyum filtrelerde renk matlaşması görülebilir; bu performansı etkilemez.
+
+Düzenli olarak temizlediğim için filtrede aşırı yağ ve kir birikmiyor, bu yüzden henüz bulaşık makinesinde yıkamadım. Elle yıkamak şu an için daha kolay ve hızlı; filtre 10-15 dakikada tertemiz hâle geliyor.
 
 ## Ne sıklıkla?
 
@@ -73,12 +79,5 @@ Aspiratör filtresinde biriken yağ yanıcıdır. Yüksek ateşte yapılan kıza
 ## Karbon filtre nasıl değiştirilir?
 
 Karbon filtreler genellikle metal yağ filtresinin arkasında bulunur. Önce yağ filtresini çıkarın, ardından karbon filtreyi kılavuzdaki gösterime göre çevirerek ya da klipslerinden kurtararak çıkarın. Yeni filtreyi aynı yönde yerleştirin. Filtre satın alırken aspiratörünüzün marka ve model numarasını yanınıza alın; farklı modellerin filtreleri birbirine uymaz. Bazı yeni aspiratörlerde filtre değişim zamanını gösteren bir uyarı ışığı bulunur. Filtreyi değiştirdikten sonra bu uyarıyı kılavuzda anlatıldığı şekilde sıfırlamayı unutmayın.
-
-## Gerekli malzemeler
-
-- Sıvı bulaşık deterjanı ve karbonat
-- Yumuşak bir fırça (eski diş fırçası da olur)
-- Lavabo ya da filtrenin sığacağı büyük bir leğen
-- Kuru bir havlu
 
 Aspiratörün yanında ocak yüzeyini de temizleyecekseniz [cam seramik ocak nasıl temizlenir](/cam-seramik-ocak-nasil-temizlenir/) yazımızdaki adımları uygulayabilirsiniz.
