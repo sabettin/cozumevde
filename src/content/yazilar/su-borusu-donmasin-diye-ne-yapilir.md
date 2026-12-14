@@ -6,7 +6,7 @@ description: >-
   borular için yalıtım, damlatma ve vana önlemleri adım adım.
 category: bakim-onarim
 date: 2026-12-07T09:00
-updated: 2026-12-06
+updated: 2026-12-14
 draft: false
 durum: yayinda
 image: /images/pexels-mariia-stepanova-2152382414-36983669.jpg
@@ -39,6 +39,8 @@ Su borusunun donmaması için yapılacak en etkili iş, açıkta kalan boruları
 
 Apartman dairelerinde bu durum sık yaşanmasa da özellikle köy evlerinde su boruları dışarıda olduğundan dolayı soğuk kış günlerinde bu durum sık sık yaşanabilmektedir.
 
+Köy evinde su sayacı donduğunda iş biraz çileye dönüşüyor. Eve su getirmek için çeşmeye gitmek gerekiyor, bazen çeşmenin suyu bile donmuş olabiliyor. Bunun önüne geçmek için köy evindeki su sayacının etrafını kalın malzemelerle iyice sarmak çok önemli.
+
 ## Hangi borular donmaya daha yatkın?
 
 - Dış duvarın içinden ya da dışından geçen borular
@@ -53,9 +55,13 @@ Apartman dairelerinde bu durum sık yaşanmasa da özellikle köy evlerinde su b
 
 Hırdavatçılarda satılan kauçuk veya polietilen köpük boru yalıtımı (boru izolasyonu) ucuzdur ve kolayca takılır. Borunun çapına uygun olanı alın, yarığından açıp boruya geçirin, birleşim yerlerini bantlayın. Dirsek ve vana gibi noktaları da açıkta bırakmayın; donma çoğu zaman buralardan başlar.
 
+Çalıştığımız yerde iç su borularının tamamı yalıtımlı; bunun yanında binaya dışarıdan su getiren borular da soğuktan korunması için iyi bir şekilde giydirilmiş durumda.
+
 ### 2. En soğuk gecelerde musluğu ince akıtın
 
 Hava eksi derecelere indiğinde, riskli hattaki musluğu kalem ucu kalınlığında akıtın. Akan su hem durgun kalmaz hem de donmaya başlarsa boruda biriken basıncı boşaltır. Harcanan su, bir boru tamirinin yanında çok küçük bir maliyettir.
+
+Su aktığı sürece boruda bekleyip donmaya fırsat bulamaz. Kışın en soğuk günlerinde rahatlıkla uygulanabilecek bir yöntem.
 
 ### 3. Dolap kapaklarını açık bırakın
 
@@ -72,6 +78,8 @@ Bahçe musluğu, balkon musluğu gibi kışın kullanılmayan hatların ara vana
 ### 6. Su sayacını koruyun
 
 Sayaç kutusu toprakta ya da dış cephedeyse içini köpük, eski battaniye veya strafor ile doldurun. Kutunun kapağının sıkı kapandığından emin olun.
+
+Apartman dairelerinde sayaçlar genelde binanın içinde olduğu için donma pek söz konusu olmaz. Köy evleri için aynı şeyi söylemek mümkün değil; dışarıda bulunan sayaçlar ve borular donmaya çok açıktır. Köyde biz kullanılmayan halı, yün ya da eski kıyafetlerle sayacı sarıyoruz; bu basit önlem donmanın önüne geçmede işe yarıyor.
 
 ### 7. Rüzgâr alan delikleri kapatın
 
