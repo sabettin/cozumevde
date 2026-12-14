@@ -1,25 +1,27 @@
 ---
-title: "Oda Termostatı Tasarruf Ettirir mi? Hangisi Alınmalı?"
+title: Oda Termostatı Tasarruf Ettirir mi? Hangisi Alınmalı?
 slug: oda-termostati-tasarruf-ettirir-mi
 description: >-
   Oda termostatı doğalgaz tasarrufu sağlar mı? Kablolu, kablosuz,
-  programlanabilir ve akıllı termostat farkı, doğru yerleşim ve tasarruflu
-  ayar önerileri.
+  programlanabilir ve akıllı termostat farkı, doğru yerleşim ve tasarruflu ayar
+  önerileri.
 category: tasarruf
-date: "2026-12-14T12:00"
+date: 2026-12-14T12:00
 updated: 2026-12-02
-draft: true
+draft: false
 durum: taslak
 image: /images/oda-termostati-tasarruf-ettirir-mi.jpg
-imageCredit: "Shixart1985 / Wikimedia Commons (CC BY 2.0)"
 imageAlt: Duvara monte edilmiş kablosuz oda termostatı
 imageType: stok
+imageCredit: Shixart1985 / Wikimedia Commons (CC BY 2.0)
 shortAnswer: >-
   Evet, doğru kullanıldığında oda termostatı tasarruf sağlar. Kombiyi kalorifer
   suyu sıcaklığına göre değil, evin gerçek sıcaklığına göre çalıştırır; oda
   istenen sıcaklığa ulaşınca ısıtmayı keser. En fazla faydayı gece ve gündüz
   için ayrı sıcaklık tanımlanabilen programlanabilir ya da akıllı modeller
   sağlar.
+featured: true
+popular: true
 faq:
   - q: Oda termostatı her kombiye takılır mı?
     a: >-
@@ -34,6 +36,8 @@ faq:
 ---
 Termostatsız bir kombi, kalorifer suyunu ayarladığınız sıcaklıkta tutar ama evin kaç derece olduğunu bilmez. Ev ısındığı hâlde kombi çalışmaya devam eder. **Oda termostatı** bu sorunu çözer: Evi ölçer, istenen sıcaklığa gelince kombiyi durdurur.
 
+Böylece ev sıcakken kombi çalışmaya devam etmez ve hem doğalgaz faturasında hem de elektrik faturasında düşüş gözlemlenebilir.
+
 ## Oda termostatı nasıl tasarruf sağlar?
 
 - **Gereksiz yanmayı keser:** Oda 21 °C'ye ulaşınca kombi ısıtmayı durdurur.
@@ -46,7 +50,7 @@ Tasarruf oranı evin yalıtımına, alışkanlıklarınıza ve termostatsız dö
 ## Termostat türleri
 
 | Tür | Özellik | Kimler için? |
-|---|---|---|
+| ---------------- | ------------------------------------ | ------------------------------------ |
 | Kablolu (on/off) | En basit, sabit sıcaklık | Bütçesi kısıtlı, sabit düzenli evler |
 | Kablosuz | Kablo çekmeden istenen odaya konur | Kombi ile salon arası uzak evler |
 | Programlanabilir | Gün ve saat bazlı farklı sıcaklıklar | Gün içinde evde olmayanlar |
@@ -66,6 +70,8 @@ Yanlış yere konan termostat, yanlış ölçer:
 - Yerden yaklaşık **1,5 metre** yükseklikte olsun.
 - Petek, soba, televizyon, lamba ve doğrudan güneş alan yerlerden uzak tutun.
 - Dış kapı ve sık açılan balkon kapısı yanına koymayın.
+
+Doğrudan sıcak veya soğuk alan yerlere koymamanızın sebebi termostatın odanın sıcaklığından bağımsız olarak hareket eder, oda sıcaklığı yeterli olmasına rağmen kombiyi çalıştırır veya tam tersi oda soğukken, termostat sıcak hava alırsa kombinin çalışmasına engel olur. 
 
 ## Tasarruflu ayar önerileri
 
