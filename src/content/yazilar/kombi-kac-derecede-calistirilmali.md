@@ -66,6 +66,10 @@ Kombi panelindeki iki ayar sık karıştırılır:
 
 Oda sıcaklığını ise ancak **oda termostatıyla** ya da bir termometreyle ölçerek ayarlayabilirsiniz.
 
+![Duvara monte kombi, alt kısımda kontrol paneli](/images/kombi-genel-kendi.jpg)
+
+*Evimizdeki kombi; derece ayarları alttaki kontrol panelinin düğmelerinden yapılıyor. (Fotoğraf: Çözüm Evde)*
+
 ## Dış havaya göre petek suyu sıcaklığı
 
 | Dış hava | Yoğuşmalı kombi | Yoğuşmasız (eski tip) kombi |

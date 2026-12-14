@@ -34,6 +34,10 @@ faq:
 ---
 Çamaşır makinesi sıkma işlemine başladığı anda ciddi bir ses çıkarabilir. Birkaç ay önce bu durum bizim de başımıza geldi: Sıkma bölümünde makine adeta yerinden fırlayıp oda değiştirecek hâle geliyordu. Bizde sorun bilyedeydi; ancak çoğu durum kullanıcının makineyi kullanma biçimiyle ilgilidir.
 
+![Ön yüzden çamaşır makinesi, program düğmesi ve kapak](/images/camasir-makinesi-genel-kendi.jpg)
+
+*Sıkmada ses yapan çamaşır makinemiz; bilyesi değiştirildikten sonra sorun çözüldü. (Fotoğraf: Çözüm Evde)*
+
 > **Güvenlik:** Kontrollere başlamadan önce fişi çekin ve su musluğunu kapatın.
 
 ## 1. Nakliye cıvataları çıkarıldı mı?
