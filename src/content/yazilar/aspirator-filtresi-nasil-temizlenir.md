@@ -9,8 +9,9 @@ date: '2026-12-05T15:00'
 updated: 2026-12-14
 draft: false
 durum: yayinda
-image: /images/pexels-artbovich-7534297.jpg
-imageType: stok
+image: /images/aspirator-filtre-panel-kendi.jpg
+imageAlt: Davlumbazda takılı metal yağ filtresi ve plastik tutma yeri
+imageType: kendi
 featured: false
 popular: false
 faq:
@@ -22,7 +23,6 @@ faq:
     a: >-
       Pişirme bittikten sonra 10–15 dakika daha çalıştırmak buhar ve kokunun
       tamamen çekilmesini sağlar.
-imageCredit: "Artbovich / Pexels"
 ---
 Davlumbazın yağ filtresi, pişirme sırasında yükselen yağ buharını tutar. Filtre doldukça çekiş gücü azalır, mutfakta koku kalır ve birikmiş yağ yangın riski oluşturabilir. Bu yüzden düzenli temizlik önemlidir.
 
@@ -36,6 +36,10 @@ Ben aspiratörün filtresini haftalık olarak temizlemeye çalışıyorum. Özel
 
 Bizim kullandığımız aspiratörde metal filtre bulunuyor; çıkarması ve temizlemesi oldukça kolay. Mandallarından söktükten sonra filtreyi önce iyice yıkıyorum, ardından siliyorum. Bu şekilde yeterince temiz oluyor.
 
+![Davlumbazda takılı metal yağ filtresi ve yanındaki mandal](/images/aspirator-filtre-genel-kendi.jpg)
+
+*Kullandığımız aspiratörün metal filtresi; sağ kenarda filtreyi tutan mandal görünüyor. (Fotoğraf: Çözüm Evde)*
+
 ## Metal filtreyi temizleme
 
 - Aspiratörü kapatın ve filtrenin soğuk olduğundan emin olun.
@@ -45,6 +49,11 @@ Bizim kullandığımız aspiratörde metal filtre bulunuyor; çıkarması ve tem
 - Filtreyi 15–30 dakika bekletin.
 - Yumuşak bir fırçayla ovun, sıcak suyla durulayın.
 - Tamamen kuruyunca takın.
+
+
+![Metal filtrenin plastik tutma yeri ve kenardaki mandal](/images/aspirator-filtre-mandal-kendi.jpg)
+
+*Filtre, kenardaki mandal açılıp plastik tutma yerinden çekilerek çıkarılıyor. (Fotoğraf: Çözüm Evde)*
 
 ## Bulaşık makinesinde yıkanır mı?
 
