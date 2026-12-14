@@ -172,7 +172,7 @@ export default defineConfig({
   site: 'https://cozumevde.com',
   trailingSlash: 'always',
   integrations: [sitemap({
-    filter: (p) => !p.includes('/ara/'),
+    filter: (p) => !p.includes('/ara/') && !p.includes('/aktuel/'),
     serialize: (item) => {
       let d = lastmods[item.url];
       if (!d && item.url.includes('/kombi-hata-kodlari/')) d = hataTarih;

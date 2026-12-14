@@ -5,10 +5,10 @@ description: >-
   Lavabo altı ve banyo dolaplarını düzenlemek için pratik fikirler: kutular, raf
   ekleme, kategoriye ayırma ve son kullanma tarihi kontrolü.
 category: duzen-depolama
-date: '2026-12-08T15:00'
+date: '2026-12-15T18:00'
 updated: 2026-11-30
-draft: true
-durum: taslak
+draft: false
+durum: yayinda
 image: /images/pexels-juventa-bathroom-furniture-2156010318-34000142.jpg
 imageType: stok
 featured: false

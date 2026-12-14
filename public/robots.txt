@@ -4,4 +4,3 @@ Disallow: /cdn-cgi/
 Disallow: /arama.json
 
 Sitemap: https://cozumevde.com/sitemap-index.xml
-Sitemap: https://cozumevde.com/news-sitemap.xml

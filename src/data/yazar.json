@@ -2,6 +2,10 @@
   "name": "Derya Işık",
   "slug": "derya-isik",
   "short": "Temizlik, düzen, tasarruf ve ev bakımı konularında pratik çözümleri sade bir dille anlatıyor.",
-  "bio": "Merhaba, ben Derya. Çözüm Evde'deki yazıları hazırlıyor ve düzenliyorum. Yazılardaki yöntemleri üretici talimatları ve güvenilir kaynaklarla karşılaştırarak kontrol ediyorum; kendi denediğim yöntemleri yazının içinde ayrıca belirtiyorum. Amacım, ev işlerinde karşılaşılan küçük ama can sıkıcı sorunlara hızlı ve güvenli çözümler sunmak.",
-  "avatar": ""
+  "bio": "Merhaba, ben Derya. Çözüm Evde'deki yazıları hazırlıyor ve düzenliyorum. Yazılardaki yöntemleri üretici talimatları, kullanım kılavuzları ve resmi kaynaklarla karşılaştırarak kontrol ediyorum. Evde kendim denediğim ya da fotoğrafını kendim çektiğim bir şey olduğunda bunu yazıda ayrıca belirtiyorum; denemediğim konularda yalnızca güvenilir kaynaklara dayanıyorum.",
+  "avatar": "/yazar/derya-isik.svg",
+  "why": "Bu siteyi, ev işlerinde karşılaştığımız küçük sorunların cevabını ararken çoğu zaman dağınık, birbiriyle çelişen ya da güvenlik uyarısı atlanmış bilgilerle karşılaştığım için kurdum. Amacım, kombiden lekeye kadar her konuda önce güvenli olanı, sonra en pratik yolu sade bir dille tek sayfada toplamak.",
+  "sameAs": [
+    "https://www.pinterest.com/cozumevde/"
+  ]
 }

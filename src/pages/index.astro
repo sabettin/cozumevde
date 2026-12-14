@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { getPosts, postSlug, postUrl, readMin, trDate, BGS, activeCategories, type Post } from '../data/posts';
-import { SITE, catBySlug } from '../data/site';
+import { SITE, catBySlug, AKTUEL_YAYINDA } from '../data/site';
 import { guncelAfisler, MARKETLER } from '../data/aktuel';
 import { POPULER } from '../data/populer';
 import authorData from '../data/yazar.json';
@@ -62,7 +62,7 @@ fresh.forEach((p) => kullanildi.add(p.id));
 
 // 3) Aktüel afiş şeridi
 const yayinda = new Set(posts.map((p) => postUrl(p)));
-const afisler = guncelAfisler().map((a) => ({ ...a, link: a.yazi && yayinda.has(a.yazi) ? a.yazi : '/aktuel/' }));
+const afisler = !AKTUEL_YAYINDA ? [] : guncelAfisler().map((a) => ({ ...a, link: a.yazi && yayinda.has(a.yazi) ? a.yazi : '/aktuel/' }));
 const kayan = afisler.length >= 4;
 const aktYazilar = posts.filter((p) => p.data.category === 'aktuel').slice(0, 4);
 

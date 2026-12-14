@@ -1,13 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
 import { getPosts, postUrl } from '../data/posts';
-import { SITE } from '../data/site';
+import { SITE, AKTUEL_YAYINDA } from '../data/site';
 import { MARKETLER, guncelAfisler, gecmisAfisler, trTarih } from '../data/aktuel';
 const posts = (await getPosts()).filter((p) => p.data.category === 'aktuel');
 const yayinda = new Set(posts.map((p) => postUrl(p)));
 const acik = (a: { yazi?: string }) => !!a.yazi && yayinda.has(a.yazi);
-const guncel = guncelAfisler().filter(acik);
-const gecmis = gecmisAfisler().filter(acik).slice(0, 12);
+const guncel = AKTUEL_YAYINDA ? guncelAfisler().filter(acik) : [];
+const gecmis = !AKTUEL_YAYINDA ? [] : gecmisAfisler().filter(acik).slice(0, 12);
 const marketler = (Object.keys(MARKETLER) as (keyof typeof MARKETLER)[]).map((k) => ({ k, ...MARKETLER[k], liste: guncel.filter((a) => a.market === k) }));
 const url = `${SITE.url}/aktuel/`;
 const title = 'Aktüel Afişler: BİM, A101 ve ŞOK Bu Hafta Neler Var?';

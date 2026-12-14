@@ -5,7 +5,7 @@ description: >-
   Ev ve balkon bitkilerinde sık görülen yaprak biti ve unlu biti tanıma, sabunlu
   su ve alkolle mücadele, yayılmayı önleme yöntemleri.
 category: bitki
-date: 2026-12-29T18:00
+date: '2026-12-15T12:00'
 updated: 2026-11-30
 draft: false
 durum: yayinda

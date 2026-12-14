@@ -7,12 +7,12 @@ import a from '../../data/yazar.json';
 export function getStaticPaths() { return [{ params: { slug: a.slug } }]; }
 const posts = await getPosts();
 const schema = [{ '@context': 'https://schema.org', '@type': 'ProfilePage', url: `${SITE.url}/yazar/${a.slug}/`, isPartOf: { '@id': `${SITE.url}/#website` },
-  mainEntity: { '@type': 'Person', '@id': `${SITE.url}/yazar/${a.slug}/#person`, name: a.name, url: `${SITE.url}/yazar/${a.slug}/`, description: a.short, worksFor: { '@id': `${SITE.url}/#organization` } } }];
+  mainEntity: { '@type': 'Person', '@id': `${SITE.url}/yazar/${a.slug}/#person`, name: a.name, url: `${SITE.url}/yazar/${a.slug}/`, description: a.short, image: `${SITE.url}${a.avatar}`, sameAs: a.sameAs, worksFor: { '@id': `${SITE.url}/#organization` } } }];
 ---
 <Base title={`${a.name} — Yazar`} description={a.short} schema={schema}>
 <div class="author-box" style="margin-top:0;max-width:760px">
 <div class="av">{a.avatar ? <img src={a.avatar} alt={a.name} /> : a.name[0]}</div>
-<div><h1 style="margin:0;font-size:32px">{a.name}</h1><p style="font-size:17px">{a.bio}</p></div>
+<div><h1 style="margin:0;font-size:32px">{a.name}</h1><p style="font-size:17px">{a.bio}</p>{a.why && <><h2 style="font-size:19px;margin:18px 0 4px">Neden bu siteyi yapıyorum?</h2><p style="font-size:17px">{a.why}</p></>}<p style="font-size:15px">Pinterest: <a href={a.sameAs[0]} rel="me noopener" target="_blank">@cozumevde</a></p></div>
 </div>
 <section class="sec"><h2>{a.name} tarafından yazılanlar</h2>
 {posts.length ? <div class="grid">{posts.map((p, i) => <Card post={p} i={i} />)}</div> : <div class="empty">Yazılar çok yakında.</div>}

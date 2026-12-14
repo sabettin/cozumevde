@@ -78,7 +78,7 @@ Bilinci kapalı birini kurtarırken kendi güvenliğinizi de düşünün; ortam�
 - **Yıllık bakım:** Kombi ve şofbenleri yetkili servise kontrol ettirin.
 - **Baca temizliği:** Soba ve şömine bacalarını her kış öncesi temizletin.
 - **Havalandırma menfezlerini kapatmayın:** Doğalgaz cihazı olan mekânlardaki menfezler yanma için gerekli havayı sağlar.
-- **Uyurken soba:** Sobayı yatmadan önce tamamen söndürmek ya da güvenli şekilde kısmak, baca çekişinden emin olunmadan uyumamak önemlidir.
+- **Uyurken soba:** Sobayı yatmadan önce tamamen söndürün; kısık yanan soba ile uyumayın. Baca çekişinden emin olmadan sobayı yakmayın.
 - **Kapalı alanda mangal yakmayın.**
 
 ## Dedektör seçimi ve yerleşimi

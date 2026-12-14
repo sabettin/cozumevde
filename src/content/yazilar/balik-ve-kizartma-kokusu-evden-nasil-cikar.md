@@ -3,10 +3,10 @@ title: Balık ve Kızartma Kokusu Evden Nasıl Çıkar?
 slug: balik-ve-kizartma-kokusu-evden-nasil-cikar
 description: Balık pişirme ve kızartma sonrası evde kalan kokuyu önlemek ve gidermek için havalandırma, kaynatma, sirke ve karbonat yöntemleri.
 category: temizlik
-date: '2026-12-08T18:00'
+date: '2026-12-17T12:00'
 updated: 2026-11-30
-draft: true
-durum: taslak
+draft: false
+durum: yayinda
 image: /images/pexels-rdne-10432706.jpg
 imageType: stok
 featured: false

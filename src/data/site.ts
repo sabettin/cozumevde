@@ -1,4 +1,8 @@
 // Sitenin genel ayarları. AdSense onayı gelince adsenseClient'e "ca-pub-..." kodunu yazın.
+// AdSense onayı gelene kadar aktüel (BİM/A101/ŞOK) yazıları, /aktuel/ sayfası ve ana sayfa şeridi yayından kalkar.
+// Yazı dosyaları silinmez; onay gelince true yapmak hepsini geri getirir.
+export const AKTUEL_YAYINDA = false;
+
 export const SITE = {
   name: 'Çözüm Evde',
   url: 'https://cozumevde.com',
@@ -10,7 +14,7 @@ export const SITE = {
   // Cloudflare Web Analytics site token'ı (botları saymaz). Kendi ziyaretlerinizi saydırmamak için siteyi bir kez ?ben=1 ile açın; geri almak için ?ben=0.
   cfBeacon: '794d20f5303042c0ab7b5b3060553a63',
   // Sitenin doğrulanmış sosyal profilleri (ör. 'https://www.pinterest.com/kullaniciadi/'). Yalnızca gerçekten size ait profilleri yazın.
-  sameAs: [] as string[],
+  sameAs: ['https://www.pinterest.com/cozumevde/'] as string[],
 };
 
 // Kategori sayfalarının girişinde gösterilen ayrıntılı açıklamalar

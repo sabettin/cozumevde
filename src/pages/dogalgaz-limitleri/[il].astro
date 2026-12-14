@@ -68,7 +68,7 @@ const schema = [
     { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE.url + '/' },
     { '@type': 'ListItem', position: 2, name: 'Doğalgaz limitleri', item: `${SITE.url}/dogalgaz-limitleri/` },
     { '@type': 'ListItem', position: 3, name: `${i.il} doğalgaz limiti`, item: url } ] },
-  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  // 81 ilde aynı soru kalıbı tekrarlandığı için FAQPage şeması kaldırıldı; sorular sayfada görünmeye devam ediyor.
 ];
 ---
 <Base title={`${i.il} Aralık Ayı Doğalgaz Limiti ve Kademeleri 2026`} seoTitle={title} description={desc} image={`/og/dogalgaz/${i.slug}.png`} schema={schema}>
