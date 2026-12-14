@@ -7,7 +7,7 @@ description: >-
   yöntemleri.
 category: tasarruf
 date: '2026-12-05T12:00'
-updated: 2026-11-30
+updated: 2026-12-14
 draft: false
 durum: yayinda
 image: /images/pexels-karola-g-5237888.jpg
@@ -48,6 +48,8 @@ Bulaşık makinesi aynı suyu döngüsel olarak tekrar tekrar püskürtür. Elde
 - Makineye uygun olmayan eşyalarda (ahşap, döküm, bazı bıçaklar, kristaller)
 - Leğen ya da tıkaçlı lavabo kullanılarak, akan su olmadan yıkandığında
 
+Bulaşık çok azsa ve bir süre daha fazla bulaşık çıkmayacaksa elde yıkamayı tercih ediyorum. Çünkü makine dolmayacağı için tabak, çatal gibi malzemelerin kirli şekilde beklemesini istemiyorum. Bıçakları ve ahşap malzemeleri de elde yıkıyorum; bunun dışında makineye sığdırabildiğim her şeyi makineye koyuyorum.
+
 ## Makineyi verimli kullanmak
 
 - **Tam doluyken çalıştırın:** Yarım yük programı olsa bile tam yük her zaman daha verimlidir.
@@ -55,6 +57,10 @@ Bulaşık makinesi aynı suyu döngüsel olarak tekrar tekrar püskürtür. Elde
 - **Eko programı tercih edin:** Daha uzun sürer ama daha az enerji ve su harcar.
 - **Kurutma aşamasını kısaltın:** Bazı makinelerde ısıtmalı kurutmayı kapatabilir ya da program bitince kapağı aralık bırakarak bulaşıkların kendi kendine kurumasını sağlayabilirsiniz.
 - **Filtreyi temiz tutun:** Tıkalı filtre yıkama performansını düşürür ve bulaşıkların tekrar yıkanmasına neden olur.
+
+Ben bulaşık makinesini haftada ortalama 3 kez çalıştırıyorum. Elbette bunda evin durumu belirleyici oluyor; ev kalabalık olduğunda ya da misafir geldiğinde günde 2 kez çalıştırdığım da oluyordu. Eko program yaklaşık 3 saatte yıkamayı tamamlıyor. Bu programı tercih etmemin asıl sebebi, hem su hem de elektrikten tasarruf ederek yıkama yapması. Çatal, kaşık gibi malzemelere acil ihtiyacım olduğunda ise hızlı programı seçiyorum; yıkama 55 dakika ile 1 saat arasında bitiyor.
+
+Makinenin çıkaramayacağı türden bir kir varsa o parçayı önce elde yıkıyorum; böylece makinenin daha kolay yıkama yapmasını sağlıyorum.
 
 ## Doğru yerleştirme
 
@@ -72,10 +78,6 @@ Kalabalık ailelerde ve günde birçok öğün yemek pişirilen evlerde bulaşı
 
 Elde yıkamayı tercih ediyorsanız bulaşıkları biriktirip bir kerede yıkayın. Bir leğen sıcak deterjanlı suda yıkayıp ikinci bir leğende ya da kısa süre açılan musluk altında toplu olarak durulayın. Böylece akan suyla yıkamaya göre suyun büyük kısmından tasarruf edersiniz.
 
-## Sık yapılan hatalar
-
-- **Makineyi yarım yükle sık sık çalıştırmak:** Tasarruf avantajı ortadan kalkar.
-- **Her yıkamada yoğun program seçmek:** Hafif kirli bulaşık için gereksiz enerji harcanır.
-- **Deterjanı fazla kullanmak:** Bulaşıklarda kalıntı kalır ve tekrar yıkamak gerekebilir.
+Ben de elde yıkayacağım zaman suyu bir leğene dolduruyorum ve su israfını önlemek için bulaşıkları bu leğenin içinde yıkıyorum.
 
 Makineyi seçtiyseniz verimli çalışması için filtresini düzenli temizleyin; adımlar [bulaşık makinesi temizliği](/bulasik-makinesi-temizligi/) yazımızda.
