@@ -129,7 +129,7 @@ content:
     label: Yazı
     type: rich-text
 - name: taslaklar
-  label: 📝 Taslaklar (278)
+  label: 📝 Taslaklar (276)
   type: collection
   path: src/content/yazilar
   view:
