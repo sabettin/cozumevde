@@ -3,7 +3,7 @@ media:
   output: /images
 content:
 - name: yazilar
-  label: 📚 Tüm yazılar (327)
+  label: 📚 Tüm yazılar (328)
   type: collection
   path: src/content/yazilar
   view:
@@ -255,7 +255,7 @@ content:
     label: Yazı
     type: rich-text
 - name: kat-temizlik
-  label: 📂 Temizlik (126)
+  label: 📂 Temizlik (127)
   type: collection
   path: src/content/yazilar
   view:
