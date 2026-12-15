@@ -3,7 +3,7 @@ media:
   output: /images
 content:
 - name: yazilar
-  label: 📚 Tüm yazılar (325)
+  label: 📚 Tüm yazılar (326)
   type: collection
   path: src/content/yazilar
   view:
@@ -129,7 +129,7 @@ content:
     label: Yazı
     type: rich-text
 - name: taslaklar
-  label: 📝 Taslaklar (209)
+  label: 📝 Taslaklar (210)
   type: collection
   path: src/content/yazilar
   view:
@@ -763,7 +763,7 @@ content:
     label: Yazı
     type: rich-text
 - name: kat-bakim-onarim
-  label: 📂 Bakım & Onarım (84)
+  label: 📂 Bakım & Onarım (85)
   type: collection
   path: src/content/yazilar
   view:
