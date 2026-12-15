@@ -6,7 +6,7 @@ description: >-
   birikinti ve kuruyan su contasıdır. Kimyasal kullanmadan çözüm yolları.
 category: mutfak
 date: 2026-12-05T15:00
-updated: 2026-12-04
+updated: 2026-12-15
 draft: false
 durum: yayinda
 image: /images/3.jpg
@@ -27,17 +27,27 @@ faq:
 ---
 Lavabodan yükselen kötü koku genellikle iki şeyden kaynaklanır: sifonda biriken yağ, sabun ve yemek artıkları ya da sifondaki suyun kuruması. Sorunu doğru tespit ederseniz çözüm de kolaylaşır. 
 
-İlk olarak basit ve malzemesiz yöntemleri denemek daha iyi sonuçlar verebilir. Zira dikkatsiz kimsayal kullanımı tesisata ve giderlere zarar verebilir. 
+İlk olarak basit ve malzemesiz yöntemleri denemek daha iyi sonuçlar verebilir. Zira dikkatsiz kimyasal kullanımı tesisata ve giderlere zarar verebilir. 
 
 ## Sifon nasıl çalışır?
 
 Lavabonun altındaki kıvrımlı boru (sifon), içinde sürekli bir miktar su tutar. Bu su, kanalizasyon gazının eve girmesini engelleyen bir tıkaç görevi görür. Uzun süre kullanılmayan lavabolarda bu su buharlaşır ve koku başlar. 
+
+## Bizim yaşadığımız koku sorunu
+
+İş yerinde ara ara kullanılan, hatta bir süre hiç kullanılmayan lavabolar bulunuyor. Bunlardan birinden koku geldiğini fark ettik. Uzun süre kullanılmamasından dolayı içinde kalan atıkların koku yapabileceğini düşündük.
+
+Kokunun çıkış noktasını tespit etmek için ilk olarak sifonu kontrol ettik ve kokunun buradan geldiğine emin olduk. İçindeki birikintiyi elle çıkarmaya karar verdik.
 
 ## 1. Uzun süre kullanılmayan gider
 
 Misafir banyosu ya da az kullanılan lavabolarda sadece bir iki dakika su akıtmak sorunu çözer. Tatile çıkarken giderlere biraz su dökmek ve kapatmak yararlıdır.
 
 ## 2. Sifonda biriken kir
+
+Biz sifonu şöyle temizledik: İlk olarak tornavida yardımıyla giderin vidalı bölümünü yerinden çıkardım. Bu sırada bir arkadaşım giderin alttaki borusunu tuttu ve içindeki artığın etrafa dağılmasını önledi. Giderin altına bir kova yerleştirdik, daha sonra gideri sallayarak içindeki atıkların kovaya dökülmesini sağladık. Atıkların tıkanmaya sebep olabileceğini düşünerek üzerine doğrudan su veya başka bir madde dökmedik. Borunun iyice temizlendiğine emin olduktan sonra bolca sıcak su dökerek hattın ilerisinin de temizlenmesini sağlamaya çalıştık.
+
+Adım adım özetlersek:
 
 - Lavabonun altına bir kova koyun.
 - Sifonun alt kısmındaki somunu elle (gerekirse anahtarla) çevirerek açın.
@@ -52,9 +62,13 @@ Sifonu sökmeden önce şunu deneyebilirsiniz: Gidere yarım bardak karbonat dö
 
 Lavabo kenarındaki küçük taşma deliğinin içi de kir ve küf biriktirir. Şişe fırçasıyla temizleyip biraz sıcak su dökün.
 
+## Banyo ve mutfak lavabosu farkı
+
+Özellikle banyoda saç yüzünden tıkanmaların meydana geldiğini duyuyor ve görüyoruz. Mutfakta yağlar da tıkanma yapabiliyor ama çoğu zaman bir şekilde akıp gidebiliyor. Banyoda ise gidere sıkışan saç, sıcak suyla veya farklı yöntemlerle kolay kolay erimediği ve yerinden oynamadığı için tıkanıklığı açmak daha zor oluyor. Bu yüzden banyo lavabosunda tıpanın altını ve sifonu daha sık kontrol etmek gerekiyor.
+
 ## Yağ dökmeyin
 
-Kızartma yağı ve yemek yağı gidere döküldüğünde soğuyup katılaşır ve tıkanmaların en büyük nedeni olur. Atık yağı bir şişede biriktirip atık yağ toplama noktalarına verin. Ayrıca atık yağlar, evinizin giderlerinden dışarı atılsa bile şehrin giderlerinde kalıcı olmaya devam ederler ve bir zaman sonra tıkanlıkğa neden olabilirler.
+Kızartma yağı ve yemek yağı gidere döküldüğünde soğuyup katılaşır ve tıkanmaların en büyük nedeni olur. Atık yağı bir şişede biriktirip atık yağ toplama noktalarına verin. Ayrıca atık yağlar, evinizin giderlerinden dışarı atılsa bile şehrin giderlerinde kalıcı olmaya devam ederler ve bir zaman sonra tıkanıklığa neden olabilirler.
 
 ## Ne zaman tesisatçı çağırmalı?
 
@@ -71,16 +85,10 @@ Lavabonun gider deliğindeki süzgecin ya da açılır kapanır tıpanın altı,
 - **Çürük yumurta gibi bir koku varsa:** Kanalizasyon gazı içeri sızıyor olabilir; sifon bağlantılarını ve contaları kontrol edin.
 - **Küf kokusu varsa:** Taşma deliği ve lavabo dolabının içi nemlenmiş olabilir.
 
-## Lavabo dolabını kontrol edin
-
-Lavabonun altındaki dolapta biriken nem de koku yapabilir. Dolabı boşaltıp sifon ve bağlantı yerlerinde damlama olup olmadığına bakın. Bağlantıların altına bir kâğıt havlu koyup birkaç saat sonra ıslanıp ıslanmadığını kontrol etmek, gözle görülmeyen küçük sızıntıları ortaya çıkarır. Islak dolap tabanında küf ve şişme başlamadan önce sızıntıyı gidermek önemlidir.
-
 ## Düzenli bakım
 
-Haftada bir gidere sıcak musluk suyu akıtmak, ayda bir karbonat ve sirke uygulaması yapmak ve gider süzgecini temiz tutmak çoğu evde kokunun tekrar oluşmasını önler. Mutfak lavabosunda bulaşıkları yıkamadan önce tabakları çöpe sıyırmak, gidere giden yağ ve yemek artığı miktarını belirgin şekilde azaltır.
+Giderde kaldığında hemen koku yapabilecek malzemeleri kesinlikle gidere dökmüyorum, doğrudan çöpe atıyorum. Az kullanılan lavabolara da koku yapmaması için süzgeç takmayı düşünüyoruz.
 
-Bu noktada yapılacak pek çok küçük değişiklik veya yeni alışkanlıklar evinizde kötü koku oluşmasının önüne geçecek önemli adımlar olarak karşımıza çıkıyor. 
+Bunlara ek olarak haftada bir gidere sıcak musluk suyu akıtmak, ayda bir karbonat ve sirke uygulaması yapmak ve gider süzgecini temiz tutmak çoğu evde kokunun tekrar oluşmasını önler. Mutfak lavabosunda bulaşıkları yıkamadan önce tabakları çöpe sıyırmak, gidere giden yağ ve yemek artığı miktarını belirgin şekilde azaltır.
 
-## Plastik ve metal sifon farkı
-
-Plastik sifonlar elle kolayca sökülür ve temizlenir. Krom kaplı metal sifonlar ise daha sıkı olabilir; somunları açarken bir bez sararak anahtar kullanın ki kaplama çizilmesin. Metal sifonlarda iç yüzeyde kireç ve pas da birikebilir. Söktüğünüz sifonun contaları sertleşmiş ya da çatlamışsa hırdavatçıdan aynı ölçüde yenisini alın; eski conta ile takılan sifon, koku ve sızıntı sorununun devam etmesine neden olur.
+Bu noktada yapılacak pek çok küçük değişiklik veya yeni alışkanlıklar evinizde kötü koku oluşmasının önüne geçecek önemli adımlar olarak karşımıza çıkıyor.
