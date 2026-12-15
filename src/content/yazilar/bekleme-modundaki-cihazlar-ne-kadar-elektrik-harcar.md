@@ -103,6 +103,10 @@ Evden çalışanlar için bilgisayar, monitör, yazıcı ve hoparlörler gün so
 
 Anahtarlı uzatma kablosunu evden ziyade iş yerinde kullanıyoruz. İş yerindeki bilgisayarlar bu uzatmalara bağlı olarak çalışıyor. Yine biz de telefonlarımızın şarj aletlerini bu uzatma kablolarına takıyoruz.
 
+![Masada anahtarı açık duran üçlü uzatma kablosu ve takılı bir adaptör](/images/bekleme-modu-anahtarli-uzatma-kendi.jpg)
+
+*Çalıştığımız yerde kullandığımız anahtarlı uzatma; kırmızı düğme kapatıldığında bağlı tüm cihazların elektriği tek seferde kesiliyor. (Fotoğraf: Çözüm Evde)*
+
 ## Sık yapılan hatalar
 
 - **Cihazları sadece kumandadan kapatmak:** Bekleme tüketimi devam eder.

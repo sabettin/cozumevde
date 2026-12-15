@@ -7,11 +7,12 @@ description: >-
   bayat ekmeği değerlendirme yöntemleri. Buzdolabı neden yanlış tercih?
 category: mutfak
 date: '2026-12-03T18:00'
-updated: 2026-11-30
+updated: 2026-12-15
 draft: false
 durum: yayinda
-image: /images/pexels-cottonbro-10202985.jpg
-imageType: stok
+image: /images/ekmek-poset-acik-kendi.jpg
+imageAlt: Ağzı açık naylon poşetin içinde duran yarım ekmek
+imageType: kendi
 featured: true
 popular: true
 faq:
@@ -33,7 +34,6 @@ faq:
       Hafif bayatlamış ekmeğin kabuğunu suyla hafifçe ıslatıp önceden ısıtılmış
       fırında birkaç dakika ısıtmak ekmeği yumuşatır. Bu yöntemle tazelenen
       ekmek hızla yeniden bayatladığı için hemen tüketilmelidir.
-imageCredit: "Cottonbro / Pexels"
 ---
 Sabah kahvaltıya almış olduğumuz ekmek tüketilmediği zaman birkaç gün boyunca evin içinde kalıyor ve maalesef en sonunda çöpe atılıyor. Bu durum hem israfa neden olmakta hem de milli servetin boşa harcanmasına sebep olmaktadır. Ancak ekmeği doğru saklama teknikleri ile bir süre daha tazeliğini koruyarak muhafaza etmek mümkün.
 
@@ -48,6 +48,12 @@ Ekmeği buzdolabında saklamak küflenmeyi geciktirebilir ama bayatlamayı hızl
 - **Kesik yüzü aşağı:** Somun ekmeği kesilen yüzü tahtaya bakacak şekilde koymak kurumayı azaltır.
 - Ekmeği güneşten ve ocak gibi sıcak yerlerden uzak tutun.
 
+Ekmeği genelde marketten aldığımız için beyaz naylon poşetlerin içinde muhafaza etmeye çalışıyoruz. Ancak bu, en fazla 1 gün kadar taze kalmasını sağlıyor; sonrasında ekmek yavaş yavaş bayatlamaya başlıyor. Bayatladığı için kesinlikle atmıyoruz ve tüketmeye devam ediyoruz.
+
+![Naylon poşet içinde saklanan ekmek](/images/ekmek-poset-kendi.jpg)
+
+*Ekmeği marketten aldığımız naylon poşetin içinde saklıyoruz; bu şekilde yaklaşık 1 gün taze kalıyor. (Fotoğraf: Çözüm Evde)*
+
 ## Dondurma (uzun süreli)
 
 - Ekmeği taze iken dilimleyin.
@@ -56,21 +62,27 @@ Ekmeği buzdolabında saklamak küflenmeyi geciktirebilir ama bayatlamayı hızl
 
 [Dondurulmuş](/dondurucuda-hangi-gida-ne-kadar-saklanir/) ekmek uzun süre lezzetini korur. Poşete tarih yazmayı unutmayın.
 
+Eğer ekmek fazla geldiyse mutlaka birkaç tanesini buzdolabının buzluğunda donduruyorum ve sonrasında tekrardan buzunu çözdürerek tüketiyorum. Böylece ekmek israfının önüne geçmiş oluyorum.
+
+Ekmeği genelde bütün şeklinde buzluğa atıyorum ve o şekilde donduruyorum. Tüketeceğim zaman önce dışarıda oda sıcaklığında çözülmeye bırakıyorum, sonrasında tost makinesinde biraz daha ısıtarak kıtırlığını artırıyorum. Daha tatlı oluyor.
+
 ## Bayatlamış ekmeği canlandırmak
 
 Hafif bayatlamış somun ekmeğin kabuğunu suyla hafifçe ıslatıp önceden ısıtılmış fırında birkaç dakika ısıtmak, ekmeği tazelemeye yardımcı olur. Bu ekmek hemen tüketilmelidir.
 
 ## Bayat ekmeği değerlendirme
 
-- Kızarmış ekmek ve kruton
-- Galeta unu (kurutup rondodan geçirerek)
-- Ekmek tatlıları ve ekmek dolması
-- Köfte harcı
-- Tirit ve fattah gibi yemekler
+Bayatlayan ekmekleri hiçbir şekilde atmamaya dikkat ediyorum. Mutlaka bir yemeğin içinde kullanmaya çalışıyorum veya çorbaların içine atıyorum.
+
+![Kabuğu sertleşmeye başlamış yarım ekmek](/images/ekmek-bayat-kendi.jpg)
+
+*Bayatlamaya başlayan ekmeği atmıyor, yemeklerde ve çorbada kullanıyoruz. (Fotoğraf: Çözüm Evde)*
 
 ## Küflenen ekmek
 
 Ekmekte küf görürseniz yalnızca o kısmı kesip atmak yeterli değildir. Küf mantarı ipliksi yapısıyla ekmeğin içine yayılabilir. Küflenmiş ekmeği tamamen atın ve hayvanlara da vermeyin.
+
+Evde ekmeğin küflenmesine izin vermiyorum, ama bazen iş yerinde konulan yerde unutulan ve bundan dolayı küflenen ekmekler oluyor. Maalesef bunları çöpe atmak zorunda kalıyoruz.
 
 ## Ekmek türüne göre saklama
 
@@ -87,11 +99,5 @@ Ekmek israfını azaltmanın en etkili yolu, ihtiyaç kadar almaktır. Evinizde 
 ## Ekmek kutusunun bakımı
 
 Ekmek kutusunda zamanla kırıntılar birikir ve bu kırıntılar küfün yayılmasına zemin hazırlar. Kutuyu haftada bir boşaltıp kırıntıları silkeleyin, ayda bir de ılık sirkeli suyla silip tamamen kurutun. Bez ekmek torbalarını da düzenli olarak yıkayın.
-
-## Sık yapılan hatalar
-
-- **Sıcak ekmeği hemen poşetlemek:** Nem birikir, küflenme hızlanır.
-- **Ekmeği buzdolabında saklamak:** Bayatlama hızlanır.
-- **Küflü kısmı kesip kalanını yemek:** Küf görünmeyen kısımlara da yayılmış olabilir.
 
 Diğer yiyecekleri doğru saklamak için [buzdolabı düzeni](/buzdolabi-duzeni/) ve bal neden kristalleşir yazılarımıza bakabilirsiniz.
