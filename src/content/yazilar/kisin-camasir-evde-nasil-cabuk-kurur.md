@@ -1,9 +1,9 @@
 ---
-title: 'Kışın Çamaşır Evde Nasıl Çabuk Kurur? Koku Yapmadan Kurutmanın Yolları'
+title: Kışın Çamaşır Evde Nasıl Çabuk Kurur? Koku Yapmadan Kurutmanın Yolları
 slug: kisin-camasir-evde-nasil-cabuk-kurur
 description: >-
-  Kışın çamaşırı evde çabuk ve koku yapmadan kurutmak için sıkma ayarı,
-  petek ve kurutmalık kullanımı, havalandırma ve güneşli günleri değerlendirme.
+  Kışın çamaşırı evde çabuk ve koku yapmadan kurutmak için sıkma ayarı, petek ve
+  kurutmalık kullanımı, havalandırma ve güneşli günleri değerlendirme.
 category: temizlik
 date: 2026-12-15T19:00
 updated: 2026-12-15
@@ -13,28 +13,28 @@ image: /images/petek-ust-izgara-kendi.jpg
 imageAlt: Duvara monte beyaz panel petek
 imageType: kendi
 shortAnswer: >-
-  Çamaşırı yüksek devirde sıkın, makinede bekletmeden çıkarın ve aralıklı
-  serin. Küçük parçaları peteğe, büyükleri sıcak odadaki kurutmalığa ya da
-  sandalye, kanepe ve kapı üstlerine dağıtın. Çamaşır serili odanın camını
-  aralık bırakın; havanın güneşli olduğu günlerde dışarıda kurutun.
-featured: false
-popular: false
+  Çamaşırı yüksek devirde sıkın, makinede bekletmeden çıkarın ve aralıklı serin.
+  Küçük parçaları peteğe, büyükleri sıcak odadaki kurutmalığa ya da sandalye,
+  kanepe ve kapı üstlerine dağıtın. Çamaşır serili odanın camını aralık bırakın;
+  havanın güneşli olduğu günlerde dışarıda kurutun.
+featured: true
+popular: true
 faq:
   - q: Çamaşırı peteğin üstünde kurutmak zararlı mı?
     a: >-
-      İnce parçalar için pratiktir ve hızlı kurur. Ancak peteği tamamen
-      kapatmak odanın ısınmasını yavaşlatır. Kalın ve büyük parçaları
-      peteğe yığmak yerine petek yakınındaki kurutmalığa sermek daha iyidir.
+      İnce parçalar için pratiktir ve hızlı kurur. Ancak peteği tamamen kapatmak
+      odanın ısınmasını yavaşlatır. Kalın ve büyük parçaları peteğe yığmak
+      yerine petek yakınındaki kurutmalığa sermek daha iyidir.
   - q: Kışın çamaşır neden kokar?
     a: >-
       Çamaşır uzun süre nemli kalırsa bakteri ve küf çoğalır. Makinede
-      bekletmek, çamaşırları sık sermek ve havasız odada kurutmak kokuya
-      yol açar. Koku yapan çamaşırı yeniden yıkamak gerekir.
+      bekletmek, çamaşırları sık sermek ve havasız odada kurutmak kokuya yol
+      açar. Koku yapan çamaşırı yeniden yıkamak gerekir.
   - q: Kışın balkonda çamaşır kurur mu?
     a: >-
-      Güneşli ve rüzgârlı günlerde kurur. Hava nemli ya da çok soğuksa
-      çamaşır dışarıda donabilir ve tam kurumaz; böyle günlerde içeride
-      kurutmak daha iyidir.
+      Güneşli ve rüzgârlı günlerde kurur. Hava nemli ya da çok soğuksa çamaşır
+      dışarıda donabilir ve tam kurumaz; böyle günlerde içeride kurutmak daha
+      iyidir.
 ---
 Kışın çamaşırı evde çabuk kurutmanın yolu; yüksek devirde sıkmak, çamaşırı aralıklı sermek, petek ve sıcak odaları akıllıca kullanmak ve odayı havalandırmaktır. Böylece hem çamaşır daha çabuk kurur hem de rutubet kokusu oluşmaz.
 
