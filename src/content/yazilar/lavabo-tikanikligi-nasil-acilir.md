@@ -7,7 +7,7 @@ description: >-
 seoDescription: "Lavabo tıkanıklığı nasıl açılır? Sıcak su, karbonat-sirke, tıpa ve sifon temizliği, vantuz ve spiral ile adım adım çözüm; kimyasal uyarıları ve usta zamanı."
 category: bakim-onarim
 date: 2026-11-29
-updated: 2026-12-10
+updated: 2026-12-15
 draft: false
 durum: yayinda
 image: /images/pexels-karola-g-4239112.jpg
@@ -45,6 +45,8 @@ faq:
 imageCredit: "Karola G / Pexels"
 ---
 Lavabo tıkanıklığı çoğu zaman evde açılabilir: önce sıcak su ve karbonat-sirke deneyin, olmazsa gider tıpasını ve sifonu temizleyin, ardından vantuz ya da spiral kullanın. Su yavaş akıyor ya da hiç akmıyorsa tıkanıklık büyük ihtimalle gidere yakın bir yerdedir. Banyo lavabolarını genellikle saç ve sabun artıkları, mutfak lavabolarını ise yağ ve yemek artıkları tıkar. Aşağıdaki yöntemleri en basitinden başlayarak sırayla deneyin.
+
+Çalıştığımız yerdeki mutfak lavabosu, çayın tanecik kısmı yüzünden tıkanmıştı. Çayın sadece suyunun lavaboya dökülmesi gerekirken tamamının dökülmesi, içinde biriken tortularla beraber lavabonun tıkanmasına neden olmuştu. Lavabo küvetinden su gitmemeye başlayınca bir sorun olduğunu fark ettik ve müdahale ettik.
 
 ## Hangi yöntemi ne zaman denemeli?
 
@@ -99,6 +101,10 @@ Tıkanıklığın çoğu lavabonun altındaki kıvrımlı borudadır (sifon).
 3. İçinde biriken saç, sabun artığı gibi tortuları temizleyin.
 4. Contaları yerine oturtup sıkıca takın. Suyu açıp sızıntı olup olmadığını kontrol edin.
 
+Bizim lavabomuzda gider kolayca ulaşabileceğimiz bir noktada olduğu için ilk olarak gideri söktük ve içinde biriken malzemeleri bir kovaya boşalttık. Sonrasında sıcak su dökerek giderin iyice açılmasını sağladık.
+
+Eğer sifonu sökecekseniz altına mutlaka bir kova koyun. Zira içinde biriken malzemeler hem üzerinizi hem de çevreyi kirletebilir. Ayrıca giderin ucunu da dikkatli bir şekilde kovaya yerleştirmenizi tavsiye ederim.
+
 ### 6. Gider spirali
 
 Sorun daha derindeyse hırdavatçılarda satılan esnek spirali gidere sokup çevirerek ilerletin. Takıldığı yerde ileri geri hareket ettirip tıkanıklığı parçalayın, sonra bol suyla durulayın.
@@ -112,6 +118,8 @@ Sorun daha derindeyse hırdavatçılarda satılan esnek spirali gidere sokup çe
 - **Kızgın yağı gidere dökmek:** Soğuyunca borunun içinde katılaşır. Yağı bir kavanozda biriktirip atık yağ toplama noktasına verin.
 
 ## Lavabo tıkanıklığını önlemek için
+
+Lavabonun tıkanmasının başlıca sebepleri arasında çöpe atılacak olan malzemelerin lavaboya atılması geliyor. Eğer bu malzemeler çöpe atılırsa lavaboda tıkanıklık oluşması oldukça zor. Yağ, saç, yemek artıkları vb. artıklar mutlaka çöpe atılmalı; bu tarz malzemeler lavaboya veya başka bir gidere atılmamalı.
 
 - Banyo lavabosuna saç tutucu süzgeç takın ve gider tıpasını ayda bir çıkarıp temizleyin.
 - Tıkanıklık açıldıktan sonra giderden koku geliyorsa [lavabo gideri kötü kokuyor](/lavabo-gideri-kotu-kokuyor/) yazımıza bakın.
