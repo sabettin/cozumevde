@@ -101,7 +101,7 @@ Kendi sobanızın gücünü, kademesini ve pelet fiyatını girerek hesaplamak i
 2. **Düşük kaliteli pelet:** Külü fazla, ısıl değeri düşük peletle hazne daha çabuk biter. Çuvalda ENplus A1 ya da A1 sınıfı ibaresi arayın.
 3. **Sürekli tam güç:** Sobayı tam güçte çalıştırıp pencere açmak en pahalı ısınma şeklidir. Termostatlı sobalarda oda sıcaklığını 20-21 dereceye ayarlayın. Soba yanar durumdayken mümkün olduğunca ısının dağılmasını engelleyin. Çok acil olmadıkça evi havalandırmak için cam açmayın.
 4. **Kirli yanma potası:** Potadaki hava delikleri külle tıkanınca yanma bozulur, soba aynı ısı için daha çok yakar. Potayı her gün boşaltın. Ayrıntılar için [pelet soba temizliği nasıl yapılır](/pelet-soba-temizligi-nasil-yapilir/) yazısına bakın.
-5. **Fazla büyük alan:** Sobanın gücü odaya yetmiyorsa sürekli tam güçte çalışır. Doğru gücü seçmek için [pelet soba kaç m² ısıtır](/pelet-soba-kac-m2-isitir/) yazısını okuyun.
+5. **Fazla büyük alan:** Sobanın gücü odaya yetmiyorsa sürekli tam güçte çalışır.
 
 ## Pelet mi daha ucuz, doğalgaz mı?
 

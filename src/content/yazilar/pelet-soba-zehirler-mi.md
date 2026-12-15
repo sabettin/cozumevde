@@ -88,7 +88,7 @@ Belirtiler evde artıp dışarıda azalıyorsa, ya da evde birden fazla kişide 
 - **Potayı ve eşanjörü düzenli temizleyin.** Takvim için [pelet soba temizliği nasıl yapılır](/pelet-soba-temizligi-nasil-yapilir/) yazısına bakın.
 - **Elektriğin sık kesildiği yerlerde UPS kullanın.** Kesintide sobanın kapanma sürecini tamamlamasını sağlar. Ayrıntılar için [pelet soba nasıl söndürülür](/pelet-soba-nasil-sondurulur/).
 - **Yatak odasında ve küçük, kapalı odalarda kullanmayın.**
-- **Odaya duman ya da yanık kokusu geliyorsa** sobayı yakmaya devam etmeyin; cam çok çabuk kararıyorsa bu da yanmanın bozulduğuna işaret olabilir ([pelet soba camı neden kararır](/pelet-soba-cami-neden-kararir/)).
+- **Odaya duman ya da yanık kokusu geliyorsa** sobayı yakmaya devam etmeyin; cam çok çabuk kararıyorsa bu da yanmanın bozulduğuna işaret olabilir.
 
 Kombi ve şofbende karbonmonoksit riskleri için [kombi ve şofbende karbonmonoksit tehlikesi](/kombi-ve-sofbende-karbonmonoksit-tehlikesi/) yazımıza da bakabilirsiniz.
 

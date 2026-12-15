@@ -13,8 +13,8 @@ seoDescription: >-
 category: tasarruf
 date: 2026-12-09T11:00
 updated: 2026-12-13
-draft: false
-durum: yayinda
+draft: true
+durum: taslak
 image: /images/1duvarın altındaki petek.jpg
 imageAlt: Pencere altındaki petek
 imageType: stok

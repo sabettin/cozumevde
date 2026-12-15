@@ -12,8 +12,8 @@ seoDescription: >-
 category: tasarruf
 date: 2026-12-09T12:00
 updated: 2026-12-07
-draft: false
-durum: yayinda
+draft: true
+durum: taslak
 image: /images/11petek.jpg
 imageAlt: Petek ve açıp kapama vanası
 imageType: stok

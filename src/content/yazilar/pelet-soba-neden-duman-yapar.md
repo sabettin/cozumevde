@@ -119,7 +119,7 @@ Otomatik sobada dumanı bacaya iten duman fanıdır. Elektrik kesilince fan duru
 
 - Peleti kuru, yerden yüksek bir yerde saklayın.
 - Potayı düzenli boşaltın, eşanjörü haftada bir temizleyin. Ayrıntılı takvim [pelet soba temizliği nasıl yapılır](/pelet-soba-temizligi-nasil-yapilir/) yazısında.
-- Camın çabuk karardığını görürseniz bunu erken uyarı sayın: [pelet soba camı neden kararır](/pelet-soba-cami-neden-kararir/).
+- Camın çabuk karardığını görürseniz bunu erken uyarı sayın.
 - Sobayı her zaman doğru sırayla kapatın: [pelet soba nasıl söndürülür](/pelet-soba-nasil-sondurulur/).
 - Sobanın olduğu odaya karbonmonoksit dedektörü takın.
 

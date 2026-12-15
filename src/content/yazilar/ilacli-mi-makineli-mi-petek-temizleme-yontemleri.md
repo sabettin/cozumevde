@@ -137,4 +137,4 @@ Temizlik işlemi sürdüğü esnada ustayla iletişim halinde olun ve yaptığı
 - **Yıllardır temizlik yapılmadı, birçok petek soğuk, tesisat eski:** Kompresörlü.
 - **Yerden ısıtma:** Kompresörlü, deneyimli ustayla.
 
-Hangi yöntem olursa olsun önce temizliğin gerçekten gerekli olup olmadığına bakın: [petek temizliği gerekli mi](/petek-temizligi-gerekli-mi/). Fiyat aralıklarını ise [petek temizliği fiyatları](/petek-temizligi-fiyatlari/) yazısında bulabilirsiniz.
+Hangi yöntem olursa olsun önce temizliğin gerçekten gerekli olup olmadığına bakın: [petek temizliği gerekli mi](/petek-temizligi-gerekli-mi/).

@@ -53,7 +53,7 @@ Artık sobalar da teknolojiye ayak uydurmaya başladı. Eski sobalar gibi yakma 
 - **Otomatik (elektronik) pelet sobası:** Kumanda paneli, ateşleme rezistansı, helezonlu besleme ve fanı vardır. Prize takılır, kendi kendine yanar ve söner.
 - **Manuel pelet sobası:** Pelet hazneden yerçekimiyle ya da elle potaya iner. Ateşleme elle yapılır. Bazılarında yalnızca sıcak hava üfleyen bir fan bulunur.
 
-Hangi türde olduğunu bilmiyorsanız: prize takılı değilse ve ekranı yoksa sobanız büyük ihtimalle manueldir. Türlerin farkı için [pelet soba çeşitleri](/pelet-soba-cesitleri/) yazısına bakabilirsiniz.
+Hangi türde olduğunu bilmiyorsanız: prize takılı değilse ve ekranı yoksa sobanız büyük ihtimalle manueldir.
 
 ## Otomatik pelet soba nasıl yakılır?
 

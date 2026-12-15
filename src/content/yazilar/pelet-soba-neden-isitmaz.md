@@ -57,7 +57,7 @@ Eşanjör, alevin ısısını odanın havasına aktaran boru ya da plakalardır.
 
 ### 2. Soba odaya küçük
 
-8 kW'lık bir soba orta yalıtımlı bir evde yaklaşık 90 m²'yi ısıtabilir; yalıtımsız bir evde bu alan 65-70 m²'ye iner, soğuk illerde ve yüksek tavanlı evlerde daha da küçülür. Hangi güçte soba gerektiğini [pelet soba kaç m² ısıtır](/pelet-soba-kac-m2-isitir/) yazısında hesapladık.
+8 kW'lık bir soba orta yalıtımlı bir evde yaklaşık 90 m²'yi ısıtabilir; yalıtımsız bir evde bu alan 65-70 m²'ye iner, soğuk illerde ve yüksek tavanlı evlerde daha da küçülür.
 
 ### 3. Soba düşük kademede çalışıyor
 
@@ -95,6 +95,6 @@ Bunlardan sonra da ısınma sorunu devam ediyorsa soba odaya küçük ya da ev �
 
 ## Pelet soba evi ısıtır mı?
 
-Pelet sobası, bulunduğu salonu ve ona açık odaları ısıtmak için tasarlanmıştır. Kapalı kapılarla ayrılmış yatak odalarını ısıtmasını beklemek yanlış olur. Bütün evi ısıtmak istiyorsanız peteklere bağlanan kaloriferli pelet sobası ya da pelet kazanı gerekir. Hangi tipin size uyduğunu [pelet soba çeşitleri](/pelet-soba-cesitleri/) yazısında karşılaştırdık.
+Pelet sobası, bulunduğu salonu ve ona açık odaları ısıtmak için tasarlanmıştır. Kapalı kapılarla ayrılmış yatak odalarını ısıtmasını beklemek yanlış olur. Bütün evi ısıtmak istiyorsanız peteklere bağlanan kaloriferli pelet sobası ya da pelet kazanı gerekir.
 
 Yakıt tüketimini ve maliyeti merak ediyorsanız [pelet soba günde kaç kilo yakar](/pelet-soba-gunde-kac-kilo-yakar/) yazımıza bakabilirsiniz.

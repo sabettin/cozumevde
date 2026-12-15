@@ -12,8 +12,8 @@ seoDescription: >-
 category: bakim-onarim
 date: 2026-12-11T12:00
 updated: 2026-12-11
-draft: false
-durum: yayinda
+draft: true
+durum: taslak
 image: /images/001pelet.jpg
 imageAlt: Kabın içindeki peletler.
 imageType: stok

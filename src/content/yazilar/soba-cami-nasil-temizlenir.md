@@ -78,7 +78,7 @@ Camın kararması, eksik yanmanın görünür işaretidir. Önlemek için:
 - **Odunu camdan uzağa koyun.** Odun cama dayanırsa o bölge hemen kararır.
 - **Cam fitilini kontrol edin.** Yıpranmış fitil soğuk hava sızdırır, kenarlar daha çabuk kararır.
 
-Üstten yakma yöntemi de daha temiz bir yanma sağlar; adımlar [soba nasıl yakılır](/soba-nasil-yakilir/) yazısında. Pelet sobası kullananlar için [pelet soba camı neden kararır](/pelet-soba-cami-neden-kararir/) yazısı ayrıca var.
+Üstten yakma yöntemi de daha temiz bir yanma sağlar; adımlar [soba nasıl yakılır](/soba-nasil-yakilir/) yazısında.
 
 ## Soba neden akıtır?
 

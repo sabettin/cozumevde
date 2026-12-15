@@ -118,7 +118,6 @@ Genel olarak kombili sistemlerde **2-3 yılda bir** iç temizlik önerilir. Bu s
 - **Yeni tesisat, plastik (PPRC/PEX) boru, panel petek:** 3-5 yılda bir yeterli olabilir.
 - **Kireçli su bölgeleri ve sık su eklenen sistemler:** daha sık tortu oluşur.
 
-Ayrıntılı tablo için [petek temizliği kaç yılda bir yapılır](/petek-temizligi-kac-yilda-bir-yapilir/) yazısına bakabilirsiniz.
 
 ## Temizlik yerine başka bir şey gerekebilir
 
@@ -133,7 +132,6 @@ Bunların hepsi yerindeyse ve petekler hâlâ alttan soğuksa sorunun büyük ih
 ## Temizlik yaptırmaya karar verdiyseniz
 
 - **Yöntemi bilin:** İlaçlı, makineli ve kompresörlü yöntemlerin farkını [ilaçlı mı makineli mi: petek temizleme yöntemleri](/ilacli-mi-makineli-mi-petek-temizleme-yontemleri/) yazısında karşılaştırdık.
-- **Fiyatı önceden araştırın:** Petek sayısına göre ortalama ücretleri [petek temizliği fiyatları](/petek-temizligi-fiyatlari/) yazısında bulabilirsiniz.
 - **Kiradaysanız:** Masrafı kimin ödeyeceğini [petek temizliği kiracıya mı ait](/petek-temizligi-kiraciya-mi-ait/) yazısında açıkladık.
 - **Zamanlamayı iyi seçin:** En uygun dönem ısınma sezonundan önceki eylül-ekim aylarıdır. Kışın da yapılabilir; işlem birkaç saat sürer ve ev o süre içinde ısınmaz.
 

@@ -12,8 +12,8 @@ seoDescription: >-
 category: bakim-onarim
 date: 2026-12-13T18:00
 updated: 2026-12-13
-draft: false
-durum: yayinda
+draft: true
+durum: taslak
 image: /images/pelet-soba-neden-soner.jpg
 imageAlt: Pelet soba yanma odasında küçük alev
 imageType: stok

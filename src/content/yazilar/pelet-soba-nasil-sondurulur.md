@@ -82,7 +82,7 @@ Otomatik soba yanarken elektrik kesilirse fan ve besleme durur. Potadaki az mikt
 2. **Pencereleri açarak odayı havalandırın.**
 3. Elektrik geldiğinde soba çoğunlukla otomatik olarak temizlik ve kapanma sürecine girer. Ekrandaki uyarıyı okuyun, gerekirse sobayı yeniden yakmadan önce potayı boşaltın.
 
-Elektriğin sık kesildiği yerlerde birçok üretici sobanın **kesintisiz güç kaynağına (UPS)** bağlanmasını öneriyor. UPS, sobanın elektrik tüketimine uygun güçte ve tam sinüs dalga çıkışlı olmalı. Kesinti sırasında sobayı kumandadan kapatarak soğuma sürecini UPS üzerinde tamamlatabilirsiniz. Sobanın ne kadar elektrik çektiğini [pelet soba elektrik harcar mı](/pelet-soba-elektrik-harcar-mi/) yazısında bulabilirsiniz.
+Elektriğin sık kesildiği yerlerde birçok üretici sobanın **kesintisiz güç kaynağına (UPS)** bağlanmasını öneriyor. UPS, sobanın elektrik tüketimine uygun güçte ve tam sinüs dalga çıkışlı olmalı. Kesinti sırasında sobayı kumandadan kapatarak soğuma sürecini UPS üzerinde tamamlatabilirsiniz.
 
 Eğer UPS cihazınız yoksa ve gece elektrikler sık kesilen bir yerde yaşıyorsanız uyumadan önce cihazı tarif edildiği şekilde kapatarak soğumaya bırakmanız tavsiye edilmektedir. Zira gece olası elektrik kesintilerinde cihaz zehirli dumanı dışarı atamayacağından dolayı odanın içine dağılacaktır.
 

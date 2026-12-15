@@ -113,7 +113,7 @@ Aidat dökümünde bu tür bir yatırım kalemi görürseniz yönetimden ayrınt
 
 - Usta çağırmadan önce peteklerin havasını alın; bazen sorun sadece havadır. Nasıl yapılacağını [petek havası nasıl alınır](/petek-havasi-nasil-alinir/) yazısında anlattık.
 - Temizliğe gerçekten gerek olup olmadığını [petek temizliği gerekli mi](/petek-temizligi-gerekli-mi/) yazısındaki 10 dakikalık testle kontrol edin.
-- Ortalama ücretleri [petek temizliği fiyatları](/petek-temizligi-fiyatlari/) yazısından öğrenip birkaç teklif alın.
+- Birkaç ustadan teklif alıp fiyatları karşılaştırın.
 
 ## Ev sahibiyseniz
 

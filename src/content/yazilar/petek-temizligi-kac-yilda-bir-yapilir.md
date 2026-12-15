@@ -13,8 +13,8 @@ seoDescription: >-
 category: bakim-onarim
 date: 2026-12-09T16:00
 updated: 2026-12-13
-draft: false
-durum: yayinda
+draft: true
+durum: taslak
 image: /images/1ppetek temizliği.jpg
 imageAlt: Kalorifer peteği, periyodik bakım zamanı
 imageType: stok

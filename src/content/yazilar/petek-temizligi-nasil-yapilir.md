@@ -85,7 +85,7 @@ Ustaların "ilaçlı", "makineli" ya da "kompresörlü" dediği yöntemler, çam
 | Makineli | Pompa kimyasallı suyu tesisatta sürekli döndürür | Orta düzey çamur |
 | Kompresörlü (darbeli) | Su ve hava darbesiyle tortu koparılır | Uzun süre temizlenmemiş, ağır tortulu tesisat |
 
-Yöntemlerin artısını, eksisini ve ustanın işi doğru yaptığını nasıl anlayacağınızı [İlaçlı mı, Makineli mi? Petek Temizleme Yöntemleri](/ilacli-mi-makineli-mi-petek-temizleme-yontemleri/) yazımızda karşılaştırdık. Ortalama ücretler ve fiyatı belirleyen etkenler için [Petek Temizliği Fiyatları](/petek-temizligi-fiyatlari/), masrafın kime ait olduğu için [Petek Temizliği Kiracıya mı Ait?](/petek-temizligi-kiraciya-mi-ait/) yazılarımıza bakabilirsiniz.
+Yöntemlerin artısını, eksisini ve ustanın işi doğru yaptığını nasıl anlayacağınızı [İlaçlı mı, Makineli mi? Petek Temizleme Yöntemleri](/ilacli-mi-makineli-mi-petek-temizleme-yontemleri/) yazımızda karşılaştırdık.
 
 ## Temizlik bittikten sonra kontrol edin
 
@@ -100,7 +100,7 @@ Usta gitmeden önce şu dört şeye bakın:
 
 ## Ne zaman yaptırmalı?
 
-En uygun zaman ısınma sezonu başlamadan, sonbahardır; kış ortasında yapılırsa ev bir süre ısınmaz. Kombi değişiminde de eski tesisattaki çamurun yeni kombiye zarar vermemesi için temizlik sıkça önerilir. Evinizin tesisatına göre kaç yılda bir gerektiğini [Petek Temizliği Kaç Yılda Bir Yapılır?](/petek-temizligi-kac-yilda-bir-yapilir/) yazımızda tablo hâlinde verdik.
+En uygun zaman ısınma sezonu başlamadan, sonbahardır; kış ortasında yapılırsa ev bir süre ısınmaz. Kombi değişiminde de eski tesisattaki çamurun yeni kombiye zarar vermemesi için temizlik sıkça önerilir.
 
 ## Sık yapılan hatalar
 
@@ -113,8 +113,6 @@ En uygun zaman ısınma sezonu başlamadan, sonbahardır; kış ortasında yapı
 
 - Temizliğe gerçekten gerek var mı? [Petek Temizliği Gerekli mi? Evde 10 Dakikada Kendiniz Anlayın](/petek-temizligi-gerekli-mi/)
 - Hangi yöntem size uygun? [İlaçlı mı, Makineli mi? Petek Temizleme Yöntemleri](/ilacli-mi-makineli-mi-petek-temizleme-yontemleri/)
-- Ne kadar tutar? [Petek Temizliği Fiyatları 2026](/petek-temizligi-fiyatlari/)
-- Ne sıklıkla yapılmalı? [Petek Temizliği Kaç Yılda Bir Yapılır?](/petek-temizligi-kac-yilda-bir-yapilir/)
 - Masrafı kim öder? [Petek Temizliği Kiracıya mı Ait, Ev Sahibine mi?](/petek-temizligi-kiraciya-mi-ait/)
 - Temizlikten sonra ısınmıyorsa: [Petek Temizliğinden Sonra Petekler Isınmıyor](/petek-temizliginden-sonra-petekler-isinmiyor/)
 

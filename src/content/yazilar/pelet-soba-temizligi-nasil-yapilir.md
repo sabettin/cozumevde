@@ -70,7 +70,7 @@ Pota, peletin yandığı delikli metal kaptır. Delikleri külle ya da cürufla 
 ## 2-3 günde bir: Kül çekmecesi ve cam
 
 - Kül çekmecesini metal kovaya boşaltın. Çekmece taşarsa kül fanlara ve potanın altına dolar.
-- Camı soğukken nemli kâğıt ve külle silin. Ayrıntılar ve camın neden karardığı için [pelet soba camı neden kararır](/pelet-soba-cami-neden-kararir/) yazısına bakın.
+- Camı soğukken nemli kâğıt ve külle silin.
 
 ## Haftada bir: Yanma odası ve ısı eşanjörü
 
