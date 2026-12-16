@@ -9,12 +9,12 @@ description: >-
 seoDescription: "Doğalgaz faturası neden yüksek geldi? Kademe geçişi, uzun okuma dönemi, tahmini fatura ve ısı kaçağı dahil 12 neden; kontrol ve itiraz yolu."
 category: tasarruf
 date: 2026-12-06T12:00
-updated: 2026-12-05
+updated: 2026-12-16
 draft: false
 durum: yayinda
-image: /images/dogalgaz-fatura.jpg
-imageAlt: Yüksek gelen doğalgaz faturası ve sayaç endeksinin karşılaştırılması
-imageType: stok
+image: /images/oda-termostati-kendi.jpg
+imageAlt: Duvardaki kadranlı oda termostatı
+imageType: kendi
 shortAnswer: >-
   Önce faturanızda dört şeye bakın: tüketilen metreküp, okuma dönemindeki gün
   sayısı, faturanın tahmini olup olmadığı ve Kademe-1 mi Kademe-2 mi
@@ -61,6 +61,10 @@ faq:
 ---
 Fatura beklediğinizden yüksek geldiyse önce sorunun nerede olduğunu ayırın: **faturanın hesaplanmasında** mı, **evdeki tüketimde** mi? İlk beş neden faturanın kendisiyle, sonraki yedisi kullanımla ilgilidir. En sonda faturanızı 5 dakikada kontrol edebileceğiniz bir liste var.
 
+## Bizim evde faturalar nasıl değişiyor?
+
+Herkeste olduğu gibi bizim evin faturalarında da belirgin bir değişim söz konusu oluyor. Yaz aylarında dibi gören faturalar ekim, kasım ve aralık derken yıllık zirve noktalarına ulaşıyor. Her yıl aynı döngü yaşandığı için faturanın ne kadar geleceğini aşağı yukarı tahmin etmek mümkün oluyor. Bu yüzden bir faturanın gerçekten "yüksek" olup olmadığını anlamak için onu geçen yılın aynı ayıyla karşılaştırmak en doğrusu.
+
 ## Önce şunu yapın: TL'yi değil metreküpü karşılaştırın
 
 Geçen ayla ya da geçen kışla kıyaslarken faturadaki **tutara** değil, **tüketilen metreküpe (m³)** bakın. Tutar; fiyat değişikliği, kademe ve vergiler yüzünden metreküp aynı kalsa bile artabilir. Metreküp de arttıysa sorun tüketimdedir. Metreküp benzer ama tutar çok yükseldiyse sebep büyük olasılıkla kademe ya da fiyattır.
@@ -74,6 +78,8 @@ Geçen ayla ya da geçen kışla kıyaslarken faturadaki **tutara** değil, **t�
 BOTAŞ'ın vergisiz konut fiyatı Kademe-1 için metreküp başına 10,625 TL, Kademe-2 için 18 TL olarak açıklandı; yani Kademe-2 yaklaşık %69 daha pahalı. Vergiler ve dağıtım bedeli eklendiğinde faturaya yansıyan fiyat ile göre değişir; basındaki hesaplamalarda bu fark metreküp başına yaklaşık 17,9 TL'ye karşı 26,7 TL olarak verildi. Fiyatlar dönem dönem güncellenebileceği için kesin değer için faturanıza bakın. Uygulanan kademe genellikle faturada belirtilir.
 
 BOTAŞ, kasım ve aralık 2026 limitlerini yükseltti. Örnek olarak aralık ayı limitleri [İstanbul'da 259,35 m³](/dogalgaz-limitleri/#istanbul), [Ankara'da 420 m³](/dogalgaz-limitleri/#ankara), [İzmir'de 196,23 m³](/dogalgaz-limitleri/#izmir). Limitler aydan aya ve ilden ile değiştiği için kendi ilinizin güncel değerini [81 ilin doğalgaz limitleri tablosundan](/dogalgaz-limitleri/) kontrol edin. Kademede kalmanın yolları için [Doğalgaz Kademe Sınırını Aşmamak İçin Ne Yapmalı?](/dogalgaz-kademe-sinirini-asmamak-icin-ne-yapmali/) yazımıza bakın.
+
+Biz genelde kombiyi aynı ayarda yaktığımız için kademe sınırını aşmıyoruz. Gün içinde mümkün olduğunca güneş ışığından faydalanmaya çalışıyoruz, akşamları da sıcaklığı belli bir değerin üzerine çıkarmıyoruz. Bu sıcaklık ayarı gerçekten yeterli oluyor. Kademe sınırına yaklaştığımı düşünürsem önce ilimin kademe sınırını, sonra da doğalgaz sayacımı kontrol eder, gidişatı ona göre belirlerdim.
 
 ### 2. Okuma dönemi iki aya yayıldı
 
@@ -101,9 +107,23 @@ Aynı ayın tüketimi yıldan yıla dış sıcaklığa göre belirgin şekilde d
 
 Ev 23-24 °C'de tutuluyorsa 20-21 °C'ye göre çok daha fazla gaz harcanır. Oda sıcaklığını 1 derece düşürmenin tüketimi yaklaşık **%6-7** azalttığı enerji uzmanlarınca sıkça belirtilir. Yaşam alanları için 20-22 °C, yatak odası için 18-20 °C genellikle yeterlidir.
 
+Bizim evde oturma odasında bulunan termostat, evin sıcaklığını ayarlamakta büyük bir yardımcı. Gündüzleri ve akşamları sıcaklığı 19-20 derece arasında tutuyorum. Geceleri ise 18-19 dereceye düşürüyorum ve geceyi bu şekilde geçiriyorum. Sadece 1 derecelik fark bile faturada yaklaşık %6 oranında fark yaratabiliyor.
+
+Bunun yanı sıra evde kimsenin kalmayacağı zamanlarda sıcaklığı 15-16 dereceye çekiyorum ve evden öyle çıkıyorum. Kombiyi tamamen kapatmak yerine bu ayarda bırakmamın önemli bir nedeni, evin aşırı soğumasının önüne geçmek.
+
+![İç duvara takılmış oda termostatı ve kablo kanalı](/images/oda-termostati-duvar-kendi.jpg)
+
+*Oturma odasındaki termostatı gündüz 19-20, gece 18-19 dereceye ayarlıyoruz. (Fotoğraf: Çözüm Evde)*
+
 ### 8. Kombi ayarları yanlış
 
-Petek suyu sıcaklığını en yükseğe çekmek evi daha hızlı ısıtmaz, özellikle yoğuşmalı kombilerde verimi düşürür. Doğru değerler ve dış sıcaklığa göre tablo için [Kombi Kaç Derecede Çalıştırılmalı?](/kombi-kac-derecede-calistirilmali/)
+Petek suyu sıcaklığını en yükseğe çekmek evi daha hızlı ısıtmaz, özellikle yoğuşmalı kombilerde verimi düşürür.
+
+![Kombinin ayar paneli ve altındaki tesisat bağlantıları](/images/kombi-panel-kendi.jpg)
+
+*Kombinin ayar paneli ve bağlantıları. (Fotoğraf: Çözüm Evde)*
+
+Doğru değerler ve dış sıcaklığa göre tablo için [Kombi Kaç Derecede Çalıştırılmalı?](/kombi-kac-derecede-calistirilmali/)
 
 ### 9. Kombiyi gün içinde sık sık kapatıp açıyorsunuz
 
@@ -113,9 +133,17 @@ Kısa süreli kapatmalarda duvarlar ve eşyalar da soğur; kombi açıldığınd
 
 Kapı altlarından ve pencere kenarlarından giren soğuk hava kombiyi sürekli çalıştırır. Elinizi ıslatıp pencere kenarlarında gezdirdiğinizde serinlik hissediyorsanız kaçak vardır. Fitil, kapı altı bandı ve akşam kapatılan kalın perdeler ucuz ve hızlı çözümlerdir. Bkz. [Pencere ve Kapılardan Isı Kaçağı Nasıl Önlenir?](/pencere-ve-kapilardan-isi-kacagi-nasil-onlenir/)
 
+İş yerinde pencereler yeni takıldığı için belli noktalarından içeriye hava alıyordu. Bu açık kalan yerlere silikon sıktık ve işe yaradı: hem içerideki sıcak hava dışarı çıkmadı hem de dışarıdaki soğuk hava içeri girmedi. Bunun faturaya da olumlu yansıdığını düşünüyoruz. Yeni bir ev yaptıracaksanız pencerelerin kenar aralıklarını kontrol etmeyi unutmayın; aralık kalan yerler sonradan size ısınma masrafı olarak geri dönüyor.
+
 ### 11. Petekler verimsiz
 
 Havası alınmamış, içi çamurlu ya da önü kanepe ve perdeyle kapatılmış petekler odayı geç ısıtır; kombi daha uzun çalışır. Peteğin üstü sıcak, altı soğuksa çamur; üstü soğuk, altı sıcaksa hava vardır. [Petek havası alma](/petek-havasi-nasil-alinir/) ve [petek temizliği](/petek-temizligi-nasil-yapilir/) yazılarımıza bakın.
+
+Herkeste olduğu gibi bizde de kış aylarında kullanılmayan odalar oluyor. Bu odaların peteklerini tamamen kapatmak yerine çok kısık şekilde yanmalarına izin veriyorum. Küçük bir odada iki petek varsa ve tek petek odayı ısıtmaya yetiyorsa diğerini kapatıyorum. Peteklerin önüne de ısının dağılmasını engelleyecek bir şey koymamaya çalışıyorum; perde, yatak gibi eşyaları peteklerden uzak tutuyorum.
+
+![Panel petek ve yan taraftaki vanalar](/images/petek-vanalari-ve-baglanti-kendi.jpg)
+
+*Kullanılmayan odalarda peteği kapatmak yerine vanayı kısık bırakıyoruz. (Fotoğraf: Çözüm Evde)*
 
 ### 12. Kombi bakımı yapılmadı ya da sıcak su kullanımı arttı
 
