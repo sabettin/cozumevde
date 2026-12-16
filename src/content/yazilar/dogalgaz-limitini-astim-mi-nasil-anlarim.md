@@ -51,10 +51,10 @@ Kademeli tarifede faturayı beklemek, sürprizi de beklemek demek. Oysa limiti a
 
 Her ilin her ay için ayrı bir limiti var. Güncel rakamları [81 il doğalgaz limitleri tablosunda](/dogalgaz-limitleri/) bulabilirsiniz; il adına tıklayınca o ilin aylık ve günlük limitleri açılır. Örneğin Aralık 2026 için:
 
-- [İstanbul](/dogalgaz-limitleri/istanbul/): 259,35 m³ (günde \~8,4 m³)
-- [Ankara](/dogalgaz-limitleri/ankara/): 420 m³ (günde \~13,5 m³)
-- [İzmir](/dogalgaz-limitleri/izmir/): 196,23 m³ (günde \~6,3 m³)
-- [Bursa](/dogalgaz-limitleri/bursa/): 281,66 m³ (günde \~9,1 m³)
+- [İstanbul](/dogalgaz-limitleri/#istanbul): 259,35 m³ (günde \~8,4 m³)
+- [Ankara](/dogalgaz-limitleri/#ankara): 420 m³ (günde \~13,5 m³)
+- [İzmir](/dogalgaz-limitleri/#izmir): 196,23 m³ (günde \~6,3 m³)
+- [Bursa](/dogalgaz-limitleri/#bursa): 281,66 m³ (günde \~9,1 m³)
 
 ## 2. Sayaçtaki endeksi okuyun
 

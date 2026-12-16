@@ -44,11 +44,12 @@ const schema = [
 <table id="il-tablo">
 <thead><tr><th>İl</th><th>Kasım limiti (Sm³)</th><th>Aralık limiti (Sm³)</th><th>Aralık günlük (Sm³)</th></tr></thead>
 <tbody>
-{ILLER.map((i) => <tr data-il={i.il.toLocaleLowerCase('tr')}><td><a href={`/dogalgaz-limitleri/${i.slug}/`}>{i.il}</a></td><td>{tr(i.aylik[10])}</td><td><b>{tr(i.aylik[11])}</b></td><td>{tr(gunluk(i.aylik[11], 11))}</td></tr>)}
+{ILLER.map((i) => <tr id={i.slug} data-il={i.il.toLocaleLowerCase('tr')}><td><b>{i.il}</b></td><td>{tr(i.aylik[10])}</td><td><b>{tr(i.aylik[11])}</b></td><td>{tr(gunluk(i.aylik[11], 11))}</td></tr>)}
 </tbody>
 </table>
 </div>
-<p class="meta">İl adına tıklayarak o ilin 12 aylık limit tablosuna ve örnek hesaba ulaşabilirsiniz.</p>
+<p class="meta">Kendi ilinizin limitini görmek için arama kutusuna il adını yazın. Faturanızla hesaplamak için yukarıdaki aracı kullanın.</p>
+<style>#il-tablo tr:target td{background:#fff3c4}#il-tablo tr{scroll-margin-top:90px}</style>
 </section>
 
 <div class="prose">

@@ -80,7 +80,7 @@ Kullanıcı şikâyetlerinde dikkat çeken bir durum da su doldurma vanasının 
 
 ### 6. Kombi içi kaçak veya basınç göstergesi arızası
 
-Eşanjör, pompa ya da iç bağlantılardan sızan su kombinin altına damlar ya da kasanın içinde kalır. Bazen de sorun sudan değil, basıncı okuyan gösterge veya sensörden gelir: kombi düşük basınç hatası verir ama peteklerde bir sorun yoktur. Düşük basınç kodu markaya göre değişir: Vaillant’ta [F22](/kombi-hata-kodlari/vaillant/f22/), ECA, Baymak ve Arçelik’in yeni modellerinde [F37](/kombi-hata-kodlari/f37/), Bosch’ta [CE](/kombi-hata-kodlari/bosch/ce/), eski modellerin çoğunda [E10](/kombi-hata-kodlari/e10/) olarak görünür. İki durumda da kombinin içine siz müdahale etmeyin; servis kontrol etmelidir.
+Eşanjör, pompa ya da iç bağlantılardan sızan su kombinin altına damlar ya da kasanın içinde kalır. Bazen de sorun sudan değil, basıncı okuyan gösterge veya sensörden gelir: kombi düşük basınç hatası verir ama peteklerde bir sorun yoktur. Düşük basınç kodu markaya göre değişir: Vaillant’ta [F22](/kombi-hata-kodlari/#vaillant), ECA, Baymak ve Arçelik’in yeni modellerinde [F37](/kombi-hata-kodlari/#f37), Bosch’ta [CE](/kombi-hata-kodlari/#bosch), eski modellerin çoğunda [E10](/kombi-hata-kodlari/#e10) olarak görünür. İki durumda da kombinin içine siz müdahale etmeyin; servis kontrol etmelidir.
 
 ## Belirtiye göre olası sebep
 

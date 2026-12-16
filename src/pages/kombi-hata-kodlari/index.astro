@@ -1,16 +1,15 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { MARKALAR, HATA_GUNCELLEME, detayliKodlar, kodAdi, ORTAK_KODLAR, ortakEslesme, sayfaVar } from '../../data/kombi-hata';
+import { MARKALAR, HATA_GUNCELLEME } from '../../data/kombi-hata';
 import { SITE } from '../../data/site';
 import { trDate } from '../../data/posts';
 
 const url = `${SITE.url}/kombi-hata-kodlari/`;
 const guncel = new Date(HATA_GUNCELLEME + 'T12:00:00Z');
-const detay = detayliKodlar();
 // Kod bulucu için küçük veri: marka, kodun parçaları, anlamı ve bağlantı
 const bulucu = MARKALAR.map((m) => ({ s: m.slug, a: m.marka, k: m.kodlar.map((k) => ({
   p: k.kod.split(/\s*[\/–-]\s*|\s+/).filter(Boolean), g: k.kod, n: k.anlam, e: k.evde, r: k.seri ?? '',
-  h: sayfaVar(m.slug, k) ? `/kombi-hata-kodlari/${m.slug}/${k.slug}/` : `/kombi-hata-kodlari/${m.slug}/#tablo` })) }));
+  h: `#${m.slug}` })) }));
 const title = 'Kombi Hata Kodları ve Anlamları: Marka Marka Arıza Kodları Listesi';
 const desc = 'Kombi hata kodları marka marka: Vaillant, Demirdöküm, ECA, Baymak, Bosch, Buderus kodlarının anlamı, evde yapılacak kontroller ve reset adımları.';
 const faq = [
@@ -78,19 +77,25 @@ const schema = [
 <section class="sec">
 <h2 id="markalar">Markanızı seçin</h2>
 <div class="dg-kartlar">
-{MARKALAR.map((m) => <a class="dg-kart" href={`/kombi-hata-kodlari/${m.slug}/`}><span>{m.kodlar.length} hata kodu</span><b>{m.marka}</b><small>{m.modeller}</small></a>)}
+{MARKALAR.map((m) => <a class="dg-kart" href={`#${m.slug}`}><span>{m.kodlar.length} hata kodu</span><b>{m.marka}</b><small>{m.modeller}</small></a>)}
 </div>
 </section>
 
-<section class="sec">
-<h2>Koda göre kombi hata kodları</h2>
-<div class="dg-iller">{ORTAK_KODLAR.filter((o) => ortakEslesme(o.slug).length).map((o) => <a href={`/kombi-hata-kodlari/${o.slug}/`}>Kombi {o.ad} hatası</a>)}</div>
+{MARKALAR.map((m) => (
+<section class="sec kh-marka" id={m.slug}>
+<h2>{m.marka} kombi hata kodları</h2>
+<p>{m.giris}</p>
+<div class="dg-tablo"><table>
+<thead><tr><th>Kod</th><th>Anlamı</th><th>Evde çözülür mü?</th></tr></thead>
+<tbody>{m.kodlar.map((k) => <tr><td><b>{k.kod}</b>{k.seri && <small class="kh-seri"> ({k.seri})</small>}</td><td>{k.anlam}{k.cozum && k.cozum.length > 0 && <ul class="kh-cozum">{k.cozum.map((c) => <li>{c}</li>)}</ul>}</td><td>{k.evde}</td></tr>)}</tbody>
+</table></div>
+{m.reset && <p><strong>Reset:</strong> {m.reset}</p>}
+{m.basinc && <p><strong>Basınç:</strong> {m.basinc}</p>}
+{m.kodNotu && <p class="meta">{m.kodNotu}</p>}
+<p class="meta"><a href="#markalar">↑ Markalara dön</a></p>
 </section>
-
-{detay.length > 0 && <section class="sec">
-<h2>Markaya göre en çok aranan hata kodları</h2>
-<div class="dg-iller">{detay.map(({ m, k }) => <a href={`/kombi-hata-kodlari/${m.slug}/${k.slug}/`}>{m.marka} {kodAdi(m.slug, k)} hatası</a>)}</div>
-</section>}
+))}
+<style>.kh-marka{scroll-margin-top:90px}.kh-cozum{margin:6px 0 0 18px;font-size:14px}.kh-seri{color:var(--soft,#6b665d)}</style>
 
 <div class="prose">
 <h2>Kombi hata veriyor: servisi aramadan önce bunlara bakın</h2>

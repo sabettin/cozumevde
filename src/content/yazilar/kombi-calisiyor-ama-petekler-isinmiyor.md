@@ -121,7 +121,7 @@ Kombiler musluk suyuna öncelik verir; sıcak suyu açtığınızda ısıtmanın
 
 - Basınç, ayar ve hava kontrolleri yapıldığı hâlde hiçbir petek ısınmıyorsa
 - Kombi ateşleme yapıyor ama pompa sesi gelmiyorsa
-- Ekranda arıza kodu görünüyorsa (anlamına [kombi hata kodları](/kombi-hata-kodlari/) sayfasından bakabilirsiniz; aşırı ısınma kodu çıkıyorsa su dolaşmıyordur, bkz. [ECA E03](/kombi-hata-kodlari/eca/e03/))
+- Ekranda arıza kodu görünüyorsa (anlamına [kombi hata kodları](/kombi-hata-kodlari/) sayfasından bakabilirsiniz; aşırı ısınma kodu çıkıyorsa su dolaşmıyordur, bkz. [ECA E03](/kombi-hata-kodlari/#eca))
 - Sıcak su kapandıktan sonra ısıtma geri gelmiyorsa
 - Peteklerin alt kısmı hava aldığınız hâlde soğuk kalıyorsa
 - Aynı sorun kısa aralıklarla tekrar ediyorsa

@@ -26,3 +26,9 @@
 /petek-temizligi-fiyatlari /petek-temizligi-nasil-yapilir/ 301
 /dogalgaz-limitini-astim-mi-nasil-anlarim/ /dogalgaz-limitleri/ 301
 /dogalgaz-limitini-astim-mi-nasil-anlarim /dogalgaz-limitleri/ 301
+/kombi-hata-kodlari/:marka/:kod/ /kombi-hata-kodlari/#:marka 301
+/kombi-hata-kodlari/:marka/:kod /kombi-hata-kodlari/#:marka 301
+/kombi-hata-kodlari/:marka/ /kombi-hata-kodlari/#:marka 301
+/kombi-hata-kodlari/:marka /kombi-hata-kodlari/#:marka 301
+/dogalgaz-limitleri/:il/ /dogalgaz-limitleri/#:il 301
+/dogalgaz-limitleri/:il /dogalgaz-limitleri/#:il 301

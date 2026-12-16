@@ -101,7 +101,7 @@ Bu normaldir. Kombi musluk suyuna öncelik verir ve o sırada ısıtmayı durdur
 - Resetten sonra aynı arıza kodu tekrar çıkıyorsa
 - Kış konumunda petekler ısınıyor ama sıcak su hiç gelmiyorsa (üç yollu vana)
 
-Arıza kodunun anlamını [kombi hata kodları](/kombi-hata-kodlari/) sayfamızdan markanızı seçerek ya da kombinizin kullanım kılavuzundan kontrol edin; kodlar markadan markaya değişir. Sıcak suyu açınca kombi hiç yanmıyorsa en sık görülen kod ateşleme hatasıdır: [kombi E01 hatası](/kombi-hata-kodlari/e01/).
+Arıza kodunun anlamını [kombi hata kodları](/kombi-hata-kodlari/) sayfamızdan markanızı seçerek ya da kombinizin kullanım kılavuzundan kontrol edin; kodlar markadan markaya değişir. Sıcak suyu açınca kombi hiç yanmıyorsa en sık görülen kod ateşleme hatasıdır: [kombi E01 hatası](/kombi-hata-kodlari/#e01).
 
 Yıllık kombi bakımı eşanjör ve filtredeki kireci erken fark etmeyi sağlar; sıcak su sorunu sık yaşanıyorsa bakımı aksatmayın.
 
