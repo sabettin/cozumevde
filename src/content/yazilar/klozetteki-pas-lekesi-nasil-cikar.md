@@ -7,8 +7,8 @@ description: >-
 category: temizlik
 date: 2026-12-14T14:35
 updated: 2026-12-14
-draft: false
-durum: yayinda
+draft: true
+durum: taslak
 image: /images/temiz-beyaz-klozet.jpg
 imageAlt: Temizlenmiş beyaz klozet
 imageType: stok
