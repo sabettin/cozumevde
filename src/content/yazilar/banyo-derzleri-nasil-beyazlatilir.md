@@ -10,8 +10,8 @@ seoDescription: "Kararmış banyo derzlerini karbonat macunu, oksijenli ağartı
 category: temizlik
 date: 2026-11-30
 updated: 2026-12-04
-draft: false
-durum: yayinda
+draft: true
+durum: taslak
 image: /images/pexels-karola-g-4239007.jpg
 imageAlt: >-
   Sarı eldivenli eller sünger ve sprey şişesiyle beyaz banyo fayanslarını
